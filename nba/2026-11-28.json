@@ -10,25 +10,31 @@
    "commence": "2026-11-28 22:00:00+00:00",
    "tip_et": "5:00 PM",
    "line": {
-    "spread": 3.5,
-    "total": 218.0,
+    "spread": 5.5,
+    "total": 217.5,
     "source": "DK/FD",
     "bet_spread_open": 3.5,
-    "bet_spread_now": 3.5,
+    "bet_spread_now": 5.5,
     "bet_spread_first_snap": "2026-11-28T01:40:54Z",
     "bet_total_open": 218.0,
-    "bet_total_now": 218.0,
+    "bet_total_now": 217.5,
     "bet_total_first_snap": "2026-11-28T01:40:54Z",
-    "snapshots": 1
+    "sharp_spread_open": 5.0,
+    "sharp_spread_now": 5.0,
+    "sharp_spread_first_snap": "2026-11-28T20:54:43Z",
+    "sharp_total_open": 217.0,
+    "sharp_total_now": 217.0,
+    "sharp_total_first_snap": "2026-11-28T20:54:43Z",
+    "snapshots": 2
    },
    "projection": {
-    "margin": -2.8,
-    "total": 229.3,
-    "home_pts": 113.2,
-    "away_pts": 116.1,
+    "margin": -3.9,
+    "total": 229.5,
+    "home_pts": 112.8,
+    "away_pts": 116.7,
     "parts": {
      "players": -3.6,
-     "box": 4.2,
+     "box": 2.0,
      "possessions": -1.6,
      "scores": -2.0
     }
@@ -45,7 +51,7 @@
      "3p": -0.017
     },
     "apm_diff": -3.6,
-    "box_diff": 4.2
+    "box_diff": 2.0
    },
    "form": {
     "home": {
@@ -92,11 +98,18 @@
     "away_prev_away": 0.0
    },
    "injuries": {
-    "home": [],
+    "home": [
+     {
+      "player": "Anthony Davis",
+      "status": "Day-To-Day",
+      "mpg": 31.6,
+      "detail": "Illness"
+     }
+    ],
     "away": [
      {
       "player": "Anthony Black",
-      "status": "Day-To-Day",
+      "status": "Out",
       "mpg": 34.8,
       "detail": "Back"
      },
@@ -109,26 +122,29 @@
     ]
    },
    "notes": [
-    "Magic: Anthony Black (35 min) day-to-day",
-    "Our total is 11.3 over the line"
+    "Wizards: Anthony Davis (32 min) day-to-day",
+    "Magic: Anthony Black (35 min) out",
+    "Spread moved 2.0 toward Magic (+3.5 to +5.5)",
+    "Our total is 12.0 over the line"
    ],
    "call": {
-    "adj_margin": -2.3,
-    "adj_total": 229.3,
+    "adj_margin": -3.4,
+    "adj_total": 228.5,
     "fatigue": [
-     "Magic: Anthony Black day-to-day"
+     "Wizards: Anthony Davis day-to-day",
+     "Magic without Anthony Black"
     ],
     "spread": {
      "side": "Washington Wizards",
-     "line": 3.5,
+     "line": 5.5,
      "confidence": 1,
-     "why": "projection Wizards -2.3 vs line -3.5; against: recent margins favour the other side"
+     "why": "projection Wizards -3.4 vs line -5.5; against: recent margins favour the other side; against: line moving against us; caution: Wizards: Anthony Davis day-to-day"
     },
     "total": {
      "side": "Over",
-     "line": 218.0,
-     "confidence": 2,
-     "why": "adjusted total 229.3 (model 229.3)"
+     "line": 217.5,
+     "confidence": 1,
+     "why": "adjusted total 228.5 (model 229.5); caution: Magic without Anthony Black"
     }
    }
   },
@@ -141,25 +157,31 @@
    "commence": "2026-11-28 23:00:00+00:00",
    "tip_et": "6:00 PM",
    "line": {
-    "spread": -5.5,
-    "total": 213.5,
+    "spread": -6.5,
+    "total": 212.5,
     "source": "DK/FD",
     "bet_spread_open": -5.5,
-    "bet_spread_now": -5.5,
+    "bet_spread_now": -6.5,
     "bet_spread_first_snap": "2026-11-28T01:40:54Z",
     "bet_total_open": 213.5,
-    "bet_total_now": 213.5,
+    "bet_total_now": 212.5,
     "bet_total_first_snap": "2026-11-28T01:40:54Z",
-    "snapshots": 1
+    "sharp_spread_open": -7.0,
+    "sharp_spread_now": -7.0,
+    "sharp_spread_first_snap": "2026-11-28T20:54:43Z",
+    "sharp_total_open": 212.0,
+    "sharp_total_now": 212.0,
+    "sharp_total_first_snap": "2026-11-28T20:54:43Z",
+    "snapshots": 2
    },
    "projection": {
-    "margin": 6.8,
+    "margin": 7.6,
     "total": 212.5,
-    "home_pts": 109.7,
-    "away_pts": 102.8,
+    "home_pts": 110.0,
+    "away_pts": 102.5,
     "parts": {
-     "players": 4.0,
-     "box": -3.2,
+     "players": 4.5,
+     "box": -2.2,
      "possessions": 4.8,
      "scores": 5.1
     }
@@ -175,8 +197,8 @@
      "ftr": 0.006,
      "3p": 0.063
     },
-    "apm_diff": 4.0,
-    "box_diff": -3.2
+    "apm_diff": 4.5,
+    "box_diff": -2.2
    },
    "form": {
     "home": {
@@ -225,12 +247,6 @@
    "injuries": {
     "home": [
      {
-      "player": "Ryan Kalkbrenner",
-      "status": "Day-To-Day",
-      "mpg": 16.5,
-      "detail": "Hip Left Soreness"
-     },
-     {
       "player": "Grayson Allen",
       "status": "Out",
       "mpg": 16.1,
@@ -240,7 +256,7 @@
     "away": [
      {
       "player": "Moritz Wagner",
-      "status": "Day-To-Day",
+      "status": "Out",
       "mpg": 13.9,
       "detail": "Knee Left Soreness"
      },
@@ -254,23 +270,25 @@
    },
    "notes": [
     "Nets on a back-to-back after a road game",
-    "Hornets has 2 more days of rest"
+    "Hornets has 2 more days of rest",
+    "Spread moved 1.0 toward Hornets (-5.5 to -6.5)",
+    "Total moved down 1.0 (213.5 to 212.5)"
    ],
    "call": {
-    "adj_margin": 9.8,
+    "adj_margin": 10.6,
     "adj_total": 210.5,
     "fatigue": [
      "Nets on a back-to-back after a road game"
     ],
     "spread": {
      "side": "Charlotte Hornets",
-     "line": -5.5,
-     "confidence": 1,
-     "why": "projection Hornets +9.8 vs line +5.5; note: fatigue/injury edge (not counted)"
+     "line": -6.5,
+     "confidence": 2,
+     "why": "projection Hornets +10.6 vs line +6.5; line moving our way; note: fatigue/injury edge (not counted)"
     },
     "total": {
      "side": "Under",
-     "line": 213.5,
+     "line": 212.5,
      "confidence": 1,
      "why": "adjusted total 210.5 (model 212.5); fatigue lowers scoring: Nets on a back-to-back after a road game"
     }
@@ -285,25 +303,31 @@
    "commence": "2026-11-29 01:00:00+00:00",
    "tip_et": "8:00 PM",
    "line": {
-    "spread": -2.5,
-    "total": 236.5,
+    "spread": 1.5,
+    "total": 231.5,
     "source": "DK/FD",
     "bet_spread_open": -2.5,
-    "bet_spread_now": -2.5,
+    "bet_spread_now": 1.5,
     "bet_spread_first_snap": "2026-11-28T01:40:54Z",
     "bet_total_open": 236.5,
-    "bet_total_now": 236.5,
+    "bet_total_now": 231.5,
     "bet_total_first_snap": "2026-11-28T01:40:54Z",
-    "snapshots": 1
+    "sharp_spread_open": 1.5,
+    "sharp_spread_now": 1.5,
+    "sharp_spread_first_snap": "2026-11-28T20:54:43Z",
+    "sharp_total_open": 232.0,
+    "sharp_total_now": 232.0,
+    "sharp_total_first_snap": "2026-11-28T20:54:43Z",
+    "snapshots": 2
    },
    "projection": {
-    "margin": 4.8,
-    "total": 242.5,
-    "home_pts": 123.7,
-    "away_pts": 118.8,
+    "margin": 4.0,
+    "total": 242.3,
+    "home_pts": 123.2,
+    "away_pts": 119.2,
     "parts": {
-     "players": 1.3,
-     "box": -2.3,
+     "players": 0.5,
+     "box": -3.1,
      "possessions": 2.2,
      "scores": 1.8
     }
@@ -319,8 +343,8 @@
      "ftr": -0.013,
      "3p": 0.051
     },
-    "apm_diff": 1.3,
-    "box_diff": -2.3
+    "apm_diff": 0.5,
+    "box_diff": -3.1
    },
    "form": {
     "home": {
@@ -369,6 +393,12 @@
    "injuries": {
     "home": [
      {
+      "player": "Josh Giddey",
+      "status": "Day-To-Day",
+      "mpg": 29.6,
+      "detail": "Ankle Right Soreness"
+     },
+     {
       "player": "Jalen Smith",
       "status": "Day-To-Day",
       "mpg": 20.0,
@@ -393,6 +423,12 @@
       "status": "Out",
       "mpg": 27.0,
       "detail": "Hamstring Left Strain"
+     },
+     {
+      "player": "Quenton Jackson",
+      "status": "Out",
+      "mpg": 21.3,
+      "detail": "Personal"
      }
     ]
    },
@@ -400,28 +436,32 @@
     "Pacers on a back-to-back",
     "Bulls has 2 more days of rest",
     "Bulls 8-2 against the spread last 10",
+    "Bulls: Josh Giddey (30 min) day-to-day",
     "Pacers: Tyrese Haliburton (27 min) out",
-    "Our total is 6.0 over the line"
+    "Spread moved 4.0 toward Pacers (-2.5 to +1.5)",
+    "Total moved down 5.0 (236.5 to 231.5)",
+    "Our projection is 5.5 pts better for Bulls than the line",
+    "Our total is 10.8 over the line"
    ],
    "call": {
-    "adj_margin": 7.3,
-    "adj_total": 239.5,
+    "adj_margin": 6.0,
+    "adj_total": 239.3,
     "fatigue": [
-     "Bulls: Jalen Smith day-to-day",
+     "Bulls: Josh Giddey day-to-day, Jalen Smith day-to-day",
      "Pacers on a back-to-back",
      "Pacers without Tyrese Haliburton"
     ],
     "spread": {
      "side": "Chicago Bulls",
-     "line": -2.5,
+     "line": 1.5,
      "confidence": 2,
-     "why": "projection Bulls +7.3 vs line +2.5; recent margins favour our side; beating the line lately; caution: Bulls: Jalen Smith day-to-day; note: fatigue/injury edge (not counted)"
+     "why": "projection Bulls +6.0 vs line -1.5; recent margins favour our side; beating the line lately; against: line moving against us; caution: Bulls: Josh Giddey day-to-day, Jalen Smith day-to-day; note: fatigue/injury edge (not counted)"
     },
     "total": {
      "side": "Over",
-     "line": 236.5,
+     "line": 231.5,
      "confidence": 1,
-     "why": "adjusted total 239.5 (model 242.5); caution: Pacers on a back-to-back; Pacers without Tyrese Haliburton"
+     "why": "adjusted total 239.3 (model 242.3); caution: Pacers on a back-to-back; Pacers without Tyrese Haliburton"
     }
    }
   },
@@ -434,25 +474,31 @@
    "commence": "2026-11-29 01:00:00+00:00",
    "tip_et": "8:00 PM",
    "line": {
-    "spread": 12.0,
-    "total": 228.5,
+    "spread": 12.5,
+    "total": 223.0,
     "source": "DK/FD",
     "bet_spread_open": 12.0,
-    "bet_spread_now": 12.0,
+    "bet_spread_now": 12.5,
     "bet_spread_first_snap": "2026-11-28T01:40:54Z",
     "bet_total_open": 228.5,
-    "bet_total_now": 228.5,
+    "bet_total_now": 223.0,
     "bet_total_first_snap": "2026-11-28T01:40:54Z",
-    "snapshots": 1
+    "sharp_spread_open": 13.0,
+    "sharp_spread_now": 13.0,
+    "sharp_spread_first_snap": "2026-11-28T20:54:43Z",
+    "sharp_total_open": 223.0,
+    "sharp_total_now": 223.0,
+    "sharp_total_first_snap": "2026-11-28T20:54:43Z",
+    "snapshots": 2
    },
    "projection": {
-    "margin": -12.0,
-    "total": 225.3,
-    "home_pts": 106.7,
-    "away_pts": 118.7,
+    "margin": -13.6,
+    "total": 224.8,
+    "home_pts": 105.6,
+    "away_pts": 119.2,
     "parts": {
-     "players": -8.7,
-     "box": -4.6,
+     "players": -8.1,
+     "box": -8.5,
      "possessions": -11.6,
      "scores": -11.6
     }
@@ -468,8 +514,8 @@
      "ftr": -0.056,
      "3p": 0.097
     },
-    "apm_diff": -8.7,
-    "box_diff": -4.6
+    "apm_diff": -8.1,
+    "box_diff": -8.5
    },
    "form": {
     "home": {
@@ -518,8 +564,26 @@
    "injuries": {
     "home": [
      {
+      "player": "Tyler Herro",
+      "status": "Out",
+      "mpg": 29.3,
+      "detail": "Foot Right Soreness"
+     },
+     {
+      "player": "Jaime Jaquez Jr.",
+      "status": "Out",
+      "mpg": 27.8,
+      "detail": "Ankle Right"
+     },
+     {
+      "player": "Kyle Kuzma",
+      "status": "Out",
+      "mpg": 25.9,
+      "detail": "Foot Left Soreness"
+     },
+     {
       "player": "Kasparas Jakucionis",
-      "status": "Day-To-Day",
+      "status": "Out",
       "mpg": 13.0,
       "detail": "Ankle Left"
      }
@@ -536,25 +600,30 @@
    "notes": [
     "Bucks on a back-to-back",
     "Thunder has 2 more days of rest",
-    "Thunder 2-8 against the spread last 10"
+    "Bucks: Tyler Herro (29 min) out",
+    "Bucks: Jaime Jaquez Jr. (28 min) out",
+    "Bucks: Kyle Kuzma (26 min) out",
+    "Thunder 2-8 against the spread last 10",
+    "Total moved down 5.5 (228.5 to 223.0)"
    ],
    "call": {
-    "adj_margin": -14.0,
-    "adj_total": 223.3,
+    "adj_margin": -18.6,
+    "adj_total": 219.8,
     "fatigue": [
-     "Bucks on a back-to-back"
+     "Bucks on a back-to-back",
+     "Bucks without Tyler Herro, Jaime Jaquez Jr., Kyle Kuzma"
     ],
     "spread": {
      "side": "Oklahoma City Thunder",
-     "line": -12.0,
+     "line": -12.5,
      "confidence": 2,
-     "why": "projection Bucks -14.0 vs line -12.0; recent margins favour our side; against: other side beating the line lately; note: fatigue/injury edge (not counted)"
+     "why": "projection Bucks -18.6 vs line -12.5; recent margins favour our side; against: other side beating the line lately; note: fatigue/injury edge (not counted)"
     },
     "total": {
      "side": "Under",
-     "line": 228.5,
-     "confidence": 2,
-     "why": "adjusted total 223.3 (model 225.3); fatigue lowers scoring: Bucks on a back-to-back"
+     "line": 223.0,
+     "confidence": 1,
+     "why": "adjusted total 219.8 (model 224.8); fatigue lowers scoring: Bucks on a back-to-back; Bucks without Tyler Herro, Jaime Jaquez Jr., Kyle Kuzma"
     }
    }
   },
@@ -569,16 +638,29 @@
    "line": {
     "spread": -13.5,
     "total": 219.5,
-    "source": "ESPN"
+    "source": "DK/FD",
+    "bet_spread_open": -13.5,
+    "bet_spread_now": -13.5,
+    "bet_spread_first_snap": "2026-11-28T20:54:43Z",
+    "bet_total_open": 219.5,
+    "bet_total_now": 219.5,
+    "bet_total_first_snap": "2026-11-28T20:54:43Z",
+    "sharp_spread_open": -13.5,
+    "sharp_spread_now": -13.5,
+    "sharp_spread_first_snap": "2026-11-28T20:54:43Z",
+    "sharp_total_open": 220.5,
+    "sharp_total_now": 220.5,
+    "sharp_total_first_snap": "2026-11-28T20:54:43Z",
+    "snapshots": 1
    },
    "projection": {
-    "margin": 13.4,
-    "total": 229.1,
-    "home_pts": 121.2,
-    "away_pts": 107.8,
+    "margin": 12.6,
+    "total": 229.6,
+    "home_pts": 121.1,
+    "away_pts": 108.5,
     "parts": {
-     "players": 7.9,
-     "box": 9.8,
+     "players": 7.4,
+     "box": 7.2,
      "possessions": 6.9,
      "scores": 6.9
     }
@@ -594,8 +676,8 @@
      "ftr": -0.011,
      "3p": 0.007
     },
-    "apm_diff": 7.9,
-    "box_diff": 9.8
+    "apm_diff": 7.4,
+    "box_diff": 7.2
    },
    "form": {
     "home": {
@@ -651,6 +733,12 @@
       "detail": "Back"
      },
      {
+      "player": "Kentavious Caldwell-Pope",
+      "status": "Day-To-Day",
+      "mpg": 25.0,
+      "detail": "Hand Left Sprain"
+     },
+     {
       "player": "Jaylen Brown",
       "status": "Out",
       "mpg": 22.0,
@@ -664,7 +752,7 @@
      },
      {
       "player": "Dean Wade",
-      "status": "Day-To-Day",
+      "status": "Out",
       "mpg": 19.6,
       "detail": "Hamstring"
      }
@@ -675,26 +763,29 @@
     "Rockets has 2 more days of rest",
     "76ers games 8-2 over/under last 10",
     "76ers: LeBron James (25 min) out",
-    "Our total is 9.6 over the line"
+    "76ers: Kentavious Caldwell-Pope (25 min) day-to-day",
+    "Pinnacle total 220.5 vs DK/FD 219.5",
+    "Our total is 10.1 over the line"
    ],
    "call": {
-    "adj_margin": 17.4,
-    "adj_total": 226.1,
+    "adj_margin": 17.1,
+    "adj_total": 226.6,
     "fatigue": [
      "76ers on a back-to-back after a road game",
-     "76ers without LeBron James"
+     "76ers without LeBron James",
+     "76ers: Kentavious Caldwell-Pope day-to-day"
     ],
     "spread": {
      "side": "Houston Rockets",
      "line": -13.5,
      "confidence": 1,
-     "why": "projection Rockets +17.4 vs line +13.5; note: fatigue/injury edge (not counted)"
+     "why": "projection Rockets +17.1 vs line +13.5; note: fatigue/injury edge (not counted)"
     },
     "total": {
      "side": "Over",
      "line": 219.5,
      "confidence": 1,
-     "why": "adjusted total 226.1 (model 229.1); caution: 76ers on a back-to-back after a road game; 76ers without LeBron James"
+     "why": "adjusted total 226.6 (model 229.6); caution: 76ers on a back-to-back after a road game; 76ers without LeBron James"
     }
    }
   }
