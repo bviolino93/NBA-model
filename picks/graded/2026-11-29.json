@@ -13,9 +13,12 @@
    "price": -110,
    "why": "projection Cavaliers +3.4 vs line +1.5; against: recent margins favour the other side; against: other side beating the line lately",
    "commence": "2026-11-29T20:30:00+00:00",
-   "final": null,
-   "result": "",
-   "profit": 0.0
+   "final": [
+    119.0,
+    124.0
+   ],
+   "result": "L",
+   "profit": -0.0
   },
   {
    "sport": "nba",
@@ -29,8 +32,11 @@
    "price": -110,
    "why": "adjusted total 248.5 (model 248.5)",
    "commence": "2026-11-29T20:30:00+00:00",
-   "final": null,
-   "result": "",
+   "final": [
+    119.0,
+    124.0
+   ],
+   "result": "W",
    "profit": 0.0
   },
   {
@@ -45,9 +51,12 @@
    "price": -110,
    "why": "projection Spurs +3.8 vs line +5.5; against: recent margins favour the other side; caution: Celtics travelled 2,800 km",
    "commence": "2026-11-29T21:00:00+00:00",
-   "final": null,
-   "result": "",
-   "profit": 0.0
+   "final": [
+    126.0,
+    105.0
+   ],
+   "result": "L",
+   "profit": -0.0
   },
   {
    "sport": "nba",
@@ -61,8 +70,11 @@
    "price": -110,
    "why": "adjusted total 212.5 (model 212.5)",
    "commence": "2026-11-29T21:00:00+00:00",
-   "final": null,
-   "result": "",
+   "final": [
+    126.0,
+    105.0
+   ],
+   "result": "W",
    "profit": 0.0
   },
   {
@@ -77,9 +89,12 @@
    "price": -110,
    "why": "projection Grizzlies -3.7 vs line -4.0; recent margins favour our side; beating the line lately",
    "commence": "2026-11-29T21:00:00+00:00",
-   "final": null,
-   "result": "",
-   "profit": 0.0
+   "final": [
+    95.0,
+    103.0
+   ],
+   "result": "L",
+   "profit": -5.0
   },
   {
    "sport": "nba",
@@ -93,8 +108,11 @@
    "price": -110,
    "why": "adjusted total 228.6 (model 228.6)",
    "commence": "2026-11-29T21:00:00+00:00",
-   "final": null,
-   "result": "",
+   "final": [
+    95.0,
+    103.0
+   ],
+   "result": "W",
    "profit": 0.0
   },
   {
@@ -109,8 +127,11 @@
    "price": -110,
    "why": "projection Jazz -3.7 vs line -4.5; beating the line lately; against: recent margins favour the other side; against: fatigue/injuries work against our side; caution: Jazz without Lauri Markkanen; caution: Jazz: Svi Mykhailiuk day-to-day, Mo Bamba day-to-day",
    "commence": "2026-11-29T22:00:00+00:00",
-   "final": null,
-   "result": "",
+   "final": [
+    112.0,
+    105.0
+   ],
+   "result": "W",
    "profit": 0.0
   },
   {
@@ -125,9 +146,12 @@
    "price": -110,
    "why": "adjusted total 230.3 (model 231.3); caution: Jazz without Lauri Markkanen",
    "commence": "2026-11-29T22:00:00+00:00",
-   "final": null,
-   "result": "",
-   "profit": 0.0
+   "final": [
+    112.0,
+    105.0
+   ],
+   "result": "L",
+   "profit": -0.0
   },
   {
    "sport": "nba",
@@ -141,9 +165,12 @@
    "price": -110,
    "why": "projection Pistons +11.1 vs line +4.5; caution: Pistons without Cade Cunningham; note: fatigue/injury edge (not counted)",
    "commence": "2026-11-29T23:00:00+00:00",
-   "final": null,
-   "result": "",
-   "profit": 0.0
+   "final": [
+    101.0,
+    108.0
+   ],
+   "result": "L",
+   "profit": -0.0
   },
   {
    "sport": "nba",
@@ -157,8 +184,11 @@
    "price": -110,
    "why": "adjusted total 215.5 (model 218.5); caution: Pistons without Cade Cunningham; Magic on a back-to-back after a road game",
    "commence": "2026-11-29T23:00:00+00:00",
-   "final": null,
-   "result": "",
+   "final": [
+    101.0,
+    108.0
+   ],
+   "result": "W",
    "profit": 0.0
   },
   {
@@ -173,9 +203,12 @@
    "price": -110,
    "why": "projection Knicks +7.2 vs line +7.0; caution: Knicks: Josh Hart day-to-day",
    "commence": "2026-11-29T23:00:00+00:00",
-   "final": null,
-   "result": "",
-   "profit": 0.0
+   "final": [
+    108.0,
+    132.0
+   ],
+   "result": "L",
+   "profit": -0.0
   },
   {
    "sport": "nba",
@@ -189,8 +222,11 @@
    "price": -110,
    "why": "adjusted total 220.5 (model 220.5)",
    "commence": "2026-11-29T23:00:00+00:00",
-   "final": null,
-   "result": "",
+   "final": [
+    108.0,
+    132.0
+   ],
+   "result": "W",
    "profit": 0.0
   },
   {
@@ -205,9 +241,12 @@
    "price": -110,
    "why": "projection Raptors -5.1 vs line -3.5; against: other side beating the line lately; caution: Nuggets travelled 2,700 km; note: fatigue/injury edge (not counted)",
    "commence": "2026-11-29T23:00:00+00:00",
-   "final": null,
-   "result": "",
-   "profit": 0.0
+   "final": [
+    118.0,
+    105.0
+   ],
+   "result": "L",
+   "profit": -0.0
   },
   {
    "sport": "nba",
@@ -221,8 +260,11 @@
    "price": -110,
    "why": "adjusted total 231.3 (model 231.3)",
    "commence": "2026-11-29T23:00:00+00:00",
-   "final": null,
-   "result": "",
+   "final": [
+    118.0,
+    105.0
+   ],
+   "result": "W",
    "profit": 0.0
   },
   {
@@ -237,8 +279,11 @@
    "price": -110,
    "why": "projection Blazers +5.1 vs line +10.5; against: recent margins favour the other side; against: other side beating the line lately; note: fatigue/injury edge (not counted)",
    "commence": "2026-11-29T23:00:00+00:00",
-   "final": null,
-   "result": "",
+   "final": [
+    112.0,
+    109.0
+   ],
+   "result": "W",
    "profit": 0.0
   },
   {
@@ -253,9 +298,12 @@
    "price": -110,
    "why": "adjusted total 229.1 (model 230.1); caution: Blazers without Damian Lillard",
    "commence": "2026-11-29T23:00:00+00:00",
-   "final": null,
-   "result": "",
-   "profit": 0.0
+   "final": [
+    112.0,
+    109.0
+   ],
+   "result": "L",
+   "profit": -0.0
   },
   {
    "sport": "nba",
@@ -269,8 +317,11 @@
    "price": -110,
    "why": "projection Warriors +2.0 vs line +3.5; note: fatigue/injury edge (not counted)",
    "commence": "2026-11-30T01:30:00+00:00",
-   "final": null,
-   "result": "",
+   "final": [
+    105.0,
+    103.0
+   ],
+   "result": "W",
    "profit": 0.0
   },
   {
@@ -285,9 +336,12 @@
    "price": -110,
    "why": "adjusted total 222.7 (model 223.7); caution: Warriors without Stephen Curry",
    "commence": "2026-11-30T01:30:00+00:00",
-   "final": null,
-   "result": "",
-   "profit": 0.0
+   "final": [
+    105.0,
+    103.0
+   ],
+   "result": "L",
+   "profit": -0.0
   },
   {
    "sport": "nba",
@@ -301,9 +355,12 @@
    "price": -110,
    "why": "projection Kings -9.4 vs line -9.5; against: recent margins favour the other side; against: other side beating the line lately; caution: Kings: Zach LaVine day-to-day; note: fatigue/injury edge (not counted)",
    "commence": "2026-11-30T02:00:00+00:00",
-   "final": null,
-   "result": "",
-   "profit": 0.0
+   "final": [
+    98.0,
+    116.0
+   ],
+   "result": "L",
+   "profit": -0.0
   },
   {
    "sport": "nba",
@@ -317,9 +374,12 @@
    "price": -110,
    "why": "adjusted total 226.9 (model 227.9); caution: Timberwolves without LaMelo Ball",
    "commence": "2026-11-30T02:00:00+00:00",
-   "final": null,
-   "result": "",
-   "profit": 0.0
+   "final": [
+    98.0,
+    116.0
+   ],
+   "result": "L",
+   "profit": -0.0
   },
   {
    "sport": "cbb",
@@ -333,9 +393,12 @@
    "price": -110,
    "why": "projection Dayton Flyers -7.1 vs line -5.5; against: less rest",
    "commence": "2026-11-29T18:00:00+00:00",
-   "final": null,
-   "result": "",
-   "profit": 0.0
+   "final": [
+    78.0,
+    70.0
+   ],
+   "result": "L",
+   "profit": -0.0
   },
   {
    "sport": "cbb",
@@ -349,9 +412,12 @@
    "price": -110,
    "why": "adjusted total 155.1 (model 155.1)",
    "commence": "2026-11-29T18:00:00+00:00",
-   "final": null,
-   "result": "",
-   "profit": 0.0
+   "final": [
+    78.0,
+    70.0
+   ],
+   "result": "L",
+   "profit": -0.0
   },
   {
    "sport": "cbb",
@@ -365,8 +431,11 @@
    "price": -110,
    "why": "projection App State Mountaineers +7.0 vs line +8.5",
    "commence": "2026-11-29T18:00:00+00:00",
-   "final": null,
-   "result": "",
+   "final": [
+    85.0,
+    84.0
+   ],
+   "result": "W",
    "profit": 0.0
   },
   {
@@ -381,8 +450,11 @@
    "price": -110,
    "why": "adjusted total 142.8 (model 142.8)",
    "commence": "2026-11-29T18:00:00+00:00",
-   "final": null,
-   "result": "",
+   "final": [
+    85.0,
+    84.0
+   ],
+   "result": "W",
    "profit": 0.0
   },
   {
@@ -473,8 +545,11 @@
    "price": -110,
    "why": "projection UIC Flames +17.9 vs line +22.5; against: recent margins favour the other side; against: big-line underdog",
    "commence": "2026-11-29T18:30:00+00:00",
-   "final": null,
-   "result": "",
+   "final": [
+    83.0,
+    66.0
+   ],
+   "result": "W",
    "profit": 0.0
   },
   {
@@ -489,8 +564,11 @@
    "price": -110,
    "why": "adjusted total 138.0 (model 138.0)",
    "commence": "2026-11-29T18:30:00+00:00",
-   "final": null,
-   "result": "",
+   "final": [
+    83.0,
+    66.0
+   ],
+   "result": "W",
    "profit": 0.0
   },
   {
@@ -505,8 +583,11 @@
    "price": -110,
    "why": "projection Green Bay Phoenix +9.5 vs line +10.5",
    "commence": "2026-11-29T19:00:00+00:00",
-   "final": null,
-   "result": "",
+   "final": [
+    67.0,
+    75.0
+   ],
+   "result": "W",
    "profit": 0.0
   },
   {
@@ -521,8 +602,11 @@
    "price": -110,
    "why": "adjusted total 148.4 (model 148.4)",
    "commence": "2026-11-29T19:00:00+00:00",
-   "final": null,
-   "result": "",
+   "final": [
+    67.0,
+    75.0
+   ],
+   "result": "W",
    "profit": 0.0
   },
   {
@@ -537,8 +621,11 @@
    "price": -110,
    "why": "projection Charleston Cougars +6.4 vs line +8.5; against: recent margins favour the other side",
    "commence": "2026-11-29T19:00:00+00:00",
-   "final": null,
-   "result": "",
+   "final": [
+    86.0,
+    78.0
+   ],
+   "result": "W",
    "profit": 0.0
   },
   {
@@ -553,8 +640,11 @@
    "price": -110,
    "why": "adjusted total 157.8 (model 157.8)",
    "commence": "2026-11-29T19:00:00+00:00",
-   "final": null,
-   "result": "",
+   "final": [
+    86.0,
+    78.0
+   ],
+   "result": "W",
    "profit": 0.0
   },
   {
@@ -569,9 +659,12 @@
    "price": -110,
    "why": "projection Fairfield Stags +8.1 vs line +8.5; caution: Central Connecticut Blue Devils played yesterday",
    "commence": "2026-11-29T19:00:00+00:00",
-   "final": null,
-   "result": "",
-   "profit": 0.0
+   "final": [
+    71.0,
+    46.0
+   ],
+   "result": "L",
+   "profit": -0.0
   },
   {
    "sport": "cbb",
@@ -585,9 +678,12 @@
    "price": -110,
    "why": "adjusted total 135.6 (model 137.1); caution: Central Connecticut Blue Devils played yesterday",
    "commence": "2026-11-29T19:00:00+00:00",
-   "final": null,
-   "result": "",
-   "profit": 0.0
+   "final": [
+    71.0,
+    46.0
+   ],
+   "result": "L",
+   "profit": -0.0
   },
   {
    "sport": "cbb",
@@ -601,8 +697,11 @@
    "price": -110,
    "why": "projection Yale Bulldogs +6.4 vs line +9.5",
    "commence": "2026-11-29T19:00:00+00:00",
-   "final": null,
-   "result": "",
+   "final": [
+    63.0,
+    56.0
+   ],
+   "result": "W",
    "profit": 0.0
   },
   {
@@ -617,9 +716,12 @@
    "price": -110,
    "why": "adjusted total 141.4 (model 141.4)",
    "commence": "2026-11-29T19:00:00+00:00",
-   "final": null,
-   "result": "",
-   "profit": 0.0
+   "final": [
+    63.0,
+    56.0
+   ],
+   "result": "L",
+   "profit": -0.0
   },
   {
    "sport": "cbb",
@@ -633,9 +735,12 @@
    "price": -110,
    "why": "projection Tulsa Golden Hurricane +6.7 vs line +13.5",
    "commence": "2026-11-29T19:00:00+00:00",
-   "final": null,
-   "result": "",
-   "profit": 0.0
+   "final": [
+    93.0,
+    62.0
+   ],
+   "result": "L",
+   "profit": -0.0
   },
   {
    "sport": "cbb",
@@ -649,9 +754,12 @@
    "price": -110,
    "why": "adjusted total 151.3 (model 151.3)",
    "commence": "2026-11-29T19:00:00+00:00",
-   "final": null,
-   "result": "",
-   "profit": 0.0
+   "final": [
+    93.0,
+    62.0
+   ],
+   "result": "W",
+   "profit": 4.55
   },
   {
    "sport": "cbb",
@@ -665,9 +773,12 @@
    "price": -110,
    "why": "projection New Mexico Lobos +1.1 vs line +1.5; recent margins favour our side",
    "commence": "2026-11-29T19:00:00+00:00",
-   "final": null,
-   "result": "",
-   "profit": 0.0
+   "final": [
+    77.0,
+    71.0
+   ],
+   "result": "L",
+   "profit": -0.0
   },
   {
    "sport": "cbb",
@@ -681,9 +792,12 @@
    "price": -110,
    "why": "adjusted total 163.6 (model 163.6)",
    "commence": "2026-11-29T19:00:00+00:00",
-   "final": null,
-   "result": "",
-   "profit": 0.0
+   "final": [
+    77.0,
+    71.0
+   ],
+   "result": "L",
+   "profit": -0.0
   },
   {
    "sport": "cbb",
@@ -697,8 +811,11 @@
    "price": -110,
    "why": "projection Holy Cross Crusaders -4.1 vs line -3.5; recent margins favour our side",
    "commence": "2026-11-29T19:00:00+00:00",
-   "final": null,
-   "result": "",
+   "final": [
+    64.0,
+    70.0
+   ],
+   "result": "W",
    "profit": 0.0
   },
   {
@@ -713,9 +830,12 @@
    "price": -110,
    "why": "adjusted total 141.8 (model 141.8)",
    "commence": "2026-11-29T19:00:00+00:00",
-   "final": null,
-   "result": "",
-   "profit": 0.0
+   "final": [
+    64.0,
+    70.0
+   ],
+   "result": "L",
+   "profit": -0.0
   },
   {
    "sport": "cbb",
@@ -729,9 +849,12 @@
    "price": -110,
    "why": "projection Arkansas State Red Wolves +7.3 vs line +5.5",
    "commence": "2026-11-29T19:00:00+00:00",
-   "final": null,
-   "result": "",
-   "profit": 0.0
+   "final": [
+    118.0,
+    115.0
+   ],
+   "result": "L",
+   "profit": -0.0
   },
   {
    "sport": "cbb",
@@ -745,9 +868,12 @@
    "price": -110,
    "why": "adjusted total 167.6 (model 167.6)",
    "commence": "2026-11-29T19:00:00+00:00",
-   "final": null,
-   "result": "",
-   "profit": 0.0
+   "final": [
+    118.0,
+    115.0
+   ],
+   "result": "L",
+   "profit": -0.0
   },
   {
    "sport": "cbb",
@@ -761,9 +887,12 @@
    "price": -110,
    "why": "projection Sacred Heart Pioneers +14.0 vs line +6.5; recent margins favour our side; backtested A rule",
    "commence": "2026-11-29T19:00:00+00:00",
-   "final": null,
-   "result": "",
-   "profit": 0.0
+   "final": [
+    108.0,
+    103.0
+   ],
+   "result": "L",
+   "profit": -5.0
   },
   {
    "sport": "cbb",
@@ -777,9 +906,12 @@
    "price": -110,
    "why": "adjusted total 150.3 (model 150.3)",
    "commence": "2026-11-29T19:00:00+00:00",
-   "final": null,
-   "result": "",
-   "profit": 0.0
+   "final": [
+    108.0,
+    103.0
+   ],
+   "result": "L",
+   "profit": -0.0
   },
   {
    "sport": "cbb",
@@ -793,8 +925,11 @@
    "price": -110,
    "why": "projection Tulane Green Wave +9.6 vs line +9.5",
    "commence": "2026-11-29T19:00:00+00:00",
-   "final": null,
-   "result": "",
+   "final": [
+    88.0,
+    68.0
+   ],
+   "result": "W",
    "profit": 0.0
   },
   {
@@ -809,8 +944,11 @@
    "price": -110,
    "why": "adjusted total 153.6 (model 153.6)",
    "commence": "2026-11-29T19:00:00+00:00",
-   "final": null,
-   "result": "",
+   "final": [
+    88.0,
+    68.0
+   ],
+   "result": "W",
    "profit": 0.0
   },
   {
@@ -825,9 +963,12 @@
    "price": -110,
    "why": "projection Florida Atlantic Owls -0.2 vs line -1.5; against: recent margins favour the other side",
    "commence": "2026-11-29T19:00:00+00:00",
-   "final": null,
-   "result": "",
-   "profit": 0.0
+   "final": [
+    72.0,
+    78.0
+   ],
+   "result": "L",
+   "profit": -0.0
   },
   {
    "sport": "cbb",
@@ -841,9 +982,12 @@
    "price": -110,
    "why": "adjusted total 143.5 (model 143.5)",
    "commence": "2026-11-29T19:00:00+00:00",
-   "final": null,
-   "result": "",
-   "profit": 0.0
+   "final": [
+    72.0,
+    78.0
+   ],
+   "result": "L",
+   "profit": -0.0
   },
   {
    "sport": "cbb",
@@ -857,8 +1001,11 @@
    "price": -110,
    "why": "projection South Carolina Upstate Spartans +2.1 vs line -1.5; against: less rest",
    "commence": "2026-11-29T19:00:00+00:00",
-   "final": null,
-   "result": "",
+   "final": [
+    82.0,
+    72.0
+   ],
+   "result": "W",
    "profit": 0.0
   },
   {
@@ -873,9 +1020,12 @@
    "price": -110,
    "why": "adjusted total 149.4 (model 149.4)",
    "commence": "2026-11-29T19:00:00+00:00",
-   "final": null,
-   "result": "",
-   "profit": 0.0
+   "final": [
+    82.0,
+    72.0
+   ],
+   "result": "L",
+   "profit": -0.0
   },
   {
    "sport": "cbb",
@@ -889,9 +1039,12 @@
    "price": -110,
    "why": "projection Hofstra Pride -1.3 vs line +1.5; recent margins favour our side; caution: Vermont Catamounts played yesterday",
    "commence": "2026-11-29T19:30:00+00:00",
-   "final": null,
-   "result": "",
-   "profit": 0.0
+   "final": [
+    82.0,
+    64.0
+   ],
+   "result": "L",
+   "profit": -0.0
   },
   {
    "sport": "cbb",
@@ -905,8 +1058,11 @@
    "price": -110,
    "why": "adjusted total 136.2 (model 139.2); caution: Hofstra Pride played yesterday; Vermont Catamounts played yesterday",
    "commence": "2026-11-29T19:30:00+00:00",
-   "final": null,
-   "result": "",
+   "final": [
+    82.0,
+    64.0
+   ],
+   "result": "W",
    "profit": 0.0
   },
   {
@@ -921,9 +1077,12 @@
    "price": -110,
    "why": "projection Oregon State Beavers +18.1 vs line +17.5; recent margins favour our side",
    "commence": "2026-11-29T19:30:00+00:00",
-   "final": null,
-   "result": "",
-   "profit": 0.0
+   "final": [
+    85.0,
+    76.0
+   ],
+   "result": "L",
+   "profit": -0.0
   },
   {
    "sport": "cbb",
@@ -937,9 +1096,12 @@
    "price": -110,
    "why": "adjusted total 156.7 (model 156.7)",
    "commence": "2026-11-29T19:30:00+00:00",
-   "final": null,
-   "result": "",
-   "profit": 0.0
+   "final": [
+    85.0,
+    76.0
+   ],
+   "result": "L",
+   "profit": -0.0
   },
   {
    "sport": "cbb",
@@ -953,8 +1115,11 @@
    "price": -110,
    "why": "projection Lafayette Leopards +10.4 vs line +6.5; recent margins favour our side; caution: Lafayette Leopards played yesterday",
    "commence": "2026-11-29T19:30:00+00:00",
-   "final": null,
-   "result": "",
+   "final": [
+    75.0,
+    64.0
+   ],
+   "result": "W",
    "profit": 0.0
   },
   {
@@ -969,8 +1134,11 @@
    "price": -110,
    "why": "adjusted total 142.9 (model 145.9); fatigue lowers scoring: Lafayette Leopards played yesterday; Le Moyne Dolphins played yesterday",
    "commence": "2026-11-29T19:30:00+00:00",
-   "final": null,
-   "result": "",
+   "final": [
+    75.0,
+    64.0
+   ],
+   "result": "W",
    "profit": 0.0
   },
   {
@@ -985,8 +1153,11 @@
    "price": -110,
    "why": "projection Longwood Lancers +15.0 vs line +14.5; recent margins favour our side",
    "commence": "2026-11-29T20:00:00+00:00",
-   "final": null,
-   "result": "",
+   "final": [
+    86.0,
+    68.0
+   ],
+   "result": "W",
    "profit": 0.0
   },
   {
@@ -1001,8 +1172,11 @@
    "price": -110,
    "why": "adjusted total 144.8 (model 144.8)",
    "commence": "2026-11-29T20:00:00+00:00",
-   "final": null,
-   "result": "",
+   "final": [
+    86.0,
+    68.0
+   ],
+   "result": "W",
    "profit": 0.0
   },
   {
@@ -1017,8 +1191,11 @@
    "price": -110,
    "why": "projection Wyoming Cowboys +14.9 vs line +12.5; recent margins favour our side",
    "commence": "2026-11-29T20:00:00+00:00",
-   "final": null,
-   "result": "",
+   "final": [
+    88.0,
+    45.0
+   ],
+   "result": "W",
    "profit": 0.0
   },
   {
@@ -1033,8 +1210,11 @@
    "price": -110,
    "why": "adjusted total 150.2 (model 150.2)",
    "commence": "2026-11-29T20:00:00+00:00",
-   "final": null,
-   "result": "",
+   "final": [
+    88.0,
+    45.0
+   ],
+   "result": "W",
    "profit": 0.0
   },
   {
@@ -1049,8 +1229,11 @@
    "price": -110,
    "why": "projection Florida State Seminoles +8.3 vs line +24.5; against: projection 16.2 pts from the line, model likely missing something; against: big-line underdog",
    "commence": "2026-11-29T20:00:00+00:00",
-   "final": null,
-   "result": "",
+   "final": [
+    93.0,
+    72.0
+   ],
+   "result": "W",
    "profit": 0.0
   },
   {
@@ -1065,8 +1248,11 @@
    "price": -110,
    "why": "adjusted total 155.0 (model 155.0)",
    "commence": "2026-11-29T20:00:00+00:00",
-   "final": null,
-   "result": "",
+   "final": [
+    93.0,
+    72.0
+   ],
+   "result": "W",
    "profit": 0.0
   },
   {
@@ -1081,8 +1267,11 @@
    "price": -110,
    "why": "projection Charlotte 49ers +9.3 vs line +11.5; recent margins favour our side",
    "commence": "2026-11-29T20:00:00+00:00",
-   "final": null,
-   "result": "",
+   "final": [
+    84.0,
+    77.0
+   ],
+   "result": "W",
    "profit": 0.0
   },
   {
@@ -1097,8 +1286,11 @@
    "price": -110,
    "why": "adjusted total 148.7 (model 148.7)",
    "commence": "2026-11-29T20:00:00+00:00",
-   "final": null,
-   "result": "",
+   "final": [
+    84.0,
+    77.0
+   ],
+   "result": "W",
    "profit": 0.0
   },
   {
@@ -1113,8 +1305,11 @@
    "price": -110,
    "why": "projection Oklahoma State Cowboys +19.2 vs line +23.5; against: big-line underdog",
    "commence": "2026-11-29T20:00:00+00:00",
-   "final": null,
-   "result": "",
+   "final": [
+    85.0,
+    71.0
+   ],
+   "result": "W",
    "profit": 0.0
   },
   {
@@ -1129,8 +1324,11 @@
    "price": -110,
    "why": "adjusted total 168.2 (model 168.2)",
    "commence": "2026-11-29T20:00:00+00:00",
-   "final": null,
-   "result": "",
+   "final": [
+    85.0,
+    71.0
+   ],
+   "result": "W",
    "profit": 0.0
   },
   {
@@ -1145,8 +1343,11 @@
    "price": -110,
    "why": "projection Saint Louis Billikens -3.2 vs line +5.5; note: rest edge (not counted)",
    "commence": "2026-11-29T20:30:00+00:00",
-   "final": null,
-   "result": "",
+   "final": [
+    84.0,
+    87.0
+   ],
+   "result": "W",
    "profit": 0.0
   },
   {
@@ -1161,9 +1362,12 @@
    "price": -110,
    "why": "adjusted total 162.7 (model 162.7)",
    "commence": "2026-11-29T20:30:00+00:00",
-   "final": null,
-   "result": "",
-   "profit": 0.0
+   "final": [
+    84.0,
+    87.0
+   ],
+   "result": "L",
+   "profit": -0.0
   },
   {
    "sport": "cbb",
@@ -1177,8 +1381,11 @@
    "price": -110,
    "why": "projection Bryant Bulldogs +3.1 vs line +1.5",
    "commence": "2026-11-29T21:00:00+00:00",
-   "final": null,
-   "result": "",
+   "final": [
+    83.0,
+    72.0
+   ],
+   "result": "W",
    "profit": 0.0
   },
   {
@@ -1193,8 +1400,11 @@
    "price": -110,
    "why": "adjusted total 130.2 (model 130.2)",
    "commence": "2026-11-29T21:00:00+00:00",
-   "final": null,
-   "result": "",
+   "final": [
+    83.0,
+    72.0
+   ],
+   "result": "W",
    "profit": 0.0
   },
   {
@@ -1209,8 +1419,11 @@
    "price": -110,
    "why": "projection American University Eagles +10.6 vs line +7.5; recent margins favour our side; caution: American University Eagles played yesterday",
    "commence": "2026-11-29T21:00:00+00:00",
-   "final": null,
-   "result": "",
+   "final": [
+    78.0,
+    61.0
+   ],
+   "result": "W",
    "profit": 0.0
   },
   {
@@ -1225,9 +1438,12 @@
    "price": -110,
    "why": "adjusted total 129.0 (model 132.0); fatigue lowers scoring: American University Eagles played yesterday; Hampton Pirates played yesterday",
    "commence": "2026-11-29T21:00:00+00:00",
-   "final": null,
-   "result": "",
-   "profit": 0.0
+   "final": [
+    78.0,
+    61.0
+   ],
+   "result": "L",
+   "profit": -0.0
   },
   {
    "sport": "cbb",
@@ -1241,9 +1457,12 @@
    "price": -110,
    "why": "projection Stanford Cardinal +9.8 vs line +16.5; note: rest edge (not counted)",
    "commence": "2026-11-29T21:00:00+00:00",
-   "final": null,
-   "result": "",
-   "profit": 0.0
+   "final": [
+    81.0,
+    60.0
+   ],
+   "result": "L",
+   "profit": -0.0
   },
   {
    "sport": "cbb",
@@ -1257,9 +1476,12 @@
    "price": -110,
    "why": "adjusted total 154.1 (model 154.1)",
    "commence": "2026-11-29T21:00:00+00:00",
-   "final": null,
-   "result": "",
-   "profit": 0.0
+   "final": [
+    81.0,
+    60.0
+   ],
+   "result": "L",
+   "profit": -5.0
   },
   {
    "sport": "cbb",
@@ -1273,8 +1495,11 @@
    "price": -110,
    "why": "projection East Tennessee State Buccaneers +10.3 vs line +12.5; against: recent margins favour the other side; caution: Morehead State Eagles played yesterday",
    "commence": "2026-11-29T21:00:00+00:00",
-   "final": null,
-   "result": "",
+   "final": [
+    81.0,
+    77.0
+   ],
+   "result": "W",
    "profit": 0.0
   },
   {
@@ -1289,8 +1514,11 @@
    "price": -110,
    "why": "adjusted total 143.7 (model 145.2); caution: Morehead State Eagles played yesterday",
    "commence": "2026-11-29T21:00:00+00:00",
-   "final": null,
-   "result": "",
+   "final": [
+    81.0,
+    77.0
+   ],
+   "result": "W",
    "profit": 0.0
   },
   {
@@ -1305,9 +1533,12 @@
    "price": -110,
    "why": "projection James Madison Dukes +9.6 vs line +5.5; recent margins favour our side",
    "commence": "2026-11-29T21:00:00+00:00",
-   "final": null,
-   "result": "",
-   "profit": 0.0
+   "final": [
+    90.0,
+    86.0
+   ],
+   "result": "L",
+   "profit": -0.0
   },
   {
    "sport": "cbb",
@@ -1321,9 +1552,12 @@
    "price": -110,
    "why": "adjusted total 155.5 (model 155.5)",
    "commence": "2026-11-29T21:00:00+00:00",
-   "final": null,
-   "result": "",
-   "profit": 0.0
+   "final": [
+    90.0,
+    86.0
+   ],
+   "result": "L",
+   "profit": -0.0
   },
   {
    "sport": "cbb",
@@ -1337,9 +1571,12 @@
    "price": -110,
    "why": "projection Texas Southern Tigers +0.1 vs line -4.5; against: recent margins favour the other side",
    "commence": "2026-11-29T21:00:00+00:00",
-   "final": null,
-   "result": "",
-   "profit": 0.0
+   "final": [
+    55.0,
+    76.0
+   ],
+   "result": "L",
+   "profit": -0.0
   },
   {
    "sport": "cbb",
@@ -1353,9 +1590,12 @@
    "price": -110,
    "why": "adjusted total 157.1 (model 157.1)",
    "commence": "2026-11-29T21:00:00+00:00",
-   "final": null,
-   "result": "",
-   "profit": 0.0
+   "final": [
+    55.0,
+    76.0
+   ],
+   "result": "L",
+   "profit": -5.0
   },
   {
    "sport": "cbb",
@@ -1369,8 +1609,11 @@
    "price": -110,
    "why": "projection Houston Cougars +29.9 vs line +35.5; against: recent margins favour the other side; against: big-line underdog; note: rest edge (not counted)",
    "commence": "2026-11-29T21:00:00+00:00",
-   "final": null,
-   "result": "",
+   "final": [
+    95.0,
+    60.0
+   ],
+   "result": "W",
    "profit": 0.0
   },
   {
@@ -1385,8 +1628,11 @@
    "price": -110,
    "why": "adjusted total 162.1 (model 162.1)",
    "commence": "2026-11-29T21:00:00+00:00",
-   "final": null,
-   "result": "",
+   "final": [
+    95.0,
+    60.0
+   ],
+   "result": "W",
    "profit": 0.0
   },
   {
@@ -1401,9 +1647,12 @@
    "price": -110,
    "why": "projection Boise State Broncos +8.4 vs line +11.5; against: recent margins favour the other side; caution: North Dakota State Bison played yesterday",
    "commence": "2026-11-29T21:00:00+00:00",
-   "final": null,
-   "result": "",
-   "profit": 0.0
+   "final": [
+    97.0,
+    73.0
+   ],
+   "result": "L",
+   "profit": -0.0
   },
   {
    "sport": "cbb",
@@ -1417,8 +1666,11 @@
    "price": -110,
    "why": "adjusted total 156.1 (model 159.1); caution: Boise State Broncos played yesterday; North Dakota State Bison played yesterday",
    "commence": "2026-11-29T21:00:00+00:00",
-   "final": null,
-   "result": "",
+   "final": [
+    97.0,
+    73.0
+   ],
+   "result": "W",
    "profit": 0.0
   },
   {
@@ -1433,8 +1685,11 @@
    "price": -110,
    "why": "projection SIU Edwardsville Cougars +7.8 vs line -1.5",
    "commence": "2026-11-29T21:00:00+00:00",
-   "final": null,
-   "result": "",
+   "final": [
+    81.0,
+    65.0
+   ],
+   "result": "W",
    "profit": 0.0
   },
   {
@@ -1449,9 +1704,12 @@
    "price": -110,
    "why": "adjusted total 142.0 (model 142.0)",
    "commence": "2026-11-29T21:00:00+00:00",
-   "final": null,
-   "result": "",
-   "profit": 0.0
+   "final": [
+    81.0,
+    65.0
+   ],
+   "result": "L",
+   "profit": -0.0
   },
   {
    "sport": "cbb",
@@ -1465,9 +1723,12 @@
    "price": -110,
    "why": "projection Southern Miss Golden Eagles +8.9 vs line +7.5",
    "commence": "2026-11-29T21:00:00+00:00",
-   "final": null,
-   "result": "",
-   "profit": 0.0
+   "final": [
+    59.0,
+    70.0
+   ],
+   "result": "L",
+   "profit": -0.0
   },
   {
    "sport": "cbb",
@@ -1481,9 +1742,12 @@
    "price": -110,
    "why": "adjusted total 158.4 (model 158.4)",
    "commence": "2026-11-29T21:00:00+00:00",
-   "final": null,
-   "result": "",
-   "profit": 0.0
+   "final": [
+    59.0,
+    70.0
+   ],
+   "result": "L",
+   "profit": -0.0
   },
   {
    "sport": "cbb",
@@ -1497,8 +1761,11 @@
    "price": -110,
    "why": "projection Texas State Bobcats +25.8 vs line +18.5; recent margins favour our side; against: less rest",
    "commence": "2026-11-29T22:00:00+00:00",
-   "final": null,
-   "result": "",
+   "final": [
+    82.0,
+    61.0
+   ],
+   "result": "W",
    "profit": 0.0
   },
   {
@@ -1513,8 +1780,11 @@
    "price": -110,
    "why": "adjusted total 144.9 (model 144.9)",
    "commence": "2026-11-29T22:00:00+00:00",
-   "final": null,
-   "result": "",
+   "final": [
+    82.0,
+    61.0
+   ],
+   "result": "W",
    "profit": 0.0
   },
   {
@@ -1529,9 +1799,12 @@
    "price": -110,
    "why": "projection LSU New Orleans Privateers +0.7 vs line -3.5; against: recent margins favour the other side",
    "commence": "2026-11-29T22:00:00+00:00",
-   "final": null,
-   "result": "",
-   "profit": 0.0
+   "final": [
+    86.0,
+    95.0
+   ],
+   "result": "L",
+   "profit": -0.0
   },
   {
    "sport": "cbb",
@@ -1545,8 +1818,11 @@
    "price": -110,
    "why": "adjusted total 146.9 (model 146.9)",
    "commence": "2026-11-29T22:00:00+00:00",
-   "final": null,
-   "result": "",
+   "final": [
+    86.0,
+    95.0
+   ],
+   "result": "W",
    "profit": 0.0
   },
   {
@@ -1561,8 +1837,11 @@
    "price": -110,
    "why": "projection Ohio State Buckeyes +15.3 vs line +24.5; against: recent margins favour the other side; against: big-line underdog",
    "commence": "2026-11-29T22:30:00+00:00",
-   "final": null,
-   "result": "",
+   "final": [
+    93.0,
+    71.0
+   ],
+   "result": "W",
    "profit": 0.0
   },
   {
@@ -1577,9 +1856,12 @@
    "price": -110,
    "why": "adjusted total 159.9 (model 159.9)",
    "commence": "2026-11-29T22:30:00+00:00",
-   "final": null,
-   "result": "",
-   "profit": 0.0
+   "final": [
+    93.0,
+    71.0
+   ],
+   "result": "L",
+   "profit": -0.0
   },
   {
    "sport": "cbb",
@@ -1593,9 +1875,12 @@
    "price": -110,
    "why": "projection Fresno State Bulldogs -2.2 vs line +1.5; caution: South Dakota State Jackrabbits played yesterday",
    "commence": "2026-11-29T23:00:00+00:00",
-   "final": null,
-   "result": "",
-   "profit": 0.0
+   "final": [
+    81.0,
+    79.0
+   ],
+   "result": "L",
+   "profit": -0.0
   },
   {
    "sport": "cbb",
@@ -1609,8 +1894,11 @@
    "price": -110,
    "why": "adjusted total 149.9 (model 151.4); caution: South Dakota State Jackrabbits played yesterday",
    "commence": "2026-11-29T23:00:00+00:00",
-   "final": null,
-   "result": "",
+   "final": [
+    81.0,
+    79.0
+   ],
+   "result": "W",
    "profit": 0.0
   },
   {
@@ -1657,8 +1945,11 @@
    "price": -110,
    "why": "projection Washington Huskies +21.8 vs line +22.5; against: recent margins favour the other side; against: big-line underdog",
    "commence": "2026-11-30T00:30:00+00:00",
-   "final": null,
-   "result": "",
+   "final": [
+    68.0,
+    59.0
+   ],
+   "result": "W",
    "profit": 0.0
   },
   {
@@ -1673,8 +1964,11 @@
    "price": -110,
    "why": "adjusted total 142.9 (model 142.9)",
    "commence": "2026-11-30T00:30:00+00:00",
-   "final": null,
-   "result": "",
+   "final": [
+    68.0,
+    59.0
+   ],
+   "result": "W",
    "profit": 0.0
   },
   {
@@ -1689,9 +1983,12 @@
    "price": -110,
    "why": "projection Grand Canyon Lopes +31.6 vs line +30.5; recent margins favour our side",
    "commence": "2026-11-30T01:00:00+00:00",
-   "final": null,
-   "result": "",
-   "profit": 0.0
+   "final": [
+    91.0,
+    71.0
+   ],
+   "result": "L",
+   "profit": -0.0
   },
   {
    "sport": "cbb",
@@ -1705,9 +2002,12 @@
    "price": -110,
    "why": "adjusted total 159.7 (model 159.7)",
    "commence": "2026-11-30T01:00:00+00:00",
-   "final": null,
-   "result": "",
-   "profit": 0.0
+   "final": [
+    91.0,
+    71.0
+   ],
+   "result": "W",
+   "profit": 4.55
   }
  ]
 }
