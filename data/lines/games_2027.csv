@@ -67315,3 +67315,371 @@ snapshot_utc,event_id,commence_time,home_team,away_team,book,market,outcome,play
 2026-11-29T21:17:28Z,99e180a053ac5458a110ad902fa0dd6e,2026-11-30T02:10:00Z,Sacramento Kings,Minnesota Timberwolves,betanysports,spreads,Sacramento Kings,,9.5,-115,2026-11-29T21:16:32Z
 2026-11-29T21:17:28Z,99e180a053ac5458a110ad902fa0dd6e,2026-11-30T02:10:00Z,Sacramento Kings,Minnesota Timberwolves,betanysports,totals,Over,,220.0,-110,2026-11-29T21:16:32Z
 2026-11-29T21:17:28Z,99e180a053ac5458a110ad902fa0dd6e,2026-11-30T02:10:00Z,Sacramento Kings,Minnesota Timberwolves,betanysports,totals,Under,,220.0,-110,2026-11-29T21:16:32Z
+2026-11-30T00:48:38Z,077041bb6b66ea722682979bcf86f66e,2026-11-30T01:40:00Z,Golden State Warriors,Los Angeles Clippers,fanduel,h2h,Golden State Warriors,,,-152,2026-11-30T00:48:02Z
+2026-11-30T00:48:38Z,077041bb6b66ea722682979bcf86f66e,2026-11-30T01:40:00Z,Golden State Warriors,Los Angeles Clippers,fanduel,h2h,Los Angeles Clippers,,,128,2026-11-30T00:48:02Z
+2026-11-30T00:48:38Z,077041bb6b66ea722682979bcf86f66e,2026-11-30T01:40:00Z,Golden State Warriors,Los Angeles Clippers,fanduel,spreads,Golden State Warriors,,-2.5,-112,2026-11-30T00:48:02Z
+2026-11-30T00:48:38Z,077041bb6b66ea722682979bcf86f66e,2026-11-30T01:40:00Z,Golden State Warriors,Los Angeles Clippers,fanduel,spreads,Los Angeles Clippers,,2.5,-108,2026-11-30T00:48:02Z
+2026-11-30T00:48:38Z,077041bb6b66ea722682979bcf86f66e,2026-11-30T01:40:00Z,Golden State Warriors,Los Angeles Clippers,fanduel,totals,Over,,215.5,-110,2026-11-30T00:48:02Z
+2026-11-30T00:48:38Z,077041bb6b66ea722682979bcf86f66e,2026-11-30T01:40:00Z,Golden State Warriors,Los Angeles Clippers,fanduel,totals,Under,,215.5,-110,2026-11-30T00:48:02Z
+2026-11-30T00:48:38Z,077041bb6b66ea722682979bcf86f66e,2026-11-30T01:40:00Z,Golden State Warriors,Los Angeles Clippers,lowvig,h2h,Golden State Warriors,,,-147,2026-11-30T00:47:25Z
+2026-11-30T00:48:38Z,077041bb6b66ea722682979bcf86f66e,2026-11-30T01:40:00Z,Golden State Warriors,Los Angeles Clippers,lowvig,h2h,Los Angeles Clippers,,,130,2026-11-30T00:47:25Z
+2026-11-30T00:48:38Z,077041bb6b66ea722682979bcf86f66e,2026-11-30T01:40:00Z,Golden State Warriors,Los Angeles Clippers,lowvig,spreads,Golden State Warriors,,-3.0,-103,2026-11-30T00:47:25Z
+2026-11-30T00:48:38Z,077041bb6b66ea722682979bcf86f66e,2026-11-30T01:40:00Z,Golden State Warriors,Los Angeles Clippers,lowvig,spreads,Los Angeles Clippers,,3.0,-109,2026-11-30T00:47:25Z
+2026-11-30T00:48:38Z,077041bb6b66ea722682979bcf86f66e,2026-11-30T01:40:00Z,Golden State Warriors,Los Angeles Clippers,lowvig,totals,Over,,216.0,-107,2026-11-30T00:47:25Z
+2026-11-30T00:48:38Z,077041bb6b66ea722682979bcf86f66e,2026-11-30T01:40:00Z,Golden State Warriors,Los Angeles Clippers,lowvig,totals,Under,,216.0,-107,2026-11-30T00:47:25Z
+2026-11-30T00:48:38Z,077041bb6b66ea722682979bcf86f66e,2026-11-30T01:40:00Z,Golden State Warriors,Los Angeles Clippers,betonlineag,h2h,Golden State Warriors,,,-148,2026-11-30T00:48:01Z
+2026-11-30T00:48:38Z,077041bb6b66ea722682979bcf86f66e,2026-11-30T01:40:00Z,Golden State Warriors,Los Angeles Clippers,betonlineag,h2h,Los Angeles Clippers,,,128,2026-11-30T00:48:01Z
+2026-11-30T00:48:38Z,077041bb6b66ea722682979bcf86f66e,2026-11-30T01:40:00Z,Golden State Warriors,Los Angeles Clippers,betonlineag,spreads,Golden State Warriors,,-3.0,-107,2026-11-30T00:48:01Z
+2026-11-30T00:48:38Z,077041bb6b66ea722682979bcf86f66e,2026-11-30T01:40:00Z,Golden State Warriors,Los Angeles Clippers,betonlineag,spreads,Los Angeles Clippers,,3.0,-113,2026-11-30T00:48:01Z
+2026-11-30T00:48:38Z,077041bb6b66ea722682979bcf86f66e,2026-11-30T01:40:00Z,Golden State Warriors,Los Angeles Clippers,betonlineag,totals,Over,,216.0,-110,2026-11-30T00:48:01Z
+2026-11-30T00:48:38Z,077041bb6b66ea722682979bcf86f66e,2026-11-30T01:40:00Z,Golden State Warriors,Los Angeles Clippers,betonlineag,totals,Under,,216.0,-110,2026-11-30T00:48:01Z
+2026-11-30T00:48:38Z,077041bb6b66ea722682979bcf86f66e,2026-11-30T01:40:00Z,Golden State Warriors,Los Angeles Clippers,sport888,h2h,Golden State Warriors,,,-150,2026-11-30T00:48:02Z
+2026-11-30T00:48:38Z,077041bb6b66ea722682979bcf86f66e,2026-11-30T01:40:00Z,Golden State Warriors,Los Angeles Clippers,sport888,h2h,Los Angeles Clippers,,,120,2026-11-30T00:48:02Z
+2026-11-30T00:48:38Z,077041bb6b66ea722682979bcf86f66e,2026-11-30T01:40:00Z,Golden State Warriors,Los Angeles Clippers,sport888,spreads,Golden State Warriors,,-3.5,100,2026-11-30T00:48:02Z
+2026-11-30T00:48:38Z,077041bb6b66ea722682979bcf86f66e,2026-11-30T01:40:00Z,Golden State Warriors,Los Angeles Clippers,sport888,spreads,Los Angeles Clippers,,3.5,-138,2026-11-30T00:48:02Z
+2026-11-30T00:48:38Z,077041bb6b66ea722682979bcf86f66e,2026-11-30T01:40:00Z,Golden State Warriors,Los Angeles Clippers,sport888,totals,Over,,215.5,-110,2026-11-30T00:48:02Z
+2026-11-30T00:48:38Z,077041bb6b66ea722682979bcf86f66e,2026-11-30T01:40:00Z,Golden State Warriors,Los Angeles Clippers,sport888,totals,Under,,215.5,-110,2026-11-30T00:48:02Z
+2026-11-30T00:48:38Z,077041bb6b66ea722682979bcf86f66e,2026-11-30T01:40:00Z,Golden State Warriors,Los Angeles Clippers,unibet_fr,h2h,Golden State Warriors,,,-185,2026-11-30T00:48:01Z
+2026-11-30T00:48:38Z,077041bb6b66ea722682979bcf86f66e,2026-11-30T01:40:00Z,Golden State Warriors,Los Angeles Clippers,unibet_fr,h2h,Los Angeles Clippers,,,105,2026-11-30T00:48:01Z
+2026-11-30T00:48:38Z,077041bb6b66ea722682979bcf86f66e,2026-11-30T01:40:00Z,Golden State Warriors,Los Angeles Clippers,williamhill_us,h2h,Golden State Warriors,,,-150,2026-11-30T00:48:06Z
+2026-11-30T00:48:38Z,077041bb6b66ea722682979bcf86f66e,2026-11-30T01:40:00Z,Golden State Warriors,Los Angeles Clippers,williamhill_us,h2h,Los Angeles Clippers,,,126,2026-11-30T00:48:06Z
+2026-11-30T00:48:38Z,077041bb6b66ea722682979bcf86f66e,2026-11-30T01:40:00Z,Golden State Warriors,Los Angeles Clippers,williamhill_us,spreads,Golden State Warriors,,-3.0,-110,2026-11-30T00:48:06Z
+2026-11-30T00:48:38Z,077041bb6b66ea722682979bcf86f66e,2026-11-30T01:40:00Z,Golden State Warriors,Los Angeles Clippers,williamhill_us,spreads,Los Angeles Clippers,,3.0,-110,2026-11-30T00:48:06Z
+2026-11-30T00:48:38Z,077041bb6b66ea722682979bcf86f66e,2026-11-30T01:40:00Z,Golden State Warriors,Los Angeles Clippers,williamhill_us,totals,Over,,216.0,-110,2026-11-30T00:48:06Z
+2026-11-30T00:48:38Z,077041bb6b66ea722682979bcf86f66e,2026-11-30T01:40:00Z,Golden State Warriors,Los Angeles Clippers,williamhill_us,totals,Under,,216.0,-110,2026-11-30T00:48:06Z
+2026-11-30T00:48:38Z,077041bb6b66ea722682979bcf86f66e,2026-11-30T01:40:00Z,Golden State Warriors,Los Angeles Clippers,codere_it,h2h,Golden State Warriors,,,-154,2026-11-30T00:48:02Z
+2026-11-30T00:48:38Z,077041bb6b66ea722682979bcf86f66e,2026-11-30T01:40:00Z,Golden State Warriors,Los Angeles Clippers,codere_it,h2h,Los Angeles Clippers,,,125,2026-11-30T00:48:02Z
+2026-11-30T00:48:38Z,077041bb6b66ea722682979bcf86f66e,2026-11-30T01:40:00Z,Golden State Warriors,Los Angeles Clippers,codere_it,totals,Over,,215.5,-118,2026-11-30T00:48:02Z
+2026-11-30T00:48:38Z,077041bb6b66ea722682979bcf86f66e,2026-11-30T01:40:00Z,Golden State Warriors,Los Angeles Clippers,codere_it,totals,Under,,215.5,-112,2026-11-30T00:48:02Z
+2026-11-30T00:48:38Z,077041bb6b66ea722682979bcf86f66e,2026-11-30T01:40:00Z,Golden State Warriors,Los Angeles Clippers,williamhill,h2h,Golden State Warriors,,,-150,2026-11-30T00:48:02Z
+2026-11-30T00:48:38Z,077041bb6b66ea722682979bcf86f66e,2026-11-30T01:40:00Z,Golden State Warriors,Los Angeles Clippers,williamhill,h2h,Los Angeles Clippers,,,120,2026-11-30T00:48:02Z
+2026-11-30T00:48:38Z,077041bb6b66ea722682979bcf86f66e,2026-11-30T01:40:00Z,Golden State Warriors,Los Angeles Clippers,williamhill,spreads,Golden State Warriors,,-3.5,100,2026-11-30T00:48:02Z
+2026-11-30T00:48:38Z,077041bb6b66ea722682979bcf86f66e,2026-11-30T01:40:00Z,Golden State Warriors,Los Angeles Clippers,williamhill,spreads,Los Angeles Clippers,,3.5,-138,2026-11-30T00:48:02Z
+2026-11-30T00:48:38Z,077041bb6b66ea722682979bcf86f66e,2026-11-30T01:40:00Z,Golden State Warriors,Los Angeles Clippers,williamhill,totals,Over,,215.5,-110,2026-11-30T00:48:02Z
+2026-11-30T00:48:38Z,077041bb6b66ea722682979bcf86f66e,2026-11-30T01:40:00Z,Golden State Warriors,Los Angeles Clippers,williamhill,totals,Under,,215.5,-110,2026-11-30T00:48:02Z
+2026-11-30T00:48:38Z,077041bb6b66ea722682979bcf86f66e,2026-11-30T01:40:00Z,Golden State Warriors,Los Angeles Clippers,betmgm,h2h,Golden State Warriors,,,-155,2026-11-30T00:46:45Z
+2026-11-30T00:48:38Z,077041bb6b66ea722682979bcf86f66e,2026-11-30T01:40:00Z,Golden State Warriors,Los Angeles Clippers,betmgm,h2h,Los Angeles Clippers,,,125,2026-11-30T00:46:45Z
+2026-11-30T00:48:38Z,077041bb6b66ea722682979bcf86f66e,2026-11-30T01:40:00Z,Golden State Warriors,Los Angeles Clippers,betmgm,spreads,Golden State Warriors,,-2.5,-118,2026-11-30T00:46:45Z
+2026-11-30T00:48:38Z,077041bb6b66ea722682979bcf86f66e,2026-11-30T01:40:00Z,Golden State Warriors,Los Angeles Clippers,betmgm,spreads,Los Angeles Clippers,,2.5,-102,2026-11-30T00:46:45Z
+2026-11-30T00:48:38Z,077041bb6b66ea722682979bcf86f66e,2026-11-30T01:40:00Z,Golden State Warriors,Los Angeles Clippers,betmgm,totals,Over,,216.5,-110,2026-11-30T00:46:45Z
+2026-11-30T00:48:38Z,077041bb6b66ea722682979bcf86f66e,2026-11-30T01:40:00Z,Golden State Warriors,Los Angeles Clippers,betmgm,totals,Under,,216.5,-118,2026-11-30T00:46:45Z
+2026-11-30T00:48:38Z,077041bb6b66ea722682979bcf86f66e,2026-11-30T01:40:00Z,Golden State Warriors,Los Angeles Clippers,gtbets,h2h,Golden State Warriors,,,-145,2026-11-30T00:47:25Z
+2026-11-30T00:48:38Z,077041bb6b66ea722682979bcf86f66e,2026-11-30T01:40:00Z,Golden State Warriors,Los Angeles Clippers,gtbets,h2h,Los Angeles Clippers,,,125,2026-11-30T00:47:25Z
+2026-11-30T00:48:38Z,077041bb6b66ea722682979bcf86f66e,2026-11-30T01:40:00Z,Golden State Warriors,Los Angeles Clippers,gtbets,spreads,Golden State Warriors,,-3.0,-104,2026-11-30T00:47:25Z
+2026-11-30T00:48:38Z,077041bb6b66ea722682979bcf86f66e,2026-11-30T01:40:00Z,Golden State Warriors,Los Angeles Clippers,gtbets,spreads,Los Angeles Clippers,,3.0,-114,2026-11-30T00:47:25Z
+2026-11-30T00:48:38Z,077041bb6b66ea722682979bcf86f66e,2026-11-30T01:40:00Z,Golden State Warriors,Los Angeles Clippers,gtbets,totals,Over,,215.5,-109,2026-11-30T00:47:25Z
+2026-11-30T00:48:38Z,077041bb6b66ea722682979bcf86f66e,2026-11-30T01:40:00Z,Golden State Warriors,Los Angeles Clippers,gtbets,totals,Under,,215.5,-109,2026-11-30T00:47:25Z
+2026-11-30T00:48:38Z,077041bb6b66ea722682979bcf86f66e,2026-11-30T01:40:00Z,Golden State Warriors,Los Angeles Clippers,betsson,h2h,Golden State Warriors,,,-161,2026-11-30T00:47:25Z
+2026-11-30T00:48:38Z,077041bb6b66ea722682979bcf86f66e,2026-11-30T01:40:00Z,Golden State Warriors,Los Angeles Clippers,betsson,h2h,Los Angeles Clippers,,,125,2026-11-30T00:47:25Z
+2026-11-30T00:48:38Z,077041bb6b66ea722682979bcf86f66e,2026-11-30T01:40:00Z,Golden State Warriors,Los Angeles Clippers,betsson,spreads,Golden State Warriors,,-3.5,-108,2026-11-30T00:47:25Z
+2026-11-30T00:48:38Z,077041bb6b66ea722682979bcf86f66e,2026-11-30T01:40:00Z,Golden State Warriors,Los Angeles Clippers,betsson,spreads,Los Angeles Clippers,,3.5,-120,2026-11-30T00:47:25Z
+2026-11-30T00:48:38Z,077041bb6b66ea722682979bcf86f66e,2026-11-30T01:40:00Z,Golden State Warriors,Los Angeles Clippers,betsson,totals,Over,,215.5,-120,2026-11-30T00:47:25Z
+2026-11-30T00:48:38Z,077041bb6b66ea722682979bcf86f66e,2026-11-30T01:40:00Z,Golden State Warriors,Los Angeles Clippers,betsson,totals,Under,,215.5,-108,2026-11-30T00:47:25Z
+2026-11-30T00:48:38Z,077041bb6b66ea722682979bcf86f66e,2026-11-30T01:40:00Z,Golden State Warriors,Los Angeles Clippers,onexbet,h2h,Golden State Warriors,,,-153,2026-11-30T00:48:02Z
+2026-11-30T00:48:38Z,077041bb6b66ea722682979bcf86f66e,2026-11-30T01:40:00Z,Golden State Warriors,Los Angeles Clippers,onexbet,h2h,Los Angeles Clippers,,,132,2026-11-30T00:48:02Z
+2026-11-30T00:48:38Z,077041bb6b66ea722682979bcf86f66e,2026-11-30T01:40:00Z,Golden State Warriors,Los Angeles Clippers,onexbet,spreads,Golden State Warriors,,-3.5,101,2026-11-30T00:48:02Z
+2026-11-30T00:48:38Z,077041bb6b66ea722682979bcf86f66e,2026-11-30T01:40:00Z,Golden State Warriors,Los Angeles Clippers,onexbet,spreads,Los Angeles Clippers,,3.5,-117,2026-11-30T00:48:02Z
+2026-11-30T00:48:38Z,077041bb6b66ea722682979bcf86f66e,2026-11-30T01:40:00Z,Golden State Warriors,Los Angeles Clippers,onexbet,totals,Over,,215.5,-110,2026-11-30T00:48:02Z
+2026-11-30T00:48:38Z,077041bb6b66ea722682979bcf86f66e,2026-11-30T01:40:00Z,Golden State Warriors,Los Angeles Clippers,onexbet,totals,Under,,215.5,-105,2026-11-30T00:48:02Z
+2026-11-30T00:48:38Z,077041bb6b66ea722682979bcf86f66e,2026-11-30T01:40:00Z,Golden State Warriors,Los Angeles Clippers,nordicbet,h2h,Golden State Warriors,,,-161,2026-11-30T00:48:02Z
+2026-11-30T00:48:38Z,077041bb6b66ea722682979bcf86f66e,2026-11-30T01:40:00Z,Golden State Warriors,Los Angeles Clippers,nordicbet,h2h,Los Angeles Clippers,,,125,2026-11-30T00:48:02Z
+2026-11-30T00:48:38Z,077041bb6b66ea722682979bcf86f66e,2026-11-30T01:40:00Z,Golden State Warriors,Los Angeles Clippers,nordicbet,spreads,Golden State Warriors,,-3.5,-108,2026-11-30T00:48:02Z
+2026-11-30T00:48:38Z,077041bb6b66ea722682979bcf86f66e,2026-11-30T01:40:00Z,Golden State Warriors,Los Angeles Clippers,nordicbet,spreads,Los Angeles Clippers,,3.5,-120,2026-11-30T00:48:02Z
+2026-11-30T00:48:38Z,077041bb6b66ea722682979bcf86f66e,2026-11-30T01:40:00Z,Golden State Warriors,Los Angeles Clippers,nordicbet,totals,Over,,215.5,-120,2026-11-30T00:48:02Z
+2026-11-30T00:48:38Z,077041bb6b66ea722682979bcf86f66e,2026-11-30T01:40:00Z,Golden State Warriors,Los Angeles Clippers,nordicbet,totals,Under,,215.5,-108,2026-11-30T00:48:02Z
+2026-11-30T00:48:38Z,077041bb6b66ea722682979bcf86f66e,2026-11-30T01:40:00Z,Golden State Warriors,Los Angeles Clippers,coolbet,h2h,Golden State Warriors,,,-154,2026-11-30T00:47:25Z
+2026-11-30T00:48:38Z,077041bb6b66ea722682979bcf86f66e,2026-11-30T01:40:00Z,Golden State Warriors,Los Angeles Clippers,coolbet,h2h,Los Angeles Clippers,,,130,2026-11-30T00:47:25Z
+2026-11-30T00:48:38Z,077041bb6b66ea722682979bcf86f66e,2026-11-30T01:40:00Z,Golden State Warriors,Los Angeles Clippers,coolbet,spreads,Golden State Warriors,,-3.0,-108,2026-11-30T00:47:25Z
+2026-11-30T00:48:38Z,077041bb6b66ea722682979bcf86f66e,2026-11-30T01:40:00Z,Golden State Warriors,Los Angeles Clippers,coolbet,spreads,Los Angeles Clippers,,3.0,-110,2026-11-30T00:47:25Z
+2026-11-30T00:48:38Z,077041bb6b66ea722682979bcf86f66e,2026-11-30T01:40:00Z,Golden State Warriors,Los Angeles Clippers,coolbet,totals,Over,,216.0,-108,2026-11-30T00:47:25Z
+2026-11-30T00:48:38Z,077041bb6b66ea722682979bcf86f66e,2026-11-30T01:40:00Z,Golden State Warriors,Los Angeles Clippers,coolbet,totals,Under,,216.0,-110,2026-11-30T00:47:25Z
+2026-11-30T00:48:38Z,077041bb6b66ea722682979bcf86f66e,2026-11-30T01:40:00Z,Golden State Warriors,Los Angeles Clippers,winamax_fr,h2h,Golden State Warriors,,,-167,2026-11-30T00:48:02Z
+2026-11-30T00:48:38Z,077041bb6b66ea722682979bcf86f66e,2026-11-30T01:40:00Z,Golden State Warriors,Los Angeles Clippers,winamax_fr,h2h,Los Angeles Clippers,,,110,2026-11-30T00:48:02Z
+2026-11-30T00:48:38Z,077041bb6b66ea722682979bcf86f66e,2026-11-30T01:40:00Z,Golden State Warriors,Los Angeles Clippers,winamax_de,h2h,Golden State Warriors,,,-147,2026-11-30T00:48:02Z
+2026-11-30T00:48:38Z,077041bb6b66ea722682979bcf86f66e,2026-11-30T01:40:00Z,Golden State Warriors,Los Angeles Clippers,winamax_de,h2h,Los Angeles Clippers,,,125,2026-11-30T00:48:02Z
+2026-11-30T00:48:38Z,077041bb6b66ea722682979bcf86f66e,2026-11-30T01:40:00Z,Golden State Warriors,Los Angeles Clippers,marathonbet,h2h,Golden State Warriors,,,-161,2026-11-30T00:48:04Z
+2026-11-30T00:48:38Z,077041bb6b66ea722682979bcf86f66e,2026-11-30T01:40:00Z,Golden State Warriors,Los Angeles Clippers,marathonbet,h2h,Los Angeles Clippers,,,128,2026-11-30T00:48:04Z
+2026-11-30T00:48:38Z,077041bb6b66ea722682979bcf86f66e,2026-11-30T01:40:00Z,Golden State Warriors,Los Angeles Clippers,marathonbet,spreads,Golden State Warriors,,-3.5,-109,2026-11-30T00:48:04Z
+2026-11-30T00:48:38Z,077041bb6b66ea722682979bcf86f66e,2026-11-30T01:40:00Z,Golden State Warriors,Los Angeles Clippers,marathonbet,spreads,Los Angeles Clippers,,3.5,-119,2026-11-30T00:48:04Z
+2026-11-30T00:48:38Z,077041bb6b66ea722682979bcf86f66e,2026-11-30T01:40:00Z,Golden State Warriors,Los Angeles Clippers,marathonbet,totals,Over,,215.5,-118,2026-11-30T00:48:04Z
+2026-11-30T00:48:38Z,077041bb6b66ea722682979bcf86f66e,2026-11-30T01:40:00Z,Golden State Warriors,Los Angeles Clippers,marathonbet,totals,Under,,215.5,-109,2026-11-30T00:48:04Z
+2026-11-30T00:48:38Z,077041bb6b66ea722682979bcf86f66e,2026-11-30T01:40:00Z,Golden State Warriors,Los Angeles Clippers,draftkings,h2h,Golden State Warriors,,,-154,2026-11-30T00:47:23Z
+2026-11-30T00:48:38Z,077041bb6b66ea722682979bcf86f66e,2026-11-30T01:40:00Z,Golden State Warriors,Los Angeles Clippers,draftkings,h2h,Los Angeles Clippers,,,130,2026-11-30T00:47:23Z
+2026-11-30T00:48:38Z,077041bb6b66ea722682979bcf86f66e,2026-11-30T01:40:00Z,Golden State Warriors,Los Angeles Clippers,draftkings,spreads,Golden State Warriors,,-3.5,-101,2026-11-30T00:47:23Z
+2026-11-30T00:48:38Z,077041bb6b66ea722682979bcf86f66e,2026-11-30T01:40:00Z,Golden State Warriors,Los Angeles Clippers,draftkings,spreads,Los Angeles Clippers,,3.5,-120,2026-11-30T00:47:23Z
+2026-11-30T00:48:38Z,077041bb6b66ea722682979bcf86f66e,2026-11-30T01:40:00Z,Golden State Warriors,Los Angeles Clippers,draftkings,totals,Over,,215.5,-113,2026-11-30T00:47:23Z
+2026-11-30T00:48:38Z,077041bb6b66ea722682979bcf86f66e,2026-11-30T01:40:00Z,Golden State Warriors,Los Angeles Clippers,draftkings,totals,Under,,215.5,-107,2026-11-30T00:47:23Z
+2026-11-30T00:48:38Z,077041bb6b66ea722682979bcf86f66e,2026-11-30T01:40:00Z,Golden State Warriors,Los Angeles Clippers,betfair_ex_eu,h2h,Golden State Warriors,,,-139,2026-11-30T00:48:02Z
+2026-11-30T00:48:38Z,077041bb6b66ea722682979bcf86f66e,2026-11-30T01:40:00Z,Golden State Warriors,Los Angeles Clippers,betfair_ex_eu,h2h,Los Angeles Clippers,,,136,2026-11-30T00:48:02Z
+2026-11-30T00:48:38Z,077041bb6b66ea722682979bcf86f66e,2026-11-30T01:40:00Z,Golden State Warriors,Los Angeles Clippers,betfair_ex_eu,h2h_lay,Golden State Warriors,,,-137,2026-11-30T00:48:02Z
+2026-11-30T00:48:38Z,077041bb6b66ea722682979bcf86f66e,2026-11-30T01:40:00Z,Golden State Warriors,Los Angeles Clippers,betfair_ex_eu,h2h_lay,Los Angeles Clippers,,,140,2026-11-30T00:48:02Z
+2026-11-30T00:48:38Z,077041bb6b66ea722682979bcf86f66e,2026-11-30T01:40:00Z,Golden State Warriors,Los Angeles Clippers,betus,h2h,Golden State Warriors,,,-145,2026-11-30T00:47:24Z
+2026-11-30T00:48:38Z,077041bb6b66ea722682979bcf86f66e,2026-11-30T01:40:00Z,Golden State Warriors,Los Angeles Clippers,betus,h2h,Los Angeles Clippers,,,125,2026-11-30T00:47:24Z
+2026-11-30T00:48:38Z,077041bb6b66ea722682979bcf86f66e,2026-11-30T01:40:00Z,Golden State Warriors,Los Angeles Clippers,betus,spreads,Golden State Warriors,,-3.0,-110,2026-11-30T00:47:24Z
+2026-11-30T00:48:38Z,077041bb6b66ea722682979bcf86f66e,2026-11-30T01:40:00Z,Golden State Warriors,Los Angeles Clippers,betus,spreads,Los Angeles Clippers,,3.0,-110,2026-11-30T00:47:24Z
+2026-11-30T00:48:38Z,077041bb6b66ea722682979bcf86f66e,2026-11-30T01:40:00Z,Golden State Warriors,Los Angeles Clippers,betus,totals,Over,,215.5,-110,2026-11-30T00:47:24Z
+2026-11-30T00:48:38Z,077041bb6b66ea722682979bcf86f66e,2026-11-30T01:40:00Z,Golden State Warriors,Los Angeles Clippers,betus,totals,Under,,215.5,-110,2026-11-30T00:47:24Z
+2026-11-30T00:48:38Z,077041bb6b66ea722682979bcf86f66e,2026-11-30T01:40:00Z,Golden State Warriors,Los Angeles Clippers,betrivers,h2h,Golden State Warriors,,,-162,2026-11-30T00:48:02Z
+2026-11-30T00:48:38Z,077041bb6b66ea722682979bcf86f66e,2026-11-30T01:40:00Z,Golden State Warriors,Los Angeles Clippers,betrivers,h2h,Los Angeles Clippers,,,133,2026-11-30T00:48:02Z
+2026-11-30T00:48:38Z,077041bb6b66ea722682979bcf86f66e,2026-11-30T01:40:00Z,Golden State Warriors,Los Angeles Clippers,betrivers,spreads,Golden State Warriors,,-3.5,-108,2026-11-30T00:48:02Z
+2026-11-30T00:48:38Z,077041bb6b66ea722682979bcf86f66e,2026-11-30T01:40:00Z,Golden State Warriors,Los Angeles Clippers,betrivers,spreads,Los Angeles Clippers,,3.5,-114,2026-11-30T00:48:02Z
+2026-11-30T00:48:38Z,077041bb6b66ea722682979bcf86f66e,2026-11-30T01:40:00Z,Golden State Warriors,Los Angeles Clippers,betrivers,totals,Over,,215.5,-113,2026-11-30T00:48:02Z
+2026-11-30T00:48:38Z,077041bb6b66ea722682979bcf86f66e,2026-11-30T01:40:00Z,Golden State Warriors,Los Angeles Clippers,betrivers,totals,Under,,215.5,-109,2026-11-30T00:48:02Z
+2026-11-30T00:48:38Z,077041bb6b66ea722682979bcf86f66e,2026-11-30T01:40:00Z,Golden State Warriors,Los Angeles Clippers,unibet_nl,h2h,Golden State Warriors,,,-159,2026-11-30T00:47:24Z
+2026-11-30T00:48:38Z,077041bb6b66ea722682979bcf86f66e,2026-11-30T01:40:00Z,Golden State Warriors,Los Angeles Clippers,unibet_nl,h2h,Los Angeles Clippers,,,133,2026-11-30T00:47:24Z
+2026-11-30T00:48:38Z,077041bb6b66ea722682979bcf86f66e,2026-11-30T01:40:00Z,Golden State Warriors,Los Angeles Clippers,unibet_nl,spreads,Golden State Warriors,,-3.5,-108,2026-11-30T00:47:24Z
+2026-11-30T00:48:38Z,077041bb6b66ea722682979bcf86f66e,2026-11-30T01:40:00Z,Golden State Warriors,Los Angeles Clippers,unibet_nl,spreads,Los Angeles Clippers,,3.5,-114,2026-11-30T00:47:24Z
+2026-11-30T00:48:38Z,077041bb6b66ea722682979bcf86f66e,2026-11-30T01:40:00Z,Golden State Warriors,Los Angeles Clippers,unibet_nl,totals,Over,,215.5,-113,2026-11-30T00:47:24Z
+2026-11-30T00:48:38Z,077041bb6b66ea722682979bcf86f66e,2026-11-30T01:40:00Z,Golden State Warriors,Los Angeles Clippers,unibet_nl,totals,Under,,215.5,-109,2026-11-30T00:47:24Z
+2026-11-30T00:48:38Z,077041bb6b66ea722682979bcf86f66e,2026-11-30T01:40:00Z,Golden State Warriors,Los Angeles Clippers,leovegas_se,h2h,Golden State Warriors,,,-167,2026-11-30T00:48:02Z
+2026-11-30T00:48:38Z,077041bb6b66ea722682979bcf86f66e,2026-11-30T01:40:00Z,Golden State Warriors,Los Angeles Clippers,leovegas_se,h2h,Los Angeles Clippers,,,130,2026-11-30T00:48:02Z
+2026-11-30T00:48:38Z,077041bb6b66ea722682979bcf86f66e,2026-11-30T01:40:00Z,Golden State Warriors,Los Angeles Clippers,leovegas_se,spreads,Golden State Warriors,,-3.5,-109,2026-11-30T00:48:02Z
+2026-11-30T00:48:38Z,077041bb6b66ea722682979bcf86f66e,2026-11-30T01:40:00Z,Golden State Warriors,Los Angeles Clippers,leovegas_se,spreads,Los Angeles Clippers,,3.5,-117,2026-11-30T00:48:02Z
+2026-11-30T00:48:38Z,077041bb6b66ea722682979bcf86f66e,2026-11-30T01:40:00Z,Golden State Warriors,Los Angeles Clippers,pmu_fr,h2h,Golden State Warriors,,,-186,2026-11-30T00:48:02Z
+2026-11-30T00:48:38Z,077041bb6b66ea722682979bcf86f66e,2026-11-30T01:40:00Z,Golden State Warriors,Los Angeles Clippers,pmu_fr,h2h,Los Angeles Clippers,,,123,2026-11-30T00:48:02Z
+2026-11-30T00:48:38Z,077041bb6b66ea722682979bcf86f66e,2026-11-30T01:40:00Z,Golden State Warriors,Los Angeles Clippers,pmu_fr,totals,Over,,215.5,-141,2026-11-30T00:48:02Z
+2026-11-30T00:48:38Z,077041bb6b66ea722682979bcf86f66e,2026-11-30T01:40:00Z,Golden State Warriors,Los Angeles Clippers,pmu_fr,totals,Under,,215.5,-137,2026-11-30T00:48:02Z
+2026-11-30T00:48:38Z,077041bb6b66ea722682979bcf86f66e,2026-11-30T01:40:00Z,Golden State Warriors,Los Angeles Clippers,unibet_se,h2h,Golden State Warriors,,,-159,2026-11-30T00:48:03Z
+2026-11-30T00:48:38Z,077041bb6b66ea722682979bcf86f66e,2026-11-30T01:40:00Z,Golden State Warriors,Los Angeles Clippers,unibet_se,h2h,Los Angeles Clippers,,,133,2026-11-30T00:48:03Z
+2026-11-30T00:48:38Z,077041bb6b66ea722682979bcf86f66e,2026-11-30T01:40:00Z,Golden State Warriors,Los Angeles Clippers,unibet_se,spreads,Golden State Warriors,,-3.5,-108,2026-11-30T00:48:03Z
+2026-11-30T00:48:38Z,077041bb6b66ea722682979bcf86f66e,2026-11-30T01:40:00Z,Golden State Warriors,Los Angeles Clippers,unibet_se,spreads,Los Angeles Clippers,,3.5,-114,2026-11-30T00:48:03Z
+2026-11-30T00:48:38Z,077041bb6b66ea722682979bcf86f66e,2026-11-30T01:40:00Z,Golden State Warriors,Los Angeles Clippers,circasports,h2h,Golden State Warriors,,,-145,2026-11-30T00:48:02Z
+2026-11-30T00:48:38Z,077041bb6b66ea722682979bcf86f66e,2026-11-30T01:40:00Z,Golden State Warriors,Los Angeles Clippers,circasports,h2h,Los Angeles Clippers,,,125,2026-11-30T00:48:02Z
+2026-11-30T00:48:38Z,077041bb6b66ea722682979bcf86f66e,2026-11-30T01:40:00Z,Golden State Warriors,Los Angeles Clippers,circasports,spreads,Golden State Warriors,,-3.0,-105,2026-11-30T00:48:02Z
+2026-11-30T00:48:38Z,077041bb6b66ea722682979bcf86f66e,2026-11-30T01:40:00Z,Golden State Warriors,Los Angeles Clippers,circasports,spreads,Los Angeles Clippers,,3.0,-115,2026-11-30T00:48:02Z
+2026-11-30T00:48:38Z,077041bb6b66ea722682979bcf86f66e,2026-11-30T01:40:00Z,Golden State Warriors,Los Angeles Clippers,circasports,totals,Over,,215.5,-110,2026-11-30T00:48:02Z
+2026-11-30T00:48:38Z,077041bb6b66ea722682979bcf86f66e,2026-11-30T01:40:00Z,Golden State Warriors,Los Angeles Clippers,circasports,totals,Under,,215.5,-110,2026-11-30T00:48:02Z
+2026-11-30T00:48:38Z,077041bb6b66ea722682979bcf86f66e,2026-11-30T01:40:00Z,Golden State Warriors,Los Angeles Clippers,matchbook,h2h,Golden State Warriors,,,-139,2026-11-30T00:48:02Z
+2026-11-30T00:48:38Z,077041bb6b66ea722682979bcf86f66e,2026-11-30T01:40:00Z,Golden State Warriors,Los Angeles Clippers,matchbook,h2h,Los Angeles Clippers,,,136,2026-11-30T00:48:02Z
+2026-11-30T00:48:38Z,077041bb6b66ea722682979bcf86f66e,2026-11-30T01:40:00Z,Golden State Warriors,Los Angeles Clippers,matchbook,h2h_lay,Golden State Warriors,,,-137,2026-11-30T00:48:02Z
+2026-11-30T00:48:38Z,077041bb6b66ea722682979bcf86f66e,2026-11-30T01:40:00Z,Golden State Warriors,Los Angeles Clippers,matchbook,h2h_lay,Los Angeles Clippers,,,138,2026-11-30T00:48:02Z
+2026-11-30T00:48:38Z,077041bb6b66ea722682979bcf86f66e,2026-11-30T01:40:00Z,Golden State Warriors,Los Angeles Clippers,matchbook,spreads,Golden State Warriors,,-3.0,-102,2026-11-30T00:48:02Z
+2026-11-30T00:48:38Z,077041bb6b66ea722682979bcf86f66e,2026-11-30T01:40:00Z,Golden State Warriors,Los Angeles Clippers,matchbook,spreads,Los Angeles Clippers,,3.0,-103,2026-11-30T00:48:02Z
+2026-11-30T00:48:38Z,077041bb6b66ea722682979bcf86f66e,2026-11-30T01:40:00Z,Golden State Warriors,Los Angeles Clippers,matchbook,totals,Over,,216.5,100,2026-11-30T00:48:02Z
+2026-11-30T00:48:38Z,077041bb6b66ea722682979bcf86f66e,2026-11-30T01:40:00Z,Golden State Warriors,Los Angeles Clippers,matchbook,totals,Under,,216.5,-108,2026-11-30T00:48:02Z
+2026-11-30T00:48:38Z,077041bb6b66ea722682979bcf86f66e,2026-11-30T01:40:00Z,Golden State Warriors,Los Angeles Clippers,fanatics,h2h,Golden State Warriors,,,-150,2026-11-30T00:43:28Z
+2026-11-30T00:48:38Z,077041bb6b66ea722682979bcf86f66e,2026-11-30T01:40:00Z,Golden State Warriors,Los Angeles Clippers,fanatics,h2h,Los Angeles Clippers,,,125,2026-11-30T00:43:28Z
+2026-11-30T00:48:38Z,077041bb6b66ea722682979bcf86f66e,2026-11-30T01:40:00Z,Golden State Warriors,Los Angeles Clippers,fanatics,spreads,Golden State Warriors,,-2.5,-115,2026-11-30T00:43:28Z
+2026-11-30T00:48:38Z,077041bb6b66ea722682979bcf86f66e,2026-11-30T01:40:00Z,Golden State Warriors,Los Angeles Clippers,fanatics,spreads,Los Angeles Clippers,,2.5,-105,2026-11-30T00:43:28Z
+2026-11-30T00:48:38Z,077041bb6b66ea722682979bcf86f66e,2026-11-30T01:40:00Z,Golden State Warriors,Los Angeles Clippers,fanatics,totals,Over,,216.0,-110,2026-11-30T00:43:28Z
+2026-11-30T00:48:38Z,077041bb6b66ea722682979bcf86f66e,2026-11-30T01:40:00Z,Golden State Warriors,Los Angeles Clippers,fanatics,totals,Under,,216.0,-110,2026-11-30T00:43:28Z
+2026-11-30T00:48:38Z,077041bb6b66ea722682979bcf86f66e,2026-11-30T01:40:00Z,Golden State Warriors,Los Angeles Clippers,bovada,h2h,Golden State Warriors,,,-145,2026-11-30T00:48:06Z
+2026-11-30T00:48:38Z,077041bb6b66ea722682979bcf86f66e,2026-11-30T01:40:00Z,Golden State Warriors,Los Angeles Clippers,bovada,h2h,Los Angeles Clippers,,,125,2026-11-30T00:48:06Z
+2026-11-30T00:48:38Z,077041bb6b66ea722682979bcf86f66e,2026-11-30T01:40:00Z,Golden State Warriors,Los Angeles Clippers,bovada,spreads,Golden State Warriors,,-3.0,-110,2026-11-30T00:48:06Z
+2026-11-30T00:48:38Z,077041bb6b66ea722682979bcf86f66e,2026-11-30T01:40:00Z,Golden State Warriors,Los Angeles Clippers,bovada,spreads,Los Angeles Clippers,,3.0,-110,2026-11-30T00:48:06Z
+2026-11-30T00:48:38Z,077041bb6b66ea722682979bcf86f66e,2026-11-30T01:40:00Z,Golden State Warriors,Los Angeles Clippers,bovada,totals,Over,,216.0,-110,2026-11-30T00:48:06Z
+2026-11-30T00:48:38Z,077041bb6b66ea722682979bcf86f66e,2026-11-30T01:40:00Z,Golden State Warriors,Los Angeles Clippers,bovada,totals,Under,,216.0,-110,2026-11-30T00:48:06Z
+2026-11-30T00:48:38Z,077041bb6b66ea722682979bcf86f66e,2026-11-30T01:40:00Z,Golden State Warriors,Los Angeles Clippers,pinnacle,h2h,Golden State Warriors,,,-141,2026-11-30T00:48:01Z
+2026-11-30T00:48:38Z,077041bb6b66ea722682979bcf86f66e,2026-11-30T01:40:00Z,Golden State Warriors,Los Angeles Clippers,pinnacle,h2h,Los Angeles Clippers,,,127,2026-11-30T00:48:01Z
+2026-11-30T00:48:38Z,077041bb6b66ea722682979bcf86f66e,2026-11-30T01:40:00Z,Golden State Warriors,Los Angeles Clippers,pinnacle,spreads,Golden State Warriors,,-3.0,-103,2026-11-30T00:48:01Z
+2026-11-30T00:48:38Z,077041bb6b66ea722682979bcf86f66e,2026-11-30T01:40:00Z,Golden State Warriors,Los Angeles Clippers,pinnacle,spreads,Los Angeles Clippers,,3.0,-107,2026-11-30T00:48:01Z
+2026-11-30T00:48:38Z,077041bb6b66ea722682979bcf86f66e,2026-11-30T01:40:00Z,Golden State Warriors,Los Angeles Clippers,pinnacle,totals,Over,,216.5,-103,2026-11-30T00:48:01Z
+2026-11-30T00:48:38Z,077041bb6b66ea722682979bcf86f66e,2026-11-30T01:40:00Z,Golden State Warriors,Los Angeles Clippers,pinnacle,totals,Under,,216.5,-109,2026-11-30T00:48:01Z
+2026-11-30T00:48:38Z,077041bb6b66ea722682979bcf86f66e,2026-11-30T01:40:00Z,Golden State Warriors,Los Angeles Clippers,betanysports,h2h,Golden State Warriors,,,-150,2026-11-30T00:48:03Z
+2026-11-30T00:48:38Z,077041bb6b66ea722682979bcf86f66e,2026-11-30T01:40:00Z,Golden State Warriors,Los Angeles Clippers,betanysports,h2h,Los Angeles Clippers,,,130,2026-11-30T00:48:03Z
+2026-11-30T00:48:38Z,077041bb6b66ea722682979bcf86f66e,2026-11-30T01:40:00Z,Golden State Warriors,Los Angeles Clippers,betanysports,spreads,Golden State Warriors,,-3.0,-110,2026-11-30T00:48:03Z
+2026-11-30T00:48:38Z,077041bb6b66ea722682979bcf86f66e,2026-11-30T01:40:00Z,Golden State Warriors,Los Angeles Clippers,betanysports,spreads,Los Angeles Clippers,,3.0,-110,2026-11-30T00:48:03Z
+2026-11-30T00:48:38Z,077041bb6b66ea722682979bcf86f66e,2026-11-30T01:40:00Z,Golden State Warriors,Los Angeles Clippers,betanysports,totals,Over,,216.0,-110,2026-11-30T00:48:03Z
+2026-11-30T00:48:38Z,077041bb6b66ea722682979bcf86f66e,2026-11-30T01:40:00Z,Golden State Warriors,Los Angeles Clippers,betanysports,totals,Under,,216.0,-110,2026-11-30T00:48:03Z
+2026-11-30T00:48:38Z,077041bb6b66ea722682979bcf86f66e,2026-11-30T01:40:00Z,Golden State Warriors,Los Angeles Clippers,mybookieag,h2h,Golden State Warriors,,,-151,2026-11-30T00:46:08Z
+2026-11-30T00:48:38Z,077041bb6b66ea722682979bcf86f66e,2026-11-30T01:40:00Z,Golden State Warriors,Los Angeles Clippers,mybookieag,h2h,Los Angeles Clippers,,,128,2026-11-30T00:46:08Z
+2026-11-30T00:48:38Z,077041bb6b66ea722682979bcf86f66e,2026-11-30T01:40:00Z,Golden State Warriors,Los Angeles Clippers,mybookieag,spreads,Golden State Warriors,,-3.0,-110,2026-11-30T00:46:08Z
+2026-11-30T00:48:38Z,077041bb6b66ea722682979bcf86f66e,2026-11-30T01:40:00Z,Golden State Warriors,Los Angeles Clippers,mybookieag,spreads,Los Angeles Clippers,,3.0,-110,2026-11-30T00:46:08Z
+2026-11-30T00:48:38Z,077041bb6b66ea722682979bcf86f66e,2026-11-30T01:40:00Z,Golden State Warriors,Los Angeles Clippers,mybookieag,totals,Over,,215.5,-110,2026-11-30T00:46:08Z
+2026-11-30T00:48:38Z,077041bb6b66ea722682979bcf86f66e,2026-11-30T01:40:00Z,Golden State Warriors,Los Angeles Clippers,mybookieag,totals,Under,,215.5,-110,2026-11-30T00:46:08Z
+2026-11-30T00:48:38Z,077041bb6b66ea722682979bcf86f66e,2026-11-30T01:40:00Z,Golden State Warriors,Los Angeles Clippers,tipico_de,h2h,Golden State Warriors,,,-161,2026-11-30T00:46:07Z
+2026-11-30T00:48:38Z,077041bb6b66ea722682979bcf86f66e,2026-11-30T01:40:00Z,Golden State Warriors,Los Angeles Clippers,tipico_de,h2h,Los Angeles Clippers,,,125,2026-11-30T00:46:07Z
+2026-11-30T00:48:38Z,077041bb6b66ea722682979bcf86f66e,2026-11-30T01:40:00Z,Golden State Warriors,Los Angeles Clippers,tipico_de,spreads,Golden State Warriors,,-3.5,-115,2026-11-30T00:46:07Z
+2026-11-30T00:48:38Z,077041bb6b66ea722682979bcf86f66e,2026-11-30T01:40:00Z,Golden State Warriors,Los Angeles Clippers,tipico_de,spreads,Los Angeles Clippers,,3.5,-120,2026-11-30T00:46:07Z
+2026-11-30T00:48:38Z,077041bb6b66ea722682979bcf86f66e,2026-11-30T01:40:00Z,Golden State Warriors,Los Angeles Clippers,tipico_de,totals,Over,,215.5,-125,2026-11-30T00:46:07Z
+2026-11-30T00:48:38Z,077041bb6b66ea722682979bcf86f66e,2026-11-30T01:40:00Z,Golden State Warriors,Los Angeles Clippers,tipico_de,totals,Under,,215.5,-111,2026-11-30T00:46:07Z
+2026-11-30T00:48:38Z,077041bb6b66ea722682979bcf86f66e,2026-11-30T01:40:00Z,Golden State Warriors,Los Angeles Clippers,everygame,h2h,Golden State Warriors,,,-150,2026-11-30T00:44:43Z
+2026-11-30T00:48:38Z,077041bb6b66ea722682979bcf86f66e,2026-11-30T01:40:00Z,Golden State Warriors,Los Angeles Clippers,everygame,h2h,Los Angeles Clippers,,,130,2026-11-30T00:44:43Z
+2026-11-30T00:48:38Z,077041bb6b66ea722682979bcf86f66e,2026-11-30T01:40:00Z,Golden State Warriors,Los Angeles Clippers,everygame,spreads,Golden State Warriors,,-3.0,-105,2026-11-30T00:44:43Z
+2026-11-30T00:48:38Z,077041bb6b66ea722682979bcf86f66e,2026-11-30T01:40:00Z,Golden State Warriors,Los Angeles Clippers,everygame,spreads,Los Angeles Clippers,,3.0,-115,2026-11-30T00:44:43Z
+2026-11-30T00:48:38Z,077041bb6b66ea722682979bcf86f66e,2026-11-30T01:40:00Z,Golden State Warriors,Los Angeles Clippers,everygame,totals,Over,,215.5,-110,2026-11-30T00:44:43Z
+2026-11-30T00:48:38Z,077041bb6b66ea722682979bcf86f66e,2026-11-30T01:40:00Z,Golden State Warriors,Los Angeles Clippers,everygame,totals,Under,,215.5,-110,2026-11-30T00:44:43Z
+2026-11-30T00:48:38Z,99e180a053ac5458a110ad902fa0dd6e,2026-11-30T02:10:00Z,Sacramento Kings,Minnesota Timberwolves,fanduel,h2h,Minnesota Timberwolves,,,-390,2026-11-30T00:48:02Z
+2026-11-30T00:48:38Z,99e180a053ac5458a110ad902fa0dd6e,2026-11-30T02:10:00Z,Sacramento Kings,Minnesota Timberwolves,fanduel,h2h,Sacramento Kings,,,310,2026-11-30T00:48:02Z
+2026-11-30T00:48:38Z,99e180a053ac5458a110ad902fa0dd6e,2026-11-30T02:10:00Z,Sacramento Kings,Minnesota Timberwolves,fanduel,spreads,Minnesota Timberwolves,,-9.5,-114,2026-11-30T00:48:02Z
+2026-11-30T00:48:38Z,99e180a053ac5458a110ad902fa0dd6e,2026-11-30T02:10:00Z,Sacramento Kings,Minnesota Timberwolves,fanduel,spreads,Sacramento Kings,,9.5,-106,2026-11-30T00:48:02Z
+2026-11-30T00:48:38Z,99e180a053ac5458a110ad902fa0dd6e,2026-11-30T02:10:00Z,Sacramento Kings,Minnesota Timberwolves,fanduel,totals,Over,,219.5,-110,2026-11-30T00:48:02Z
+2026-11-30T00:48:38Z,99e180a053ac5458a110ad902fa0dd6e,2026-11-30T02:10:00Z,Sacramento Kings,Minnesota Timberwolves,fanduel,totals,Under,,219.5,-110,2026-11-30T00:48:02Z
+2026-11-30T00:48:38Z,99e180a053ac5458a110ad902fa0dd6e,2026-11-30T02:10:00Z,Sacramento Kings,Minnesota Timberwolves,betfair_ex_eu,h2h,Minnesota Timberwolves,,,-357,2026-11-30T00:48:02Z
+2026-11-30T00:48:38Z,99e180a053ac5458a110ad902fa0dd6e,2026-11-30T02:10:00Z,Sacramento Kings,Minnesota Timberwolves,betfair_ex_eu,h2h,Sacramento Kings,,,330,2026-11-30T00:48:02Z
+2026-11-30T00:48:38Z,99e180a053ac5458a110ad902fa0dd6e,2026-11-30T02:10:00Z,Sacramento Kings,Minnesota Timberwolves,betfair_ex_eu,h2h_lay,Minnesota Timberwolves,,,-333,2026-11-30T00:48:02Z
+2026-11-30T00:48:38Z,99e180a053ac5458a110ad902fa0dd6e,2026-11-30T02:10:00Z,Sacramento Kings,Minnesota Timberwolves,betfair_ex_eu,h2h_lay,Sacramento Kings,,,350,2026-11-30T00:48:02Z
+2026-11-30T00:48:38Z,99e180a053ac5458a110ad902fa0dd6e,2026-11-30T02:10:00Z,Sacramento Kings,Minnesota Timberwolves,sport888,h2h,Minnesota Timberwolves,,,-450,2026-11-30T00:48:02Z
+2026-11-30T00:48:38Z,99e180a053ac5458a110ad902fa0dd6e,2026-11-30T02:10:00Z,Sacramento Kings,Minnesota Timberwolves,sport888,h2h,Sacramento Kings,,,320,2026-11-30T00:48:02Z
+2026-11-30T00:48:38Z,99e180a053ac5458a110ad902fa0dd6e,2026-11-30T02:10:00Z,Sacramento Kings,Minnesota Timberwolves,sport888,spreads,Minnesota Timberwolves,,-9.5,-110,2026-11-30T00:48:02Z
+2026-11-30T00:48:38Z,99e180a053ac5458a110ad902fa0dd6e,2026-11-30T02:10:00Z,Sacramento Kings,Minnesota Timberwolves,sport888,spreads,Sacramento Kings,,9.5,-110,2026-11-30T00:48:02Z
+2026-11-30T00:48:38Z,99e180a053ac5458a110ad902fa0dd6e,2026-11-30T02:10:00Z,Sacramento Kings,Minnesota Timberwolves,sport888,totals,Over,,219.5,-110,2026-11-30T00:48:02Z
+2026-11-30T00:48:38Z,99e180a053ac5458a110ad902fa0dd6e,2026-11-30T02:10:00Z,Sacramento Kings,Minnesota Timberwolves,sport888,totals,Under,,219.5,-110,2026-11-30T00:48:02Z
+2026-11-30T00:48:38Z,99e180a053ac5458a110ad902fa0dd6e,2026-11-30T02:10:00Z,Sacramento Kings,Minnesota Timberwolves,unibet_fr,h2h,Minnesota Timberwolves,,,-588,2026-11-30T00:48:01Z
+2026-11-30T00:48:38Z,99e180a053ac5458a110ad902fa0dd6e,2026-11-30T02:10:00Z,Sacramento Kings,Minnesota Timberwolves,unibet_fr,h2h,Sacramento Kings,,,250,2026-11-30T00:48:01Z
+2026-11-30T00:48:38Z,99e180a053ac5458a110ad902fa0dd6e,2026-11-30T02:10:00Z,Sacramento Kings,Minnesota Timberwolves,codere_it,h2h,Minnesota Timberwolves,,,-435,2026-11-30T00:48:02Z
+2026-11-30T00:48:38Z,99e180a053ac5458a110ad902fa0dd6e,2026-11-30T02:10:00Z,Sacramento Kings,Minnesota Timberwolves,codere_it,h2h,Sacramento Kings,,,330,2026-11-30T00:48:02Z
+2026-11-30T00:48:38Z,99e180a053ac5458a110ad902fa0dd6e,2026-11-30T02:10:00Z,Sacramento Kings,Minnesota Timberwolves,codere_it,totals,Over,,219.5,-115,2026-11-30T00:48:02Z
+2026-11-30T00:48:38Z,99e180a053ac5458a110ad902fa0dd6e,2026-11-30T02:10:00Z,Sacramento Kings,Minnesota Timberwolves,codere_it,totals,Under,,219.5,-115,2026-11-30T00:48:02Z
+2026-11-30T00:48:38Z,99e180a053ac5458a110ad902fa0dd6e,2026-11-30T02:10:00Z,Sacramento Kings,Minnesota Timberwolves,williamhill,h2h,Minnesota Timberwolves,,,-450,2026-11-30T00:48:02Z
+2026-11-30T00:48:38Z,99e180a053ac5458a110ad902fa0dd6e,2026-11-30T02:10:00Z,Sacramento Kings,Minnesota Timberwolves,williamhill,h2h,Sacramento Kings,,,320,2026-11-30T00:48:02Z
+2026-11-30T00:48:38Z,99e180a053ac5458a110ad902fa0dd6e,2026-11-30T02:10:00Z,Sacramento Kings,Minnesota Timberwolves,williamhill,spreads,Minnesota Timberwolves,,-9.5,-110,2026-11-30T00:48:02Z
+2026-11-30T00:48:38Z,99e180a053ac5458a110ad902fa0dd6e,2026-11-30T02:10:00Z,Sacramento Kings,Minnesota Timberwolves,williamhill,spreads,Sacramento Kings,,9.5,-110,2026-11-30T00:48:02Z
+2026-11-30T00:48:38Z,99e180a053ac5458a110ad902fa0dd6e,2026-11-30T02:10:00Z,Sacramento Kings,Minnesota Timberwolves,williamhill,totals,Over,,219.5,-110,2026-11-30T00:48:02Z
+2026-11-30T00:48:38Z,99e180a053ac5458a110ad902fa0dd6e,2026-11-30T02:10:00Z,Sacramento Kings,Minnesota Timberwolves,williamhill,totals,Under,,219.5,-110,2026-11-30T00:48:02Z
+2026-11-30T00:48:38Z,99e180a053ac5458a110ad902fa0dd6e,2026-11-30T02:10:00Z,Sacramento Kings,Minnesota Timberwolves,onexbet,h2h,Minnesota Timberwolves,,,-388,2026-11-30T00:48:02Z
+2026-11-30T00:48:38Z,99e180a053ac5458a110ad902fa0dd6e,2026-11-30T02:10:00Z,Sacramento Kings,Minnesota Timberwolves,onexbet,h2h,Sacramento Kings,,,314,2026-11-30T00:48:02Z
+2026-11-30T00:48:38Z,99e180a053ac5458a110ad902fa0dd6e,2026-11-30T02:10:00Z,Sacramento Kings,Minnesota Timberwolves,onexbet,spreads,Minnesota Timberwolves,,-9.5,-108,2026-11-30T00:48:02Z
+2026-11-30T00:48:38Z,99e180a053ac5458a110ad902fa0dd6e,2026-11-30T02:10:00Z,Sacramento Kings,Minnesota Timberwolves,onexbet,spreads,Sacramento Kings,,9.5,-108,2026-11-30T00:48:02Z
+2026-11-30T00:48:38Z,99e180a053ac5458a110ad902fa0dd6e,2026-11-30T02:10:00Z,Sacramento Kings,Minnesota Timberwolves,onexbet,totals,Over,,219.5,-102,2026-11-30T00:48:02Z
+2026-11-30T00:48:38Z,99e180a053ac5458a110ad902fa0dd6e,2026-11-30T02:10:00Z,Sacramento Kings,Minnesota Timberwolves,onexbet,totals,Under,,219.5,-113,2026-11-30T00:48:02Z
+2026-11-30T00:48:38Z,99e180a053ac5458a110ad902fa0dd6e,2026-11-30T02:10:00Z,Sacramento Kings,Minnesota Timberwolves,williamhill_us,h2h,Minnesota Timberwolves,,,-400,2026-11-30T00:48:06Z
+2026-11-30T00:48:38Z,99e180a053ac5458a110ad902fa0dd6e,2026-11-30T02:10:00Z,Sacramento Kings,Minnesota Timberwolves,williamhill_us,h2h,Sacramento Kings,,,310,2026-11-30T00:48:06Z
+2026-11-30T00:48:38Z,99e180a053ac5458a110ad902fa0dd6e,2026-11-30T02:10:00Z,Sacramento Kings,Minnesota Timberwolves,williamhill_us,spreads,Minnesota Timberwolves,,-9.5,-115,2026-11-30T00:48:06Z
+2026-11-30T00:48:38Z,99e180a053ac5458a110ad902fa0dd6e,2026-11-30T02:10:00Z,Sacramento Kings,Minnesota Timberwolves,williamhill_us,spreads,Sacramento Kings,,9.5,-105,2026-11-30T00:48:06Z
+2026-11-30T00:48:38Z,99e180a053ac5458a110ad902fa0dd6e,2026-11-30T02:10:00Z,Sacramento Kings,Minnesota Timberwolves,williamhill_us,totals,Over,,219.5,-110,2026-11-30T00:48:06Z
+2026-11-30T00:48:38Z,99e180a053ac5458a110ad902fa0dd6e,2026-11-30T02:10:00Z,Sacramento Kings,Minnesota Timberwolves,williamhill_us,totals,Under,,219.5,-110,2026-11-30T00:48:06Z
+2026-11-30T00:48:38Z,99e180a053ac5458a110ad902fa0dd6e,2026-11-30T02:10:00Z,Sacramento Kings,Minnesota Timberwolves,coolbet,h2h,Minnesota Timberwolves,,,-370,2026-11-30T00:47:25Z
+2026-11-30T00:48:38Z,99e180a053ac5458a110ad902fa0dd6e,2026-11-30T02:10:00Z,Sacramento Kings,Minnesota Timberwolves,coolbet,h2h,Sacramento Kings,,,295,2026-11-30T00:47:25Z
+2026-11-30T00:48:38Z,99e180a053ac5458a110ad902fa0dd6e,2026-11-30T02:10:00Z,Sacramento Kings,Minnesota Timberwolves,coolbet,spreads,Minnesota Timberwolves,,-9.0,-110,2026-11-30T00:47:25Z
+2026-11-30T00:48:38Z,99e180a053ac5458a110ad902fa0dd6e,2026-11-30T02:10:00Z,Sacramento Kings,Minnesota Timberwolves,coolbet,spreads,Sacramento Kings,,9.0,-108,2026-11-30T00:47:25Z
+2026-11-30T00:48:38Z,99e180a053ac5458a110ad902fa0dd6e,2026-11-30T02:10:00Z,Sacramento Kings,Minnesota Timberwolves,coolbet,totals,Over,,220.0,-108,2026-11-30T00:47:25Z
+2026-11-30T00:48:38Z,99e180a053ac5458a110ad902fa0dd6e,2026-11-30T02:10:00Z,Sacramento Kings,Minnesota Timberwolves,coolbet,totals,Under,,220.0,-110,2026-11-30T00:47:25Z
+2026-11-30T00:48:38Z,99e180a053ac5458a110ad902fa0dd6e,2026-11-30T02:10:00Z,Sacramento Kings,Minnesota Timberwolves,nordicbet,h2h,Minnesota Timberwolves,,,-417,2026-11-30T00:48:02Z
+2026-11-30T00:48:38Z,99e180a053ac5458a110ad902fa0dd6e,2026-11-30T02:10:00Z,Sacramento Kings,Minnesota Timberwolves,nordicbet,h2h,Sacramento Kings,,,270,2026-11-30T00:48:02Z
+2026-11-30T00:48:38Z,99e180a053ac5458a110ad902fa0dd6e,2026-11-30T02:10:00Z,Sacramento Kings,Minnesota Timberwolves,nordicbet,spreads,Minnesota Timberwolves,,-9.5,-114,2026-11-30T00:48:02Z
+2026-11-30T00:48:38Z,99e180a053ac5458a110ad902fa0dd6e,2026-11-30T02:10:00Z,Sacramento Kings,Minnesota Timberwolves,nordicbet,spreads,Sacramento Kings,,9.5,-114,2026-11-30T00:48:02Z
+2026-11-30T00:48:38Z,99e180a053ac5458a110ad902fa0dd6e,2026-11-30T02:10:00Z,Sacramento Kings,Minnesota Timberwolves,nordicbet,totals,Over,,220.5,-111,2026-11-30T00:48:02Z
+2026-11-30T00:48:38Z,99e180a053ac5458a110ad902fa0dd6e,2026-11-30T02:10:00Z,Sacramento Kings,Minnesota Timberwolves,nordicbet,totals,Under,,220.5,-116,2026-11-30T00:48:02Z
+2026-11-30T00:48:38Z,99e180a053ac5458a110ad902fa0dd6e,2026-11-30T02:10:00Z,Sacramento Kings,Minnesota Timberwolves,betsson,h2h,Minnesota Timberwolves,,,-417,2026-11-30T00:47:25Z
+2026-11-30T00:48:38Z,99e180a053ac5458a110ad902fa0dd6e,2026-11-30T02:10:00Z,Sacramento Kings,Minnesota Timberwolves,betsson,h2h,Sacramento Kings,,,270,2026-11-30T00:47:25Z
+2026-11-30T00:48:38Z,99e180a053ac5458a110ad902fa0dd6e,2026-11-30T02:10:00Z,Sacramento Kings,Minnesota Timberwolves,betsson,spreads,Minnesota Timberwolves,,-9.5,-114,2026-11-30T00:47:25Z
+2026-11-30T00:48:38Z,99e180a053ac5458a110ad902fa0dd6e,2026-11-30T02:10:00Z,Sacramento Kings,Minnesota Timberwolves,betsson,spreads,Sacramento Kings,,9.5,-114,2026-11-30T00:47:25Z
+2026-11-30T00:48:38Z,99e180a053ac5458a110ad902fa0dd6e,2026-11-30T02:10:00Z,Sacramento Kings,Minnesota Timberwolves,betsson,totals,Over,,220.5,-111,2026-11-30T00:47:25Z
+2026-11-30T00:48:38Z,99e180a053ac5458a110ad902fa0dd6e,2026-11-30T02:10:00Z,Sacramento Kings,Minnesota Timberwolves,betsson,totals,Under,,220.5,-116,2026-11-30T00:47:25Z
+2026-11-30T00:48:38Z,99e180a053ac5458a110ad902fa0dd6e,2026-11-30T02:10:00Z,Sacramento Kings,Minnesota Timberwolves,draftkings,h2h,Minnesota Timberwolves,,,-396,2026-11-30T00:47:23Z
+2026-11-30T00:48:38Z,99e180a053ac5458a110ad902fa0dd6e,2026-11-30T02:10:00Z,Sacramento Kings,Minnesota Timberwolves,draftkings,h2h,Sacramento Kings,,,312,2026-11-30T00:47:23Z
+2026-11-30T00:48:38Z,99e180a053ac5458a110ad902fa0dd6e,2026-11-30T02:10:00Z,Sacramento Kings,Minnesota Timberwolves,draftkings,spreads,Minnesota Timberwolves,,-9.5,-114,2026-11-30T00:47:23Z
+2026-11-30T00:48:38Z,99e180a053ac5458a110ad902fa0dd6e,2026-11-30T02:10:00Z,Sacramento Kings,Minnesota Timberwolves,draftkings,spreads,Sacramento Kings,,9.5,-106,2026-11-30T00:47:23Z
+2026-11-30T00:48:38Z,99e180a053ac5458a110ad902fa0dd6e,2026-11-30T02:10:00Z,Sacramento Kings,Minnesota Timberwolves,draftkings,totals,Over,,219.5,-110,2026-11-30T00:47:23Z
+2026-11-30T00:48:38Z,99e180a053ac5458a110ad902fa0dd6e,2026-11-30T02:10:00Z,Sacramento Kings,Minnesota Timberwolves,draftkings,totals,Under,,219.5,-110,2026-11-30T00:47:23Z
+2026-11-30T00:48:38Z,99e180a053ac5458a110ad902fa0dd6e,2026-11-30T02:10:00Z,Sacramento Kings,Minnesota Timberwolves,betmgm,h2h,Minnesota Timberwolves,,,-400,2026-11-30T00:46:45Z
+2026-11-30T00:48:38Z,99e180a053ac5458a110ad902fa0dd6e,2026-11-30T02:10:00Z,Sacramento Kings,Minnesota Timberwolves,betmgm,h2h,Sacramento Kings,,,310,2026-11-30T00:46:45Z
+2026-11-30T00:48:38Z,99e180a053ac5458a110ad902fa0dd6e,2026-11-30T02:10:00Z,Sacramento Kings,Minnesota Timberwolves,betmgm,spreads,Minnesota Timberwolves,,-9.5,-115,2026-11-30T00:46:45Z
+2026-11-30T00:48:38Z,99e180a053ac5458a110ad902fa0dd6e,2026-11-30T02:10:00Z,Sacramento Kings,Minnesota Timberwolves,betmgm,spreads,Sacramento Kings,,9.5,-105,2026-11-30T00:46:45Z
+2026-11-30T00:48:38Z,99e180a053ac5458a110ad902fa0dd6e,2026-11-30T02:10:00Z,Sacramento Kings,Minnesota Timberwolves,betmgm,totals,Over,,219.5,-110,2026-11-30T00:46:45Z
+2026-11-30T00:48:38Z,99e180a053ac5458a110ad902fa0dd6e,2026-11-30T02:10:00Z,Sacramento Kings,Minnesota Timberwolves,betmgm,totals,Under,,219.5,-110,2026-11-30T00:46:45Z
+2026-11-30T00:48:38Z,99e180a053ac5458a110ad902fa0dd6e,2026-11-30T02:10:00Z,Sacramento Kings,Minnesota Timberwolves,marathonbet,h2h,Minnesota Timberwolves,,,-417,2026-11-30T00:48:04Z
+2026-11-30T00:48:38Z,99e180a053ac5458a110ad902fa0dd6e,2026-11-30T02:10:00Z,Sacramento Kings,Minnesota Timberwolves,marathonbet,h2h,Sacramento Kings,,,305,2026-11-30T00:48:04Z
+2026-11-30T00:48:38Z,99e180a053ac5458a110ad902fa0dd6e,2026-11-30T02:10:00Z,Sacramento Kings,Minnesota Timberwolves,marathonbet,spreads,Minnesota Timberwolves,,-9.5,-116,2026-11-30T00:48:04Z
+2026-11-30T00:48:38Z,99e180a053ac5458a110ad902fa0dd6e,2026-11-30T02:10:00Z,Sacramento Kings,Minnesota Timberwolves,marathonbet,spreads,Sacramento Kings,,9.5,-112,2026-11-30T00:48:04Z
+2026-11-30T00:48:38Z,99e180a053ac5458a110ad902fa0dd6e,2026-11-30T02:10:00Z,Sacramento Kings,Minnesota Timberwolves,marathonbet,totals,Over,,220.5,-111,2026-11-30T00:48:04Z
+2026-11-30T00:48:38Z,99e180a053ac5458a110ad902fa0dd6e,2026-11-30T02:10:00Z,Sacramento Kings,Minnesota Timberwolves,marathonbet,totals,Under,,220.5,-115,2026-11-30T00:48:04Z
+2026-11-30T00:48:38Z,99e180a053ac5458a110ad902fa0dd6e,2026-11-30T02:10:00Z,Sacramento Kings,Minnesota Timberwolves,winamax_fr,h2h,Minnesota Timberwolves,,,-500,2026-11-30T00:48:02Z
+2026-11-30T00:48:38Z,99e180a053ac5458a110ad902fa0dd6e,2026-11-30T02:10:00Z,Sacramento Kings,Minnesota Timberwolves,winamax_fr,h2h,Sacramento Kings,,,285,2026-11-30T00:48:02Z
+2026-11-30T00:48:38Z,99e180a053ac5458a110ad902fa0dd6e,2026-11-30T02:10:00Z,Sacramento Kings,Minnesota Timberwolves,winamax_de,h2h,Minnesota Timberwolves,,,-417,2026-11-30T00:48:02Z
+2026-11-30T00:48:38Z,99e180a053ac5458a110ad902fa0dd6e,2026-11-30T02:10:00Z,Sacramento Kings,Minnesota Timberwolves,winamax_de,h2h,Sacramento Kings,,,340,2026-11-30T00:48:02Z
+2026-11-30T00:48:38Z,99e180a053ac5458a110ad902fa0dd6e,2026-11-30T02:10:00Z,Sacramento Kings,Minnesota Timberwolves,lowvig,h2h,Minnesota Timberwolves,,,-405,2026-11-30T00:47:25Z
+2026-11-30T00:48:38Z,99e180a053ac5458a110ad902fa0dd6e,2026-11-30T02:10:00Z,Sacramento Kings,Minnesota Timberwolves,lowvig,h2h,Sacramento Kings,,,329,2026-11-30T00:47:25Z
+2026-11-30T00:48:38Z,99e180a053ac5458a110ad902fa0dd6e,2026-11-30T02:10:00Z,Sacramento Kings,Minnesota Timberwolves,lowvig,spreads,Minnesota Timberwolves,,-10.0,-106,2026-11-30T00:47:25Z
+2026-11-30T00:48:38Z,99e180a053ac5458a110ad902fa0dd6e,2026-11-30T02:10:00Z,Sacramento Kings,Minnesota Timberwolves,lowvig,spreads,Sacramento Kings,,10.0,-106,2026-11-30T00:47:25Z
+2026-11-30T00:48:38Z,99e180a053ac5458a110ad902fa0dd6e,2026-11-30T02:10:00Z,Sacramento Kings,Minnesota Timberwolves,lowvig,totals,Over,,219.5,-107,2026-11-30T00:47:25Z
+2026-11-30T00:48:38Z,99e180a053ac5458a110ad902fa0dd6e,2026-11-30T02:10:00Z,Sacramento Kings,Minnesota Timberwolves,lowvig,totals,Under,,219.5,-107,2026-11-30T00:47:25Z
+2026-11-30T00:48:38Z,99e180a053ac5458a110ad902fa0dd6e,2026-11-30T02:10:00Z,Sacramento Kings,Minnesota Timberwolves,betonlineag,h2h,Minnesota Timberwolves,,,-410,2026-11-30T00:48:01Z
+2026-11-30T00:48:38Z,99e180a053ac5458a110ad902fa0dd6e,2026-11-30T02:10:00Z,Sacramento Kings,Minnesota Timberwolves,betonlineag,h2h,Sacramento Kings,,,324,2026-11-30T00:48:01Z
+2026-11-30T00:48:38Z,99e180a053ac5458a110ad902fa0dd6e,2026-11-30T02:10:00Z,Sacramento Kings,Minnesota Timberwolves,betonlineag,spreads,Minnesota Timberwolves,,-10.0,-110,2026-11-30T00:48:01Z
+2026-11-30T00:48:38Z,99e180a053ac5458a110ad902fa0dd6e,2026-11-30T02:10:00Z,Sacramento Kings,Minnesota Timberwolves,betonlineag,spreads,Sacramento Kings,,10.0,-110,2026-11-30T00:48:01Z
+2026-11-30T00:48:38Z,99e180a053ac5458a110ad902fa0dd6e,2026-11-30T02:10:00Z,Sacramento Kings,Minnesota Timberwolves,betonlineag,totals,Over,,219.5,-110,2026-11-30T00:48:01Z
+2026-11-30T00:48:38Z,99e180a053ac5458a110ad902fa0dd6e,2026-11-30T02:10:00Z,Sacramento Kings,Minnesota Timberwolves,betonlineag,totals,Under,,219.5,-110,2026-11-30T00:48:01Z
+2026-11-30T00:48:38Z,99e180a053ac5458a110ad902fa0dd6e,2026-11-30T02:10:00Z,Sacramento Kings,Minnesota Timberwolves,gtbets,h2h,Minnesota Timberwolves,,,-400,2026-11-30T00:47:25Z
+2026-11-30T00:48:38Z,99e180a053ac5458a110ad902fa0dd6e,2026-11-30T02:10:00Z,Sacramento Kings,Minnesota Timberwolves,gtbets,h2h,Sacramento Kings,,,310,2026-11-30T00:47:25Z
+2026-11-30T00:48:38Z,99e180a053ac5458a110ad902fa0dd6e,2026-11-30T02:10:00Z,Sacramento Kings,Minnesota Timberwolves,gtbets,spreads,Minnesota Timberwolves,,-9.5,-114,2026-11-30T00:47:25Z
+2026-11-30T00:48:38Z,99e180a053ac5458a110ad902fa0dd6e,2026-11-30T02:10:00Z,Sacramento Kings,Minnesota Timberwolves,gtbets,spreads,Sacramento Kings,,9.5,-104,2026-11-30T00:47:25Z
+2026-11-30T00:48:38Z,99e180a053ac5458a110ad902fa0dd6e,2026-11-30T02:10:00Z,Sacramento Kings,Minnesota Timberwolves,gtbets,totals,Over,,219.5,-109,2026-11-30T00:47:25Z
+2026-11-30T00:48:38Z,99e180a053ac5458a110ad902fa0dd6e,2026-11-30T02:10:00Z,Sacramento Kings,Minnesota Timberwolves,gtbets,totals,Under,,219.5,-109,2026-11-30T00:47:25Z
+2026-11-30T00:48:38Z,99e180a053ac5458a110ad902fa0dd6e,2026-11-30T02:10:00Z,Sacramento Kings,Minnesota Timberwolves,betus,h2h,Minnesota Timberwolves,,,-410,2026-11-30T00:47:24Z
+2026-11-30T00:48:38Z,99e180a053ac5458a110ad902fa0dd6e,2026-11-30T02:10:00Z,Sacramento Kings,Minnesota Timberwolves,betus,h2h,Sacramento Kings,,,325,2026-11-30T00:47:24Z
+2026-11-30T00:48:38Z,99e180a053ac5458a110ad902fa0dd6e,2026-11-30T02:10:00Z,Sacramento Kings,Minnesota Timberwolves,betus,spreads,Minnesota Timberwolves,,-10.0,-110,2026-11-30T00:47:24Z
+2026-11-30T00:48:38Z,99e180a053ac5458a110ad902fa0dd6e,2026-11-30T02:10:00Z,Sacramento Kings,Minnesota Timberwolves,betus,spreads,Sacramento Kings,,10.0,-110,2026-11-30T00:47:24Z
+2026-11-30T00:48:38Z,99e180a053ac5458a110ad902fa0dd6e,2026-11-30T02:10:00Z,Sacramento Kings,Minnesota Timberwolves,betus,totals,Over,,219.5,-110,2026-11-30T00:47:24Z
+2026-11-30T00:48:38Z,99e180a053ac5458a110ad902fa0dd6e,2026-11-30T02:10:00Z,Sacramento Kings,Minnesota Timberwolves,betus,totals,Under,,219.5,-110,2026-11-30T00:47:24Z
+2026-11-30T00:48:38Z,99e180a053ac5458a110ad902fa0dd6e,2026-11-30T02:10:00Z,Sacramento Kings,Minnesota Timberwolves,matchbook,h2h,Minnesota Timberwolves,,,-357,2026-11-30T00:48:02Z
+2026-11-30T00:48:38Z,99e180a053ac5458a110ad902fa0dd6e,2026-11-30T02:10:00Z,Sacramento Kings,Minnesota Timberwolves,matchbook,h2h,Sacramento Kings,,,340,2026-11-30T00:48:02Z
+2026-11-30T00:48:38Z,99e180a053ac5458a110ad902fa0dd6e,2026-11-30T02:10:00Z,Sacramento Kings,Minnesota Timberwolves,matchbook,h2h_lay,Minnesota Timberwolves,,,-333,2026-11-30T00:48:02Z
+2026-11-30T00:48:38Z,99e180a053ac5458a110ad902fa0dd6e,2026-11-30T02:10:00Z,Sacramento Kings,Minnesota Timberwolves,matchbook,h2h_lay,Sacramento Kings,,,350,2026-11-30T00:48:02Z
+2026-11-30T00:48:38Z,99e180a053ac5458a110ad902fa0dd6e,2026-11-30T02:10:00Z,Sacramento Kings,Minnesota Timberwolves,matchbook,spreads,Minnesota Timberwolves,,-9.5,-109,2026-11-30T00:48:02Z
+2026-11-30T00:48:38Z,99e180a053ac5458a110ad902fa0dd6e,2026-11-30T02:10:00Z,Sacramento Kings,Minnesota Timberwolves,matchbook,spreads,Sacramento Kings,,9.5,102,2026-11-30T00:48:02Z
+2026-11-30T00:48:38Z,99e180a053ac5458a110ad902fa0dd6e,2026-11-30T02:10:00Z,Sacramento Kings,Minnesota Timberwolves,matchbook,totals,Over,,219.5,102,2026-11-30T00:48:02Z
+2026-11-30T00:48:38Z,99e180a053ac5458a110ad902fa0dd6e,2026-11-30T02:10:00Z,Sacramento Kings,Minnesota Timberwolves,matchbook,totals,Under,,219.5,-109,2026-11-30T00:48:02Z
+2026-11-30T00:48:38Z,99e180a053ac5458a110ad902fa0dd6e,2026-11-30T02:10:00Z,Sacramento Kings,Minnesota Timberwolves,unibet_se,h2h,Minnesota Timberwolves,,,-385,2026-11-30T00:48:03Z
+2026-11-30T00:48:38Z,99e180a053ac5458a110ad902fa0dd6e,2026-11-30T02:10:00Z,Sacramento Kings,Minnesota Timberwolves,unibet_se,h2h,Sacramento Kings,,,310,2026-11-30T00:48:03Z
+2026-11-30T00:48:38Z,99e180a053ac5458a110ad902fa0dd6e,2026-11-30T02:10:00Z,Sacramento Kings,Minnesota Timberwolves,unibet_se,spreads,Minnesota Timberwolves,,-9.5,-108,2026-11-30T00:48:03Z
+2026-11-30T00:48:38Z,99e180a053ac5458a110ad902fa0dd6e,2026-11-30T02:10:00Z,Sacramento Kings,Minnesota Timberwolves,unibet_se,spreads,Sacramento Kings,,9.5,-114,2026-11-30T00:48:03Z
+2026-11-30T00:48:38Z,99e180a053ac5458a110ad902fa0dd6e,2026-11-30T02:10:00Z,Sacramento Kings,Minnesota Timberwolves,leovegas_se,h2h,Minnesota Timberwolves,,,-435,2026-11-30T00:48:02Z
+2026-11-30T00:48:38Z,99e180a053ac5458a110ad902fa0dd6e,2026-11-30T02:10:00Z,Sacramento Kings,Minnesota Timberwolves,leovegas_se,h2h,Sacramento Kings,,,300,2026-11-30T00:48:02Z
+2026-11-30T00:48:38Z,99e180a053ac5458a110ad902fa0dd6e,2026-11-30T02:10:00Z,Sacramento Kings,Minnesota Timberwolves,leovegas_se,spreads,Minnesota Timberwolves,,-9.5,-110,2026-11-30T00:48:02Z
+2026-11-30T00:48:38Z,99e180a053ac5458a110ad902fa0dd6e,2026-11-30T02:10:00Z,Sacramento Kings,Minnesota Timberwolves,leovegas_se,spreads,Sacramento Kings,,9.5,-115,2026-11-30T00:48:02Z
+2026-11-30T00:48:38Z,99e180a053ac5458a110ad902fa0dd6e,2026-11-30T02:10:00Z,Sacramento Kings,Minnesota Timberwolves,pmu_fr,h2h,Minnesota Timberwolves,,,-530,2026-11-30T00:48:02Z
+2026-11-30T00:48:38Z,99e180a053ac5458a110ad902fa0dd6e,2026-11-30T02:10:00Z,Sacramento Kings,Minnesota Timberwolves,pmu_fr,h2h,Sacramento Kings,,,285,2026-11-30T00:48:02Z
+2026-11-30T00:48:38Z,99e180a053ac5458a110ad902fa0dd6e,2026-11-30T02:10:00Z,Sacramento Kings,Minnesota Timberwolves,pmu_fr,totals,Over,,219.5,-141,2026-11-30T00:48:02Z
+2026-11-30T00:48:38Z,99e180a053ac5458a110ad902fa0dd6e,2026-11-30T02:10:00Z,Sacramento Kings,Minnesota Timberwolves,pmu_fr,totals,Under,,219.5,-137,2026-11-30T00:48:02Z
+2026-11-30T00:48:38Z,99e180a053ac5458a110ad902fa0dd6e,2026-11-30T02:10:00Z,Sacramento Kings,Minnesota Timberwolves,betrivers,h2h,Minnesota Timberwolves,,,-400,2026-11-30T00:48:02Z
+2026-11-30T00:48:38Z,99e180a053ac5458a110ad902fa0dd6e,2026-11-30T02:10:00Z,Sacramento Kings,Minnesota Timberwolves,betrivers,h2h,Sacramento Kings,,,310,2026-11-30T00:48:02Z
+2026-11-30T00:48:38Z,99e180a053ac5458a110ad902fa0dd6e,2026-11-30T02:10:00Z,Sacramento Kings,Minnesota Timberwolves,betrivers,spreads,Minnesota Timberwolves,,-9.5,-108,2026-11-30T00:48:02Z
+2026-11-30T00:48:38Z,99e180a053ac5458a110ad902fa0dd6e,2026-11-30T02:10:00Z,Sacramento Kings,Minnesota Timberwolves,betrivers,spreads,Sacramento Kings,,9.5,-114,2026-11-30T00:48:02Z
+2026-11-30T00:48:38Z,99e180a053ac5458a110ad902fa0dd6e,2026-11-30T02:10:00Z,Sacramento Kings,Minnesota Timberwolves,betrivers,totals,Over,,219.5,-113,2026-11-30T00:48:02Z
+2026-11-30T00:48:38Z,99e180a053ac5458a110ad902fa0dd6e,2026-11-30T02:10:00Z,Sacramento Kings,Minnesota Timberwolves,betrivers,totals,Under,,219.5,-110,2026-11-30T00:48:02Z
+2026-11-30T00:48:38Z,99e180a053ac5458a110ad902fa0dd6e,2026-11-30T02:10:00Z,Sacramento Kings,Minnesota Timberwolves,unibet_nl,h2h,Minnesota Timberwolves,,,-385,2026-11-30T00:47:24Z
+2026-11-30T00:48:38Z,99e180a053ac5458a110ad902fa0dd6e,2026-11-30T02:10:00Z,Sacramento Kings,Minnesota Timberwolves,unibet_nl,h2h,Sacramento Kings,,,310,2026-11-30T00:47:24Z
+2026-11-30T00:48:38Z,99e180a053ac5458a110ad902fa0dd6e,2026-11-30T02:10:00Z,Sacramento Kings,Minnesota Timberwolves,unibet_nl,spreads,Minnesota Timberwolves,,-9.5,-108,2026-11-30T00:47:24Z
+2026-11-30T00:48:38Z,99e180a053ac5458a110ad902fa0dd6e,2026-11-30T02:10:00Z,Sacramento Kings,Minnesota Timberwolves,unibet_nl,spreads,Sacramento Kings,,9.5,-114,2026-11-30T00:47:24Z
+2026-11-30T00:48:38Z,99e180a053ac5458a110ad902fa0dd6e,2026-11-30T02:10:00Z,Sacramento Kings,Minnesota Timberwolves,unibet_nl,totals,Over,,219.5,-113,2026-11-30T00:47:24Z
+2026-11-30T00:48:38Z,99e180a053ac5458a110ad902fa0dd6e,2026-11-30T02:10:00Z,Sacramento Kings,Minnesota Timberwolves,unibet_nl,totals,Under,,219.5,-110,2026-11-30T00:47:24Z
+2026-11-30T00:48:38Z,99e180a053ac5458a110ad902fa0dd6e,2026-11-30T02:10:00Z,Sacramento Kings,Minnesota Timberwolves,mybookieag,h2h,Minnesota Timberwolves,,,-423,2026-11-30T00:46:08Z
+2026-11-30T00:48:38Z,99e180a053ac5458a110ad902fa0dd6e,2026-11-30T02:10:00Z,Sacramento Kings,Minnesota Timberwolves,mybookieag,h2h,Sacramento Kings,,,338,2026-11-30T00:46:08Z
+2026-11-30T00:48:38Z,99e180a053ac5458a110ad902fa0dd6e,2026-11-30T02:10:00Z,Sacramento Kings,Minnesota Timberwolves,mybookieag,spreads,Minnesota Timberwolves,,-10.0,-110,2026-11-30T00:46:08Z
+2026-11-30T00:48:38Z,99e180a053ac5458a110ad902fa0dd6e,2026-11-30T02:10:00Z,Sacramento Kings,Minnesota Timberwolves,mybookieag,spreads,Sacramento Kings,,10.0,-110,2026-11-30T00:46:08Z
+2026-11-30T00:48:38Z,99e180a053ac5458a110ad902fa0dd6e,2026-11-30T02:10:00Z,Sacramento Kings,Minnesota Timberwolves,mybookieag,totals,Over,,220.0,-110,2026-11-30T00:46:08Z
+2026-11-30T00:48:38Z,99e180a053ac5458a110ad902fa0dd6e,2026-11-30T02:10:00Z,Sacramento Kings,Minnesota Timberwolves,mybookieag,totals,Under,,220.0,-110,2026-11-30T00:46:08Z
+2026-11-30T00:48:38Z,99e180a053ac5458a110ad902fa0dd6e,2026-11-30T02:10:00Z,Sacramento Kings,Minnesota Timberwolves,fanatics,h2h,Minnesota Timberwolves,,,-400,2026-11-30T00:43:28Z
+2026-11-30T00:48:38Z,99e180a053ac5458a110ad902fa0dd6e,2026-11-30T02:10:00Z,Sacramento Kings,Minnesota Timberwolves,fanatics,h2h,Sacramento Kings,,,310,2026-11-30T00:43:28Z
+2026-11-30T00:48:38Z,99e180a053ac5458a110ad902fa0dd6e,2026-11-30T02:10:00Z,Sacramento Kings,Minnesota Timberwolves,fanatics,spreads,Minnesota Timberwolves,,-9.5,-115,2026-11-30T00:43:28Z
+2026-11-30T00:48:38Z,99e180a053ac5458a110ad902fa0dd6e,2026-11-30T02:10:00Z,Sacramento Kings,Minnesota Timberwolves,fanatics,spreads,Sacramento Kings,,9.5,-105,2026-11-30T00:43:28Z
+2026-11-30T00:48:38Z,99e180a053ac5458a110ad902fa0dd6e,2026-11-30T02:10:00Z,Sacramento Kings,Minnesota Timberwolves,fanatics,totals,Over,,219.5,-110,2026-11-30T00:43:28Z
+2026-11-30T00:48:38Z,99e180a053ac5458a110ad902fa0dd6e,2026-11-30T02:10:00Z,Sacramento Kings,Minnesota Timberwolves,fanatics,totals,Under,,219.5,-110,2026-11-30T00:43:28Z
+2026-11-30T00:48:38Z,99e180a053ac5458a110ad902fa0dd6e,2026-11-30T02:10:00Z,Sacramento Kings,Minnesota Timberwolves,bovada,h2h,Minnesota Timberwolves,,,-400,2026-11-30T00:48:06Z
+2026-11-30T00:48:38Z,99e180a053ac5458a110ad902fa0dd6e,2026-11-30T02:10:00Z,Sacramento Kings,Minnesota Timberwolves,bovada,h2h,Sacramento Kings,,,300,2026-11-30T00:48:06Z
+2026-11-30T00:48:38Z,99e180a053ac5458a110ad902fa0dd6e,2026-11-30T02:10:00Z,Sacramento Kings,Minnesota Timberwolves,bovada,spreads,Minnesota Timberwolves,,-9.5,-115,2026-11-30T00:48:06Z
+2026-11-30T00:48:38Z,99e180a053ac5458a110ad902fa0dd6e,2026-11-30T02:10:00Z,Sacramento Kings,Minnesota Timberwolves,bovada,spreads,Sacramento Kings,,9.5,-105,2026-11-30T00:48:06Z
+2026-11-30T00:48:38Z,99e180a053ac5458a110ad902fa0dd6e,2026-11-30T02:10:00Z,Sacramento Kings,Minnesota Timberwolves,bovada,totals,Over,,219.5,-110,2026-11-30T00:48:06Z
+2026-11-30T00:48:38Z,99e180a053ac5458a110ad902fa0dd6e,2026-11-30T02:10:00Z,Sacramento Kings,Minnesota Timberwolves,bovada,totals,Under,,219.5,-110,2026-11-30T00:48:06Z
+2026-11-30T00:48:38Z,99e180a053ac5458a110ad902fa0dd6e,2026-11-30T02:10:00Z,Sacramento Kings,Minnesota Timberwolves,pinnacle,h2h,Minnesota Timberwolves,,,-402,2026-11-30T00:48:01Z
+2026-11-30T00:48:38Z,99e180a053ac5458a110ad902fa0dd6e,2026-11-30T02:10:00Z,Sacramento Kings,Minnesota Timberwolves,pinnacle,h2h,Sacramento Kings,,,323,2026-11-30T00:48:01Z
+2026-11-30T00:48:38Z,99e180a053ac5458a110ad902fa0dd6e,2026-11-30T02:10:00Z,Sacramento Kings,Minnesota Timberwolves,pinnacle,spreads,Minnesota Timberwolves,,-10.0,-107,2026-11-30T00:48:01Z
+2026-11-30T00:48:38Z,99e180a053ac5458a110ad902fa0dd6e,2026-11-30T02:10:00Z,Sacramento Kings,Minnesota Timberwolves,pinnacle,spreads,Sacramento Kings,,10.0,-105,2026-11-30T00:48:01Z
+2026-11-30T00:48:38Z,99e180a053ac5458a110ad902fa0dd6e,2026-11-30T02:10:00Z,Sacramento Kings,Minnesota Timberwolves,pinnacle,totals,Over,,219.5,-107,2026-11-30T00:48:01Z
+2026-11-30T00:48:38Z,99e180a053ac5458a110ad902fa0dd6e,2026-11-30T02:10:00Z,Sacramento Kings,Minnesota Timberwolves,pinnacle,totals,Under,,219.5,-107,2026-11-30T00:48:01Z
+2026-11-30T00:48:38Z,99e180a053ac5458a110ad902fa0dd6e,2026-11-30T02:10:00Z,Sacramento Kings,Minnesota Timberwolves,tipico_de,h2h,Minnesota Timberwolves,,,-455,2026-11-30T00:46:07Z
+2026-11-30T00:48:38Z,99e180a053ac5458a110ad902fa0dd6e,2026-11-30T02:10:00Z,Sacramento Kings,Minnesota Timberwolves,tipico_de,h2h,Sacramento Kings,,,310,2026-11-30T00:46:07Z
+2026-11-30T00:48:38Z,99e180a053ac5458a110ad902fa0dd6e,2026-11-30T02:10:00Z,Sacramento Kings,Minnesota Timberwolves,tipico_de,spreads,Minnesota Timberwolves,,-10.5,-111,2026-11-30T00:46:07Z
+2026-11-30T00:48:38Z,99e180a053ac5458a110ad902fa0dd6e,2026-11-30T02:10:00Z,Sacramento Kings,Minnesota Timberwolves,tipico_de,spreads,Sacramento Kings,,10.5,-125,2026-11-30T00:46:07Z
+2026-11-30T00:48:38Z,99e180a053ac5458a110ad902fa0dd6e,2026-11-30T02:10:00Z,Sacramento Kings,Minnesota Timberwolves,tipico_de,totals,Over,,219.5,-115,2026-11-30T00:46:07Z
+2026-11-30T00:48:38Z,99e180a053ac5458a110ad902fa0dd6e,2026-11-30T02:10:00Z,Sacramento Kings,Minnesota Timberwolves,tipico_de,totals,Under,,219.5,-120,2026-11-30T00:46:07Z
+2026-11-30T00:48:38Z,99e180a053ac5458a110ad902fa0dd6e,2026-11-30T02:10:00Z,Sacramento Kings,Minnesota Timberwolves,circasports,h2h,Minnesota Timberwolves,,,-400,2026-11-30T00:48:02Z
+2026-11-30T00:48:38Z,99e180a053ac5458a110ad902fa0dd6e,2026-11-30T02:10:00Z,Sacramento Kings,Minnesota Timberwolves,circasports,h2h,Sacramento Kings,,,325,2026-11-30T00:48:02Z
+2026-11-30T00:48:38Z,99e180a053ac5458a110ad902fa0dd6e,2026-11-30T02:10:00Z,Sacramento Kings,Minnesota Timberwolves,circasports,spreads,Minnesota Timberwolves,,-10.0,-110,2026-11-30T00:48:02Z
+2026-11-30T00:48:38Z,99e180a053ac5458a110ad902fa0dd6e,2026-11-30T02:10:00Z,Sacramento Kings,Minnesota Timberwolves,circasports,spreads,Sacramento Kings,,10.0,-110,2026-11-30T00:48:02Z
+2026-11-30T00:48:38Z,99e180a053ac5458a110ad902fa0dd6e,2026-11-30T02:10:00Z,Sacramento Kings,Minnesota Timberwolves,circasports,totals,Over,,219.0,-110,2026-11-30T00:48:02Z
+2026-11-30T00:48:38Z,99e180a053ac5458a110ad902fa0dd6e,2026-11-30T02:10:00Z,Sacramento Kings,Minnesota Timberwolves,circasports,totals,Under,,219.0,-110,2026-11-30T00:48:02Z
+2026-11-30T00:48:38Z,99e180a053ac5458a110ad902fa0dd6e,2026-11-30T02:10:00Z,Sacramento Kings,Minnesota Timberwolves,everygame,h2h,Minnesota Timberwolves,,,-400,2026-11-30T00:44:43Z
+2026-11-30T00:48:38Z,99e180a053ac5458a110ad902fa0dd6e,2026-11-30T02:10:00Z,Sacramento Kings,Minnesota Timberwolves,everygame,h2h,Sacramento Kings,,,315,2026-11-30T00:44:43Z
+2026-11-30T00:48:38Z,99e180a053ac5458a110ad902fa0dd6e,2026-11-30T02:10:00Z,Sacramento Kings,Minnesota Timberwolves,everygame,spreads,Minnesota Timberwolves,,-10.0,-110,2026-11-30T00:44:43Z
+2026-11-30T00:48:38Z,99e180a053ac5458a110ad902fa0dd6e,2026-11-30T02:10:00Z,Sacramento Kings,Minnesota Timberwolves,everygame,spreads,Sacramento Kings,,10.0,-110,2026-11-30T00:44:43Z
+2026-11-30T00:48:38Z,99e180a053ac5458a110ad902fa0dd6e,2026-11-30T02:10:00Z,Sacramento Kings,Minnesota Timberwolves,everygame,totals,Over,,220.0,-110,2026-11-30T00:44:43Z
+2026-11-30T00:48:38Z,99e180a053ac5458a110ad902fa0dd6e,2026-11-30T02:10:00Z,Sacramento Kings,Minnesota Timberwolves,everygame,totals,Under,,220.0,-110,2026-11-30T00:44:43Z
+2026-11-30T00:48:38Z,99e180a053ac5458a110ad902fa0dd6e,2026-11-30T02:10:00Z,Sacramento Kings,Minnesota Timberwolves,betanysports,h2h,Minnesota Timberwolves,,,-420,2026-11-30T00:48:03Z
+2026-11-30T00:48:38Z,99e180a053ac5458a110ad902fa0dd6e,2026-11-30T02:10:00Z,Sacramento Kings,Minnesota Timberwolves,betanysports,h2h,Sacramento Kings,,,320,2026-11-30T00:48:03Z
+2026-11-30T00:48:38Z,99e180a053ac5458a110ad902fa0dd6e,2026-11-30T02:10:00Z,Sacramento Kings,Minnesota Timberwolves,betanysports,spreads,Minnesota Timberwolves,,-10.0,-110,2026-11-30T00:48:03Z
+2026-11-30T00:48:38Z,99e180a053ac5458a110ad902fa0dd6e,2026-11-30T02:10:00Z,Sacramento Kings,Minnesota Timberwolves,betanysports,spreads,Sacramento Kings,,10.0,-110,2026-11-30T00:48:03Z
+2026-11-30T00:48:38Z,99e180a053ac5458a110ad902fa0dd6e,2026-11-30T02:10:00Z,Sacramento Kings,Minnesota Timberwolves,betanysports,totals,Over,,219.5,-110,2026-11-30T00:48:03Z
+2026-11-30T00:48:38Z,99e180a053ac5458a110ad902fa0dd6e,2026-11-30T02:10:00Z,Sacramento Kings,Minnesota Timberwolves,betanysports,totals,Under,,219.5,-110,2026-11-30T00:48:03Z
