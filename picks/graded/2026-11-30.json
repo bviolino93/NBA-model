@@ -13,9 +13,12 @@
    "price": -110,
    "why": "projection Hornets -0.7 vs line +3.5; beating the line lately",
    "commence": "2026-12-01T00:00:00+00:00",
-   "final": null,
-   "result": "",
-   "profit": 0.0
+   "final": [
+    115.0,
+    103.0
+   ],
+   "result": "L",
+   "profit": -0.0
   },
   {
    "sport": "nba",
@@ -29,8 +32,11 @@
    "price": -110,
    "why": "adjusted total 225.4 (model 225.4)",
    "commence": "2026-12-01T00:00:00+00:00",
-   "final": null,
-   "result": "",
+   "final": [
+    115.0,
+    103.0
+   ],
+   "result": "W",
    "profit": 0.0
   },
   {
@@ -45,9 +51,12 @@
    "price": -110,
    "why": "projection Pistons +0.0 vs line +1.5; against: recent margins favour the other side; against: other side beating the line lately; against: fatigue/injuries work against our side; caution: Nuggets on a back-to-back after a road game",
    "commence": "2026-12-01T00:00:00+00:00",
-   "final": null,
-   "result": "",
-   "profit": 0.0
+   "final": [
+    112.0,
+    99.0
+   ],
+   "result": "L",
+   "profit": -0.0
   },
   {
    "sport": "nba",
@@ -61,9 +70,12 @@
    "price": -110,
    "why": "adjusted total 222.1 (model 226.1); caution: Pistons on a back-to-back; Nuggets on a back-to-back after a road game",
    "commence": "2026-12-01T00:00:00+00:00",
-   "final": null,
-   "result": "",
-   "profit": 0.0
+   "final": [
+    112.0,
+    99.0
+   ],
+   "result": "L",
+   "profit": -0.0
   },
   {
    "sport": "nba",
@@ -77,8 +89,11 @@
    "price": -110,
    "why": "projection Nets -8.2 vs line -8.5; beating the line lately; against: recent margins favour the other side",
    "commence": "2026-12-01T00:30:00+00:00",
-   "final": null,
-   "result": "",
+   "final": [
+    101.0,
+    109.0
+   ],
+   "result": "W",
    "profit": 0.0
   },
   {
@@ -93,9 +108,12 @@
    "price": -110,
    "why": "adjusted total 227.0 (model 227.0)",
    "commence": "2026-12-01T00:30:00+00:00",
-   "final": null,
-   "result": "",
-   "profit": 0.0
+   "final": [
+    101.0,
+    109.0
+   ],
+   "result": "L",
+   "profit": -5.0
   },
   {
    "sport": "nba",
@@ -109,9 +127,12 @@
    "price": -110,
    "why": "projection Rockets +8.3 vs line +7.5; recent margins favour our side; beating the line lately; note: fatigue/injury edge (not counted)",
    "commence": "2026-12-01T00:30:00+00:00",
-   "final": null,
-   "result": "",
-   "profit": 0.0
+   "final": [
+    110.0,
+    105.0
+   ],
+   "result": "L",
+   "profit": -5.0
   },
   {
    "sport": "nba",
@@ -125,8 +146,11 @@
    "price": -110,
    "why": "adjusted total 221.1 (model 223.1); fatigue lowers scoring: Lakers on a back-to-back after a road game",
    "commence": "2026-12-01T00:30:00+00:00",
-   "final": null,
-   "result": "",
+   "final": [
+    110.0,
+    105.0
+   ],
+   "result": "W",
    "profit": 0.0
   },
   {
@@ -141,9 +165,12 @@
    "price": -110,
    "why": "projection Mavericks +2.3 vs line -2.5; beating the line lately; caution: Mavericks: Caleb Martin day-to-day, Daniel Gafford day-to-day; note: fatigue/injury edge (not counted)",
    "commence": "2026-12-01T01:00:00+00:00",
-   "final": null,
-   "result": "",
-   "profit": 0.0
+   "final": [
+    101.0,
+    125.0
+   ],
+   "result": "L",
+   "profit": -0.0
   },
   {
    "sport": "nba",
@@ -157,9 +184,12 @@
    "price": -110,
    "why": "adjusted total 217.2 (model 219.2); fatigue lowers scoring: Celtics on a back-to-back after a road game",
    "commence": "2026-12-01T01:00:00+00:00",
-   "final": null,
-   "result": "",
-   "profit": 0.0
+   "final": [
+    101.0,
+    125.0
+   ],
+   "result": "L",
+   "profit": -0.0
   },
   {
    "sport": "nba",
@@ -173,8 +203,11 @@
    "price": -110,
    "why": "projection Bucks -12.5 vs line -13.5; beating the line lately; against: recent margins favour the other side; note: fatigue/injury edge (not counted)",
    "commence": "2026-12-01T01:00:00+00:00",
-   "final": null,
-   "result": "",
+   "final": [
+    132.0,
+    125.0
+   ],
+   "result": "W",
    "profit": 0.0
   },
   {
@@ -189,8 +222,11 @@
    "price": -110,
    "why": "adjusted total 228.8 (model 230.8); caution: Spurs on a back-to-back",
    "commence": "2026-12-01T01:00:00+00:00",
-   "final": null,
-   "result": "",
+   "final": [
+    132.0,
+    125.0
+   ],
+   "result": "W",
    "profit": 0.0
   },
   {
@@ -205,9 +241,12 @@
    "price": -110,
    "why": "projection Kings +0.0 vs line -2.5; caution: Kings on a back-to-back; caution: Kings: Zach LaVine day-to-day; note: fatigue/injury edge (not counted)",
    "commence": "2026-12-01T03:00:00+00:00",
-   "final": null,
-   "result": "",
-   "profit": 0.0
+   "final": [
+    105.0,
+    113.0
+   ],
+   "result": "L",
+   "profit": -0.0
   },
   {
    "sport": "nba",
@@ -221,8 +260,11 @@
    "price": -110,
    "why": "adjusted total 227.5 (model 231.5); fatigue lowers scoring: Kings on a back-to-back; Pelicans on a back-to-back after a road game",
    "commence": "2026-12-01T03:00:00+00:00",
-   "final": null,
-   "result": "",
+   "final": [
+    105.0,
+    113.0
+   ],
+   "result": "W",
    "profit": 0.0
   },
   {
@@ -275,9 +317,12 @@
    "price": -110,
    "why": "projection Kennesaw State Owls +26.3 vs line +24.5; recent margins favour our side",
    "commence": "2026-12-01T00:00:00+00:00",
-   "final": null,
-   "result": "",
-   "profit": 0.0
+   "final": [
+    70.0,
+    54.0
+   ],
+   "result": "L",
+   "profit": -0.0
   },
   {
    "sport": "cbb",
@@ -291,8 +336,11 @@
    "price": -110,
    "why": "adjusted total 154.2 (model 154.2)",
    "commence": "2026-12-01T00:00:00+00:00",
-   "final": null,
-   "result": "",
+   "final": [
+    70.0,
+    54.0
+   ],
+   "result": "W",
    "profit": 0.0
   },
   {
@@ -307,8 +355,11 @@
    "price": -110,
    "why": "projection Fairleigh Dickinson Knights +4.7 vs line +3.5",
    "commence": "2026-12-01T00:00:00+00:00",
-   "final": null,
-   "result": "",
+   "final": [
+    76.0,
+    70.0
+   ],
+   "result": "W",
    "profit": 0.0
   },
   {
@@ -323,8 +374,11 @@
    "price": -110,
    "why": "adjusted total 140.0 (model 140.0)",
    "commence": "2026-12-01T00:00:00+00:00",
-   "final": null,
-   "result": "",
+   "final": [
+    76.0,
+    70.0
+   ],
+   "result": "W",
    "profit": 0.0
   },
   {
@@ -339,9 +393,12 @@
    "price": -110,
    "why": "projection Wichita State Shockers +20.1 vs line +20.5; against: recent margins favour the other side; against: big-line underdog",
    "commence": "2026-12-01T00:30:00+00:00",
-   "final": null,
-   "result": "",
-   "profit": 0.0
+   "final": [
+    97.0,
+    70.0
+   ],
+   "result": "L",
+   "profit": -0.0
   },
   {
    "sport": "cbb",
@@ -355,8 +412,11 @@
    "price": -110,
    "why": "adjusted total 153.0 (model 153.0)",
    "commence": "2026-12-01T00:30:00+00:00",
-   "final": null,
-   "result": "",
+   "final": [
+    97.0,
+    70.0
+   ],
+   "result": "W",
    "profit": 0.0
   },
   {
@@ -371,9 +431,12 @@
    "price": -110,
    "why": "projection South Dakota Coyotes -0.2 vs line -4.5; against: less rest",
    "commence": "2026-12-01T01:00:00+00:00",
-   "final": null,
-   "result": "",
-   "profit": 0.0
+   "final": [
+    72.0,
+    84.0
+   ],
+   "result": "L",
+   "profit": -0.0
   },
   {
    "sport": "cbb",
@@ -387,9 +450,12 @@
    "price": -110,
    "why": "adjusted total 142.7 (model 142.7)",
    "commence": "2026-12-01T01:00:00+00:00",
-   "final": null,
-   "result": "",
-   "profit": 0.0
+   "final": [
+    72.0,
+    84.0
+   ],
+   "result": "L",
+   "profit": -0.0
   },
   {
    "sport": "cbb",
@@ -403,8 +469,11 @@
    "price": -110,
    "why": "projection Houston Christian Huskies +16.3 vs line +13.5; recent margins favour our side; note: rest edge (not counted)",
    "commence": "2026-12-01T01:00:00+00:00",
-   "final": null,
-   "result": "",
+   "final": [
+    80.0,
+    65.0
+   ],
+   "result": "W",
    "profit": 0.0
   },
   {
@@ -419,9 +488,12 @@
    "price": -110,
    "why": "adjusted total 142.6 (model 142.6)",
    "commence": "2026-12-01T01:00:00+00:00",
-   "final": null,
-   "result": "",
-   "profit": 0.0
+   "final": [
+    80.0,
+    65.0
+   ],
+   "result": "W",
+   "profit": 4.55
   },
   {
    "sport": "cbb",
@@ -435,8 +507,11 @@
    "price": -110,
    "why": "projection Missouri State Bears +6.3 vs line +7.5; note: rest edge (not counted)",
    "commence": "2026-12-01T01:00:00+00:00",
-   "final": null,
-   "result": "",
+   "final": [
+    61.0,
+    84.0
+   ],
+   "result": "W",
    "profit": 0.0
   },
   {
@@ -451,8 +526,11 @@
    "price": -110,
    "why": "adjusted total 140.7 (model 140.7)",
    "commence": "2026-12-01T01:00:00+00:00",
-   "final": null,
-   "result": "",
+   "final": [
+    61.0,
+    84.0
+   ],
+   "result": "W",
    "profit": 0.0
   },
   {
@@ -467,9 +545,12 @@
    "price": -110,
    "why": "projection Evansville Purple Aces +10.4 vs line +7.5; recent margins favour our side; note: rest edge (not counted)",
    "commence": "2026-12-01T01:00:00+00:00",
-   "final": null,
-   "result": "",
-   "profit": 0.0
+   "final": [
+    85.0,
+    81.0
+   ],
+   "result": "L",
+   "profit": -5.0
   },
   {
    "sport": "cbb",
@@ -483,8 +564,11 @@
    "price": -110,
    "why": "adjusted total 139.1 (model 139.1)",
    "commence": "2026-12-01T01:00:00+00:00",
-   "final": null,
-   "result": "",
+   "final": [
+    85.0,
+    81.0
+   ],
+   "result": "W",
    "profit": 0.0
   },
   {
@@ -499,9 +583,12 @@
    "price": -110,
    "why": "projection Murray State Racers +13.4 vs line +10.5; recent margins favour our side; note: rest edge (not counted)",
    "commence": "2026-12-01T01:00:00+00:00",
-   "final": null,
-   "result": "",
-   "profit": 0.0
+   "final": [
+    76.0,
+    72.0
+   ],
+   "result": "L",
+   "profit": -5.0
   },
   {
    "sport": "cbb",
@@ -515,8 +602,11 @@
    "price": -110,
    "why": "adjusted total 156.5 (model 156.5)",
    "commence": "2026-12-01T01:00:00+00:00",
-   "final": null,
-   "result": "",
+   "final": [
+    76.0,
+    72.0
+   ],
+   "result": "W",
    "profit": 0.0
   },
   {
@@ -531,8 +621,11 @@
    "price": -110,
    "why": "projection Arizona State Sun Devils +16.2 vs line +22.5; against: big-line underdog",
    "commence": "2026-12-01T02:00:00+00:00",
-   "final": null,
-   "result": "",
+   "final": [
+    72.0,
+    57.0
+   ],
+   "result": "W",
    "profit": 0.0
   },
   {
@@ -547,9 +640,12 @@
    "price": -110,
    "why": "adjusted total 142.2 (model 142.2)",
    "commence": "2026-12-01T02:00:00+00:00",
-   "final": null,
-   "result": "",
-   "profit": 0.0
+   "final": [
+    72.0,
+    57.0
+   ],
+   "result": "L",
+   "profit": -0.0
   }
  ]
 }
