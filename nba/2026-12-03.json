@@ -1,0 +1,422 @@
+{
+ "date": "2026-12-03",
+ "games": [
+  {
+   "game_id": "401910086",
+   "home": "Miami Heat",
+   "away": "Washington Wizards",
+   "home_short": "Heat",
+   "away_short": "Wizards",
+   "commence": "2026-12-04 00:30:00+00:00",
+   "tip_et": "7:30 PM",
+   "line": {
+    "spread": -10.5,
+    "total": 231.5,
+    "source": "DK/FD",
+    "bet_spread_open": -10.5,
+    "bet_spread_now": -10.5,
+    "bet_spread_first_snap": "2026-12-03T15:51:49Z",
+    "bet_total_open": 231.5,
+    "bet_total_now": 231.5,
+    "bet_total_first_snap": "2026-12-03T15:51:49Z",
+    "sharp_spread_open": -10.5,
+    "sharp_spread_now": -10.5,
+    "sharp_spread_first_snap": "2026-12-03T15:51:49Z",
+    "sharp_total_open": 231.5,
+    "sharp_total_now": 231.5,
+    "sharp_total_first_snap": "2026-12-03T15:51:49Z",
+    "snapshots": 1
+   },
+   "projection": {
+    "margin": 11.2,
+    "total": 243.6,
+    "home_pts": 127.4,
+    "away_pts": 116.2,
+    "parts": {
+     "players": 10.5,
+     "box": 2.4,
+     "possessions": 10.7,
+     "scores": 10.5
+    }
+   },
+   "matchup": {
+    "pace": 103.2,
+    "home_ortg": 120.3,
+    "away_ortg": 109.9,
+    "four_factors": {
+     "efg": 0.03,
+     "tov": 0.018,
+     "orb": 0.066,
+     "ftr": 0.025,
+     "3p": 0.035
+    },
+    "apm_diff": 10.5,
+    "box_diff": 2.4
+   },
+   "form": {
+    "home": {
+     "n": 10,
+     "w": 9,
+     "l": 1,
+     "margin": 7.9,
+     "pf": 121.4,
+     "pa": 113.5,
+     "cover": 7,
+     "no_cover": 3,
+     "vs_line": 5.7,
+     "over": 6,
+     "under": 4,
+     "streak": "W3"
+    },
+    "away": {
+     "n": 10,
+     "w": 3,
+     "l": 7,
+     "margin": -8.5,
+     "pf": 110.7,
+     "pa": 119.2,
+     "cover": 4,
+     "no_cover": 6,
+     "vs_line": -2.7,
+     "over": 5,
+     "under": 5,
+     "streak": "L3"
+    }
+   },
+   "schedule": {
+    "home_rest": 2.0,
+    "away_rest": 3.0,
+    "home_b2b": 0.0,
+    "away_b2b": 0.0,
+    "home_last5": 2.0,
+    "away_last5": 2.0,
+    "home_km": 0.0,
+    "away_km": 1.1,
+    "home_tz": 0.0,
+    "away_tz": 0.0,
+    "rest_diff": -1.0,
+    "away_prev_away": 0.0
+   },
+   "injuries": {
+    "home": [],
+    "away": []
+   },
+   "notes": [
+    "Our total is 12.1 over the line"
+   ],
+   "call": {
+    "adj_margin": 11.2,
+    "adj_total": 243.6,
+    "fatigue": [],
+    "spread": {
+     "side": "Miami Heat",
+     "line": -10.5,
+     "confidence": 3,
+     "why": "projection Heat +11.2 vs line +10.5; recent margins favour our side; beating the line lately"
+    },
+    "total": {
+     "side": "Over",
+     "line": 231.5,
+     "confidence": 2,
+     "why": "adjusted total 243.6 (model 243.6)"
+    }
+   }
+  },
+  {
+   "game_id": "401910087",
+   "home": "Chicago Bulls",
+   "away": "Cleveland Cavaliers",
+   "home_short": "Bulls",
+   "away_short": "Cavaliers",
+   "commence": "2026-12-04 01:00:00+00:00",
+   "tip_et": "8:00 PM",
+   "line": {
+    "spread": 3.5,
+    "total": 237.0,
+    "source": "DK/FD",
+    "bet_spread_open": 3.5,
+    "bet_spread_now": 3.5,
+    "bet_spread_first_snap": "2026-12-03T15:51:49Z",
+    "bet_total_open": 237.0,
+    "bet_total_now": 237.0,
+    "bet_total_first_snap": "2026-12-03T15:51:49Z",
+    "sharp_spread_open": 3.5,
+    "sharp_spread_now": 3.5,
+    "sharp_spread_first_snap": "2026-12-03T15:51:49Z",
+    "sharp_total_open": 237.0,
+    "sharp_total_now": 237.0,
+    "sharp_total_first_snap": "2026-12-03T15:51:49Z",
+    "snapshots": 1
+   },
+   "projection": {
+    "margin": -3.7,
+    "total": 244.6,
+    "home_pts": 120.5,
+    "away_pts": 124.1,
+    "parts": {
+     "players": -2.4,
+     "box": -7.1,
+     "possessions": -2.1,
+     "scores": -2.4
+    }
+   },
+   "matchup": {
+    "pace": 104.5,
+    "home_ortg": 115.3,
+    "away_ortg": 117.3,
+    "four_factors": {
+     "efg": -0.009,
+     "tov": -0.001,
+     "orb": -0.033,
+     "ftr": -0.013,
+     "3p": 0.037
+    },
+    "apm_diff": -2.4,
+    "box_diff": -7.1
+   },
+   "form": {
+    "home": {
+     "n": 10,
+     "w": 7,
+     "l": 3,
+     "margin": 5.1,
+     "pf": 119.3,
+     "pa": 114.2,
+     "cover": 8,
+     "no_cover": 2,
+     "vs_line": 11.4,
+     "over": 3,
+     "under": 7,
+     "streak": "W4"
+    },
+    "away": {
+     "n": 10,
+     "w": 4,
+     "l": 6,
+     "margin": -3.2,
+     "pf": 117.4,
+     "pa": 120.6,
+     "cover": 4,
+     "no_cover": 6,
+     "vs_line": -4.3,
+     "over": 7,
+     "under": 3,
+     "streak": "L4"
+    }
+   },
+   "schedule": {
+    "home_rest": 2.0,
+    "away_rest": 2.0,
+    "home_b2b": 0.0,
+    "away_b2b": 0.0,
+    "home_last5": 2.0,
+    "away_last5": 2.0,
+    "home_km": 0.0,
+    "away_km": 0.5,
+    "home_tz": 0.0,
+    "away_tz": -1.0,
+    "rest_diff": 0.0,
+    "away_prev_away": 0.0
+   },
+   "injuries": {
+    "home": [
+     {
+      "player": "Norman Powell",
+      "status": "Out",
+      "mpg": 15.3,
+      "detail": "Hamstring Right Strain"
+     }
+    ],
+    "away": [
+     {
+      "player": "James Harden",
+      "status": "Day-To-Day",
+      "mpg": 28.5,
+      "detail": "Illness"
+     }
+    ]
+   },
+   "notes": [
+    "Bulls 8-2 against the spread last 10",
+    "Cavaliers: James Harden (28 min) day-to-day",
+    "Our total is 7.6 over the line"
+   ],
+   "call": {
+    "adj_margin": -3.2,
+    "adj_total": 244.6,
+    "fatigue": [
+     "Cavaliers: James Harden day-to-day"
+    ],
+    "spread": {
+     "side": "Chicago Bulls",
+     "line": 3.5,
+     "confidence": 3,
+     "why": "projection Bulls -3.2 vs line -3.5; recent margins favour our side; beating the line lately"
+    },
+    "total": {
+     "side": "Over",
+     "line": 237.0,
+     "confidence": 2,
+     "why": "adjusted total 244.6 (model 244.6)"
+    }
+   }
+  },
+  {
+   "game_id": "401910089",
+   "home": "Portland Trail Blazers",
+   "away": "Utah Jazz",
+   "home_short": "Blazers",
+   "away_short": "Jazz",
+   "commence": "2026-12-04 03:00:00+00:00",
+   "tip_et": "10:00 PM",
+   "line": {
+    "spread": -10.5,
+    "total": 225.5,
+    "source": "DK/FD",
+    "bet_spread_open": -10.5,
+    "bet_spread_now": -10.5,
+    "bet_spread_first_snap": "2026-12-03T15:51:49Z",
+    "bet_total_open": 225.5,
+    "bet_total_now": 225.5,
+    "bet_total_first_snap": "2026-12-03T15:51:49Z",
+    "sharp_spread_open": -10.5,
+    "sharp_spread_now": -10.5,
+    "sharp_spread_first_snap": "2026-12-03T15:51:49Z",
+    "sharp_total_open": 225.5,
+    "sharp_total_now": 225.5,
+    "sharp_total_first_snap": "2026-12-03T15:51:49Z",
+    "snapshots": 1
+   },
+   "projection": {
+    "margin": 8.2,
+    "total": 223.3,
+    "home_pts": 115.8,
+    "away_pts": 107.6,
+    "parts": {
+     "players": 9.8,
+     "box": 2.9,
+     "possessions": 11.4,
+     "scores": 11.3
+    }
+   },
+   "matchup": {
+    "pace": 102.3,
+    "home_ortg": 116.0,
+    "away_ortg": 104.8,
+    "four_factors": {
+     "efg": 0.023,
+     "tov": 0.015,
+     "orb": 0.03,
+     "ftr": 0.055,
+     "3p": 0.095
+    },
+    "apm_diff": 9.8,
+    "box_diff": 2.9
+   },
+   "form": {
+    "home": {
+     "n": 10,
+     "w": 6,
+     "l": 4,
+     "margin": 5.1,
+     "pf": 111.9,
+     "pa": 106.8,
+     "cover": 6,
+     "no_cover": 4,
+     "vs_line": 1.3,
+     "over": 3,
+     "under": 7,
+     "streak": "L1"
+    },
+    "away": {
+     "n": 10,
+     "w": 4,
+     "l": 6,
+     "margin": -0.7,
+     "pf": 110.3,
+     "pa": 111.0,
+     "cover": 7,
+     "no_cover": 3,
+     "vs_line": 7.9,
+     "over": 4,
+     "under": 6,
+     "streak": "W2"
+    }
+   },
+   "schedule": {
+    "home_rest": 2.0,
+    "away_rest": 2.0,
+    "home_b2b": 0.0,
+    "away_b2b": 0.0,
+    "home_last5": 2.0,
+    "away_last5": 2.0,
+    "home_km": 0.0,
+    "away_km": 0.9,
+    "home_tz": 0.0,
+    "away_tz": 0.0,
+    "rest_diff": 0.0,
+    "away_prev_away": 0.0
+   },
+   "injuries": {
+    "home": [
+     {
+      "player": "Damian Lillard",
+      "status": "Out",
+      "mpg": 28.0,
+      "detail": "Calf Right Soreness"
+     },
+     {
+      "player": "Robert Williams III",
+      "status": "Day-To-Day",
+      "mpg": 11.8,
+      "detail": "Illness"
+     }
+    ],
+    "away": [
+     {
+      "player": "Lauri Markkanen",
+      "status": "Out",
+      "mpg": 26.0,
+      "detail": "Hand Right Fracture"
+     },
+     {
+      "player": "Svi Mykhailiuk",
+      "status": "Out",
+      "mpg": 20.8,
+      "detail": "Calf Left Strain"
+     },
+     {
+      "player": "Josh Green",
+      "status": "Out",
+      "mpg": 19.7,
+      "detail": "Ankle Right Sprain"
+     }
+    ]
+   },
+   "notes": [
+    "Blazers: Damian Lillard (28 min) out",
+    "Jazz: Lauri Markkanen (26 min) out"
+   ],
+   "call": {
+    "adj_margin": 8.2,
+    "adj_total": 221.3,
+    "fatigue": [
+     "Blazers without Damian Lillard",
+     "Jazz without Lauri Markkanen"
+    ],
+    "spread": {
+     "side": "Utah Jazz",
+     "line": 10.5,
+     "confidence": 1,
+     "why": "projection Blazers +8.2 vs line +10.5; beating the line lately; against: recent margins favour the other side; caution: Jazz without Lauri Markkanen"
+    },
+    "total": {
+     "side": "Under",
+     "line": 225.5,
+     "confidence": 3,
+     "why": "adjusted total 221.3 (model 223.3); fatigue lowers scoring: Blazers without Damian Lillard; Jazz without Lauri Markkanen"
+    }
+   }
+  }
+ ]
+}
