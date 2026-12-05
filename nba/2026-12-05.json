@@ -10,22 +10,22 @@
    "commence": "2026-12-06 00:30:00+00:00",
    "tip_et": "7:30 PM",
    "line": {
-    "spread": 4.5,
-    "total": 206.0,
+    "spread": 5.5,
+    "total": 206.5,
     "source": "DK/FD",
     "bet_spread_open": 2.5,
-    "bet_spread_now": 4.5,
+    "bet_spread_now": 5.5,
     "bet_spread_first_snap": "2026-12-04T21:28:41Z",
     "bet_total_open": 207.5,
-    "bet_total_now": 206.0,
+    "bet_total_now": 206.5,
     "bet_total_first_snap": "2026-12-04T21:28:41Z",
     "sharp_spread_open": 2.5,
-    "sharp_spread_now": 4.0,
+    "sharp_spread_now": 5.5,
     "sharp_spread_first_snap": "2026-12-04T21:28:41Z",
     "sharp_total_open": 207.5,
-    "sharp_total_now": 206.0,
+    "sharp_total_now": 207.0,
     "sharp_total_first_snap": "2026-12-04T21:28:41Z",
-    "snapshots": 2
+    "snapshots": 3
    },
    "projection": {
     "margin": -0.9,
@@ -109,9 +109,10 @@
     "away": []
    },
    "notes": [
-    "Spread moved 2.0 toward Celtics (+2.5 to +4.5)",
-    "Total moved down 1.5 (207.5 to 206.0)",
-    "Our projection is 3.6 pts better for Pistons than the line"
+    "Spread moved 3.0 toward Celtics (+2.5 to +5.5)",
+    "Total moved down 1.0 (207.5 to 206.5)",
+    "Our projection is 4.6 pts better for Pistons than the line",
+    "Our total is 4.2 under the line"
    ],
    "call": {
     "adj_margin": -0.9,
@@ -119,14 +120,14 @@
     "fatigue": [],
     "spread": {
      "side": "Detroit Pistons",
-     "line": 4.5,
+     "line": 5.5,
      "confidence": 2,
-     "why": "projection Pistons -0.9 vs line -4.5; beating the line lately; against: line moving against us"
+     "why": "projection Pistons -0.9 vs line -5.5; beating the line lately; against: line moving against us"
     },
     "total": {
      "side": "Under",
-     "line": 206.0,
-     "confidence": 1,
+     "line": 206.5,
+     "confidence": 2,
      "why": "adjusted total 202.3 (model 202.3)"
     }
    }
@@ -140,31 +141,31 @@
    "commence": "2026-12-06 03:00:00+00:00",
    "tip_et": "10:00 PM",
    "line": {
-    "spread": -4.0,
-    "total": 224.5,
+    "spread": -4.5,
+    "total": 223.5,
     "source": "DK/FD",
     "bet_spread_open": -5.0,
-    "bet_spread_now": -4.0,
+    "bet_spread_now": -4.5,
     "bet_spread_first_snap": "2026-12-04T21:28:41Z",
     "bet_total_open": 224.5,
-    "bet_total_now": 224.5,
+    "bet_total_now": 223.5,
     "bet_total_first_snap": "2026-12-04T21:28:41Z",
     "sharp_spread_open": -4.5,
     "sharp_spread_now": -4.5,
     "sharp_spread_first_snap": "2026-12-04T21:28:41Z",
     "sharp_total_open": 224.5,
-    "sharp_total_now": 224.5,
+    "sharp_total_now": 223.0,
     "sharp_total_first_snap": "2026-12-04T21:28:41Z",
-    "snapshots": 2
+    "snapshots": 3
    },
    "projection": {
-    "margin": 1.8,
-    "total": 223.9,
-    "home_pts": 112.9,
-    "away_pts": 111.0,
+    "margin": 2.3,
+    "total": 224.1,
+    "home_pts": 113.2,
+    "away_pts": 110.9,
     "parts": {
      "players": 1.9,
-     "box": 2.6,
+     "box": 3.6,
      "possessions": 3.9,
      "scores": 3.8
     }
@@ -181,7 +182,7 @@
      "3p": 0.052
     },
     "apm_diff": 1.9,
-    "box_diff": 2.6
+    "box_diff": 3.6
    },
    "form": {
     "home": {
@@ -231,7 +232,7 @@
     "home": [
      {
       "player": "Jrue Holiday",
-      "status": "Day-To-Day",
+      "status": "Out",
       "mpg": 30.3,
       "detail": "Shoulder Left Soreness"
      },
@@ -240,41 +241,34 @@
       "status": "Out",
       "mpg": 28.0,
       "detail": "Calf Right Soreness"
-     },
-     {
-      "player": "Robert Williams III",
-      "status": "Out",
-      "mpg": 10.1,
-      "detail": "Illness"
      }
     ],
     "away": []
    },
    "notes": [
     "Grizzlies travelled 3,200 km",
-    "Blazers: Jrue Holiday (30 min) day-to-day",
+    "Blazers: Jrue Holiday (30 min) out",
     "Blazers: Damian Lillard (28 min) out",
-    "Spread moved 1.0 toward Grizzlies (-5.0 to -4.0)"
+    "Total moved down 1.0 (224.5 to 223.5)"
    ],
    "call": {
     "adj_margin": 0.8,
-    "adj_total": 222.9,
+    "adj_total": 222.1,
     "fatigue": [
-     "Blazers without Damian Lillard",
-     "Blazers: Jrue Holiday day-to-day",
+     "Blazers without Jrue Holiday, Damian Lillard",
      "Grizzlies travelled 3,200 km"
     ],
     "spread": {
      "side": "Memphis Grizzlies",
-     "line": 4.0,
-     "confidence": 2,
-     "why": "projection Blazers +0.8 vs line +4.0; beating the line lately; line moving our way; caution: Grizzlies travelled 3,200 km; note: fatigue/injury edge (not counted)"
+     "line": 4.5,
+     "confidence": 1,
+     "why": "projection Blazers +0.8 vs line +4.5; beating the line lately; caution: Grizzlies travelled 3,200 km; note: fatigue/injury edge (not counted)"
     },
     "total": {
      "side": "Under",
-     "line": 224.5,
+     "line": 223.5,
      "confidence": 2,
-     "why": "adjusted total 222.9 (model 223.9); fatigue lowers scoring: Blazers without Damian Lillard"
+     "why": "adjusted total 222.1 (model 224.1); fatigue lowers scoring: Blazers without Jrue Holiday, Damian Lillard"
     }
    }
   }
