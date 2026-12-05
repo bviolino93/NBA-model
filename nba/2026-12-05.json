@@ -1,0 +1,282 @@
+{
+ "date": "2026-12-05",
+ "games": [
+  {
+   "game_id": "401909452",
+   "home": "Detroit Pistons",
+   "away": "Boston Celtics",
+   "home_short": "Pistons",
+   "away_short": "Celtics",
+   "commence": "2026-12-06 00:30:00+00:00",
+   "tip_et": "7:30 PM",
+   "line": {
+    "spread": 4.5,
+    "total": 206.0,
+    "source": "DK/FD",
+    "bet_spread_open": 2.5,
+    "bet_spread_now": 4.5,
+    "bet_spread_first_snap": "2026-12-04T21:28:41Z",
+    "bet_total_open": 207.5,
+    "bet_total_now": 206.0,
+    "bet_total_first_snap": "2026-12-04T21:28:41Z",
+    "sharp_spread_open": 2.5,
+    "sharp_spread_now": 4.0,
+    "sharp_spread_first_snap": "2026-12-04T21:28:41Z",
+    "sharp_total_open": 207.5,
+    "sharp_total_now": 206.0,
+    "sharp_total_first_snap": "2026-12-04T21:28:41Z",
+    "snapshots": 2
+   },
+   "projection": {
+    "margin": -0.9,
+    "total": 202.3,
+    "home_pts": 100.7,
+    "away_pts": 101.6,
+    "parts": {
+     "players": 1.2,
+     "box": -4.1,
+     "possessions": 0.2,
+     "scores": 0.3
+    }
+   },
+   "matchup": {
+    "pace": 96.3,
+    "home_ortg": 107.8,
+    "away_ortg": 107.6,
+    "four_factors": {
+     "efg": -0.001,
+     "tov": 0.019,
+     "orb": -0.057,
+     "ftr": 0.018,
+     "3p": -0.058
+    },
+    "apm_diff": 1.2,
+    "box_diff": -4.1
+   },
+   "form": {
+    "home": {
+     "n": 10,
+     "w": 6,
+     "l": 4,
+     "margin": 3.9,
+     "pf": 107.0,
+     "pa": 103.1,
+     "cover": 6,
+     "no_cover": 4,
+     "vs_line": 1.3,
+     "over": 3,
+     "under": 7,
+     "streak": "W2"
+    },
+    "away": {
+     "n": 10,
+     "w": 4,
+     "l": 6,
+     "margin": 4.4,
+     "pf": 107.2,
+     "pa": 102.8,
+     "cover": 3,
+     "no_cover": 7,
+     "vs_line": -3.3,
+     "over": 5,
+     "under": 5,
+     "streak": "W2"
+    }
+   },
+   "schedule": {
+    "home_rest": 3.0,
+    "away_rest": 3.0,
+    "home_b2b": 0.0,
+    "away_b2b": 0.0,
+    "home_last5": 2.0,
+    "away_last5": 2.0,
+    "home_km": 0.0,
+    "away_km": 1.0,
+    "home_tz": 0.0,
+    "away_tz": 0.0,
+    "rest_diff": 0.0,
+    "away_prev_away": 0.0
+   },
+   "injuries": {
+    "home": [
+     {
+      "player": "Cade Cunningham",
+      "status": "Out",
+      "mpg": 14.3,
+      "detail": "Knee Right"
+     }
+    ],
+    "away": []
+   },
+   "notes": [
+    "Spread moved 2.0 toward Celtics (+2.5 to +4.5)",
+    "Total moved down 1.5 (207.5 to 206.0)",
+    "Our projection is 3.6 pts better for Pistons than the line"
+   ],
+   "call": {
+    "adj_margin": -0.9,
+    "adj_total": 202.3,
+    "fatigue": [],
+    "spread": {
+     "side": "Detroit Pistons",
+     "line": 4.5,
+     "confidence": 2,
+     "why": "projection Pistons -0.9 vs line -4.5; beating the line lately; against: line moving against us"
+    },
+    "total": {
+     "side": "Under",
+     "line": 206.0,
+     "confidence": 1,
+     "why": "adjusted total 202.3 (model 202.3)"
+    }
+   }
+  },
+  {
+   "game_id": "401909453",
+   "home": "Portland Trail Blazers",
+   "away": "Memphis Grizzlies",
+   "home_short": "Blazers",
+   "away_short": "Grizzlies",
+   "commence": "2026-12-06 03:00:00+00:00",
+   "tip_et": "10:00 PM",
+   "line": {
+    "spread": -4.0,
+    "total": 224.5,
+    "source": "DK/FD",
+    "bet_spread_open": -5.0,
+    "bet_spread_now": -4.0,
+    "bet_spread_first_snap": "2026-12-04T21:28:41Z",
+    "bet_total_open": 224.5,
+    "bet_total_now": 224.5,
+    "bet_total_first_snap": "2026-12-04T21:28:41Z",
+    "sharp_spread_open": -4.5,
+    "sharp_spread_now": -4.5,
+    "sharp_spread_first_snap": "2026-12-04T21:28:41Z",
+    "sharp_total_open": 224.5,
+    "sharp_total_now": 224.5,
+    "sharp_total_first_snap": "2026-12-04T21:28:41Z",
+    "snapshots": 2
+   },
+   "projection": {
+    "margin": 1.8,
+    "total": 223.9,
+    "home_pts": 112.9,
+    "away_pts": 111.0,
+    "parts": {
+     "players": 1.9,
+     "box": 2.6,
+     "possessions": 3.9,
+     "scores": 3.8
+    }
+   },
+   "matchup": {
+    "pace": 101.5,
+    "home_ortg": 113.8,
+    "away_ortg": 110.0,
+    "four_factors": {
+     "efg": 0.019,
+     "tov": -0.012,
+     "orb": 0.06,
+     "ftr": 0.022,
+     "3p": 0.052
+    },
+    "apm_diff": 1.9,
+    "box_diff": 2.6
+   },
+   "form": {
+    "home": {
+     "n": 10,
+     "w": 6,
+     "l": 4,
+     "margin": 4.7,
+     "pf": 111.7,
+     "pa": 107.0,
+     "cover": 5,
+     "no_cover": 5,
+     "vs_line": 0.9,
+     "over": 4,
+     "under": 6,
+     "streak": "W1"
+    },
+    "away": {
+     "n": 10,
+     "w": 6,
+     "l": 4,
+     "margin": 4.5,
+     "pf": 110.8,
+     "pa": 106.3,
+     "cover": 6,
+     "no_cover": 4,
+     "vs_line": 5.0,
+     "over": 4,
+     "under": 6,
+     "streak": "L3"
+    }
+   },
+   "schedule": {
+    "home_rest": 2.0,
+    "away_rest": 3.0,
+    "home_b2b": 0.0,
+    "away_b2b": 0.0,
+    "home_last5": 2.0,
+    "away_last5": 2.0,
+    "home_km": 0.0,
+    "away_km": 3.2,
+    "home_tz": 0.0,
+    "away_tz": -3.0,
+    "rest_diff": -1.0,
+    "away_prev_away": 0.0
+   },
+   "injuries": {
+    "home": [
+     {
+      "player": "Jrue Holiday",
+      "status": "Day-To-Day",
+      "mpg": 30.3,
+      "detail": "Shoulder Left Soreness"
+     },
+     {
+      "player": "Damian Lillard",
+      "status": "Out",
+      "mpg": 28.0,
+      "detail": "Calf Right Soreness"
+     },
+     {
+      "player": "Robert Williams III",
+      "status": "Out",
+      "mpg": 10.1,
+      "detail": "Illness"
+     }
+    ],
+    "away": []
+   },
+   "notes": [
+    "Grizzlies travelled 3,200 km",
+    "Blazers: Jrue Holiday (30 min) day-to-day",
+    "Blazers: Damian Lillard (28 min) out",
+    "Spread moved 1.0 toward Grizzlies (-5.0 to -4.0)"
+   ],
+   "call": {
+    "adj_margin": 0.8,
+    "adj_total": 222.9,
+    "fatigue": [
+     "Blazers without Damian Lillard",
+     "Blazers: Jrue Holiday day-to-day",
+     "Grizzlies travelled 3,200 km"
+    ],
+    "spread": {
+     "side": "Memphis Grizzlies",
+     "line": 4.0,
+     "confidence": 2,
+     "why": "projection Blazers +0.8 vs line +4.0; beating the line lately; line moving our way; caution: Grizzlies travelled 3,200 km; note: fatigue/injury edge (not counted)"
+    },
+    "total": {
+     "side": "Under",
+     "line": 224.5,
+     "confidence": 2,
+     "why": "adjusted total 222.9 (model 223.9); fatigue lowers scoring: Blazers without Damian Lillard"
+    }
+   }
+  }
+ ]
+}
