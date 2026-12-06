@@ -1,0 +1,929 @@
+{
+ "date": "2026-12-06",
+ "games": [
+  {
+   "game_id": "401937096",
+   "home": "Houston Rockets",
+   "away": "Phoenix Suns",
+   "home_short": "Rockets",
+   "away_short": "Suns",
+   "commence": "2026-12-06 20:30:00+00:00",
+   "tip_et": "3:30 PM",
+   "line": {
+    "spread": -9.5,
+    "total": 220.5,
+    "source": "DK/FD",
+    "bet_spread_open": -9.5,
+    "bet_spread_now": -9.5,
+    "bet_spread_first_snap": "2026-12-05T21:16:32Z",
+    "bet_total_open": 220.5,
+    "bet_total_now": 220.5,
+    "bet_total_first_snap": "2026-12-05T21:16:32Z",
+    "snapshots": 2
+   },
+   "projection": {
+    "margin": 10.7,
+    "total": 223.3,
+    "home_pts": 117.0,
+    "away_pts": 106.3,
+    "parts": {
+     "players": 9.4,
+     "box": 6.5,
+     "possessions": 9.6,
+     "scores": 9.6
+    }
+   },
+   "matchup": {
+    "pace": 97.3,
+    "home_ortg": 119.8,
+    "away_ortg": 109.9,
+    "four_factors": {
+     "efg": 0.034,
+     "tov": -0.019,
+     "orb": 0.077,
+     "ftr": 0.063,
+     "3p": -0.035
+    },
+    "apm_diff": 9.4,
+    "box_diff": 6.5
+   },
+   "form": {
+    "home": {
+     "n": 10,
+     "w": 8,
+     "l": 2,
+     "margin": 9.5,
+     "pf": 121.7,
+     "pa": 112.2,
+     "cover": 4,
+     "no_cover": 6,
+     "vs_line": 1.4,
+     "over": 6,
+     "under": 4,
+     "streak": "W5"
+    },
+    "away": {
+     "n": 10,
+     "w": 5,
+     "l": 5,
+     "margin": 2.1,
+     "pf": 113.0,
+     "pa": 110.9,
+     "cover": 5,
+     "no_cover": 5,
+     "vs_line": 0.2,
+     "over": 3,
+     "under": 7,
+     "streak": "W1"
+    }
+   },
+   "schedule": {
+    "home_rest": 5.0,
+    "away_rest": 4.0,
+    "home_b2b": 0.0,
+    "away_b2b": 0.0,
+    "home_last5": 1.0,
+    "away_last5": 2.0,
+    "home_km": 0.0,
+    "away_km": 1.6,
+    "home_tz": 0.0,
+    "away_tz": 1.0,
+    "rest_diff": 0.0,
+    "away_prev_away": 0.0
+   },
+   "injuries": {
+    "home": [
+     {
+      "player": "Tari Eason",
+      "status": "Day-To-Day",
+      "mpg": 23.8,
+      "detail": "Illness"
+     }
+    ],
+    "away": [
+     {
+      "player": "Dejounte Murray",
+      "status": "Out",
+      "mpg": 13.5,
+      "detail": "Not Injury Related"
+     }
+    ]
+   },
+   "notes": [],
+   "call": {
+    "adj_margin": 10.2,
+    "adj_total": 223.3,
+    "fatigue": [
+     "Rockets: Tari Eason day-to-day"
+    ],
+    "spread": {
+     "side": "Houston Rockets",
+     "line": -9.5,
+     "confidence": 1,
+     "why": "projection Rockets +10.2 vs line +9.5; recent margins favour our side; caution: Rockets: Tari Eason day-to-day"
+    },
+    "total": {
+     "side": "Over",
+     "line": 220.5,
+     "confidence": 1,
+     "why": "adjusted total 223.3 (model 223.3)"
+    }
+   }
+  },
+  {
+   "game_id": "401937097",
+   "home": "Utah Jazz",
+   "away": "Milwaukee Bucks",
+   "home_short": "Jazz",
+   "away_short": "Bucks",
+   "commence": "2026-12-06 22:00:00+00:00",
+   "tip_et": "5:00 PM",
+   "line": {
+    "spread": -3.5,
+    "total": 230.5,
+    "source": "DK/FD",
+    "bet_spread_open": -3.5,
+    "bet_spread_now": -3.5,
+    "bet_spread_first_snap": "2026-12-05T21:16:32Z",
+    "bet_total_open": 230.5,
+    "bet_total_now": 230.5,
+    "bet_total_first_snap": "2026-12-05T21:16:32Z",
+    "snapshots": 2
+   },
+   "projection": {
+    "margin": 2.0,
+    "total": 230.6,
+    "home_pts": 116.3,
+    "away_pts": 114.3,
+    "parts": {
+     "players": 0.7,
+     "box": 2.2,
+     "possessions": 2.7,
+     "scores": 2.5
+    }
+   },
+   "matchup": {
+    "pace": 101.9,
+    "home_ortg": 113.7,
+    "away_ortg": 111.0,
+    "four_factors": {
+     "efg": 0.002,
+     "tov": 0.007,
+     "orb": 0.004,
+     "ftr": 0.004,
+     "3p": -0.022
+    },
+    "apm_diff": 0.7,
+    "box_diff": 2.2
+   },
+   "form": {
+    "home": {
+     "n": 10,
+     "w": 4,
+     "l": 6,
+     "margin": -0.9,
+     "pf": 109.4,
+     "pa": 110.3,
+     "cover": 7,
+     "no_cover": 3,
+     "vs_line": 7.2,
+     "over": 4,
+     "under": 6,
+     "streak": "L1"
+    },
+    "away": {
+     "n": 10,
+     "w": 4,
+     "l": 6,
+     "margin": -1.8,
+     "pf": 115.5,
+     "pa": 117.3,
+     "cover": 7,
+     "no_cover": 3,
+     "vs_line": 6.8,
+     "over": 6,
+     "under": 4,
+     "streak": "W3"
+    }
+   },
+   "schedule": {
+    "home_rest": 3.0,
+    "away_rest": 4.0,
+    "home_b2b": 0.0,
+    "away_b2b": 0.0,
+    "home_last5": 2.0,
+    "away_last5": 1.0,
+    "home_km": 1.0,
+    "away_km": 2.0,
+    "home_tz": 1.0,
+    "away_tz": -1.0,
+    "rest_diff": -1.0,
+    "away_prev_away": 0.0
+   },
+   "injuries": {
+    "home": [
+     {
+      "player": "Lauri Markkanen",
+      "status": "Out",
+      "mpg": 26.0,
+      "detail": "Hand Right Fracture"
+     },
+     {
+      "player": "Svi Mykhailiuk",
+      "status": "Out",
+      "mpg": 20.1,
+      "detail": "Calf Left Strain"
+     },
+     {
+      "player": "Josh Green",
+      "status": "Out",
+      "mpg": 18.3,
+      "detail": "Ankle Right Sprain"
+     }
+    ],
+    "away": [
+     {
+      "player": "Myles Turner",
+      "status": "Out",
+      "mpg": 16.8,
+      "detail": "Knee Right Sprain"
+     },
+     {
+      "player": "Kasparas Jakucionis",
+      "status": "Out",
+      "mpg": 10.3,
+      "detail": "Coach's Decision"
+     }
+    ]
+   },
+   "notes": [
+    "Jazz: Lauri Markkanen (26 min) out"
+   ],
+   "call": {
+    "adj_margin": 1.0,
+    "adj_total": 229.6,
+    "fatigue": [
+     "Jazz without Lauri Markkanen"
+    ],
+    "spread": {
+     "side": "Milwaukee Bucks",
+     "line": 3.5,
+     "confidence": 1,
+     "why": "projection Jazz +1.0 vs line +3.5; note: fatigue/injury edge (not counted)"
+    },
+    "total": {
+     "side": "Under",
+     "line": 230.5,
+     "confidence": 1,
+     "why": "adjusted total 229.6 (model 230.6); fatigue lowers scoring: Jazz without Lauri Markkanen"
+    }
+   }
+  },
+  {
+   "game_id": "401937098",
+   "home": "Cleveland Cavaliers",
+   "away": "Orlando Magic",
+   "home_short": "Cavaliers",
+   "away_short": "Magic",
+   "commence": "2026-12-06 23:00:00+00:00",
+   "tip_et": "6:00 PM",
+   "line": {
+    "spread": -2.0,
+    "total": 221.5,
+    "source": "DK/FD",
+    "bet_spread_open": -2.5,
+    "bet_spread_now": -2.0,
+    "bet_spread_first_snap": "2026-12-05T21:16:32Z",
+    "bet_total_open": 221.0,
+    "bet_total_now": 221.5,
+    "bet_total_first_snap": "2026-12-05T21:16:32Z",
+    "snapshots": 2
+   },
+   "projection": {
+    "margin": 2.2,
+    "total": 226.7,
+    "home_pts": 114.4,
+    "away_pts": 112.2,
+    "parts": {
+     "players": 1.7,
+     "box": 4.1,
+     "possessions": 2.7,
+     "scores": 2.9
+    }
+   },
+   "matchup": {
+    "pace": 99.6,
+    "home_ortg": 114.9,
+    "away_ortg": 112.2,
+    "four_factors": {
+     "efg": 0.006,
+     "tov": -0.0,
+     "orb": -0.027,
+     "ftr": 0.027,
+     "3p": 0.005
+    },
+    "apm_diff": 1.7,
+    "box_diff": 4.1
+   },
+   "form": {
+    "home": {
+     "n": 10,
+     "w": 4,
+     "l": 6,
+     "margin": -2.8,
+     "pf": 117.5,
+     "pa": 120.3,
+     "cover": 4,
+     "no_cover": 6,
+     "vs_line": -4.8,
+     "over": 6,
+     "under": 4,
+     "streak": "W1"
+    },
+    "away": {
+     "n": 10,
+     "w": 7,
+     "l": 3,
+     "margin": 3.2,
+     "pf": 108.4,
+     "pa": 105.2,
+     "cover": 5,
+     "no_cover": 5,
+     "vs_line": 0.6,
+     "over": 4,
+     "under": 6,
+     "streak": "W3"
+    }
+   },
+   "schedule": {
+    "home_rest": 3.0,
+    "away_rest": 4.0,
+    "home_b2b": 0.0,
+    "away_b2b": 0.0,
+    "home_last5": 2.0,
+    "away_last5": 1.0,
+    "home_km": 0.5,
+    "away_km": 1.6,
+    "home_tz": 1.0,
+    "away_tz": 1.0,
+    "rest_diff": -1.0,
+    "away_prev_away": 0.0
+   },
+   "injuries": {
+    "home": [
+     {
+      "player": "Jarrett Allen",
+      "status": "Day-To-Day",
+      "mpg": 28.1,
+      "detail": "Oblique Right Strain"
+     }
+    ],
+    "away": [
+     {
+      "player": "Paolo Banchero",
+      "status": "Out",
+      "mpg": 19.0,
+      "detail": "Ankle Right Sprain"
+     }
+    ]
+   },
+   "notes": [
+    "Cavaliers: Jarrett Allen (28 min) day-to-day",
+    "Our total is 5.2 over the line"
+   ],
+   "call": {
+    "adj_margin": 1.7,
+    "adj_total": 226.7,
+    "fatigue": [
+     "Cavaliers: Jarrett Allen day-to-day"
+    ],
+    "spread": {
+     "side": "Orlando Magic",
+     "line": 2.0,
+     "confidence": 3,
+     "why": "projection Cavaliers +1.7 vs line +2.0; recent margins favour our side; beating the line lately"
+    },
+    "total": {
+     "side": "Over",
+     "line": 221.5,
+     "confidence": 2,
+     "why": "adjusted total 226.7 (model 226.7)"
+    }
+   }
+  },
+  {
+   "game_id": "401937099",
+   "home": "New York Knicks",
+   "away": "Washington Wizards",
+   "home_short": "Knicks",
+   "away_short": "Wizards",
+   "commence": "2026-12-06 23:00:00+00:00",
+   "tip_et": "6:00 PM",
+   "line": {
+    "spread": -11.5,
+    "total": 216.0,
+    "source": "DK/FD",
+    "bet_spread_open": -11.5,
+    "bet_spread_now": -11.5,
+    "bet_spread_first_snap": "2026-12-05T21:16:32Z",
+    "bet_total_open": 216.0,
+    "bet_total_now": 216.0,
+    "bet_total_first_snap": "2026-12-05T21:16:32Z",
+    "snapshots": 2
+   },
+   "projection": {
+    "margin": 12.0,
+    "total": 225.6,
+    "home_pts": 118.8,
+    "away_pts": 106.8,
+    "parts": {
+     "players": 14.0,
+     "box": -2.1,
+     "possessions": 12.3,
+     "scores": 12.7
+    }
+   },
+   "matchup": {
+    "pace": 97.5,
+    "home_ortg": 118.3,
+    "away_ortg": 105.7,
+    "four_factors": {
+     "efg": 0.052,
+     "tov": 0.013,
+     "orb": 0.093,
+     "ftr": -0.011,
+     "3p": -0.002
+    },
+    "apm_diff": 14.0,
+    "box_diff": -2.1
+   },
+   "form": {
+    "home": {
+     "n": 10,
+     "w": 6,
+     "l": 4,
+     "margin": -0.1,
+     "pf": 108.9,
+     "pa": 109.0,
+     "cover": 5,
+     "no_cover": 5,
+     "vs_line": -4.0,
+     "over": 5,
+     "under": 5,
+     "streak": "L4"
+    },
+    "away": {
+     "n": 10,
+     "w": 3,
+     "l": 7,
+     "margin": -7.6,
+     "pf": 112.7,
+     "pa": 120.3,
+     "cover": 5,
+     "no_cover": 5,
+     "vs_line": -1.1,
+     "over": 6,
+     "under": 4,
+     "streak": "L4"
+    }
+   },
+   "schedule": {
+    "home_rest": 4.0,
+    "away_rest": 3.0,
+    "home_b2b": 0.0,
+    "away_b2b": 0.0,
+    "home_last5": 2.0,
+    "away_last5": 1.0,
+    "home_km": 1.2,
+    "away_km": 1.8,
+    "home_tz": 1.0,
+    "away_tz": 0.0,
+    "rest_diff": 1.0,
+    "away_prev_away": 0.0
+   },
+   "injuries": {
+    "home": [
+     {
+      "player": "OG Anunoby",
+      "status": "Day-To-Day",
+      "mpg": 22.0,
+      "detail": "Hamstring Right Soreness"
+     }
+    ],
+    "away": []
+   },
+   "notes": [
+    "Our total is 9.6 over the line"
+   ],
+   "call": {
+    "adj_margin": 11.5,
+    "adj_total": 225.6,
+    "fatigue": [
+     "Knicks: OG Anunoby day-to-day"
+    ],
+    "spread": {
+     "side": "Washington Wizards",
+     "line": 11.5,
+     "confidence": 2,
+     "why": "projection Knicks +11.5 vs line +11.5; beating the line lately; against: recent margins favour the other side"
+    },
+    "total": {
+     "side": "Over",
+     "line": 216.0,
+     "confidence": 2,
+     "why": "adjusted total 225.6 (model 225.6)"
+    }
+   }
+  },
+  {
+   "game_id": "401937101",
+   "home": "Oklahoma City Thunder",
+   "away": "Los Angeles Lakers",
+   "home_short": "Thunder",
+   "away_short": "Lakers",
+   "commence": "2026-12-07 00:00:00+00:00",
+   "tip_et": "7:00 PM",
+   "line": {
+    "spread": 2.5,
+    "total": 224.0,
+    "source": "DK/FD",
+    "bet_spread_open": 2.5,
+    "bet_spread_now": 2.5,
+    "bet_spread_first_snap": "2026-12-05T21:16:32Z",
+    "bet_total_open": 224.0,
+    "bet_total_now": 224.0,
+    "bet_total_first_snap": "2026-12-05T21:16:32Z",
+    "snapshots": 2
+   },
+   "projection": {
+    "margin": -3.5,
+    "total": 223.2,
+    "home_pts": 109.8,
+    "away_pts": 113.3,
+    "parts": {
+     "players": -1.5,
+     "box": -5.5,
+     "possessions": 1.4,
+     "scores": 1.5
+    }
+   },
+   "matchup": {
+    "pace": 99.8,
+    "home_ortg": 113.0,
+    "away_ortg": 111.6,
+    "four_factors": {
+     "efg": -0.009,
+     "tov": 0.022,
+     "orb": -0.0,
+     "ftr": -0.041,
+     "3p": -0.069
+    },
+    "apm_diff": -1.5,
+    "box_diff": -5.5
+   },
+   "form": {
+    "home": {
+     "n": 10,
+     "w": 3,
+     "l": 7,
+     "margin": -0.8,
+     "pf": 114.5,
+     "pa": 115.3,
+     "cover": 1,
+     "no_cover": 9,
+     "vs_line": -8.3,
+     "over": 8,
+     "under": 2,
+     "streak": "L1"
+    },
+    "away": {
+     "n": 10,
+     "w": 7,
+     "l": 3,
+     "margin": 3.4,
+     "pf": 111.7,
+     "pa": 108.3,
+     "cover": 5,
+     "no_cover": 5,
+     "vs_line": -3.1,
+     "over": 4,
+     "under": 6,
+     "streak": "W1"
+    }
+   },
+   "schedule": {
+    "home_rest": 4.0,
+    "away_rest": 4.0,
+    "home_b2b": 0.0,
+    "away_b2b": 0.0,
+    "home_last5": 1.0,
+    "away_last5": 1.0,
+    "home_km": 0.0,
+    "away_km": 0.9,
+    "home_tz": 0.0,
+    "away_tz": 0.0,
+    "rest_diff": 0.0,
+    "away_prev_away": 0.0
+   },
+   "injuries": {
+    "home": [],
+    "away": []
+   },
+   "notes": [
+    "Thunder 1-9 against the spread last 10",
+    "Thunder games 8-2 over/under last 10"
+   ],
+   "call": {
+    "adj_margin": -3.5,
+    "adj_total": 223.2,
+    "fatigue": [],
+    "spread": {
+     "side": "Los Angeles Lakers",
+     "line": -2.5,
+     "confidence": 3,
+     "why": "projection Thunder -3.5 vs line -2.5; recent margins favour our side; beating the line lately"
+    },
+    "total": {
+     "side": "Under",
+     "line": 224.0,
+     "confidence": 1,
+     "why": "adjusted total 223.2 (model 223.2)"
+    }
+   }
+  },
+  {
+   "game_id": "401937100",
+   "home": "Minnesota Timberwolves",
+   "away": "Los Angeles Clippers",
+   "home_short": "Timberwolves",
+   "away_short": "Clippers",
+   "commence": "2026-12-07 00:00:00+00:00",
+   "tip_et": "7:00 PM",
+   "line": {
+    "spread": -7.0,
+    "total": 220.5,
+    "source": "DK/FD",
+    "bet_spread_open": -7.5,
+    "bet_spread_now": -7.0,
+    "bet_spread_first_snap": "2026-12-05T21:16:32Z",
+    "bet_total_open": 221.5,
+    "bet_total_now": 220.5,
+    "bet_total_first_snap": "2026-12-05T21:16:32Z",
+    "snapshots": 2
+   },
+   "projection": {
+    "margin": 9.8,
+    "total": 224.3,
+    "home_pts": 117.1,
+    "away_pts": 107.2,
+    "parts": {
+     "players": 10.4,
+     "box": 4.2,
+     "possessions": 10.9,
+     "scores": 10.9
+    }
+   },
+   "matchup": {
+    "pace": 100.9,
+    "home_ortg": 115.5,
+    "away_ortg": 104.7,
+    "four_factors": {
+     "efg": 0.047,
+     "tov": -0.0,
+     "orb": 0.047,
+     "ftr": -0.034,
+     "3p": 0.006
+    },
+    "apm_diff": 10.4,
+    "box_diff": 4.2
+   },
+   "form": {
+    "home": {
+     "n": 10,
+     "w": 8,
+     "l": 2,
+     "margin": 7.2,
+     "pf": 113.2,
+     "pa": 106.0,
+     "cover": 6,
+     "no_cover": 4,
+     "vs_line": 4.2,
+     "over": 3,
+     "under": 7,
+     "streak": "W3"
+    },
+    "away": {
+     "n": 10,
+     "w": 2,
+     "l": 8,
+     "margin": -6.4,
+     "pf": 106.6,
+     "pa": 113.0,
+     "cover": 6,
+     "no_cover": 4,
+     "vs_line": -1.8,
+     "over": 4,
+     "under": 6,
+     "streak": "L1"
+    }
+   },
+   "schedule": {
+    "home_rest": 4.0,
+    "away_rest": 4.0,
+    "home_b2b": 0.0,
+    "away_b2b": 0.0,
+    "home_last5": 2.0,
+    "away_last5": 2.0,
+    "home_km": 2.5,
+    "away_km": 2.5,
+    "home_tz": 2.0,
+    "away_tz": 2.0,
+    "rest_diff": 0.0,
+    "away_prev_away": 0.0
+   },
+   "injuries": {
+    "home": [
+     {
+      "player": "LaMelo Ball",
+      "status": "Out",
+      "mpg": 18.1,
+      "detail": "Ankle Left Sprain"
+     },
+     {
+      "player": "Anthony Edwards",
+      "status": "Out",
+      "mpg": 13.0,
+      "detail": "Knee Right Surgery"
+     }
+    ],
+    "away": [
+     {
+      "player": "Bradley Beal",
+      "status": "Out",
+      "mpg": 15.5,
+      "detail": "Knee Right Inflammation"
+     }
+    ]
+   },
+   "notes": [
+    "Timberwolves travelled 2,500 km",
+    "Clippers travelled 2,500 km",
+    "Total moved down 1.0 (221.5 to 220.5)"
+   ],
+   "call": {
+    "adj_margin": 9.8,
+    "adj_total": 224.3,
+    "fatigue": [
+     "Timberwolves travelled 2,500 km",
+     "Clippers travelled 2,500 km"
+    ],
+    "spread": {
+     "side": "Minnesota Timberwolves",
+     "line": -7.0,
+     "confidence": 2,
+     "why": "projection Timberwolves +9.8 vs line +7.0; recent margins favour our side; beating the line lately; caution: Timberwolves travelled 2,500 km"
+    },
+    "total": {
+     "side": "Over",
+     "line": 220.5,
+     "confidence": 1,
+     "why": "adjusted total 224.3 (model 224.3)"
+    }
+   }
+  },
+  {
+   "game_id": "401937102",
+   "home": "Denver Nuggets",
+   "away": "Sacramento Kings",
+   "home_short": "Nuggets",
+   "away_short": "Kings",
+   "commence": "2026-12-07 02:00:00+00:00",
+   "tip_et": "9:00 PM",
+   "line": {
+    "spread": -14.5,
+    "total": 228.5,
+    "source": "DK/FD",
+    "bet_spread_open": -14.5,
+    "bet_spread_now": -14.5,
+    "bet_spread_first_snap": "2026-12-05T21:16:32Z",
+    "bet_total_open": 228.5,
+    "bet_total_now": 228.5,
+    "bet_total_first_snap": "2026-12-05T21:16:32Z",
+    "snapshots": 2
+   },
+   "projection": {
+    "margin": 12.9,
+    "total": 233.9,
+    "home_pts": 123.4,
+    "away_pts": 110.5,
+    "parts": {
+     "players": 13.7,
+     "box": 13.2,
+     "possessions": 11.5,
+     "scores": 11.7
+    }
+   },
+   "matchup": {
+    "pace": 100.1,
+    "home_ortg": 120.5,
+    "away_ortg": 109.0,
+    "four_factors": {
+     "efg": 0.048,
+     "tov": 0.015,
+     "orb": -0.032,
+     "ftr": 0.095,
+     "3p": -0.003
+    },
+    "apm_diff": 13.7,
+    "box_diff": 13.2
+   },
+   "form": {
+    "home": {
+     "n": 10,
+     "w": 5,
+     "l": 5,
+     "margin": -3.3,
+     "pf": 113.8,
+     "pa": 117.1,
+     "cover": 3,
+     "no_cover": 7,
+     "vs_line": -8.4,
+     "over": 2,
+     "under": 8,
+     "streak": "L3"
+    },
+    "away": {
+     "n": 10,
+     "w": 1,
+     "l": 9,
+     "margin": -13.3,
+     "pf": 103.9,
+     "pa": 117.2,
+     "cover": 2,
+     "no_cover": 8,
+     "vs_line": -3.8,
+     "over": 4,
+     "under": 6,
+     "streak": "L5"
+    }
+   },
+   "schedule": {
+    "home_rest": 4.0,
+    "away_rest": 4.0,
+    "home_b2b": 0.0,
+    "away_b2b": 0.0,
+    "home_last5": 1.0,
+    "away_last5": 1.0,
+    "home_km": 2.5,
+    "away_km": 0.9,
+    "home_tz": -2.0,
+    "away_tz": 0.0,
+    "rest_diff": 0.0,
+    "away_prev_away": 0.0
+   },
+   "injuries": {
+    "home": [
+     {
+      "player": "Spencer Jones",
+      "status": "Out",
+      "mpg": 13.8,
+      "detail": "Thumb Left Sprain"
+     }
+    ],
+    "away": [
+     {
+      "player": "Zach LaVine",
+      "status": "Out",
+      "mpg": 19.5,
+      "detail": "Knee Right Soreness"
+     }
+    ]
+   },
+   "notes": [
+    "Nuggets travelled 2,500 km",
+    "Nuggets games 2-8 over/under last 10",
+    "Kings 2-8 against the spread last 10",
+    "Our total is 5.4 over the line"
+   ],
+   "call": {
+    "adj_margin": 12.4,
+    "adj_total": 233.9,
+    "fatigue": [
+     "Nuggets travelled 2,500 km"
+    ],
+    "spread": {
+     "side": "Sacramento Kings",
+     "line": 14.5,
+     "confidence": 2,
+     "why": "projection Nuggets +12.4 vs line +14.5; beating the line lately; against: recent margins favour the other side"
+    },
+    "total": {
+     "side": "Over",
+     "line": 228.5,
+     "confidence": 2,
+     "why": "adjusted total 233.9 (model 233.9)"
+    }
+   }
+  }
+ ]
+}
