@@ -80617,3 +80617,185 @@ snapshot_utc,event_id,commence_time,home_team,away_team,book,market,outcome,play
 2026-12-06T21:16:04Z,c7bd9abc529347daa96b4268f0fa8c77,2026-12-07T02:10:00Z,Denver Nuggets,Sacramento Kings,everygame,spreads,Sacramento Kings,,14.0,-105,2026-12-06T21:13:36Z
 2026-12-06T21:16:04Z,c7bd9abc529347daa96b4268f0fa8c77,2026-12-07T02:10:00Z,Denver Nuggets,Sacramento Kings,everygame,totals,Over,,230.5,-110,2026-12-06T21:13:36Z
 2026-12-06T21:16:04Z,c7bd9abc529347daa96b4268f0fa8c77,2026-12-07T02:10:00Z,Denver Nuggets,Sacramento Kings,everygame,totals,Under,,230.5,-110,2026-12-06T21:13:36Z
+2026-12-07T00:40:13Z,c7bd9abc529347daa96b4268f0fa8c77,2026-12-07T02:10:00Z,Denver Nuggets,Sacramento Kings,fanduel,h2h,Denver Nuggets,,,-950,2026-12-07T00:39:52Z
+2026-12-07T00:40:13Z,c7bd9abc529347daa96b4268f0fa8c77,2026-12-07T02:10:00Z,Denver Nuggets,Sacramento Kings,fanduel,h2h,Sacramento Kings,,,640,2026-12-07T00:39:52Z
+2026-12-07T00:40:13Z,c7bd9abc529347daa96b4268f0fa8c77,2026-12-07T02:10:00Z,Denver Nuggets,Sacramento Kings,fanduel,spreads,Denver Nuggets,,-14.5,-115,2026-12-07T00:39:52Z
+2026-12-07T00:40:13Z,c7bd9abc529347daa96b4268f0fa8c77,2026-12-07T02:10:00Z,Denver Nuggets,Sacramento Kings,fanduel,spreads,Sacramento Kings,,14.5,-105,2026-12-07T00:39:52Z
+2026-12-07T00:40:13Z,c7bd9abc529347daa96b4268f0fa8c77,2026-12-07T02:10:00Z,Denver Nuggets,Sacramento Kings,fanduel,totals,Over,,230.5,-118,2026-12-07T00:39:52Z
+2026-12-07T00:40:13Z,c7bd9abc529347daa96b4268f0fa8c77,2026-12-07T02:10:00Z,Denver Nuggets,Sacramento Kings,fanduel,totals,Under,,230.5,-104,2026-12-07T00:39:52Z
+2026-12-07T00:40:13Z,c7bd9abc529347daa96b4268f0fa8c77,2026-12-07T02:10:00Z,Denver Nuggets,Sacramento Kings,coolbet,h2h,Denver Nuggets,,,-909,2026-12-07T00:39:59Z
+2026-12-07T00:40:13Z,c7bd9abc529347daa96b4268f0fa8c77,2026-12-07T02:10:00Z,Denver Nuggets,Sacramento Kings,coolbet,h2h,Sacramento Kings,,,620,2026-12-07T00:39:59Z
+2026-12-07T00:40:13Z,c7bd9abc529347daa96b4268f0fa8c77,2026-12-07T02:10:00Z,Denver Nuggets,Sacramento Kings,coolbet,spreads,Denver Nuggets,,-14.5,-108,2026-12-07T00:39:59Z
+2026-12-07T00:40:13Z,c7bd9abc529347daa96b4268f0fa8c77,2026-12-07T02:10:00Z,Denver Nuggets,Sacramento Kings,coolbet,spreads,Sacramento Kings,,14.5,-110,2026-12-07T00:39:59Z
+2026-12-07T00:40:13Z,c7bd9abc529347daa96b4268f0fa8c77,2026-12-07T02:10:00Z,Denver Nuggets,Sacramento Kings,coolbet,totals,Over,,231.0,-105,2026-12-07T00:39:59Z
+2026-12-07T00:40:13Z,c7bd9abc529347daa96b4268f0fa8c77,2026-12-07T02:10:00Z,Denver Nuggets,Sacramento Kings,coolbet,totals,Under,,231.0,-111,2026-12-07T00:39:59Z
+2026-12-07T00:40:13Z,c7bd9abc529347daa96b4268f0fa8c77,2026-12-07T02:10:00Z,Denver Nuggets,Sacramento Kings,unibet_fr,h2h,Denver Nuggets,,,-1250,2026-12-07T00:39:25Z
+2026-12-07T00:40:13Z,c7bd9abc529347daa96b4268f0fa8c77,2026-12-07T02:10:00Z,Denver Nuggets,Sacramento Kings,unibet_fr,h2h,Sacramento Kings,,,450,2026-12-07T00:39:25Z
+2026-12-07T00:40:13Z,c7bd9abc529347daa96b4268f0fa8c77,2026-12-07T02:10:00Z,Denver Nuggets,Sacramento Kings,winamax_fr,h2h,Denver Nuggets,,,-1250,2026-12-07T00:39:53Z
+2026-12-07T00:40:13Z,c7bd9abc529347daa96b4268f0fa8c77,2026-12-07T02:10:00Z,Denver Nuggets,Sacramento Kings,winamax_fr,h2h,Sacramento Kings,,,490,2026-12-07T00:39:53Z
+2026-12-07T00:40:13Z,c7bd9abc529347daa96b4268f0fa8c77,2026-12-07T02:10:00Z,Denver Nuggets,Sacramento Kings,sport888,h2h,Denver Nuggets,,,-1000,2026-12-07T00:39:58Z
+2026-12-07T00:40:13Z,c7bd9abc529347daa96b4268f0fa8c77,2026-12-07T02:10:00Z,Denver Nuggets,Sacramento Kings,sport888,h2h,Sacramento Kings,,,600,2026-12-07T00:39:58Z
+2026-12-07T00:40:13Z,c7bd9abc529347daa96b4268f0fa8c77,2026-12-07T02:10:00Z,Denver Nuggets,Sacramento Kings,sport888,spreads,Denver Nuggets,,-14.5,-110,2026-12-07T00:39:58Z
+2026-12-07T00:40:13Z,c7bd9abc529347daa96b4268f0fa8c77,2026-12-07T02:10:00Z,Denver Nuggets,Sacramento Kings,sport888,spreads,Sacramento Kings,,14.5,-110,2026-12-07T00:39:58Z
+2026-12-07T00:40:13Z,c7bd9abc529347daa96b4268f0fa8c77,2026-12-07T02:10:00Z,Denver Nuggets,Sacramento Kings,sport888,totals,Over,,230.5,-110,2026-12-07T00:39:58Z
+2026-12-07T00:40:13Z,c7bd9abc529347daa96b4268f0fa8c77,2026-12-07T02:10:00Z,Denver Nuggets,Sacramento Kings,sport888,totals,Under,,230.5,-110,2026-12-07T00:39:58Z
+2026-12-07T00:40:13Z,c7bd9abc529347daa96b4268f0fa8c77,2026-12-07T02:10:00Z,Denver Nuggets,Sacramento Kings,winamax_de,h2h,Denver Nuggets,,,-909,2026-12-07T00:39:59Z
+2026-12-07T00:40:13Z,c7bd9abc529347daa96b4268f0fa8c77,2026-12-07T02:10:00Z,Denver Nuggets,Sacramento Kings,winamax_de,h2h,Sacramento Kings,,,650,2026-12-07T00:39:59Z
+2026-12-07T00:40:13Z,c7bd9abc529347daa96b4268f0fa8c77,2026-12-07T02:10:00Z,Denver Nuggets,Sacramento Kings,williamhill,h2h,Denver Nuggets,,,-1000,2026-12-07T00:39:13Z
+2026-12-07T00:40:13Z,c7bd9abc529347daa96b4268f0fa8c77,2026-12-07T02:10:00Z,Denver Nuggets,Sacramento Kings,williamhill,h2h,Sacramento Kings,,,600,2026-12-07T00:39:13Z
+2026-12-07T00:40:13Z,c7bd9abc529347daa96b4268f0fa8c77,2026-12-07T02:10:00Z,Denver Nuggets,Sacramento Kings,williamhill,spreads,Denver Nuggets,,-14.5,-110,2026-12-07T00:39:13Z
+2026-12-07T00:40:13Z,c7bd9abc529347daa96b4268f0fa8c77,2026-12-07T02:10:00Z,Denver Nuggets,Sacramento Kings,williamhill,spreads,Sacramento Kings,,14.5,-110,2026-12-07T00:39:13Z
+2026-12-07T00:40:13Z,c7bd9abc529347daa96b4268f0fa8c77,2026-12-07T02:10:00Z,Denver Nuggets,Sacramento Kings,williamhill,totals,Over,,230.5,-110,2026-12-07T00:39:13Z
+2026-12-07T00:40:13Z,c7bd9abc529347daa96b4268f0fa8c77,2026-12-07T02:10:00Z,Denver Nuggets,Sacramento Kings,williamhill,totals,Under,,230.5,-110,2026-12-07T00:39:13Z
+2026-12-07T00:40:13Z,c7bd9abc529347daa96b4268f0fa8c77,2026-12-07T02:10:00Z,Denver Nuggets,Sacramento Kings,codere_it,h2h,Denver Nuggets,,,-1000,2026-12-07T00:39:33Z
+2026-12-07T00:40:13Z,c7bd9abc529347daa96b4268f0fa8c77,2026-12-07T02:10:00Z,Denver Nuggets,Sacramento Kings,codere_it,h2h,Sacramento Kings,,,600,2026-12-07T00:39:33Z
+2026-12-07T00:40:13Z,c7bd9abc529347daa96b4268f0fa8c77,2026-12-07T02:10:00Z,Denver Nuggets,Sacramento Kings,codere_it,totals,Over,,230.5,-118,2026-12-07T00:39:33Z
+2026-12-07T00:40:13Z,c7bd9abc529347daa96b4268f0fa8c77,2026-12-07T02:10:00Z,Denver Nuggets,Sacramento Kings,codere_it,totals,Under,,230.5,-112,2026-12-07T00:39:33Z
+2026-12-07T00:40:13Z,c7bd9abc529347daa96b4268f0fa8c77,2026-12-07T02:10:00Z,Denver Nuggets,Sacramento Kings,betclic_fr,h2h,Denver Nuggets,,,-1250,2026-12-07T00:37:42Z
+2026-12-07T00:40:13Z,c7bd9abc529347daa96b4268f0fa8c77,2026-12-07T02:10:00Z,Denver Nuggets,Sacramento Kings,betclic_fr,h2h,Sacramento Kings,,,590,2026-12-07T00:37:42Z
+2026-12-07T00:40:13Z,c7bd9abc529347daa96b4268f0fa8c77,2026-12-07T02:10:00Z,Denver Nuggets,Sacramento Kings,betfair_ex_eu,h2h,Denver Nuggets,,,-769,2026-12-07T00:40:05Z
+2026-12-07T00:40:13Z,c7bd9abc529347daa96b4268f0fa8c77,2026-12-07T02:10:00Z,Denver Nuggets,Sacramento Kings,betfair_ex_eu,h2h,Sacramento Kings,,,740,2026-12-07T00:40:05Z
+2026-12-07T00:40:13Z,c7bd9abc529347daa96b4268f0fa8c77,2026-12-07T02:10:00Z,Denver Nuggets,Sacramento Kings,betfair_ex_eu,h2h_lay,Denver Nuggets,,,-714,2026-12-07T00:40:05Z
+2026-12-07T00:40:13Z,c7bd9abc529347daa96b4268f0fa8c77,2026-12-07T02:10:00Z,Denver Nuggets,Sacramento Kings,betfair_ex_eu,h2h_lay,Sacramento Kings,,,760,2026-12-07T00:40:05Z
+2026-12-07T00:40:13Z,c7bd9abc529347daa96b4268f0fa8c77,2026-12-07T02:10:00Z,Denver Nuggets,Sacramento Kings,betsson,h2h,Denver Nuggets,,,-909,2026-12-07T00:39:39Z
+2026-12-07T00:40:13Z,c7bd9abc529347daa96b4268f0fa8c77,2026-12-07T02:10:00Z,Denver Nuggets,Sacramento Kings,betsson,h2h,Sacramento Kings,,,500,2026-12-07T00:39:39Z
+2026-12-07T00:40:13Z,c7bd9abc529347daa96b4268f0fa8c77,2026-12-07T02:10:00Z,Denver Nuggets,Sacramento Kings,betsson,totals,Over,,230.5,-114,2026-12-07T00:39:39Z
+2026-12-07T00:40:13Z,c7bd9abc529347daa96b4268f0fa8c77,2026-12-07T02:10:00Z,Denver Nuggets,Sacramento Kings,betsson,totals,Under,,230.5,-114,2026-12-07T00:39:39Z
+2026-12-07T00:40:13Z,c7bd9abc529347daa96b4268f0fa8c77,2026-12-07T02:10:00Z,Denver Nuggets,Sacramento Kings,nordicbet,h2h,Denver Nuggets,,,-909,2026-12-07T00:39:42Z
+2026-12-07T00:40:13Z,c7bd9abc529347daa96b4268f0fa8c77,2026-12-07T02:10:00Z,Denver Nuggets,Sacramento Kings,nordicbet,h2h,Sacramento Kings,,,500,2026-12-07T00:39:42Z
+2026-12-07T00:40:13Z,c7bd9abc529347daa96b4268f0fa8c77,2026-12-07T02:10:00Z,Denver Nuggets,Sacramento Kings,nordicbet,totals,Over,,230.5,-114,2026-12-07T00:39:42Z
+2026-12-07T00:40:13Z,c7bd9abc529347daa96b4268f0fa8c77,2026-12-07T02:10:00Z,Denver Nuggets,Sacramento Kings,nordicbet,totals,Under,,230.5,-114,2026-12-07T00:39:42Z
+2026-12-07T00:40:13Z,c7bd9abc529347daa96b4268f0fa8c77,2026-12-07T02:10:00Z,Denver Nuggets,Sacramento Kings,draftkings,h2h,Denver Nuggets,,,-880,2026-12-07T00:39:55Z
+2026-12-07T00:40:13Z,c7bd9abc529347daa96b4268f0fa8c77,2026-12-07T02:10:00Z,Denver Nuggets,Sacramento Kings,draftkings,h2h,Sacramento Kings,,,600,2026-12-07T00:39:55Z
+2026-12-07T00:40:13Z,c7bd9abc529347daa96b4268f0fa8c77,2026-12-07T02:10:00Z,Denver Nuggets,Sacramento Kings,draftkings,spreads,Denver Nuggets,,-14.5,-112,2026-12-07T00:39:55Z
+2026-12-07T00:40:13Z,c7bd9abc529347daa96b4268f0fa8c77,2026-12-07T02:10:00Z,Denver Nuggets,Sacramento Kings,draftkings,spreads,Sacramento Kings,,14.5,-108,2026-12-07T00:39:55Z
+2026-12-07T00:40:13Z,c7bd9abc529347daa96b4268f0fa8c77,2026-12-07T02:10:00Z,Denver Nuggets,Sacramento Kings,draftkings,totals,Over,,230.5,-112,2026-12-07T00:39:55Z
+2026-12-07T00:40:13Z,c7bd9abc529347daa96b4268f0fa8c77,2026-12-07T02:10:00Z,Denver Nuggets,Sacramento Kings,draftkings,totals,Under,,230.5,-108,2026-12-07T00:39:55Z
+2026-12-07T00:40:13Z,c7bd9abc529347daa96b4268f0fa8c77,2026-12-07T02:10:00Z,Denver Nuggets,Sacramento Kings,williamhill_us,h2h,Denver Nuggets,,,-900,2026-12-07T00:40:05Z
+2026-12-07T00:40:13Z,c7bd9abc529347daa96b4268f0fa8c77,2026-12-07T02:10:00Z,Denver Nuggets,Sacramento Kings,williamhill_us,h2h,Sacramento Kings,,,600,2026-12-07T00:40:05Z
+2026-12-07T00:40:13Z,c7bd9abc529347daa96b4268f0fa8c77,2026-12-07T02:10:00Z,Denver Nuggets,Sacramento Kings,williamhill_us,spreads,Denver Nuggets,,-15.0,-105,2026-12-07T00:40:05Z
+2026-12-07T00:40:13Z,c7bd9abc529347daa96b4268f0fa8c77,2026-12-07T02:10:00Z,Denver Nuggets,Sacramento Kings,williamhill_us,spreads,Sacramento Kings,,15.0,-115,2026-12-07T00:40:05Z
+2026-12-07T00:40:13Z,c7bd9abc529347daa96b4268f0fa8c77,2026-12-07T02:10:00Z,Denver Nuggets,Sacramento Kings,williamhill_us,totals,Over,,230.5,-115,2026-12-07T00:40:05Z
+2026-12-07T00:40:13Z,c7bd9abc529347daa96b4268f0fa8c77,2026-12-07T02:10:00Z,Denver Nuggets,Sacramento Kings,williamhill_us,totals,Under,,230.5,-105,2026-12-07T00:40:05Z
+2026-12-07T00:40:13Z,c7bd9abc529347daa96b4268f0fa8c77,2026-12-07T02:10:00Z,Denver Nuggets,Sacramento Kings,bovada,h2h,Denver Nuggets,,,-950,2026-12-07T00:39:38Z
+2026-12-07T00:40:13Z,c7bd9abc529347daa96b4268f0fa8c77,2026-12-07T02:10:00Z,Denver Nuggets,Sacramento Kings,bovada,h2h,Sacramento Kings,,,600,2026-12-07T00:39:38Z
+2026-12-07T00:40:13Z,c7bd9abc529347daa96b4268f0fa8c77,2026-12-07T02:10:00Z,Denver Nuggets,Sacramento Kings,bovada,spreads,Denver Nuggets,,-15.0,-105,2026-12-07T00:39:38Z
+2026-12-07T00:40:13Z,c7bd9abc529347daa96b4268f0fa8c77,2026-12-07T02:10:00Z,Denver Nuggets,Sacramento Kings,bovada,spreads,Sacramento Kings,,15.0,-115,2026-12-07T00:39:38Z
+2026-12-07T00:40:13Z,c7bd9abc529347daa96b4268f0fa8c77,2026-12-07T02:10:00Z,Denver Nuggets,Sacramento Kings,bovada,totals,Over,,230.5,-110,2026-12-07T00:39:38Z
+2026-12-07T00:40:13Z,c7bd9abc529347daa96b4268f0fa8c77,2026-12-07T02:10:00Z,Denver Nuggets,Sacramento Kings,bovada,totals,Under,,230.5,-110,2026-12-07T00:39:38Z
+2026-12-07T00:40:13Z,c7bd9abc529347daa96b4268f0fa8c77,2026-12-07T02:10:00Z,Denver Nuggets,Sacramento Kings,onexbet,h2h,Denver Nuggets,,,-847,2026-12-07T00:40:06Z
+2026-12-07T00:40:13Z,c7bd9abc529347daa96b4268f0fa8c77,2026-12-07T02:10:00Z,Denver Nuggets,Sacramento Kings,onexbet,h2h,Sacramento Kings,,,605,2026-12-07T00:40:06Z
+2026-12-07T00:40:13Z,c7bd9abc529347daa96b4268f0fa8c77,2026-12-07T02:10:00Z,Denver Nuggets,Sacramento Kings,onexbet,spreads,Denver Nuggets,,-14.5,-109,2026-12-07T00:40:06Z
+2026-12-07T00:40:13Z,c7bd9abc529347daa96b4268f0fa8c77,2026-12-07T02:10:00Z,Denver Nuggets,Sacramento Kings,onexbet,spreads,Sacramento Kings,,14.5,-106,2026-12-07T00:40:06Z
+2026-12-07T00:40:13Z,c7bd9abc529347daa96b4268f0fa8c77,2026-12-07T02:10:00Z,Denver Nuggets,Sacramento Kings,onexbet,totals,Over,,230.5,-109,2026-12-07T00:40:06Z
+2026-12-07T00:40:13Z,c7bd9abc529347daa96b4268f0fa8c77,2026-12-07T02:10:00Z,Denver Nuggets,Sacramento Kings,onexbet,totals,Under,,230.5,-106,2026-12-07T00:40:06Z
+2026-12-07T00:40:13Z,c7bd9abc529347daa96b4268f0fa8c77,2026-12-07T02:10:00Z,Denver Nuggets,Sacramento Kings,gtbets,h2h,Denver Nuggets,,,-855,2026-12-07T00:39:33Z
+2026-12-07T00:40:13Z,c7bd9abc529347daa96b4268f0fa8c77,2026-12-07T02:10:00Z,Denver Nuggets,Sacramento Kings,gtbets,h2h,Sacramento Kings,,,605,2026-12-07T00:39:33Z
+2026-12-07T00:40:13Z,c7bd9abc529347daa96b4268f0fa8c77,2026-12-07T02:10:00Z,Denver Nuggets,Sacramento Kings,gtbets,spreads,Denver Nuggets,,-14.5,-109,2026-12-07T00:39:33Z
+2026-12-07T00:40:13Z,c7bd9abc529347daa96b4268f0fa8c77,2026-12-07T02:10:00Z,Denver Nuggets,Sacramento Kings,gtbets,spreads,Sacramento Kings,,14.5,-109,2026-12-07T00:39:33Z
+2026-12-07T00:40:13Z,c7bd9abc529347daa96b4268f0fa8c77,2026-12-07T02:10:00Z,Denver Nuggets,Sacramento Kings,gtbets,totals,Over,,230.5,-109,2026-12-07T00:39:33Z
+2026-12-07T00:40:13Z,c7bd9abc529347daa96b4268f0fa8c77,2026-12-07T02:10:00Z,Denver Nuggets,Sacramento Kings,gtbets,totals,Under,,230.5,-109,2026-12-07T00:39:33Z
+2026-12-07T00:40:13Z,c7bd9abc529347daa96b4268f0fa8c77,2026-12-07T02:10:00Z,Denver Nuggets,Sacramento Kings,betmgm,h2h,Denver Nuggets,,,-900,2026-12-07T00:40:05Z
+2026-12-07T00:40:13Z,c7bd9abc529347daa96b4268f0fa8c77,2026-12-07T02:10:00Z,Denver Nuggets,Sacramento Kings,betmgm,h2h,Sacramento Kings,,,650,2026-12-07T00:40:05Z
+2026-12-07T00:40:13Z,c7bd9abc529347daa96b4268f0fa8c77,2026-12-07T02:10:00Z,Denver Nuggets,Sacramento Kings,betmgm,spreads,Denver Nuggets,,-14.5,-110,2026-12-07T00:40:05Z
+2026-12-07T00:40:13Z,c7bd9abc529347daa96b4268f0fa8c77,2026-12-07T02:10:00Z,Denver Nuggets,Sacramento Kings,betmgm,spreads,Sacramento Kings,,14.5,-108,2026-12-07T00:40:05Z
+2026-12-07T00:40:13Z,c7bd9abc529347daa96b4268f0fa8c77,2026-12-07T02:10:00Z,Denver Nuggets,Sacramento Kings,betmgm,totals,Over,,230.5,-110,2026-12-07T00:40:05Z
+2026-12-07T00:40:13Z,c7bd9abc529347daa96b4268f0fa8c77,2026-12-07T02:10:00Z,Denver Nuggets,Sacramento Kings,betmgm,totals,Under,,230.5,-108,2026-12-07T00:40:05Z
+2026-12-07T00:40:13Z,c7bd9abc529347daa96b4268f0fa8c77,2026-12-07T02:10:00Z,Denver Nuggets,Sacramento Kings,fanatics,h2h,Denver Nuggets,,,-1000,2026-12-07T00:39:33Z
+2026-12-07T00:40:13Z,c7bd9abc529347daa96b4268f0fa8c77,2026-12-07T02:10:00Z,Denver Nuggets,Sacramento Kings,fanatics,h2h,Sacramento Kings,,,650,2026-12-07T00:39:33Z
+2026-12-07T00:40:13Z,c7bd9abc529347daa96b4268f0fa8c77,2026-12-07T02:10:00Z,Denver Nuggets,Sacramento Kings,fanatics,spreads,Denver Nuggets,,-14.5,-115,2026-12-07T00:39:33Z
+2026-12-07T00:40:13Z,c7bd9abc529347daa96b4268f0fa8c77,2026-12-07T02:10:00Z,Denver Nuggets,Sacramento Kings,fanatics,spreads,Sacramento Kings,,14.5,-105,2026-12-07T00:39:33Z
+2026-12-07T00:40:13Z,c7bd9abc529347daa96b4268f0fa8c77,2026-12-07T02:10:00Z,Denver Nuggets,Sacramento Kings,fanatics,totals,Over,,230.5,-115,2026-12-07T00:39:33Z
+2026-12-07T00:40:13Z,c7bd9abc529347daa96b4268f0fa8c77,2026-12-07T02:10:00Z,Denver Nuggets,Sacramento Kings,fanatics,totals,Under,,230.5,-105,2026-12-07T00:39:33Z
+2026-12-07T00:40:13Z,c7bd9abc529347daa96b4268f0fa8c77,2026-12-07T02:10:00Z,Denver Nuggets,Sacramento Kings,lowvig,h2h,Denver Nuggets,,,-834,2026-12-07T00:39:45Z
+2026-12-07T00:40:13Z,c7bd9abc529347daa96b4268f0fa8c77,2026-12-07T02:10:00Z,Denver Nuggets,Sacramento Kings,lowvig,h2h,Sacramento Kings,,,603,2026-12-07T00:39:45Z
+2026-12-07T00:40:13Z,c7bd9abc529347daa96b4268f0fa8c77,2026-12-07T02:10:00Z,Denver Nuggets,Sacramento Kings,lowvig,spreads,Denver Nuggets,,-14.5,-106,2026-12-07T00:39:45Z
+2026-12-07T00:40:13Z,c7bd9abc529347daa96b4268f0fa8c77,2026-12-07T02:10:00Z,Denver Nuggets,Sacramento Kings,lowvig,spreads,Sacramento Kings,,14.5,-106,2026-12-07T00:39:45Z
+2026-12-07T00:40:13Z,c7bd9abc529347daa96b4268f0fa8c77,2026-12-07T02:10:00Z,Denver Nuggets,Sacramento Kings,lowvig,totals,Over,,230.0,-113,2026-12-07T00:39:45Z
+2026-12-07T00:40:13Z,c7bd9abc529347daa96b4268f0fa8c77,2026-12-07T02:10:00Z,Denver Nuggets,Sacramento Kings,lowvig,totals,Under,,230.0,-102,2026-12-07T00:39:45Z
+2026-12-07T00:40:13Z,c7bd9abc529347daa96b4268f0fa8c77,2026-12-07T02:10:00Z,Denver Nuggets,Sacramento Kings,betonlineag,h2h,Denver Nuggets,,,-850,2026-12-07T00:39:37Z
+2026-12-07T00:40:13Z,c7bd9abc529347daa96b4268f0fa8c77,2026-12-07T02:10:00Z,Denver Nuggets,Sacramento Kings,betonlineag,h2h,Sacramento Kings,,,586,2026-12-07T00:39:37Z
+2026-12-07T00:40:13Z,c7bd9abc529347daa96b4268f0fa8c77,2026-12-07T02:10:00Z,Denver Nuggets,Sacramento Kings,betonlineag,spreads,Denver Nuggets,,-14.5,-110,2026-12-07T00:39:37Z
+2026-12-07T00:40:13Z,c7bd9abc529347daa96b4268f0fa8c77,2026-12-07T02:10:00Z,Denver Nuggets,Sacramento Kings,betonlineag,spreads,Sacramento Kings,,14.5,-110,2026-12-07T00:39:37Z
+2026-12-07T00:40:13Z,c7bd9abc529347daa96b4268f0fa8c77,2026-12-07T02:10:00Z,Denver Nuggets,Sacramento Kings,betonlineag,totals,Over,,230.0,-115,2026-12-07T00:39:37Z
+2026-12-07T00:40:13Z,c7bd9abc529347daa96b4268f0fa8c77,2026-12-07T02:10:00Z,Denver Nuggets,Sacramento Kings,betonlineag,totals,Under,,230.0,-105,2026-12-07T00:39:37Z
+2026-12-07T00:40:13Z,c7bd9abc529347daa96b4268f0fa8c77,2026-12-07T02:10:00Z,Denver Nuggets,Sacramento Kings,unibet_se,h2h,Denver Nuggets,,,-770,2026-12-07T00:39:41Z
+2026-12-07T00:40:13Z,c7bd9abc529347daa96b4268f0fa8c77,2026-12-07T02:10:00Z,Denver Nuggets,Sacramento Kings,unibet_se,h2h,Sacramento Kings,,,540,2026-12-07T00:39:41Z
+2026-12-07T00:40:13Z,c7bd9abc529347daa96b4268f0fa8c77,2026-12-07T02:10:00Z,Denver Nuggets,Sacramento Kings,unibet_se,spreads,Denver Nuggets,,-14.5,-114,2026-12-07T00:39:41Z
+2026-12-07T00:40:13Z,c7bd9abc529347daa96b4268f0fa8c77,2026-12-07T02:10:00Z,Denver Nuggets,Sacramento Kings,unibet_se,spreads,Sacramento Kings,,14.5,-108,2026-12-07T00:39:41Z
+2026-12-07T00:40:13Z,c7bd9abc529347daa96b4268f0fa8c77,2026-12-07T02:10:00Z,Denver Nuggets,Sacramento Kings,betrivers,h2h,Denver Nuggets,,,-835,2026-12-07T00:39:45Z
+2026-12-07T00:40:13Z,c7bd9abc529347daa96b4268f0fa8c77,2026-12-07T02:10:00Z,Denver Nuggets,Sacramento Kings,betrivers,h2h,Sacramento Kings,,,540,2026-12-07T00:39:45Z
+2026-12-07T00:40:13Z,c7bd9abc529347daa96b4268f0fa8c77,2026-12-07T02:10:00Z,Denver Nuggets,Sacramento Kings,betrivers,spreads,Denver Nuggets,,-14.5,-114,2026-12-07T00:39:45Z
+2026-12-07T00:40:13Z,c7bd9abc529347daa96b4268f0fa8c77,2026-12-07T02:10:00Z,Denver Nuggets,Sacramento Kings,betrivers,spreads,Sacramento Kings,,14.5,-108,2026-12-07T00:39:45Z
+2026-12-07T00:40:13Z,c7bd9abc529347daa96b4268f0fa8c77,2026-12-07T02:10:00Z,Denver Nuggets,Sacramento Kings,betrivers,totals,Over,,230.5,-115,2026-12-07T00:39:45Z
+2026-12-07T00:40:13Z,c7bd9abc529347daa96b4268f0fa8c77,2026-12-07T02:10:00Z,Denver Nuggets,Sacramento Kings,betrivers,totals,Under,,230.5,-107,2026-12-07T00:39:45Z
+2026-12-07T00:40:13Z,c7bd9abc529347daa96b4268f0fa8c77,2026-12-07T02:10:00Z,Denver Nuggets,Sacramento Kings,unibet_nl,h2h,Denver Nuggets,,,-770,2026-12-07T00:40:06Z
+2026-12-07T00:40:13Z,c7bd9abc529347daa96b4268f0fa8c77,2026-12-07T02:10:00Z,Denver Nuggets,Sacramento Kings,unibet_nl,h2h,Sacramento Kings,,,540,2026-12-07T00:40:06Z
+2026-12-07T00:40:13Z,c7bd9abc529347daa96b4268f0fa8c77,2026-12-07T02:10:00Z,Denver Nuggets,Sacramento Kings,unibet_nl,spreads,Denver Nuggets,,-14.5,-114,2026-12-07T00:40:06Z
+2026-12-07T00:40:13Z,c7bd9abc529347daa96b4268f0fa8c77,2026-12-07T02:10:00Z,Denver Nuggets,Sacramento Kings,unibet_nl,spreads,Sacramento Kings,,14.5,-108,2026-12-07T00:40:06Z
+2026-12-07T00:40:13Z,c7bd9abc529347daa96b4268f0fa8c77,2026-12-07T02:10:00Z,Denver Nuggets,Sacramento Kings,unibet_nl,totals,Over,,230.5,-115,2026-12-07T00:40:06Z
+2026-12-07T00:40:13Z,c7bd9abc529347daa96b4268f0fa8c77,2026-12-07T02:10:00Z,Denver Nuggets,Sacramento Kings,unibet_nl,totals,Under,,230.5,-107,2026-12-07T00:40:06Z
+2026-12-07T00:40:13Z,c7bd9abc529347daa96b4268f0fa8c77,2026-12-07T02:10:00Z,Denver Nuggets,Sacramento Kings,pmu_fr,h2h,Denver Nuggets,,,-1250,2026-12-07T00:39:39Z
+2026-12-07T00:40:13Z,c7bd9abc529347daa96b4268f0fa8c77,2026-12-07T02:10:00Z,Denver Nuggets,Sacramento Kings,pmu_fr,h2h,Sacramento Kings,,,500,2026-12-07T00:39:39Z
+2026-12-07T00:40:13Z,c7bd9abc529347daa96b4268f0fa8c77,2026-12-07T02:10:00Z,Denver Nuggets,Sacramento Kings,pmu_fr,totals,Over,,230.5,-148,2026-12-07T00:39:39Z
+2026-12-07T00:40:13Z,c7bd9abc529347daa96b4268f0fa8c77,2026-12-07T02:10:00Z,Denver Nuggets,Sacramento Kings,pmu_fr,totals,Under,,230.5,-134,2026-12-07T00:39:39Z
+2026-12-07T00:40:13Z,c7bd9abc529347daa96b4268f0fa8c77,2026-12-07T02:10:00Z,Denver Nuggets,Sacramento Kings,leovegas_se,h2h,Denver Nuggets,,,-910,2026-12-07T00:39:33Z
+2026-12-07T00:40:13Z,c7bd9abc529347daa96b4268f0fa8c77,2026-12-07T02:10:00Z,Denver Nuggets,Sacramento Kings,leovegas_se,h2h,Sacramento Kings,,,540,2026-12-07T00:39:33Z
+2026-12-07T00:40:13Z,c7bd9abc529347daa96b4268f0fa8c77,2026-12-07T02:10:00Z,Denver Nuggets,Sacramento Kings,leovegas_se,spreads,Denver Nuggets,,-14.5,-117,2026-12-07T00:39:33Z
+2026-12-07T00:40:13Z,c7bd9abc529347daa96b4268f0fa8c77,2026-12-07T02:10:00Z,Denver Nuggets,Sacramento Kings,leovegas_se,spreads,Sacramento Kings,,14.5,-109,2026-12-07T00:39:33Z
+2026-12-07T00:40:13Z,c7bd9abc529347daa96b4268f0fa8c77,2026-12-07T02:10:00Z,Denver Nuggets,Sacramento Kings,tipico_de,h2h,Denver Nuggets,,,-1250,2026-12-07T00:39:58Z
+2026-12-07T00:40:13Z,c7bd9abc529347daa96b4268f0fa8c77,2026-12-07T02:10:00Z,Denver Nuggets,Sacramento Kings,tipico_de,h2h,Sacramento Kings,,,620,2026-12-07T00:39:58Z
+2026-12-07T00:40:13Z,c7bd9abc529347daa96b4268f0fa8c77,2026-12-07T02:10:00Z,Denver Nuggets,Sacramento Kings,tipico_de,spreads,Denver Nuggets,,-15.5,-105,2026-12-07T00:39:58Z
+2026-12-07T00:40:13Z,c7bd9abc529347daa96b4268f0fa8c77,2026-12-07T02:10:00Z,Denver Nuggets,Sacramento Kings,tipico_de,spreads,Sacramento Kings,,15.5,-133,2026-12-07T00:39:58Z
+2026-12-07T00:40:13Z,c7bd9abc529347daa96b4268f0fa8c77,2026-12-07T02:10:00Z,Denver Nuggets,Sacramento Kings,tipico_de,totals,Over,,229.5,-130,2026-12-07T00:39:58Z
+2026-12-07T00:40:13Z,c7bd9abc529347daa96b4268f0fa8c77,2026-12-07T02:10:00Z,Denver Nuggets,Sacramento Kings,tipico_de,totals,Under,,229.5,-108,2026-12-07T00:39:58Z
+2026-12-07T00:40:13Z,c7bd9abc529347daa96b4268f0fa8c77,2026-12-07T02:10:00Z,Denver Nuggets,Sacramento Kings,marathonbet,h2h,Denver Nuggets,,,-1020,2026-12-07T00:39:29Z
+2026-12-07T00:40:13Z,c7bd9abc529347daa96b4268f0fa8c77,2026-12-07T02:10:00Z,Denver Nuggets,Sacramento Kings,marathonbet,h2h,Sacramento Kings,,,590,2026-12-07T00:39:29Z
+2026-12-07T00:40:13Z,c7bd9abc529347daa96b4268f0fa8c77,2026-12-07T02:10:00Z,Denver Nuggets,Sacramento Kings,marathonbet,spreads,Denver Nuggets,,-14.5,-114,2026-12-07T00:39:29Z
+2026-12-07T00:40:13Z,c7bd9abc529347daa96b4268f0fa8c77,2026-12-07T02:10:00Z,Denver Nuggets,Sacramento Kings,marathonbet,spreads,Sacramento Kings,,14.5,-114,2026-12-07T00:39:29Z
+2026-12-07T00:40:13Z,c7bd9abc529347daa96b4268f0fa8c77,2026-12-07T02:10:00Z,Denver Nuggets,Sacramento Kings,marathonbet,totals,Over,,231.5,-111,2026-12-07T00:39:29Z
+2026-12-07T00:40:13Z,c7bd9abc529347daa96b4268f0fa8c77,2026-12-07T02:10:00Z,Denver Nuggets,Sacramento Kings,marathonbet,totals,Under,,231.5,-115,2026-12-07T00:39:29Z
+2026-12-07T00:40:13Z,c7bd9abc529347daa96b4268f0fa8c77,2026-12-07T02:10:00Z,Denver Nuggets,Sacramento Kings,matchbook,h2h,Denver Nuggets,,,-769,2026-12-07T00:40:12Z
+2026-12-07T00:40:13Z,c7bd9abc529347daa96b4268f0fa8c77,2026-12-07T02:10:00Z,Denver Nuggets,Sacramento Kings,matchbook,h2h,Sacramento Kings,,,740,2026-12-07T00:40:12Z
+2026-12-07T00:40:13Z,c7bd9abc529347daa96b4268f0fa8c77,2026-12-07T02:10:00Z,Denver Nuggets,Sacramento Kings,matchbook,h2h_lay,Denver Nuggets,,,-714,2026-12-07T00:40:12Z
+2026-12-07T00:40:13Z,c7bd9abc529347daa96b4268f0fa8c77,2026-12-07T02:10:00Z,Denver Nuggets,Sacramento Kings,matchbook,h2h_lay,Sacramento Kings,,,760,2026-12-07T00:40:12Z
+2026-12-07T00:40:13Z,c7bd9abc529347daa96b4268f0fa8c77,2026-12-07T02:10:00Z,Denver Nuggets,Sacramento Kings,matchbook,spreads,Denver Nuggets,,-15.0,-101,2026-12-07T00:40:12Z
+2026-12-07T00:40:13Z,c7bd9abc529347daa96b4268f0fa8c77,2026-12-07T02:10:00Z,Denver Nuggets,Sacramento Kings,matchbook,spreads,Sacramento Kings,,15.0,-105,2026-12-07T00:40:12Z
+2026-12-07T00:40:13Z,c7bd9abc529347daa96b4268f0fa8c77,2026-12-07T02:10:00Z,Denver Nuggets,Sacramento Kings,matchbook,totals,Over,,230.5,-108,2026-12-07T00:40:12Z
+2026-12-07T00:40:13Z,c7bd9abc529347daa96b4268f0fa8c77,2026-12-07T02:10:00Z,Denver Nuggets,Sacramento Kings,matchbook,totals,Under,,230.5,100,2026-12-07T00:40:12Z
+2026-12-07T00:40:13Z,c7bd9abc529347daa96b4268f0fa8c77,2026-12-07T02:10:00Z,Denver Nuggets,Sacramento Kings,betus,h2h,Denver Nuggets,,,-850,2026-12-07T00:40:05Z
+2026-12-07T00:40:13Z,c7bd9abc529347daa96b4268f0fa8c77,2026-12-07T02:10:00Z,Denver Nuggets,Sacramento Kings,betus,h2h,Sacramento Kings,,,580,2026-12-07T00:40:05Z
+2026-12-07T00:40:13Z,c7bd9abc529347daa96b4268f0fa8c77,2026-12-07T02:10:00Z,Denver Nuggets,Sacramento Kings,betus,spreads,Denver Nuggets,,-14.5,-110,2026-12-07T00:40:05Z
+2026-12-07T00:40:13Z,c7bd9abc529347daa96b4268f0fa8c77,2026-12-07T02:10:00Z,Denver Nuggets,Sacramento Kings,betus,spreads,Sacramento Kings,,14.5,-110,2026-12-07T00:40:05Z
+2026-12-07T00:40:13Z,c7bd9abc529347daa96b4268f0fa8c77,2026-12-07T02:10:00Z,Denver Nuggets,Sacramento Kings,betus,totals,Over,,231.0,-110,2026-12-07T00:40:05Z
+2026-12-07T00:40:13Z,c7bd9abc529347daa96b4268f0fa8c77,2026-12-07T02:10:00Z,Denver Nuggets,Sacramento Kings,betus,totals,Under,,231.0,-110,2026-12-07T00:40:05Z
+2026-12-07T00:40:13Z,c7bd9abc529347daa96b4268f0fa8c77,2026-12-07T02:10:00Z,Denver Nuggets,Sacramento Kings,circasports,h2h,Denver Nuggets,,,-900,2026-12-07T00:40:05Z
+2026-12-07T00:40:13Z,c7bd9abc529347daa96b4268f0fa8c77,2026-12-07T02:10:00Z,Denver Nuggets,Sacramento Kings,circasports,h2h,Sacramento Kings,,,625,2026-12-07T00:40:05Z
+2026-12-07T00:40:13Z,c7bd9abc529347daa96b4268f0fa8c77,2026-12-07T02:10:00Z,Denver Nuggets,Sacramento Kings,circasports,spreads,Denver Nuggets,,-14.0,-115,2026-12-07T00:40:05Z
+2026-12-07T00:40:13Z,c7bd9abc529347daa96b4268f0fa8c77,2026-12-07T02:10:00Z,Denver Nuggets,Sacramento Kings,circasports,spreads,Sacramento Kings,,14.0,-105,2026-12-07T00:40:05Z
+2026-12-07T00:40:13Z,c7bd9abc529347daa96b4268f0fa8c77,2026-12-07T02:10:00Z,Denver Nuggets,Sacramento Kings,circasports,totals,Over,,231.0,-110,2026-12-07T00:40:05Z
+2026-12-07T00:40:13Z,c7bd9abc529347daa96b4268f0fa8c77,2026-12-07T02:10:00Z,Denver Nuggets,Sacramento Kings,circasports,totals,Under,,231.0,-110,2026-12-07T00:40:05Z
+2026-12-07T00:40:13Z,c7bd9abc529347daa96b4268f0fa8c77,2026-12-07T02:10:00Z,Denver Nuggets,Sacramento Kings,mybookieag,h2h,Denver Nuggets,,,-901,2026-12-07T00:39:33Z
+2026-12-07T00:40:13Z,c7bd9abc529347daa96b4268f0fa8c77,2026-12-07T02:10:00Z,Denver Nuggets,Sacramento Kings,mybookieag,h2h,Sacramento Kings,,,610,2026-12-07T00:39:33Z
+2026-12-07T00:40:13Z,c7bd9abc529347daa96b4268f0fa8c77,2026-12-07T02:10:00Z,Denver Nuggets,Sacramento Kings,mybookieag,spreads,Denver Nuggets,,-14.5,-110,2026-12-07T00:39:33Z
+2026-12-07T00:40:13Z,c7bd9abc529347daa96b4268f0fa8c77,2026-12-07T02:10:00Z,Denver Nuggets,Sacramento Kings,mybookieag,spreads,Sacramento Kings,,14.5,-110,2026-12-07T00:39:33Z
+2026-12-07T00:40:13Z,c7bd9abc529347daa96b4268f0fa8c77,2026-12-07T02:10:00Z,Denver Nuggets,Sacramento Kings,mybookieag,totals,Over,,231.0,-110,2026-12-07T00:39:33Z
+2026-12-07T00:40:13Z,c7bd9abc529347daa96b4268f0fa8c77,2026-12-07T02:10:00Z,Denver Nuggets,Sacramento Kings,mybookieag,totals,Under,,231.0,-110,2026-12-07T00:39:33Z
+2026-12-07T00:40:13Z,c7bd9abc529347daa96b4268f0fa8c77,2026-12-07T02:10:00Z,Denver Nuggets,Sacramento Kings,betanysports,h2h,Denver Nuggets,,,-950,2026-12-07T00:39:39Z
+2026-12-07T00:40:13Z,c7bd9abc529347daa96b4268f0fa8c77,2026-12-07T02:10:00Z,Denver Nuggets,Sacramento Kings,betanysports,h2h,Sacramento Kings,,,625,2026-12-07T00:39:39Z
+2026-12-07T00:40:13Z,c7bd9abc529347daa96b4268f0fa8c77,2026-12-07T02:10:00Z,Denver Nuggets,Sacramento Kings,betanysports,spreads,Denver Nuggets,,-14.5,-110,2026-12-07T00:39:39Z
+2026-12-07T00:40:13Z,c7bd9abc529347daa96b4268f0fa8c77,2026-12-07T02:10:00Z,Denver Nuggets,Sacramento Kings,betanysports,spreads,Sacramento Kings,,14.5,-110,2026-12-07T00:39:39Z
+2026-12-07T00:40:13Z,c7bd9abc529347daa96b4268f0fa8c77,2026-12-07T02:10:00Z,Denver Nuggets,Sacramento Kings,betanysports,totals,Over,,230.5,-110,2026-12-07T00:39:39Z
+2026-12-07T00:40:13Z,c7bd9abc529347daa96b4268f0fa8c77,2026-12-07T02:10:00Z,Denver Nuggets,Sacramento Kings,betanysports,totals,Under,,230.5,-110,2026-12-07T00:39:39Z
+2026-12-07T00:40:13Z,c7bd9abc529347daa96b4268f0fa8c77,2026-12-07T02:10:00Z,Denver Nuggets,Sacramento Kings,pinnacle,h2h,Denver Nuggets,,,-893,2026-12-07T00:40:05Z
+2026-12-07T00:40:13Z,c7bd9abc529347daa96b4268f0fa8c77,2026-12-07T02:10:00Z,Denver Nuggets,Sacramento Kings,pinnacle,h2h,Sacramento Kings,,,655,2026-12-07T00:40:05Z
+2026-12-07T00:40:13Z,c7bd9abc529347daa96b4268f0fa8c77,2026-12-07T02:10:00Z,Denver Nuggets,Sacramento Kings,pinnacle,spreads,Denver Nuggets,,-15.0,-101,2026-12-07T00:40:05Z
+2026-12-07T00:40:13Z,c7bd9abc529347daa96b4268f0fa8c77,2026-12-07T02:10:00Z,Denver Nuggets,Sacramento Kings,pinnacle,spreads,Sacramento Kings,,15.0,-109,2026-12-07T00:40:05Z
+2026-12-07T00:40:13Z,c7bd9abc529347daa96b4268f0fa8c77,2026-12-07T02:10:00Z,Denver Nuggets,Sacramento Kings,pinnacle,totals,Over,,231.0,-104,2026-12-07T00:40:05Z
+2026-12-07T00:40:13Z,c7bd9abc529347daa96b4268f0fa8c77,2026-12-07T02:10:00Z,Denver Nuggets,Sacramento Kings,pinnacle,totals,Under,,231.0,-108,2026-12-07T00:40:05Z
+2026-12-07T00:40:13Z,c7bd9abc529347daa96b4268f0fa8c77,2026-12-07T02:10:00Z,Denver Nuggets,Sacramento Kings,everygame,h2h,Denver Nuggets,,,-900,2026-12-07T00:37:14Z
+2026-12-07T00:40:13Z,c7bd9abc529347daa96b4268f0fa8c77,2026-12-07T02:10:00Z,Denver Nuggets,Sacramento Kings,everygame,h2h,Sacramento Kings,,,600,2026-12-07T00:37:14Z
+2026-12-07T00:40:13Z,c7bd9abc529347daa96b4268f0fa8c77,2026-12-07T02:10:00Z,Denver Nuggets,Sacramento Kings,everygame,spreads,Denver Nuggets,,-14.0,-115,2026-12-07T00:37:14Z
+2026-12-07T00:40:13Z,c7bd9abc529347daa96b4268f0fa8c77,2026-12-07T02:10:00Z,Denver Nuggets,Sacramento Kings,everygame,spreads,Sacramento Kings,,14.0,-105,2026-12-07T00:37:14Z
+2026-12-07T00:40:13Z,c7bd9abc529347daa96b4268f0fa8c77,2026-12-07T02:10:00Z,Denver Nuggets,Sacramento Kings,everygame,totals,Over,,230.5,-110,2026-12-07T00:37:14Z
+2026-12-07T00:40:13Z,c7bd9abc529347daa96b4268f0fa8c77,2026-12-07T02:10:00Z,Denver Nuggets,Sacramento Kings,everygame,totals,Under,,230.5,-110,2026-12-07T00:37:14Z

@@ -110414,3 +110414,759 @@ snapshot_utc,event_id,commence_time,home_team,away_team,book,market,outcome,play
 2026-12-06T00:34:55Z,c7bd9abc529347daa96b4268f0fa8c77,2026-12-07T02:10:00Z,Denver Nuggets,Sacramento Kings,betrivers,player_threes,Under,De'Andre Hunter,1.5,125,2026-12-06T00:33:56Z
 2026-12-06T00:34:55Z,c7bd9abc529347daa96b4268f0fa8c77,2026-12-07T02:10:00Z,Denver Nuggets,Sacramento Kings,betrivers,player_threes,Over,Jamal Murray,2.5,-112,2026-12-06T00:33:56Z
 2026-12-06T00:34:55Z,c7bd9abc529347daa96b4268f0fa8c77,2026-12-07T02:10:00Z,Denver Nuggets,Sacramento Kings,betrivers,player_threes,Under,Jamal Murray,2.5,-122,2026-12-06T00:33:56Z
+2026-12-07T00:40:13Z,c7bd9abc529347daa96b4268f0fa8c77,2026-12-07T02:10:00Z,Denver Nuggets,Sacramento Kings,fanduel,player_assists,Over,Christian Braun,2.5,106,2026-12-07T00:39:50Z
+2026-12-07T00:40:13Z,c7bd9abc529347daa96b4268f0fa8c77,2026-12-07T02:10:00Z,Denver Nuggets,Sacramento Kings,fanduel,player_assists,Under,Christian Braun,2.5,-132,2026-12-07T00:39:50Z
+2026-12-07T00:40:13Z,c7bd9abc529347daa96b4268f0fa8c77,2026-12-07T02:10:00Z,Denver Nuggets,Sacramento Kings,fanduel,player_assists,Over,Cameron Johnson,2.5,122,2026-12-07T00:39:50Z
+2026-12-07T00:40:13Z,c7bd9abc529347daa96b4268f0fa8c77,2026-12-07T02:10:00Z,Denver Nuggets,Sacramento Kings,fanduel,player_assists,Under,Cameron Johnson,2.5,-156,2026-12-07T00:39:50Z
+2026-12-07T00:40:13Z,c7bd9abc529347daa96b4268f0fa8c77,2026-12-07T02:10:00Z,Denver Nuggets,Sacramento Kings,fanduel,player_assists,Over,Domantas Sabonis,5.5,124,2026-12-07T00:39:50Z
+2026-12-07T00:40:13Z,c7bd9abc529347daa96b4268f0fa8c77,2026-12-07T02:10:00Z,Denver Nuggets,Sacramento Kings,fanduel,player_assists,Under,Domantas Sabonis,5.5,-158,2026-12-07T00:39:50Z
+2026-12-07T00:40:13Z,c7bd9abc529347daa96b4268f0fa8c77,2026-12-07T02:10:00Z,Denver Nuggets,Sacramento Kings,fanduel,player_assists,Over,Nikola Jokic,9.5,100,2026-12-07T00:39:50Z
+2026-12-07T00:40:13Z,c7bd9abc529347daa96b4268f0fa8c77,2026-12-07T02:10:00Z,Denver Nuggets,Sacramento Kings,fanduel,player_assists,Under,Nikola Jokic,9.5,-128,2026-12-07T00:39:50Z
+2026-12-07T00:40:13Z,c7bd9abc529347daa96b4268f0fa8c77,2026-12-07T02:10:00Z,Denver Nuggets,Sacramento Kings,fanduel,player_assists,Over,Aaron Gordon,2.5,152,2026-12-07T00:39:50Z
+2026-12-07T00:40:13Z,c7bd9abc529347daa96b4268f0fa8c77,2026-12-07T02:10:00Z,Denver Nuggets,Sacramento Kings,fanduel,player_assists,Under,Aaron Gordon,2.5,-200,2026-12-07T00:39:50Z
+2026-12-07T00:40:13Z,c7bd9abc529347daa96b4268f0fa8c77,2026-12-07T02:10:00Z,Denver Nuggets,Sacramento Kings,fanduel,player_assists,Over,Jamal Murray,5.5,102,2026-12-07T00:39:50Z
+2026-12-07T00:40:13Z,c7bd9abc529347daa96b4268f0fa8c77,2026-12-07T02:10:00Z,Denver Nuggets,Sacramento Kings,fanduel,player_assists,Under,Jamal Murray,5.5,-130,2026-12-07T00:39:50Z
+2026-12-07T00:40:13Z,c7bd9abc529347daa96b4268f0fa8c77,2026-12-07T02:10:00Z,Denver Nuggets,Sacramento Kings,fanduel,player_assists,Over,Darius Acuff Jr.,7.5,102,2026-12-07T00:39:50Z
+2026-12-07T00:40:13Z,c7bd9abc529347daa96b4268f0fa8c77,2026-12-07T02:10:00Z,Denver Nuggets,Sacramento Kings,fanduel,player_assists,Under,Darius Acuff Jr.,7.5,-130,2026-12-07T00:39:50Z
+2026-12-07T00:40:13Z,c7bd9abc529347daa96b4268f0fa8c77,2026-12-07T02:10:00Z,Denver Nuggets,Sacramento Kings,fanduel,player_points,Over,Christian Braun,11.5,-122,2026-12-07T00:39:50Z
+2026-12-07T00:40:13Z,c7bd9abc529347daa96b4268f0fa8c77,2026-12-07T02:10:00Z,Denver Nuggets,Sacramento Kings,fanduel,player_points,Under,Christian Braun,11.5,-104,2026-12-07T00:39:50Z
+2026-12-07T00:40:13Z,c7bd9abc529347daa96b4268f0fa8c77,2026-12-07T02:10:00Z,Denver Nuggets,Sacramento Kings,fanduel,player_points,Over,Aaron Gordon,12.5,-102,2026-12-07T00:39:50Z
+2026-12-07T00:40:13Z,c7bd9abc529347daa96b4268f0fa8c77,2026-12-07T02:10:00Z,Denver Nuggets,Sacramento Kings,fanduel,player_points,Under,Aaron Gordon,12.5,-125,2026-12-07T00:39:50Z
+2026-12-07T00:40:13Z,c7bd9abc529347daa96b4268f0fa8c77,2026-12-07T02:10:00Z,Denver Nuggets,Sacramento Kings,fanduel,player_points,Over,Domantas Sabonis,14.5,-106,2026-12-07T00:39:50Z
+2026-12-07T00:40:13Z,c7bd9abc529347daa96b4268f0fa8c77,2026-12-07T02:10:00Z,Denver Nuggets,Sacramento Kings,fanduel,player_points,Under,Domantas Sabonis,14.5,-120,2026-12-07T00:39:50Z
+2026-12-07T00:40:13Z,c7bd9abc529347daa96b4268f0fa8c77,2026-12-07T02:10:00Z,Denver Nuggets,Sacramento Kings,fanduel,player_points,Over,Cameron Johnson,13.5,102,2026-12-07T00:39:50Z
+2026-12-07T00:40:13Z,c7bd9abc529347daa96b4268f0fa8c77,2026-12-07T02:10:00Z,Denver Nuggets,Sacramento Kings,fanduel,player_points,Under,Cameron Johnson,13.5,-130,2026-12-07T00:39:50Z
+2026-12-07T00:40:13Z,c7bd9abc529347daa96b4268f0fa8c77,2026-12-07T02:10:00Z,Denver Nuggets,Sacramento Kings,fanduel,player_points,Over,Darius Acuff Jr.,23.5,-128,2026-12-07T00:39:50Z
+2026-12-07T00:40:13Z,c7bd9abc529347daa96b4268f0fa8c77,2026-12-07T02:10:00Z,Denver Nuggets,Sacramento Kings,fanduel,player_points,Under,Darius Acuff Jr.,23.5,100,2026-12-07T00:39:50Z
+2026-12-07T00:40:13Z,c7bd9abc529347daa96b4268f0fa8c77,2026-12-07T02:10:00Z,Denver Nuggets,Sacramento Kings,fanduel,player_points,Over,Emanuel Sharp,7.5,-111,2026-12-07T00:39:50Z
+2026-12-07T00:40:13Z,c7bd9abc529347daa96b4268f0fa8c77,2026-12-07T02:10:00Z,Denver Nuggets,Sacramento Kings,fanduel,player_points,Under,Emanuel Sharp,7.5,-115,2026-12-07T00:39:50Z
+2026-12-07T00:40:13Z,c7bd9abc529347daa96b4268f0fa8c77,2026-12-07T02:10:00Z,Denver Nuggets,Sacramento Kings,fanduel,player_points,Over,Julian Strawther,8.5,106,2026-12-07T00:39:50Z
+2026-12-07T00:40:13Z,c7bd9abc529347daa96b4268f0fa8c77,2026-12-07T02:10:00Z,Denver Nuggets,Sacramento Kings,fanduel,player_points,Under,Julian Strawther,8.5,-136,2026-12-07T00:39:50Z
+2026-12-07T00:40:13Z,c7bd9abc529347daa96b4268f0fa8c77,2026-12-07T02:10:00Z,Denver Nuggets,Sacramento Kings,fanduel,player_points,Over,Keegan Murray,12.5,-118,2026-12-07T00:39:50Z
+2026-12-07T00:40:13Z,c7bd9abc529347daa96b4268f0fa8c77,2026-12-07T02:10:00Z,Denver Nuggets,Sacramento Kings,fanduel,player_points,Under,Keegan Murray,12.5,-108,2026-12-07T00:39:50Z
+2026-12-07T00:40:13Z,c7bd9abc529347daa96b4268f0fa8c77,2026-12-07T02:10:00Z,Denver Nuggets,Sacramento Kings,fanduel,player_points,Over,DeMar DeRozan,8.5,-122,2026-12-07T00:39:50Z
+2026-12-07T00:40:13Z,c7bd9abc529347daa96b4268f0fa8c77,2026-12-07T02:10:00Z,Denver Nuggets,Sacramento Kings,fanduel,player_points,Under,DeMar DeRozan,8.5,-104,2026-12-07T00:39:50Z
+2026-12-07T00:40:13Z,c7bd9abc529347daa96b4268f0fa8c77,2026-12-07T02:10:00Z,Denver Nuggets,Sacramento Kings,fanduel,player_points,Over,Nikola Jokic,23.5,-125,2026-12-07T00:39:50Z
+2026-12-07T00:40:13Z,c7bd9abc529347daa96b4268f0fa8c77,2026-12-07T02:10:00Z,Denver Nuggets,Sacramento Kings,fanduel,player_points,Under,Nikola Jokic,23.5,-102,2026-12-07T00:39:50Z
+2026-12-07T00:40:13Z,c7bd9abc529347daa96b4268f0fa8c77,2026-12-07T02:10:00Z,Denver Nuggets,Sacramento Kings,fanduel,player_points,Over,Jamal Murray,24.5,-102,2026-12-07T00:39:50Z
+2026-12-07T00:40:13Z,c7bd9abc529347daa96b4268f0fa8c77,2026-12-07T02:10:00Z,Denver Nuggets,Sacramento Kings,fanduel,player_points,Under,Jamal Murray,24.5,-125,2026-12-07T00:39:50Z
+2026-12-07T00:40:13Z,c7bd9abc529347daa96b4268f0fa8c77,2026-12-07T02:10:00Z,Denver Nuggets,Sacramento Kings,fanduel,player_points,Over,De'Andre Hunter,15.5,100,2026-12-07T00:39:50Z
+2026-12-07T00:40:13Z,c7bd9abc529347daa96b4268f0fa8c77,2026-12-07T02:10:00Z,Denver Nuggets,Sacramento Kings,fanduel,player_points,Under,De'Andre Hunter,15.5,-128,2026-12-07T00:39:50Z
+2026-12-07T00:40:13Z,c7bd9abc529347daa96b4268f0fa8c77,2026-12-07T02:10:00Z,Denver Nuggets,Sacramento Kings,fanduel,player_rebounds,Over,Christian Braun,4.5,-102,2026-12-07T00:39:50Z
+2026-12-07T00:40:13Z,c7bd9abc529347daa96b4268f0fa8c77,2026-12-07T02:10:00Z,Denver Nuggets,Sacramento Kings,fanduel,player_rebounds,Under,Christian Braun,4.5,-125,2026-12-07T00:39:50Z
+2026-12-07T00:40:13Z,c7bd9abc529347daa96b4268f0fa8c77,2026-12-07T02:10:00Z,Denver Nuggets,Sacramento Kings,fanduel,player_rebounds,Over,Aaron Gordon,4.5,-132,2026-12-07T00:39:50Z
+2026-12-07T00:40:13Z,c7bd9abc529347daa96b4268f0fa8c77,2026-12-07T02:10:00Z,Denver Nuggets,Sacramento Kings,fanduel,player_rebounds,Under,Aaron Gordon,4.5,104,2026-12-07T00:39:50Z
+2026-12-07T00:40:13Z,c7bd9abc529347daa96b4268f0fa8c77,2026-12-07T02:10:00Z,Denver Nuggets,Sacramento Kings,fanduel,player_rebounds,Over,Nikola Jokic,11.5,-122,2026-12-07T00:39:50Z
+2026-12-07T00:40:13Z,c7bd9abc529347daa96b4268f0fa8c77,2026-12-07T02:10:00Z,Denver Nuggets,Sacramento Kings,fanduel,player_rebounds,Under,Nikola Jokic,11.5,-104,2026-12-07T00:39:50Z
+2026-12-07T00:40:13Z,c7bd9abc529347daa96b4268f0fa8c77,2026-12-07T02:10:00Z,Denver Nuggets,Sacramento Kings,fanduel,player_rebounds,Over,Darius Acuff Jr.,3.5,114,2026-12-07T00:39:50Z
+2026-12-07T00:40:13Z,c7bd9abc529347daa96b4268f0fa8c77,2026-12-07T02:10:00Z,Denver Nuggets,Sacramento Kings,fanduel,player_rebounds,Under,Darius Acuff Jr.,3.5,-146,2026-12-07T00:39:50Z
+2026-12-07T00:40:13Z,c7bd9abc529347daa96b4268f0fa8c77,2026-12-07T02:10:00Z,Denver Nuggets,Sacramento Kings,fanduel,player_rebounds,Over,Domantas Sabonis,11.5,-128,2026-12-07T00:39:50Z
+2026-12-07T00:40:13Z,c7bd9abc529347daa96b4268f0fa8c77,2026-12-07T02:10:00Z,Denver Nuggets,Sacramento Kings,fanduel,player_rebounds,Under,Domantas Sabonis,11.5,100,2026-12-07T00:39:50Z
+2026-12-07T00:40:13Z,c7bd9abc529347daa96b4268f0fa8c77,2026-12-07T02:10:00Z,Denver Nuggets,Sacramento Kings,fanduel,player_rebounds,Over,Jamal Murray,4.5,104,2026-12-07T00:39:50Z
+2026-12-07T00:40:13Z,c7bd9abc529347daa96b4268f0fa8c77,2026-12-07T02:10:00Z,Denver Nuggets,Sacramento Kings,fanduel,player_rebounds,Under,Jamal Murray,4.5,-132,2026-12-07T00:39:50Z
+2026-12-07T00:40:13Z,c7bd9abc529347daa96b4268f0fa8c77,2026-12-07T02:10:00Z,Denver Nuggets,Sacramento Kings,fanduel,player_rebounds,Over,De'Andre Hunter,4.5,102,2026-12-07T00:39:50Z
+2026-12-07T00:40:13Z,c7bd9abc529347daa96b4268f0fa8c77,2026-12-07T02:10:00Z,Denver Nuggets,Sacramento Kings,fanduel,player_rebounds,Under,De'Andre Hunter,4.5,-130,2026-12-07T00:39:50Z
+2026-12-07T00:40:13Z,c7bd9abc529347daa96b4268f0fa8c77,2026-12-07T02:10:00Z,Denver Nuggets,Sacramento Kings,fanduel,player_rebounds,Over,Keegan Murray,4.5,-122,2026-12-07T00:39:50Z
+2026-12-07T00:40:13Z,c7bd9abc529347daa96b4268f0fa8c77,2026-12-07T02:10:00Z,Denver Nuggets,Sacramento Kings,fanduel,player_rebounds,Under,Keegan Murray,4.5,-104,2026-12-07T00:39:50Z
+2026-12-07T00:40:13Z,c7bd9abc529347daa96b4268f0fa8c77,2026-12-07T02:10:00Z,Denver Nuggets,Sacramento Kings,fanduel,player_rebounds,Over,Cameron Johnson,3.5,-115,2026-12-07T00:39:50Z
+2026-12-07T00:40:13Z,c7bd9abc529347daa96b4268f0fa8c77,2026-12-07T02:10:00Z,Denver Nuggets,Sacramento Kings,fanduel,player_rebounds,Under,Cameron Johnson,3.5,-111,2026-12-07T00:39:50Z
+2026-12-07T00:40:13Z,c7bd9abc529347daa96b4268f0fa8c77,2026-12-07T02:10:00Z,Denver Nuggets,Sacramento Kings,fanduel,player_threes,Over,Cameron Johnson,2.5,164,2026-12-07T00:39:50Z
+2026-12-07T00:40:13Z,c7bd9abc529347daa96b4268f0fa8c77,2026-12-07T02:10:00Z,Denver Nuggets,Sacramento Kings,fanduel,player_threes,Under,Cameron Johnson,2.5,-215,2026-12-07T00:39:50Z
+2026-12-07T00:40:13Z,c7bd9abc529347daa96b4268f0fa8c77,2026-12-07T02:10:00Z,Denver Nuggets,Sacramento Kings,fanduel,player_threes,Over,Darius Acuff Jr.,2.5,-158,2026-12-07T00:39:50Z
+2026-12-07T00:40:13Z,c7bd9abc529347daa96b4268f0fa8c77,2026-12-07T02:10:00Z,Denver Nuggets,Sacramento Kings,fanduel,player_threes,Under,Darius Acuff Jr.,2.5,124,2026-12-07T00:39:50Z
+2026-12-07T00:40:13Z,c7bd9abc529347daa96b4268f0fa8c77,2026-12-07T02:10:00Z,Denver Nuggets,Sacramento Kings,fanduel,player_threes,Over,Aaron Gordon,1.5,186,2026-12-07T00:39:50Z
+2026-12-07T00:40:13Z,c7bd9abc529347daa96b4268f0fa8c77,2026-12-07T02:10:00Z,Denver Nuggets,Sacramento Kings,fanduel,player_threes,Under,Aaron Gordon,1.5,-245,2026-12-07T00:39:50Z
+2026-12-07T00:40:13Z,c7bd9abc529347daa96b4268f0fa8c77,2026-12-07T02:10:00Z,Denver Nuggets,Sacramento Kings,fanduel,player_threes,Over,Jamal Murray,2.5,-120,2026-12-07T00:39:50Z
+2026-12-07T00:40:13Z,c7bd9abc529347daa96b4268f0fa8c77,2026-12-07T02:10:00Z,Denver Nuggets,Sacramento Kings,fanduel,player_threes,Under,Jamal Murray,2.5,-106,2026-12-07T00:39:50Z
+2026-12-07T00:40:13Z,c7bd9abc529347daa96b4268f0fa8c77,2026-12-07T02:10:00Z,Denver Nuggets,Sacramento Kings,fanduel,player_threes,Over,Emanuel Sharp,1.5,-122,2026-12-07T00:39:50Z
+2026-12-07T00:40:13Z,c7bd9abc529347daa96b4268f0fa8c77,2026-12-07T02:10:00Z,Denver Nuggets,Sacramento Kings,fanduel,player_threes,Under,Emanuel Sharp,1.5,-104,2026-12-07T00:39:50Z
+2026-12-07T00:40:13Z,c7bd9abc529347daa96b4268f0fa8c77,2026-12-07T02:10:00Z,Denver Nuggets,Sacramento Kings,fanduel,player_threes,Over,De'Andre Hunter,1.5,-166,2026-12-07T00:39:50Z
+2026-12-07T00:40:13Z,c7bd9abc529347daa96b4268f0fa8c77,2026-12-07T02:10:00Z,Denver Nuggets,Sacramento Kings,fanduel,player_threes,Under,De'Andre Hunter,1.5,130,2026-12-07T00:39:50Z
+2026-12-07T00:40:13Z,c7bd9abc529347daa96b4268f0fa8c77,2026-12-07T02:10:00Z,Denver Nuggets,Sacramento Kings,fanduel,player_threes,Over,Nikola Jokic,1.5,120,2026-12-07T00:39:50Z
+2026-12-07T00:40:13Z,c7bd9abc529347daa96b4268f0fa8c77,2026-12-07T02:10:00Z,Denver Nuggets,Sacramento Kings,fanduel,player_threes,Under,Nikola Jokic,1.5,-154,2026-12-07T00:39:50Z
+2026-12-07T00:40:13Z,c7bd9abc529347daa96b4268f0fa8c77,2026-12-07T02:10:00Z,Denver Nuggets,Sacramento Kings,fanduel,player_threes,Over,Christian Braun,1.5,128,2026-12-07T00:39:50Z
+2026-12-07T00:40:13Z,c7bd9abc529347daa96b4268f0fa8c77,2026-12-07T02:10:00Z,Denver Nuggets,Sacramento Kings,fanduel,player_threes,Under,Christian Braun,1.5,-164,2026-12-07T00:39:50Z
+2026-12-07T00:40:13Z,c7bd9abc529347daa96b4268f0fa8c77,2026-12-07T02:10:00Z,Denver Nuggets,Sacramento Kings,draftkings,player_assists,Over,Nikola Jokic,9.5,105,2026-12-07T00:40:12Z
+2026-12-07T00:40:13Z,c7bd9abc529347daa96b4268f0fa8c77,2026-12-07T02:10:00Z,Denver Nuggets,Sacramento Kings,draftkings,player_assists,Under,Nikola Jokic,9.5,-139,2026-12-07T00:40:12Z
+2026-12-07T00:40:13Z,c7bd9abc529347daa96b4268f0fa8c77,2026-12-07T02:10:00Z,Denver Nuggets,Sacramento Kings,draftkings,player_assists,Over,Darius Acuff Jr.,7.5,-117,2026-12-07T00:40:12Z
+2026-12-07T00:40:13Z,c7bd9abc529347daa96b4268f0fa8c77,2026-12-07T02:10:00Z,Denver Nuggets,Sacramento Kings,draftkings,player_assists,Under,Darius Acuff Jr.,7.5,-112,2026-12-07T00:40:12Z
+2026-12-07T00:40:13Z,c7bd9abc529347daa96b4268f0fa8c77,2026-12-07T02:10:00Z,Denver Nuggets,Sacramento Kings,draftkings,player_assists,Over,Jamal Murray,5.5,-113,2026-12-07T00:40:12Z
+2026-12-07T00:40:13Z,c7bd9abc529347daa96b4268f0fa8c77,2026-12-07T02:10:00Z,Denver Nuggets,Sacramento Kings,draftkings,player_assists,Under,Jamal Murray,5.5,-116,2026-12-07T00:40:12Z
+2026-12-07T00:40:13Z,c7bd9abc529347daa96b4268f0fa8c77,2026-12-07T02:10:00Z,Denver Nuggets,Sacramento Kings,draftkings,player_assists,Over,Domantas Sabonis,5.5,118,2026-12-07T00:40:12Z
+2026-12-07T00:40:13Z,c7bd9abc529347daa96b4268f0fa8c77,2026-12-07T02:10:00Z,Denver Nuggets,Sacramento Kings,draftkings,player_assists,Under,Domantas Sabonis,5.5,-155,2026-12-07T00:40:12Z
+2026-12-07T00:40:13Z,c7bd9abc529347daa96b4268f0fa8c77,2026-12-07T02:10:00Z,Denver Nuggets,Sacramento Kings,draftkings,player_assists,Over,Christian Braun,2.5,-101,2026-12-07T00:40:12Z
+2026-12-07T00:40:13Z,c7bd9abc529347daa96b4268f0fa8c77,2026-12-07T02:10:00Z,Denver Nuggets,Sacramento Kings,draftkings,player_assists,Under,Christian Braun,2.5,-130,2026-12-07T00:40:12Z
+2026-12-07T00:40:13Z,c7bd9abc529347daa96b4268f0fa8c77,2026-12-07T02:10:00Z,Denver Nuggets,Sacramento Kings,draftkings,player_assists,Over,Cameron Johnson,2.5,112,2026-12-07T00:40:12Z
+2026-12-07T00:40:13Z,c7bd9abc529347daa96b4268f0fa8c77,2026-12-07T02:10:00Z,Denver Nuggets,Sacramento Kings,draftkings,player_assists,Under,Cameron Johnson,2.5,-147,2026-12-07T00:40:12Z
+2026-12-07T00:40:13Z,c7bd9abc529347daa96b4268f0fa8c77,2026-12-07T02:10:00Z,Denver Nuggets,Sacramento Kings,draftkings,player_assists,Over,Aaron Gordon,1.5,-194,2026-12-07T00:40:12Z
+2026-12-07T00:40:13Z,c7bd9abc529347daa96b4268f0fa8c77,2026-12-07T02:10:00Z,Denver Nuggets,Sacramento Kings,draftkings,player_assists,Under,Aaron Gordon,1.5,146,2026-12-07T00:40:12Z
+2026-12-07T00:40:13Z,c7bd9abc529347daa96b4268f0fa8c77,2026-12-07T02:10:00Z,Denver Nuggets,Sacramento Kings,draftkings,player_points,Over,Darius Acuff Jr.,24.5,-112,2026-12-07T00:40:12Z
+2026-12-07T00:40:13Z,c7bd9abc529347daa96b4268f0fa8c77,2026-12-07T02:10:00Z,Denver Nuggets,Sacramento Kings,draftkings,player_points,Under,Darius Acuff Jr.,24.5,-114,2026-12-07T00:40:12Z
+2026-12-07T00:40:13Z,c7bd9abc529347daa96b4268f0fa8c77,2026-12-07T02:10:00Z,Denver Nuggets,Sacramento Kings,draftkings,player_points,Over,Jamal Murray,24.5,-105,2026-12-07T00:40:12Z
+2026-12-07T00:40:13Z,c7bd9abc529347daa96b4268f0fa8c77,2026-12-07T02:10:00Z,Denver Nuggets,Sacramento Kings,draftkings,player_points,Under,Jamal Murray,24.5,-121,2026-12-07T00:40:12Z
+2026-12-07T00:40:13Z,c7bd9abc529347daa96b4268f0fa8c77,2026-12-07T02:10:00Z,Denver Nuggets,Sacramento Kings,draftkings,player_points,Over,Nikola Jokic,23.5,-121,2026-12-07T00:40:12Z
+2026-12-07T00:40:13Z,c7bd9abc529347daa96b4268f0fa8c77,2026-12-07T02:10:00Z,Denver Nuggets,Sacramento Kings,draftkings,player_points,Under,Nikola Jokic,23.5,-105,2026-12-07T00:40:12Z
+2026-12-07T00:40:13Z,c7bd9abc529347daa96b4268f0fa8c77,2026-12-07T02:10:00Z,Denver Nuggets,Sacramento Kings,draftkings,player_points,Over,De'Andre Hunter,14.5,-118,2026-12-07T00:40:12Z
+2026-12-07T00:40:13Z,c7bd9abc529347daa96b4268f0fa8c77,2026-12-07T02:10:00Z,Denver Nuggets,Sacramento Kings,draftkings,player_points,Under,De'Andre Hunter,14.5,-108,2026-12-07T00:40:12Z
+2026-12-07T00:40:13Z,c7bd9abc529347daa96b4268f0fa8c77,2026-12-07T02:10:00Z,Denver Nuggets,Sacramento Kings,draftkings,player_points,Over,Domantas Sabonis,13.5,-125,2026-12-07T00:40:12Z
+2026-12-07T00:40:13Z,c7bd9abc529347daa96b4268f0fa8c77,2026-12-07T02:10:00Z,Denver Nuggets,Sacramento Kings,draftkings,player_points,Under,Domantas Sabonis,13.5,-102,2026-12-07T00:40:12Z
+2026-12-07T00:40:13Z,c7bd9abc529347daa96b4268f0fa8c77,2026-12-07T02:10:00Z,Denver Nuggets,Sacramento Kings,draftkings,player_points,Over,Cameron Johnson,13.5,-112,2026-12-07T00:40:12Z
+2026-12-07T00:40:13Z,c7bd9abc529347daa96b4268f0fa8c77,2026-12-07T02:10:00Z,Denver Nuggets,Sacramento Kings,draftkings,player_points,Under,Cameron Johnson,13.5,-113,2026-12-07T00:40:12Z
+2026-12-07T00:40:13Z,c7bd9abc529347daa96b4268f0fa8c77,2026-12-07T02:10:00Z,Denver Nuggets,Sacramento Kings,draftkings,player_points,Over,Keegan Murray,12.5,-115,2026-12-07T00:40:12Z
+2026-12-07T00:40:13Z,c7bd9abc529347daa96b4268f0fa8c77,2026-12-07T02:10:00Z,Denver Nuggets,Sacramento Kings,draftkings,player_points,Under,Keegan Murray,12.5,-111,2026-12-07T00:40:12Z
+2026-12-07T00:40:13Z,c7bd9abc529347daa96b4268f0fa8c77,2026-12-07T02:10:00Z,Denver Nuggets,Sacramento Kings,draftkings,player_points,Over,Aaron Gordon,12.5,-114,2026-12-07T00:40:12Z
+2026-12-07T00:40:13Z,c7bd9abc529347daa96b4268f0fa8c77,2026-12-07T02:10:00Z,Denver Nuggets,Sacramento Kings,draftkings,player_points,Under,Aaron Gordon,12.5,-112,2026-12-07T00:40:12Z
+2026-12-07T00:40:13Z,c7bd9abc529347daa96b4268f0fa8c77,2026-12-07T02:10:00Z,Denver Nuggets,Sacramento Kings,draftkings,player_points,Over,Christian Braun,11.5,-125,2026-12-07T00:40:12Z
+2026-12-07T00:40:13Z,c7bd9abc529347daa96b4268f0fa8c77,2026-12-07T02:10:00Z,Denver Nuggets,Sacramento Kings,draftkings,player_points,Under,Christian Braun,11.5,-102,2026-12-07T00:40:12Z
+2026-12-07T00:40:13Z,c7bd9abc529347daa96b4268f0fa8c77,2026-12-07T02:10:00Z,Denver Nuggets,Sacramento Kings,draftkings,player_points,Over,DeMar DeRozan,8.5,-119,2026-12-07T00:40:12Z
+2026-12-07T00:40:13Z,c7bd9abc529347daa96b4268f0fa8c77,2026-12-07T02:10:00Z,Denver Nuggets,Sacramento Kings,draftkings,player_points,Under,DeMar DeRozan,8.5,-107,2026-12-07T00:40:12Z
+2026-12-07T00:40:13Z,c7bd9abc529347daa96b4268f0fa8c77,2026-12-07T02:10:00Z,Denver Nuggets,Sacramento Kings,draftkings,player_points,Over,Emanuel Sharp,7.5,-119,2026-12-07T00:40:12Z
+2026-12-07T00:40:13Z,c7bd9abc529347daa96b4268f0fa8c77,2026-12-07T02:10:00Z,Denver Nuggets,Sacramento Kings,draftkings,player_points,Under,Emanuel Sharp,7.5,-107,2026-12-07T00:40:12Z
+2026-12-07T00:40:13Z,c7bd9abc529347daa96b4268f0fa8c77,2026-12-07T02:10:00Z,Denver Nuggets,Sacramento Kings,draftkings,player_points,Over,Julian Strawther,7.5,-118,2026-12-07T00:40:12Z
+2026-12-07T00:40:13Z,c7bd9abc529347daa96b4268f0fa8c77,2026-12-07T02:10:00Z,Denver Nuggets,Sacramento Kings,draftkings,player_points,Under,Julian Strawther,7.5,-108,2026-12-07T00:40:12Z
+2026-12-07T00:40:13Z,c7bd9abc529347daa96b4268f0fa8c77,2026-12-07T02:10:00Z,Denver Nuggets,Sacramento Kings,draftkings,player_rebounds,Over,Nikola Jokic,11.5,-119,2026-12-07T00:39:27Z
+2026-12-07T00:40:13Z,c7bd9abc529347daa96b4268f0fa8c77,2026-12-07T02:10:00Z,Denver Nuggets,Sacramento Kings,draftkings,player_rebounds,Under,Nikola Jokic,11.5,-110,2026-12-07T00:39:27Z
+2026-12-07T00:40:13Z,c7bd9abc529347daa96b4268f0fa8c77,2026-12-07T02:10:00Z,Denver Nuggets,Sacramento Kings,draftkings,player_rebounds,Over,Domantas Sabonis,11.5,-101,2026-12-07T00:39:27Z
+2026-12-07T00:40:13Z,c7bd9abc529347daa96b4268f0fa8c77,2026-12-07T02:10:00Z,Denver Nuggets,Sacramento Kings,draftkings,player_rebounds,Under,Domantas Sabonis,11.5,-131,2026-12-07T00:39:27Z
+2026-12-07T00:40:13Z,c7bd9abc529347daa96b4268f0fa8c77,2026-12-07T02:10:00Z,Denver Nuggets,Sacramento Kings,draftkings,player_rebounds,Over,Aaron Gordon,4.5,-124,2026-12-07T00:39:27Z
+2026-12-07T00:40:13Z,c7bd9abc529347daa96b4268f0fa8c77,2026-12-07T02:10:00Z,Denver Nuggets,Sacramento Kings,draftkings,player_rebounds,Under,Aaron Gordon,4.5,-106,2026-12-07T00:39:27Z
+2026-12-07T00:40:13Z,c7bd9abc529347daa96b4268f0fa8c77,2026-12-07T02:10:00Z,Denver Nuggets,Sacramento Kings,draftkings,player_rebounds,Over,Keegan Murray,4.5,-104,2026-12-07T00:39:27Z
+2026-12-07T00:40:13Z,c7bd9abc529347daa96b4268f0fa8c77,2026-12-07T02:10:00Z,Denver Nuggets,Sacramento Kings,draftkings,player_rebounds,Under,Keegan Murray,4.5,-127,2026-12-07T00:39:27Z
+2026-12-07T00:40:13Z,c7bd9abc529347daa96b4268f0fa8c77,2026-12-07T02:10:00Z,Denver Nuggets,Sacramento Kings,draftkings,player_rebounds,Over,Christian Braun,4.5,102,2026-12-07T00:39:27Z
+2026-12-07T00:40:13Z,c7bd9abc529347daa96b4268f0fa8c77,2026-12-07T02:10:00Z,Denver Nuggets,Sacramento Kings,draftkings,player_rebounds,Under,Christian Braun,4.5,-134,2026-12-07T00:39:27Z
+2026-12-07T00:40:13Z,c7bd9abc529347daa96b4268f0fa8c77,2026-12-07T02:10:00Z,Denver Nuggets,Sacramento Kings,draftkings,player_rebounds,Over,Jamal Murray,4.5,106,2026-12-07T00:39:27Z
+2026-12-07T00:40:13Z,c7bd9abc529347daa96b4268f0fa8c77,2026-12-07T02:10:00Z,Denver Nuggets,Sacramento Kings,draftkings,player_rebounds,Under,Jamal Murray,4.5,-140,2026-12-07T00:39:27Z
+2026-12-07T00:40:13Z,c7bd9abc529347daa96b4268f0fa8c77,2026-12-07T02:10:00Z,Denver Nuggets,Sacramento Kings,draftkings,player_rebounds,Over,De'Andre Hunter,4.5,107,2026-12-07T00:39:27Z
+2026-12-07T00:40:13Z,c7bd9abc529347daa96b4268f0fa8c77,2026-12-07T02:10:00Z,Denver Nuggets,Sacramento Kings,draftkings,player_rebounds,Under,De'Andre Hunter,4.5,-141,2026-12-07T00:39:27Z
+2026-12-07T00:40:13Z,c7bd9abc529347daa96b4268f0fa8c77,2026-12-07T02:10:00Z,Denver Nuggets,Sacramento Kings,draftkings,player_rebounds,Over,Cameron Johnson,3.5,-109,2026-12-07T00:39:27Z
+2026-12-07T00:40:13Z,c7bd9abc529347daa96b4268f0fa8c77,2026-12-07T02:10:00Z,Denver Nuggets,Sacramento Kings,draftkings,player_rebounds,Under,Cameron Johnson,3.5,-121,2026-12-07T00:39:27Z
+2026-12-07T00:40:13Z,c7bd9abc529347daa96b4268f0fa8c77,2026-12-07T02:10:00Z,Denver Nuggets,Sacramento Kings,draftkings,player_rebounds,Over,Darius Acuff Jr.,3.5,115,2026-12-07T00:39:27Z
+2026-12-07T00:40:13Z,c7bd9abc529347daa96b4268f0fa8c77,2026-12-07T02:10:00Z,Denver Nuggets,Sacramento Kings,draftkings,player_rebounds,Under,Darius Acuff Jr.,3.5,-151,2026-12-07T00:39:27Z
+2026-12-07T00:40:13Z,c7bd9abc529347daa96b4268f0fa8c77,2026-12-07T02:10:00Z,Denver Nuggets,Sacramento Kings,draftkings,player_threes,Over,Darius Acuff Jr.,2.5,-163,2026-12-07T00:39:27Z
+2026-12-07T00:40:13Z,c7bd9abc529347daa96b4268f0fa8c77,2026-12-07T02:10:00Z,Denver Nuggets,Sacramento Kings,draftkings,player_threes,Under,Darius Acuff Jr.,2.5,123,2026-12-07T00:39:27Z
+2026-12-07T00:40:13Z,c7bd9abc529347daa96b4268f0fa8c77,2026-12-07T02:10:00Z,Denver Nuggets,Sacramento Kings,draftkings,player_threes,Over,Jamal Murray,2.5,-123,2026-12-07T00:39:27Z
+2026-12-07T00:40:13Z,c7bd9abc529347daa96b4268f0fa8c77,2026-12-07T02:10:00Z,Denver Nuggets,Sacramento Kings,draftkings,player_threes,Under,Jamal Murray,2.5,-107,2026-12-07T00:39:27Z
+2026-12-07T00:40:13Z,c7bd9abc529347daa96b4268f0fa8c77,2026-12-07T02:10:00Z,Denver Nuggets,Sacramento Kings,draftkings,player_threes,Over,Cameron Johnson,2.5,143,2026-12-07T00:39:27Z
+2026-12-07T00:40:13Z,c7bd9abc529347daa96b4268f0fa8c77,2026-12-07T02:10:00Z,Denver Nuggets,Sacramento Kings,draftkings,player_threes,Under,Cameron Johnson,2.5,-190,2026-12-07T00:39:27Z
+2026-12-07T00:40:13Z,c7bd9abc529347daa96b4268f0fa8c77,2026-12-07T02:10:00Z,Denver Nuggets,Sacramento Kings,draftkings,player_threes,Over,De'Andre Hunter,1.5,-181,2026-12-07T00:39:27Z
+2026-12-07T00:40:13Z,c7bd9abc529347daa96b4268f0fa8c77,2026-12-07T02:10:00Z,Denver Nuggets,Sacramento Kings,draftkings,player_threes,Under,De'Andre Hunter,1.5,137,2026-12-07T00:39:27Z
+2026-12-07T00:40:13Z,c7bd9abc529347daa96b4268f0fa8c77,2026-12-07T02:10:00Z,Denver Nuggets,Sacramento Kings,draftkings,player_threes,Over,Emanuel Sharp,1.5,-121,2026-12-07T00:39:27Z
+2026-12-07T00:40:13Z,c7bd9abc529347daa96b4268f0fa8c77,2026-12-07T02:10:00Z,Denver Nuggets,Sacramento Kings,draftkings,player_threes,Under,Emanuel Sharp,1.5,-109,2026-12-07T00:39:27Z
+2026-12-07T00:40:13Z,c7bd9abc529347daa96b4268f0fa8c77,2026-12-07T02:10:00Z,Denver Nuggets,Sacramento Kings,draftkings,player_threes,Over,Nikola Jokic,1.5,133,2026-12-07T00:39:27Z
+2026-12-07T00:40:13Z,c7bd9abc529347daa96b4268f0fa8c77,2026-12-07T02:10:00Z,Denver Nuggets,Sacramento Kings,draftkings,player_threes,Under,Nikola Jokic,1.5,-176,2026-12-07T00:39:27Z
+2026-12-07T00:40:13Z,c7bd9abc529347daa96b4268f0fa8c77,2026-12-07T02:10:00Z,Denver Nuggets,Sacramento Kings,draftkings,player_threes,Over,Christian Braun,1.5,135,2026-12-07T00:39:27Z
+2026-12-07T00:40:13Z,c7bd9abc529347daa96b4268f0fa8c77,2026-12-07T02:10:00Z,Denver Nuggets,Sacramento Kings,draftkings,player_threes,Under,Christian Braun,1.5,-179,2026-12-07T00:39:27Z
+2026-12-07T00:40:13Z,c7bd9abc529347daa96b4268f0fa8c77,2026-12-07T02:10:00Z,Denver Nuggets,Sacramento Kings,draftkings,player_threes,Over,Aaron Gordon,1.5,170,2026-12-07T00:39:27Z
+2026-12-07T00:40:13Z,c7bd9abc529347daa96b4268f0fa8c77,2026-12-07T02:10:00Z,Denver Nuggets,Sacramento Kings,draftkings,player_threes,Under,Aaron Gordon,1.5,-228,2026-12-07T00:39:27Z
+2026-12-07T00:40:13Z,c7bd9abc529347daa96b4268f0fa8c77,2026-12-07T02:10:00Z,Denver Nuggets,Sacramento Kings,williamhill_us,player_assists,Over,Cameron Johnson,2.5,112,2026-12-07T00:39:47Z
+2026-12-07T00:40:13Z,c7bd9abc529347daa96b4268f0fa8c77,2026-12-07T02:10:00Z,Denver Nuggets,Sacramento Kings,williamhill_us,player_assists,Over,Nikola Jokic,9.5,101,2026-12-07T00:39:47Z
+2026-12-07T00:40:13Z,c7bd9abc529347daa96b4268f0fa8c77,2026-12-07T02:10:00Z,Denver Nuggets,Sacramento Kings,williamhill_us,player_assists,Under,Nikola Jokic,9.5,-134,2026-12-07T00:39:47Z
+2026-12-07T00:40:13Z,c7bd9abc529347daa96b4268f0fa8c77,2026-12-07T02:10:00Z,Denver Nuggets,Sacramento Kings,williamhill_us,player_assists,Over,Darius Acuff Jr.,7.5,-117,2026-12-07T00:39:47Z
+2026-12-07T00:40:13Z,c7bd9abc529347daa96b4268f0fa8c77,2026-12-07T02:10:00Z,Denver Nuggets,Sacramento Kings,williamhill_us,player_assists,Under,Darius Acuff Jr.,7.5,-115,2026-12-07T00:39:47Z
+2026-12-07T00:40:13Z,c7bd9abc529347daa96b4268f0fa8c77,2026-12-07T02:10:00Z,Denver Nuggets,Sacramento Kings,williamhill_us,player_assists,Over,Aaron Gordon,2.5,141,2026-12-07T00:39:47Z
+2026-12-07T00:40:13Z,c7bd9abc529347daa96b4268f0fa8c77,2026-12-07T02:10:00Z,Denver Nuggets,Sacramento Kings,williamhill_us,player_assists,Over,Christian Braun,2.5,100,2026-12-07T00:39:47Z
+2026-12-07T00:40:13Z,c7bd9abc529347daa96b4268f0fa8c77,2026-12-07T02:10:00Z,Denver Nuggets,Sacramento Kings,williamhill_us,player_assists,Over,Domantas Sabonis,5.5,113,2026-12-07T00:39:47Z
+2026-12-07T00:40:13Z,c7bd9abc529347daa96b4268f0fa8c77,2026-12-07T02:10:00Z,Denver Nuggets,Sacramento Kings,williamhill_us,player_assists,Under,Domantas Sabonis,5.5,-152,2026-12-07T00:39:47Z
+2026-12-07T00:40:13Z,c7bd9abc529347daa96b4268f0fa8c77,2026-12-07T02:10:00Z,Denver Nuggets,Sacramento Kings,williamhill_us,player_assists,Over,Jamal Murray,5.5,-113,2026-12-07T00:39:47Z
+2026-12-07T00:40:13Z,c7bd9abc529347daa96b4268f0fa8c77,2026-12-07T02:10:00Z,Denver Nuggets,Sacramento Kings,williamhill_us,player_assists,Under,Jamal Murray,5.5,-118,2026-12-07T00:39:47Z
+2026-12-07T00:40:13Z,c7bd9abc529347daa96b4268f0fa8c77,2026-12-07T02:10:00Z,Denver Nuggets,Sacramento Kings,williamhill_us,player_points,Over,Julian Strawther,7.5,-124,2026-12-07T00:39:47Z
+2026-12-07T00:40:13Z,c7bd9abc529347daa96b4268f0fa8c77,2026-12-07T02:10:00Z,Denver Nuggets,Sacramento Kings,williamhill_us,player_points,Under,Julian Strawther,7.5,-108,2026-12-07T00:39:47Z
+2026-12-07T00:40:13Z,c7bd9abc529347daa96b4268f0fa8c77,2026-12-07T02:10:00Z,Denver Nuggets,Sacramento Kings,williamhill_us,player_points,Over,DeMar DeRozan,8.5,-121,2026-12-07T00:39:47Z
+2026-12-07T00:40:13Z,c7bd9abc529347daa96b4268f0fa8c77,2026-12-07T02:10:00Z,Denver Nuggets,Sacramento Kings,williamhill_us,player_points,Under,DeMar DeRozan,8.5,-110,2026-12-07T00:39:47Z
+2026-12-07T00:40:13Z,c7bd9abc529347daa96b4268f0fa8c77,2026-12-07T02:10:00Z,Denver Nuggets,Sacramento Kings,williamhill_us,player_points,Over,Jamal Murray,24.5,-106,2026-12-07T00:39:47Z
+2026-12-07T00:40:13Z,c7bd9abc529347daa96b4268f0fa8c77,2026-12-07T02:10:00Z,Denver Nuggets,Sacramento Kings,williamhill_us,player_points,Under,Jamal Murray,24.5,-125,2026-12-07T00:39:47Z
+2026-12-07T00:40:13Z,c7bd9abc529347daa96b4268f0fa8c77,2026-12-07T02:10:00Z,Denver Nuggets,Sacramento Kings,williamhill_us,player_points,Over,Domantas Sabonis,14.5,-102,2026-12-07T00:39:47Z
+2026-12-07T00:40:13Z,c7bd9abc529347daa96b4268f0fa8c77,2026-12-07T02:10:00Z,Denver Nuggets,Sacramento Kings,williamhill_us,player_points,Under,Domantas Sabonis,14.5,-130,2026-12-07T00:39:47Z
+2026-12-07T00:40:13Z,c7bd9abc529347daa96b4268f0fa8c77,2026-12-07T02:10:00Z,Denver Nuggets,Sacramento Kings,williamhill_us,player_points,Over,Maxime Raynaud,6.5,-113,2026-12-07T00:39:47Z
+2026-12-07T00:40:13Z,c7bd9abc529347daa96b4268f0fa8c77,2026-12-07T02:10:00Z,Denver Nuggets,Sacramento Kings,williamhill_us,player_points,Over,Aaron Gordon,12.5,-121,2026-12-07T00:39:47Z
+2026-12-07T00:40:13Z,c7bd9abc529347daa96b4268f0fa8c77,2026-12-07T02:10:00Z,Denver Nuggets,Sacramento Kings,williamhill_us,player_points,Under,Aaron Gordon,12.5,-112,2026-12-07T00:39:47Z
+2026-12-07T00:40:13Z,c7bd9abc529347daa96b4268f0fa8c77,2026-12-07T02:10:00Z,Denver Nuggets,Sacramento Kings,williamhill_us,player_points,Over,Keegan Murray,12.5,-120,2026-12-07T00:39:47Z
+2026-12-07T00:40:13Z,c7bd9abc529347daa96b4268f0fa8c77,2026-12-07T02:10:00Z,Denver Nuggets,Sacramento Kings,williamhill_us,player_points,Under,Keegan Murray,12.5,-112,2026-12-07T00:39:47Z
+2026-12-07T00:40:13Z,c7bd9abc529347daa96b4268f0fa8c77,2026-12-07T02:10:00Z,Denver Nuggets,Sacramento Kings,williamhill_us,player_points,Over,Christian Braun,11.5,-124,2026-12-07T00:39:47Z
+2026-12-07T00:40:13Z,c7bd9abc529347daa96b4268f0fa8c77,2026-12-07T02:10:00Z,Denver Nuggets,Sacramento Kings,williamhill_us,player_points,Under,Christian Braun,11.5,-108,2026-12-07T00:39:47Z
+2026-12-07T00:40:13Z,c7bd9abc529347daa96b4268f0fa8c77,2026-12-07T02:10:00Z,Denver Nuggets,Sacramento Kings,williamhill_us,player_points,Over,Darius Acuff Jr.,24.5,-102,2026-12-07T00:39:47Z
+2026-12-07T00:40:13Z,c7bd9abc529347daa96b4268f0fa8c77,2026-12-07T02:10:00Z,Denver Nuggets,Sacramento Kings,williamhill_us,player_points,Under,Darius Acuff Jr.,24.5,-130,2026-12-07T00:39:47Z
+2026-12-07T00:40:13Z,c7bd9abc529347daa96b4268f0fa8c77,2026-12-07T02:10:00Z,Denver Nuggets,Sacramento Kings,williamhill_us,player_points,Over,Cameron Johnson,13.5,-110,2026-12-07T00:39:47Z
+2026-12-07T00:40:13Z,c7bd9abc529347daa96b4268f0fa8c77,2026-12-07T02:10:00Z,Denver Nuggets,Sacramento Kings,williamhill_us,player_points,Under,Cameron Johnson,13.5,-121,2026-12-07T00:39:47Z
+2026-12-07T00:40:13Z,c7bd9abc529347daa96b4268f0fa8c77,2026-12-07T02:10:00Z,Denver Nuggets,Sacramento Kings,williamhill_us,player_points,Over,Emanuel Sharp,7.5,-120,2026-12-07T00:39:47Z
+2026-12-07T00:40:13Z,c7bd9abc529347daa96b4268f0fa8c77,2026-12-07T02:10:00Z,Denver Nuggets,Sacramento Kings,williamhill_us,player_points,Under,Emanuel Sharp,7.5,-112,2026-12-07T00:39:47Z
+2026-12-07T00:40:13Z,c7bd9abc529347daa96b4268f0fa8c77,2026-12-07T02:10:00Z,Denver Nuggets,Sacramento Kings,williamhill_us,player_points,Over,Nikola Jokic,23.5,-129,2026-12-07T00:39:47Z
+2026-12-07T00:40:13Z,c7bd9abc529347daa96b4268f0fa8c77,2026-12-07T02:10:00Z,Denver Nuggets,Sacramento Kings,williamhill_us,player_points,Under,Nikola Jokic,23.5,-105,2026-12-07T00:39:47Z
+2026-12-07T00:40:13Z,c7bd9abc529347daa96b4268f0fa8c77,2026-12-07T02:10:00Z,Denver Nuggets,Sacramento Kings,williamhill_us,player_points,Over,De'Andre Hunter,15.5,-104,2026-12-07T00:39:47Z
+2026-12-07T00:40:13Z,c7bd9abc529347daa96b4268f0fa8c77,2026-12-07T02:10:00Z,Denver Nuggets,Sacramento Kings,williamhill_us,player_points,Under,De'Andre Hunter,15.5,-130,2026-12-07T00:39:47Z
+2026-12-07T00:40:13Z,c7bd9abc529347daa96b4268f0fa8c77,2026-12-07T02:10:00Z,Denver Nuggets,Sacramento Kings,williamhill_us,player_rebounds,Over,Maxime Raynaud,4.5,-108,2026-12-07T00:39:47Z
+2026-12-07T00:40:13Z,c7bd9abc529347daa96b4268f0fa8c77,2026-12-07T02:10:00Z,Denver Nuggets,Sacramento Kings,williamhill_us,player_rebounds,Over,Darius Acuff Jr.,3.5,107,2026-12-07T00:39:47Z
+2026-12-07T00:40:13Z,c7bd9abc529347daa96b4268f0fa8c77,2026-12-07T02:10:00Z,Denver Nuggets,Sacramento Kings,williamhill_us,player_rebounds,Under,Darius Acuff Jr.,3.5,-143,2026-12-07T00:39:47Z
+2026-12-07T00:40:13Z,c7bd9abc529347daa96b4268f0fa8c77,2026-12-07T02:10:00Z,Denver Nuggets,Sacramento Kings,williamhill_us,player_rebounds,Over,Keegan Murray,4.5,-115,2026-12-07T00:39:47Z
+2026-12-07T00:40:13Z,c7bd9abc529347daa96b4268f0fa8c77,2026-12-07T02:10:00Z,Denver Nuggets,Sacramento Kings,williamhill_us,player_rebounds,Under,Keegan Murray,4.5,-115,2026-12-07T00:39:47Z
+2026-12-07T00:40:13Z,c7bd9abc529347daa96b4268f0fa8c77,2026-12-07T02:10:00Z,Denver Nuggets,Sacramento Kings,williamhill_us,player_rebounds,Over,De'Andre Hunter,4.5,108,2026-12-07T00:39:47Z
+2026-12-07T00:40:13Z,c7bd9abc529347daa96b4268f0fa8c77,2026-12-07T02:10:00Z,Denver Nuggets,Sacramento Kings,williamhill_us,player_rebounds,Under,De'Andre Hunter,4.5,-145,2026-12-07T00:39:47Z
+2026-12-07T00:40:13Z,c7bd9abc529347daa96b4268f0fa8c77,2026-12-07T02:10:00Z,Denver Nuggets,Sacramento Kings,williamhill_us,player_rebounds,Over,Domantas Sabonis,11.5,-112,2026-12-07T00:39:47Z
+2026-12-07T00:40:13Z,c7bd9abc529347daa96b4268f0fa8c77,2026-12-07T02:10:00Z,Denver Nuggets,Sacramento Kings,williamhill_us,player_rebounds,Under,Domantas Sabonis,11.5,-120,2026-12-07T00:39:47Z
+2026-12-07T00:40:13Z,c7bd9abc529347daa96b4268f0fa8c77,2026-12-07T02:10:00Z,Denver Nuggets,Sacramento Kings,williamhill_us,player_rebounds,Over,Nikola Jokic,11.5,-121,2026-12-07T00:39:47Z
+2026-12-07T00:40:13Z,c7bd9abc529347daa96b4268f0fa8c77,2026-12-07T02:10:00Z,Denver Nuggets,Sacramento Kings,williamhill_us,player_rebounds,Under,Nikola Jokic,11.5,-110,2026-12-07T00:39:47Z
+2026-12-07T00:40:13Z,c7bd9abc529347daa96b4268f0fa8c77,2026-12-07T02:10:00Z,Denver Nuggets,Sacramento Kings,williamhill_us,player_rebounds,Over,Christian Braun,4.5,-107,2026-12-07T00:39:47Z
+2026-12-07T00:40:13Z,c7bd9abc529347daa96b4268f0fa8c77,2026-12-07T02:10:00Z,Denver Nuggets,Sacramento Kings,williamhill_us,player_rebounds,Under,Christian Braun,4.5,-125,2026-12-07T00:39:47Z
+2026-12-07T00:40:13Z,c7bd9abc529347daa96b4268f0fa8c77,2026-12-07T02:10:00Z,Denver Nuggets,Sacramento Kings,williamhill_us,player_rebounds,Over,Cameron Johnson,3.5,-112,2026-12-07T00:39:47Z
+2026-12-07T00:40:13Z,c7bd9abc529347daa96b4268f0fa8c77,2026-12-07T02:10:00Z,Denver Nuggets,Sacramento Kings,williamhill_us,player_rebounds,Under,Cameron Johnson,3.5,-120,2026-12-07T00:39:47Z
+2026-12-07T00:40:13Z,c7bd9abc529347daa96b4268f0fa8c77,2026-12-07T02:10:00Z,Denver Nuggets,Sacramento Kings,williamhill_us,player_rebounds,Over,Aaron Gordon,4.5,-122,2026-12-07T00:39:47Z
+2026-12-07T00:40:13Z,c7bd9abc529347daa96b4268f0fa8c77,2026-12-07T02:10:00Z,Denver Nuggets,Sacramento Kings,williamhill_us,player_rebounds,Under,Aaron Gordon,4.5,-108,2026-12-07T00:39:47Z
+2026-12-07T00:40:13Z,c7bd9abc529347daa96b4268f0fa8c77,2026-12-07T02:10:00Z,Denver Nuggets,Sacramento Kings,williamhill_us,player_rebounds,Over,Jamal Murray,4.5,101,2026-12-07T00:39:47Z
+2026-12-07T00:40:13Z,c7bd9abc529347daa96b4268f0fa8c77,2026-12-07T02:10:00Z,Denver Nuggets,Sacramento Kings,williamhill_us,player_rebounds,Under,Jamal Murray,4.5,-134,2026-12-07T00:39:47Z
+2026-12-07T00:40:13Z,c7bd9abc529347daa96b4268f0fa8c77,2026-12-07T02:10:00Z,Denver Nuggets,Sacramento Kings,williamhill_us,player_threes,Over,Emanuel Sharp,1.5,-124,2026-12-07T00:39:47Z
+2026-12-07T00:40:13Z,c7bd9abc529347daa96b4268f0fa8c77,2026-12-07T02:10:00Z,Denver Nuggets,Sacramento Kings,williamhill_us,player_threes,Under,Emanuel Sharp,1.5,-108,2026-12-07T00:39:47Z
+2026-12-07T00:40:13Z,c7bd9abc529347daa96b4268f0fa8c77,2026-12-07T02:10:00Z,Denver Nuggets,Sacramento Kings,williamhill_us,player_threes,Over,Aaron Gordon,0.5,-209,2026-12-07T00:39:47Z
+2026-12-07T00:40:13Z,c7bd9abc529347daa96b4268f0fa8c77,2026-12-07T02:10:00Z,Denver Nuggets,Sacramento Kings,williamhill_us,player_threes,Over,Christian Braun,1.5,132,2026-12-07T00:39:47Z
+2026-12-07T00:40:13Z,c7bd9abc529347daa96b4268f0fa8c77,2026-12-07T02:10:00Z,Denver Nuggets,Sacramento Kings,williamhill_us,player_threes,Under,Christian Braun,1.5,-179,2026-12-07T00:39:47Z
+2026-12-07T00:40:13Z,c7bd9abc529347daa96b4268f0fa8c77,2026-12-07T02:10:00Z,Denver Nuggets,Sacramento Kings,williamhill_us,player_threes,Over,Nikola Jokic,1.5,125,2026-12-07T00:39:47Z
+2026-12-07T00:40:13Z,c7bd9abc529347daa96b4268f0fa8c77,2026-12-07T02:10:00Z,Denver Nuggets,Sacramento Kings,williamhill_us,player_threes,Under,Nikola Jokic,1.5,-170,2026-12-07T00:39:47Z
+2026-12-07T00:40:13Z,c7bd9abc529347daa96b4268f0fa8c77,2026-12-07T02:10:00Z,Denver Nuggets,Sacramento Kings,williamhill_us,player_threes,Over,Jamal Murray,2.5,-129,2026-12-07T00:39:47Z
+2026-12-07T00:40:13Z,c7bd9abc529347daa96b4268f0fa8c77,2026-12-07T02:10:00Z,Denver Nuggets,Sacramento Kings,williamhill_us,player_threes,Under,Jamal Murray,2.5,-104,2026-12-07T00:39:47Z
+2026-12-07T00:40:13Z,c7bd9abc529347daa96b4268f0fa8c77,2026-12-07T02:10:00Z,Denver Nuggets,Sacramento Kings,williamhill_us,player_threes,Over,Darius Acuff Jr.,2.5,-159,2026-12-07T00:39:47Z
+2026-12-07T00:40:13Z,c7bd9abc529347daa96b4268f0fa8c77,2026-12-07T02:10:00Z,Denver Nuggets,Sacramento Kings,williamhill_us,player_threes,Under,Darius Acuff Jr.,2.5,120,2026-12-07T00:39:47Z
+2026-12-07T00:40:13Z,c7bd9abc529347daa96b4268f0fa8c77,2026-12-07T02:10:00Z,Denver Nuggets,Sacramento Kings,williamhill_us,player_threes,Over,Cameron Johnson,2.5,146,2026-12-07T00:39:47Z
+2026-12-07T00:40:13Z,c7bd9abc529347daa96b4268f0fa8c77,2026-12-07T02:10:00Z,Denver Nuggets,Sacramento Kings,williamhill_us,player_threes,Under,Cameron Johnson,2.5,-197,2026-12-07T00:39:47Z
+2026-12-07T00:40:13Z,c7bd9abc529347daa96b4268f0fa8c77,2026-12-07T02:10:00Z,Denver Nuggets,Sacramento Kings,williamhill_us,player_threes,Over,De'Andre Hunter,1.5,-176,2026-12-07T00:39:47Z
+2026-12-07T00:40:13Z,c7bd9abc529347daa96b4268f0fa8c77,2026-12-07T02:10:00Z,Denver Nuggets,Sacramento Kings,williamhill_us,player_threes,Under,De'Andre Hunter,1.5,130,2026-12-07T00:39:47Z
+2026-12-07T00:40:13Z,c7bd9abc529347daa96b4268f0fa8c77,2026-12-07T02:10:00Z,Denver Nuggets,Sacramento Kings,bovada,player_assists,Over,Aaron Gordon,1.5,-190,2026-12-07T00:39:24Z
+2026-12-07T00:40:13Z,c7bd9abc529347daa96b4268f0fa8c77,2026-12-07T02:10:00Z,Denver Nuggets,Sacramento Kings,bovada,player_assists,Under,Aaron Gordon,1.5,145,2026-12-07T00:39:24Z
+2026-12-07T00:40:13Z,c7bd9abc529347daa96b4268f0fa8c77,2026-12-07T02:10:00Z,Denver Nuggets,Sacramento Kings,bovada,player_assists,Over,Aaron Gordon,2.5,150,2026-12-07T00:39:24Z
+2026-12-07T00:40:13Z,c7bd9abc529347daa96b4268f0fa8c77,2026-12-07T02:10:00Z,Denver Nuggets,Sacramento Kings,bovada,player_assists,Under,Aaron Gordon,2.5,-200,2026-12-07T00:39:24Z
+2026-12-07T00:40:13Z,c7bd9abc529347daa96b4268f0fa8c77,2026-12-07T02:10:00Z,Denver Nuggets,Sacramento Kings,bovada,player_assists,Over,Cameron Johnson,1.5,-275,2026-12-07T00:39:24Z
+2026-12-07T00:40:13Z,c7bd9abc529347daa96b4268f0fa8c77,2026-12-07T02:10:00Z,Denver Nuggets,Sacramento Kings,bovada,player_assists,Under,Cameron Johnson,1.5,200,2026-12-07T00:39:24Z
+2026-12-07T00:40:13Z,c7bd9abc529347daa96b4268f0fa8c77,2026-12-07T02:10:00Z,Denver Nuggets,Sacramento Kings,bovada,player_assists,Over,Cameron Johnson,2.5,110,2026-12-07T00:39:24Z
+2026-12-07T00:40:13Z,c7bd9abc529347daa96b4268f0fa8c77,2026-12-07T02:10:00Z,Denver Nuggets,Sacramento Kings,bovada,player_assists,Under,Cameron Johnson,2.5,-145,2026-12-07T00:39:24Z
+2026-12-07T00:40:13Z,c7bd9abc529347daa96b4268f0fa8c77,2026-12-07T02:10:00Z,Denver Nuggets,Sacramento Kings,bovada,player_assists,Over,Christian Braun,2.5,100,2026-12-07T00:39:24Z
+2026-12-07T00:40:13Z,c7bd9abc529347daa96b4268f0fa8c77,2026-12-07T02:10:00Z,Denver Nuggets,Sacramento Kings,bovada,player_assists,Under,Christian Braun,2.5,-130,2026-12-07T00:39:24Z
+2026-12-07T00:40:13Z,c7bd9abc529347daa96b4268f0fa8c77,2026-12-07T02:10:00Z,Denver Nuggets,Sacramento Kings,bovada,player_assists,Over,Darius Acuff Jr.,6.5,-215,2026-12-07T00:39:24Z
+2026-12-07T00:40:13Z,c7bd9abc529347daa96b4268f0fa8c77,2026-12-07T02:10:00Z,Denver Nuggets,Sacramento Kings,bovada,player_assists,Under,Darius Acuff Jr.,6.5,160,2026-12-07T00:39:24Z
+2026-12-07T00:40:13Z,c7bd9abc529347daa96b4268f0fa8c77,2026-12-07T02:10:00Z,Denver Nuggets,Sacramento Kings,bovada,player_assists,Over,Darius Acuff Jr.,7.5,-120,2026-12-07T00:39:24Z
+2026-12-07T00:40:13Z,c7bd9abc529347daa96b4268f0fa8c77,2026-12-07T02:10:00Z,Denver Nuggets,Sacramento Kings,bovada,player_assists,Under,Darius Acuff Jr.,7.5,-110,2026-12-07T00:39:24Z
+2026-12-07T00:40:13Z,c7bd9abc529347daa96b4268f0fa8c77,2026-12-07T02:10:00Z,Denver Nuggets,Sacramento Kings,bovada,player_assists,Over,Darius Acuff Jr.,8.5,145,2026-12-07T00:39:24Z
+2026-12-07T00:40:13Z,c7bd9abc529347daa96b4268f0fa8c77,2026-12-07T02:10:00Z,Denver Nuggets,Sacramento Kings,bovada,player_assists,Under,Darius Acuff Jr.,8.5,-190,2026-12-07T00:39:24Z
+2026-12-07T00:40:13Z,c7bd9abc529347daa96b4268f0fa8c77,2026-12-07T02:10:00Z,Denver Nuggets,Sacramento Kings,bovada,player_assists,Over,Domantas Sabonis,4.5,-165,2026-12-07T00:39:24Z
+2026-12-07T00:40:13Z,c7bd9abc529347daa96b4268f0fa8c77,2026-12-07T02:10:00Z,Denver Nuggets,Sacramento Kings,bovada,player_assists,Under,Domantas Sabonis,4.5,125,2026-12-07T00:39:24Z
+2026-12-07T00:40:13Z,c7bd9abc529347daa96b4268f0fa8c77,2026-12-07T02:10:00Z,Denver Nuggets,Sacramento Kings,bovada,player_assists,Over,Domantas Sabonis,5.5,120,2026-12-07T00:39:24Z
+2026-12-07T00:40:13Z,c7bd9abc529347daa96b4268f0fa8c77,2026-12-07T02:10:00Z,Denver Nuggets,Sacramento Kings,bovada,player_assists,Under,Domantas Sabonis,5.5,-160,2026-12-07T00:39:24Z
+2026-12-07T00:40:13Z,c7bd9abc529347daa96b4268f0fa8c77,2026-12-07T02:10:00Z,Denver Nuggets,Sacramento Kings,bovada,player_assists,Over,Jamal Murray,4.5,-230,2026-12-07T00:39:24Z
+2026-12-07T00:40:13Z,c7bd9abc529347daa96b4268f0fa8c77,2026-12-07T02:10:00Z,Denver Nuggets,Sacramento Kings,bovada,player_assists,Under,Jamal Murray,4.5,170,2026-12-07T00:39:24Z
+2026-12-07T00:40:13Z,c7bd9abc529347daa96b4268f0fa8c77,2026-12-07T02:10:00Z,Denver Nuggets,Sacramento Kings,bovada,player_assists,Over,Jamal Murray,5.5,-115,2026-12-07T00:39:24Z
+2026-12-07T00:40:13Z,c7bd9abc529347daa96b4268f0fa8c77,2026-12-07T02:10:00Z,Denver Nuggets,Sacramento Kings,bovada,player_assists,Under,Jamal Murray,5.5,-115,2026-12-07T00:39:24Z
+2026-12-07T00:40:13Z,c7bd9abc529347daa96b4268f0fa8c77,2026-12-07T02:10:00Z,Denver Nuggets,Sacramento Kings,bovada,player_assists,Over,Jamal Murray,6.5,165,2026-12-07T00:39:24Z
+2026-12-07T00:40:13Z,c7bd9abc529347daa96b4268f0fa8c77,2026-12-07T02:10:00Z,Denver Nuggets,Sacramento Kings,bovada,player_assists,Under,Jamal Murray,6.5,-220,2026-12-07T00:39:24Z
+2026-12-07T00:40:13Z,c7bd9abc529347daa96b4268f0fa8c77,2026-12-07T02:10:00Z,Denver Nuggets,Sacramento Kings,bovada,player_assists,Over,Nikola Jokic,7.5,-290,2026-12-07T00:39:24Z
+2026-12-07T00:40:13Z,c7bd9abc529347daa96b4268f0fa8c77,2026-12-07T02:10:00Z,Denver Nuggets,Sacramento Kings,bovada,player_assists,Under,Nikola Jokic,7.5,210,2026-12-07T00:39:24Z
+2026-12-07T00:40:13Z,c7bd9abc529347daa96b4268f0fa8c77,2026-12-07T02:10:00Z,Denver Nuggets,Sacramento Kings,bovada,player_assists,Over,Nikola Jokic,8.5,-160,2026-12-07T00:39:24Z
+2026-12-07T00:40:13Z,c7bd9abc529347daa96b4268f0fa8c77,2026-12-07T02:10:00Z,Denver Nuggets,Sacramento Kings,bovada,player_assists,Under,Nikola Jokic,8.5,120,2026-12-07T00:39:24Z
+2026-12-07T00:40:13Z,c7bd9abc529347daa96b4268f0fa8c77,2026-12-07T02:10:00Z,Denver Nuggets,Sacramento Kings,bovada,player_assists,Over,Nikola Jokic,9.5,105,2026-12-07T00:39:24Z
+2026-12-07T00:40:13Z,c7bd9abc529347daa96b4268f0fa8c77,2026-12-07T02:10:00Z,Denver Nuggets,Sacramento Kings,bovada,player_assists,Under,Nikola Jokic,9.5,-135,2026-12-07T00:39:24Z
+2026-12-07T00:40:13Z,c7bd9abc529347daa96b4268f0fa8c77,2026-12-07T02:10:00Z,Denver Nuggets,Sacramento Kings,bovada,player_assists,Over,Nikola Jokic,10.5,170,2026-12-07T00:39:24Z
+2026-12-07T00:40:13Z,c7bd9abc529347daa96b4268f0fa8c77,2026-12-07T02:10:00Z,Denver Nuggets,Sacramento Kings,bovada,player_assists,Under,Nikola Jokic,10.5,-230,2026-12-07T00:39:24Z
+2026-12-07T00:40:13Z,c7bd9abc529347daa96b4268f0fa8c77,2026-12-07T02:10:00Z,Denver Nuggets,Sacramento Kings,bovada,player_points,Over,Aaron Gordon,9.5,-295,2026-12-07T00:39:24Z
+2026-12-07T00:40:13Z,c7bd9abc529347daa96b4268f0fa8c77,2026-12-07T02:10:00Z,Denver Nuggets,Sacramento Kings,bovada,player_points,Under,Aaron Gordon,9.5,215,2026-12-07T00:39:24Z
+2026-12-07T00:40:13Z,c7bd9abc529347daa96b4268f0fa8c77,2026-12-07T02:10:00Z,Denver Nuggets,Sacramento Kings,bovada,player_points,Over,Aaron Gordon,10.5,-210,2026-12-07T00:39:24Z
+2026-12-07T00:40:13Z,c7bd9abc529347daa96b4268f0fa8c77,2026-12-07T02:10:00Z,Denver Nuggets,Sacramento Kings,bovada,player_points,Under,Aaron Gordon,10.5,155,2026-12-07T00:39:24Z
+2026-12-07T00:40:13Z,c7bd9abc529347daa96b4268f0fa8c77,2026-12-07T02:10:00Z,Denver Nuggets,Sacramento Kings,bovada,player_points,Over,Aaron Gordon,11.5,-150,2026-12-07T00:39:24Z
+2026-12-07T00:40:13Z,c7bd9abc529347daa96b4268f0fa8c77,2026-12-07T02:10:00Z,Denver Nuggets,Sacramento Kings,bovada,player_points,Under,Aaron Gordon,11.5,115,2026-12-07T00:39:24Z
+2026-12-07T00:40:13Z,c7bd9abc529347daa96b4268f0fa8c77,2026-12-07T02:10:00Z,Denver Nuggets,Sacramento Kings,bovada,player_points,Over,Aaron Gordon,12.5,-115,2026-12-07T00:39:24Z
+2026-12-07T00:40:13Z,c7bd9abc529347daa96b4268f0fa8c77,2026-12-07T02:10:00Z,Denver Nuggets,Sacramento Kings,bovada,player_points,Under,Aaron Gordon,12.5,-115,2026-12-07T00:39:24Z
+2026-12-07T00:40:13Z,c7bd9abc529347daa96b4268f0fa8c77,2026-12-07T02:10:00Z,Denver Nuggets,Sacramento Kings,bovada,player_points,Over,Aaron Gordon,13.5,115,2026-12-07T00:39:24Z
+2026-12-07T00:40:13Z,c7bd9abc529347daa96b4268f0fa8c77,2026-12-07T02:10:00Z,Denver Nuggets,Sacramento Kings,bovada,player_points,Under,Aaron Gordon,13.5,-150,2026-12-07T00:39:24Z
+2026-12-07T00:40:13Z,c7bd9abc529347daa96b4268f0fa8c77,2026-12-07T02:10:00Z,Denver Nuggets,Sacramento Kings,bovada,player_points,Over,Aaron Gordon,14.5,150,2026-12-07T00:39:24Z
+2026-12-07T00:40:13Z,c7bd9abc529347daa96b4268f0fa8c77,2026-12-07T02:10:00Z,Denver Nuggets,Sacramento Kings,bovada,player_points,Under,Aaron Gordon,14.5,-200,2026-12-07T00:39:24Z
+2026-12-07T00:40:13Z,c7bd9abc529347daa96b4268f0fa8c77,2026-12-07T02:10:00Z,Denver Nuggets,Sacramento Kings,bovada,player_points,Over,Aaron Gordon,15.5,190,2026-12-07T00:39:24Z
+2026-12-07T00:40:13Z,c7bd9abc529347daa96b4268f0fa8c77,2026-12-07T02:10:00Z,Denver Nuggets,Sacramento Kings,bovada,player_points,Under,Aaron Gordon,15.5,-260,2026-12-07T00:39:24Z
+2026-12-07T00:40:13Z,c7bd9abc529347daa96b4268f0fa8c77,2026-12-07T02:10:00Z,Denver Nuggets,Sacramento Kings,bovada,player_points,Over,Cameron Johnson,10.5,-280,2026-12-07T00:39:24Z
+2026-12-07T00:40:13Z,c7bd9abc529347daa96b4268f0fa8c77,2026-12-07T02:10:00Z,Denver Nuggets,Sacramento Kings,bovada,player_points,Under,Cameron Johnson,10.5,205,2026-12-07T00:39:24Z
+2026-12-07T00:40:13Z,c7bd9abc529347daa96b4268f0fa8c77,2026-12-07T02:10:00Z,Denver Nuggets,Sacramento Kings,bovada,player_points,Over,Cameron Johnson,11.5,-200,2026-12-07T00:39:24Z
+2026-12-07T00:40:13Z,c7bd9abc529347daa96b4268f0fa8c77,2026-12-07T02:10:00Z,Denver Nuggets,Sacramento Kings,bovada,player_points,Under,Cameron Johnson,11.5,150,2026-12-07T00:39:24Z
+2026-12-07T00:40:13Z,c7bd9abc529347daa96b4268f0fa8c77,2026-12-07T02:10:00Z,Denver Nuggets,Sacramento Kings,bovada,player_points,Over,Cameron Johnson,12.5,-150,2026-12-07T00:39:24Z
+2026-12-07T00:40:13Z,c7bd9abc529347daa96b4268f0fa8c77,2026-12-07T02:10:00Z,Denver Nuggets,Sacramento Kings,bovada,player_points,Under,Cameron Johnson,12.5,115,2026-12-07T00:39:24Z
+2026-12-07T00:40:13Z,c7bd9abc529347daa96b4268f0fa8c77,2026-12-07T02:10:00Z,Denver Nuggets,Sacramento Kings,bovada,player_points,Over,Cameron Johnson,13.5,-115,2026-12-07T00:39:24Z
+2026-12-07T00:40:13Z,c7bd9abc529347daa96b4268f0fa8c77,2026-12-07T02:10:00Z,Denver Nuggets,Sacramento Kings,bovada,player_points,Under,Cameron Johnson,13.5,-115,2026-12-07T00:39:24Z
+2026-12-07T00:40:13Z,c7bd9abc529347daa96b4268f0fa8c77,2026-12-07T02:10:00Z,Denver Nuggets,Sacramento Kings,bovada,player_points,Over,Cameron Johnson,14.5,115,2026-12-07T00:39:24Z
+2026-12-07T00:40:13Z,c7bd9abc529347daa96b4268f0fa8c77,2026-12-07T02:10:00Z,Denver Nuggets,Sacramento Kings,bovada,player_points,Under,Cameron Johnson,14.5,-150,2026-12-07T00:39:24Z
+2026-12-07T00:40:13Z,c7bd9abc529347daa96b4268f0fa8c77,2026-12-07T02:10:00Z,Denver Nuggets,Sacramento Kings,bovada,player_points,Over,Cameron Johnson,15.5,145,2026-12-07T00:39:24Z
+2026-12-07T00:40:13Z,c7bd9abc529347daa96b4268f0fa8c77,2026-12-07T02:10:00Z,Denver Nuggets,Sacramento Kings,bovada,player_points,Under,Cameron Johnson,15.5,-190,2026-12-07T00:39:24Z
+2026-12-07T00:40:13Z,c7bd9abc529347daa96b4268f0fa8c77,2026-12-07T02:10:00Z,Denver Nuggets,Sacramento Kings,bovada,player_points,Over,Cameron Johnson,16.5,185,2026-12-07T00:39:24Z
+2026-12-07T00:40:13Z,c7bd9abc529347daa96b4268f0fa8c77,2026-12-07T02:10:00Z,Denver Nuggets,Sacramento Kings,bovada,player_points,Under,Cameron Johnson,16.5,-250,2026-12-07T00:39:24Z
+2026-12-07T00:40:13Z,c7bd9abc529347daa96b4268f0fa8c77,2026-12-07T02:10:00Z,Denver Nuggets,Sacramento Kings,bovada,player_points,Over,Christian Braun,9.5,-240,2026-12-07T00:39:24Z
+2026-12-07T00:40:13Z,c7bd9abc529347daa96b4268f0fa8c77,2026-12-07T02:10:00Z,Denver Nuggets,Sacramento Kings,bovada,player_points,Under,Christian Braun,9.5,175,2026-12-07T00:39:24Z
+2026-12-07T00:40:13Z,c7bd9abc529347daa96b4268f0fa8c77,2026-12-07T02:10:00Z,Denver Nuggets,Sacramento Kings,bovada,player_points,Over,Christian Braun,10.5,-170,2026-12-07T00:39:24Z
+2026-12-07T00:40:13Z,c7bd9abc529347daa96b4268f0fa8c77,2026-12-07T02:10:00Z,Denver Nuggets,Sacramento Kings,bovada,player_points,Under,Christian Braun,10.5,130,2026-12-07T00:39:24Z
+2026-12-07T00:40:13Z,c7bd9abc529347daa96b4268f0fa8c77,2026-12-07T02:10:00Z,Denver Nuggets,Sacramento Kings,bovada,player_points,Over,Christian Braun,11.5,-125,2026-12-07T00:39:24Z
+2026-12-07T00:40:13Z,c7bd9abc529347daa96b4268f0fa8c77,2026-12-07T02:10:00Z,Denver Nuggets,Sacramento Kings,bovada,player_points,Under,Christian Braun,11.5,-105,2026-12-07T00:39:24Z
+2026-12-07T00:40:13Z,c7bd9abc529347daa96b4268f0fa8c77,2026-12-07T02:10:00Z,Denver Nuggets,Sacramento Kings,bovada,player_points,Over,Christian Braun,12.5,105,2026-12-07T00:39:24Z
+2026-12-07T00:40:13Z,c7bd9abc529347daa96b4268f0fa8c77,2026-12-07T02:10:00Z,Denver Nuggets,Sacramento Kings,bovada,player_points,Under,Christian Braun,12.5,-135,2026-12-07T00:39:24Z
+2026-12-07T00:40:13Z,c7bd9abc529347daa96b4268f0fa8c77,2026-12-07T02:10:00Z,Denver Nuggets,Sacramento Kings,bovada,player_points,Over,Christian Braun,13.5,135,2026-12-07T00:39:24Z
+2026-12-07T00:40:13Z,c7bd9abc529347daa96b4268f0fa8c77,2026-12-07T02:10:00Z,Denver Nuggets,Sacramento Kings,bovada,player_points,Under,Christian Braun,13.5,-180,2026-12-07T00:39:24Z
+2026-12-07T00:40:13Z,c7bd9abc529347daa96b4268f0fa8c77,2026-12-07T02:10:00Z,Denver Nuggets,Sacramento Kings,bovada,player_points,Over,Christian Braun,14.5,175,2026-12-07T00:39:24Z
+2026-12-07T00:40:13Z,c7bd9abc529347daa96b4268f0fa8c77,2026-12-07T02:10:00Z,Denver Nuggets,Sacramento Kings,bovada,player_points,Under,Christian Braun,14.5,-240,2026-12-07T00:39:24Z
+2026-12-07T00:40:13Z,c7bd9abc529347daa96b4268f0fa8c77,2026-12-07T02:10:00Z,Denver Nuggets,Sacramento Kings,bovada,player_points,Over,Darius Acuff Jr.,20.5,-275,2026-12-07T00:39:24Z
+2026-12-07T00:40:13Z,c7bd9abc529347daa96b4268f0fa8c77,2026-12-07T02:10:00Z,Denver Nuggets,Sacramento Kings,bovada,player_points,Under,Darius Acuff Jr.,20.5,200,2026-12-07T00:39:24Z
+2026-12-07T00:40:13Z,c7bd9abc529347daa96b4268f0fa8c77,2026-12-07T02:10:00Z,Denver Nuggets,Sacramento Kings,bovada,player_points,Over,Darius Acuff Jr.,21.5,-220,2026-12-07T00:39:24Z
+2026-12-07T00:40:13Z,c7bd9abc529347daa96b4268f0fa8c77,2026-12-07T02:10:00Z,Denver Nuggets,Sacramento Kings,bovada,player_points,Under,Darius Acuff Jr.,21.5,165,2026-12-07T00:39:24Z
+2026-12-07T00:40:13Z,c7bd9abc529347daa96b4268f0fa8c77,2026-12-07T02:10:00Z,Denver Nuggets,Sacramento Kings,bovada,player_points,Over,Darius Acuff Jr.,22.5,-170,2026-12-07T00:39:24Z
+2026-12-07T00:40:13Z,c7bd9abc529347daa96b4268f0fa8c77,2026-12-07T02:10:00Z,Denver Nuggets,Sacramento Kings,bovada,player_points,Under,Darius Acuff Jr.,22.5,130,2026-12-07T00:39:24Z
+2026-12-07T00:40:13Z,c7bd9abc529347daa96b4268f0fa8c77,2026-12-07T02:10:00Z,Denver Nuggets,Sacramento Kings,bovada,player_points,Over,Darius Acuff Jr.,23.5,-145,2026-12-07T00:39:24Z
+2026-12-07T00:40:13Z,c7bd9abc529347daa96b4268f0fa8c77,2026-12-07T02:10:00Z,Denver Nuggets,Sacramento Kings,bovada,player_points,Under,Darius Acuff Jr.,23.5,110,2026-12-07T00:39:24Z
+2026-12-07T00:40:13Z,c7bd9abc529347daa96b4268f0fa8c77,2026-12-07T02:10:00Z,Denver Nuggets,Sacramento Kings,bovada,player_points,Over,Darius Acuff Jr.,24.5,-115,2026-12-07T00:39:24Z
+2026-12-07T00:40:13Z,c7bd9abc529347daa96b4268f0fa8c77,2026-12-07T02:10:00Z,Denver Nuggets,Sacramento Kings,bovada,player_points,Under,Darius Acuff Jr.,24.5,-115,2026-12-07T00:39:24Z
+2026-12-07T00:40:13Z,c7bd9abc529347daa96b4268f0fa8c77,2026-12-07T02:10:00Z,Denver Nuggets,Sacramento Kings,bovada,player_points,Over,Darius Acuff Jr.,25.5,105,2026-12-07T00:39:24Z
+2026-12-07T00:40:13Z,c7bd9abc529347daa96b4268f0fa8c77,2026-12-07T02:10:00Z,Denver Nuggets,Sacramento Kings,bovada,player_points,Under,Darius Acuff Jr.,25.5,-135,2026-12-07T00:39:24Z
+2026-12-07T00:40:13Z,c7bd9abc529347daa96b4268f0fa8c77,2026-12-07T02:10:00Z,Denver Nuggets,Sacramento Kings,bovada,player_points,Over,Darius Acuff Jr.,26.5,130,2026-12-07T00:39:24Z
+2026-12-07T00:40:13Z,c7bd9abc529347daa96b4268f0fa8c77,2026-12-07T02:10:00Z,Denver Nuggets,Sacramento Kings,bovada,player_points,Under,Darius Acuff Jr.,26.5,-170,2026-12-07T00:39:24Z
+2026-12-07T00:40:13Z,c7bd9abc529347daa96b4268f0fa8c77,2026-12-07T02:10:00Z,Denver Nuggets,Sacramento Kings,bovada,player_points,Over,Darius Acuff Jr.,27.5,155,2026-12-07T00:39:24Z
+2026-12-07T00:40:13Z,c7bd9abc529347daa96b4268f0fa8c77,2026-12-07T02:10:00Z,Denver Nuggets,Sacramento Kings,bovada,player_points,Under,Darius Acuff Jr.,27.5,-210,2026-12-07T00:39:24Z
+2026-12-07T00:40:13Z,c7bd9abc529347daa96b4268f0fa8c77,2026-12-07T02:10:00Z,Denver Nuggets,Sacramento Kings,bovada,player_points,Over,Darius Acuff Jr.,28.5,185,2026-12-07T00:39:24Z
+2026-12-07T00:40:13Z,c7bd9abc529347daa96b4268f0fa8c77,2026-12-07T02:10:00Z,Denver Nuggets,Sacramento Kings,bovada,player_points,Under,Darius Acuff Jr.,28.5,-250,2026-12-07T00:39:24Z
+2026-12-07T00:40:13Z,c7bd9abc529347daa96b4268f0fa8c77,2026-12-07T02:10:00Z,Denver Nuggets,Sacramento Kings,bovada,player_points,Over,De'Andre Hunter,11.5,-290,2026-12-07T00:39:24Z
+2026-12-07T00:40:13Z,c7bd9abc529347daa96b4268f0fa8c77,2026-12-07T02:10:00Z,Denver Nuggets,Sacramento Kings,bovada,player_points,Under,De'Andre Hunter,11.5,210,2026-12-07T00:39:24Z
+2026-12-07T00:40:13Z,c7bd9abc529347daa96b4268f0fa8c77,2026-12-07T02:10:00Z,Denver Nuggets,Sacramento Kings,bovada,player_points,Over,De'Andre Hunter,12.5,-210,2026-12-07T00:39:24Z
+2026-12-07T00:40:13Z,c7bd9abc529347daa96b4268f0fa8c77,2026-12-07T02:10:00Z,Denver Nuggets,Sacramento Kings,bovada,player_points,Under,De'Andre Hunter,12.5,155,2026-12-07T00:39:24Z
+2026-12-07T00:40:13Z,c7bd9abc529347daa96b4268f0fa8c77,2026-12-07T02:10:00Z,Denver Nuggets,Sacramento Kings,bovada,player_points,Over,De'Andre Hunter,13.5,-160,2026-12-07T00:39:24Z
+2026-12-07T00:40:13Z,c7bd9abc529347daa96b4268f0fa8c77,2026-12-07T02:10:00Z,Denver Nuggets,Sacramento Kings,bovada,player_points,Under,De'Andre Hunter,13.5,120,2026-12-07T00:39:24Z
+2026-12-07T00:40:13Z,c7bd9abc529347daa96b4268f0fa8c77,2026-12-07T02:10:00Z,Denver Nuggets,Sacramento Kings,bovada,player_points,Over,De'Andre Hunter,14.5,-120,2026-12-07T00:39:24Z
+2026-12-07T00:40:13Z,c7bd9abc529347daa96b4268f0fa8c77,2026-12-07T02:10:00Z,Denver Nuggets,Sacramento Kings,bovada,player_points,Under,De'Andre Hunter,14.5,-110,2026-12-07T00:39:24Z
+2026-12-07T00:40:13Z,c7bd9abc529347daa96b4268f0fa8c77,2026-12-07T02:10:00Z,Denver Nuggets,Sacramento Kings,bovada,player_points,Over,De'Andre Hunter,15.5,110,2026-12-07T00:39:24Z
+2026-12-07T00:40:13Z,c7bd9abc529347daa96b4268f0fa8c77,2026-12-07T02:10:00Z,Denver Nuggets,Sacramento Kings,bovada,player_points,Under,De'Andre Hunter,15.5,-145,2026-12-07T00:39:24Z
+2026-12-07T00:40:13Z,c7bd9abc529347daa96b4268f0fa8c77,2026-12-07T02:10:00Z,Denver Nuggets,Sacramento Kings,bovada,player_points,Over,De'Andre Hunter,16.5,135,2026-12-07T00:39:24Z
+2026-12-07T00:40:13Z,c7bd9abc529347daa96b4268f0fa8c77,2026-12-07T02:10:00Z,Denver Nuggets,Sacramento Kings,bovada,player_points,Under,De'Andre Hunter,16.5,-180,2026-12-07T00:39:24Z
+2026-12-07T00:40:13Z,c7bd9abc529347daa96b4268f0fa8c77,2026-12-07T02:10:00Z,Denver Nuggets,Sacramento Kings,bovada,player_points,Over,De'Andre Hunter,17.5,170,2026-12-07T00:39:24Z
+2026-12-07T00:40:13Z,c7bd9abc529347daa96b4268f0fa8c77,2026-12-07T02:10:00Z,Denver Nuggets,Sacramento Kings,bovada,player_points,Under,De'Andre Hunter,17.5,-230,2026-12-07T00:39:24Z
+2026-12-07T00:40:13Z,c7bd9abc529347daa96b4268f0fa8c77,2026-12-07T02:10:00Z,Denver Nuggets,Sacramento Kings,bovada,player_points,Over,DeMar DeRozan,6.5,-250,2026-12-07T00:39:24Z
+2026-12-07T00:40:13Z,c7bd9abc529347daa96b4268f0fa8c77,2026-12-07T02:10:00Z,Denver Nuggets,Sacramento Kings,bovada,player_points,Under,DeMar DeRozan,6.5,185,2026-12-07T00:39:24Z
+2026-12-07T00:40:13Z,c7bd9abc529347daa96b4268f0fa8c77,2026-12-07T02:10:00Z,Denver Nuggets,Sacramento Kings,bovada,player_points,Over,DeMar DeRozan,7.5,-170,2026-12-07T00:39:24Z
+2026-12-07T00:40:13Z,c7bd9abc529347daa96b4268f0fa8c77,2026-12-07T02:10:00Z,Denver Nuggets,Sacramento Kings,bovada,player_points,Under,DeMar DeRozan,7.5,130,2026-12-07T00:39:24Z
+2026-12-07T00:40:13Z,c7bd9abc529347daa96b4268f0fa8c77,2026-12-07T02:10:00Z,Denver Nuggets,Sacramento Kings,bovada,player_points,Over,DeMar DeRozan,8.5,-120,2026-12-07T00:39:24Z
+2026-12-07T00:40:13Z,c7bd9abc529347daa96b4268f0fa8c77,2026-12-07T02:10:00Z,Denver Nuggets,Sacramento Kings,bovada,player_points,Under,DeMar DeRozan,8.5,-110,2026-12-07T00:39:24Z
+2026-12-07T00:40:13Z,c7bd9abc529347daa96b4268f0fa8c77,2026-12-07T02:10:00Z,Denver Nuggets,Sacramento Kings,bovada,player_points,Over,DeMar DeRozan,9.5,115,2026-12-07T00:39:24Z
+2026-12-07T00:40:13Z,c7bd9abc529347daa96b4268f0fa8c77,2026-12-07T02:10:00Z,Denver Nuggets,Sacramento Kings,bovada,player_points,Under,DeMar DeRozan,9.5,-150,2026-12-07T00:39:24Z
+2026-12-07T00:40:13Z,c7bd9abc529347daa96b4268f0fa8c77,2026-12-07T02:10:00Z,Denver Nuggets,Sacramento Kings,bovada,player_points,Over,DeMar DeRozan,10.5,155,2026-12-07T00:39:24Z
+2026-12-07T00:40:13Z,c7bd9abc529347daa96b4268f0fa8c77,2026-12-07T02:10:00Z,Denver Nuggets,Sacramento Kings,bovada,player_points,Under,DeMar DeRozan,10.5,-210,2026-12-07T00:39:24Z
+2026-12-07T00:40:13Z,c7bd9abc529347daa96b4268f0fa8c77,2026-12-07T02:10:00Z,Denver Nuggets,Sacramento Kings,bovada,player_points,Over,DeMar DeRozan,11.5,205,2026-12-07T00:39:24Z
+2026-12-07T00:40:13Z,c7bd9abc529347daa96b4268f0fa8c77,2026-12-07T02:10:00Z,Denver Nuggets,Sacramento Kings,bovada,player_points,Under,DeMar DeRozan,11.5,-280,2026-12-07T00:39:24Z
+2026-12-07T00:40:13Z,c7bd9abc529347daa96b4268f0fa8c77,2026-12-07T02:10:00Z,Denver Nuggets,Sacramento Kings,bovada,player_points,Over,Domantas Sabonis,11.5,-220,2026-12-07T00:39:24Z
+2026-12-07T00:40:13Z,c7bd9abc529347daa96b4268f0fa8c77,2026-12-07T02:10:00Z,Denver Nuggets,Sacramento Kings,bovada,player_points,Under,Domantas Sabonis,11.5,165,2026-12-07T00:39:24Z
+2026-12-07T00:40:13Z,c7bd9abc529347daa96b4268f0fa8c77,2026-12-07T02:10:00Z,Denver Nuggets,Sacramento Kings,bovada,player_points,Over,Domantas Sabonis,12.5,-165,2026-12-07T00:39:24Z
+2026-12-07T00:40:13Z,c7bd9abc529347daa96b4268f0fa8c77,2026-12-07T02:10:00Z,Denver Nuggets,Sacramento Kings,bovada,player_points,Under,Domantas Sabonis,12.5,125,2026-12-07T00:39:24Z
+2026-12-07T00:40:13Z,c7bd9abc529347daa96b4268f0fa8c77,2026-12-07T02:10:00Z,Denver Nuggets,Sacramento Kings,bovada,player_points,Over,Domantas Sabonis,13.5,-125,2026-12-07T00:39:24Z
+2026-12-07T00:40:13Z,c7bd9abc529347daa96b4268f0fa8c77,2026-12-07T02:10:00Z,Denver Nuggets,Sacramento Kings,bovada,player_points,Under,Domantas Sabonis,13.5,-105,2026-12-07T00:39:24Z
+2026-12-07T00:40:13Z,c7bd9abc529347daa96b4268f0fa8c77,2026-12-07T02:10:00Z,Denver Nuggets,Sacramento Kings,bovada,player_points,Over,Domantas Sabonis,14.5,105,2026-12-07T00:39:24Z
+2026-12-07T00:40:13Z,c7bd9abc529347daa96b4268f0fa8c77,2026-12-07T02:10:00Z,Denver Nuggets,Sacramento Kings,bovada,player_points,Under,Domantas Sabonis,14.5,-135,2026-12-07T00:39:24Z
+2026-12-07T00:40:13Z,c7bd9abc529347daa96b4268f0fa8c77,2026-12-07T02:10:00Z,Denver Nuggets,Sacramento Kings,bovada,player_points,Over,Domantas Sabonis,15.5,135,2026-12-07T00:39:24Z
+2026-12-07T00:40:13Z,c7bd9abc529347daa96b4268f0fa8c77,2026-12-07T02:10:00Z,Denver Nuggets,Sacramento Kings,bovada,player_points,Under,Domantas Sabonis,15.5,-180,2026-12-07T00:39:24Z
+2026-12-07T00:40:13Z,c7bd9abc529347daa96b4268f0fa8c77,2026-12-07T02:10:00Z,Denver Nuggets,Sacramento Kings,bovada,player_points,Over,Domantas Sabonis,16.5,170,2026-12-07T00:39:24Z
+2026-12-07T00:40:13Z,c7bd9abc529347daa96b4268f0fa8c77,2026-12-07T02:10:00Z,Denver Nuggets,Sacramento Kings,bovada,player_points,Under,Domantas Sabonis,16.5,-230,2026-12-07T00:39:24Z
+2026-12-07T00:40:13Z,c7bd9abc529347daa96b4268f0fa8c77,2026-12-07T02:10:00Z,Denver Nuggets,Sacramento Kings,bovada,player_points,Over,Domantas Sabonis,17.5,215,2026-12-07T00:39:24Z
+2026-12-07T00:40:13Z,c7bd9abc529347daa96b4268f0fa8c77,2026-12-07T02:10:00Z,Denver Nuggets,Sacramento Kings,bovada,player_points,Under,Domantas Sabonis,17.5,-295,2026-12-07T00:39:24Z
+2026-12-07T00:40:13Z,c7bd9abc529347daa96b4268f0fa8c77,2026-12-07T02:10:00Z,Denver Nuggets,Sacramento Kings,bovada,player_points,Over,Emanuel Sharp,5.5,-260,2026-12-07T00:39:24Z
+2026-12-07T00:40:13Z,c7bd9abc529347daa96b4268f0fa8c77,2026-12-07T02:10:00Z,Denver Nuggets,Sacramento Kings,bovada,player_points,Under,Emanuel Sharp,5.5,190,2026-12-07T00:39:24Z
+2026-12-07T00:40:13Z,c7bd9abc529347daa96b4268f0fa8c77,2026-12-07T02:10:00Z,Denver Nuggets,Sacramento Kings,bovada,player_points,Over,Emanuel Sharp,6.5,-170,2026-12-07T00:39:24Z
+2026-12-07T00:40:13Z,c7bd9abc529347daa96b4268f0fa8c77,2026-12-07T02:10:00Z,Denver Nuggets,Sacramento Kings,bovada,player_points,Under,Emanuel Sharp,6.5,130,2026-12-07T00:39:24Z
+2026-12-07T00:40:13Z,c7bd9abc529347daa96b4268f0fa8c77,2026-12-07T02:10:00Z,Denver Nuggets,Sacramento Kings,bovada,player_points,Over,Emanuel Sharp,7.5,-120,2026-12-07T00:39:24Z
+2026-12-07T00:40:13Z,c7bd9abc529347daa96b4268f0fa8c77,2026-12-07T02:10:00Z,Denver Nuggets,Sacramento Kings,bovada,player_points,Under,Emanuel Sharp,7.5,-110,2026-12-07T00:39:24Z
+2026-12-07T00:40:13Z,c7bd9abc529347daa96b4268f0fa8c77,2026-12-07T02:10:00Z,Denver Nuggets,Sacramento Kings,bovada,player_points,Over,Emanuel Sharp,8.5,115,2026-12-07T00:39:24Z
+2026-12-07T00:40:13Z,c7bd9abc529347daa96b4268f0fa8c77,2026-12-07T02:10:00Z,Denver Nuggets,Sacramento Kings,bovada,player_points,Under,Emanuel Sharp,8.5,-150,2026-12-07T00:39:24Z
+2026-12-07T00:40:13Z,c7bd9abc529347daa96b4268f0fa8c77,2026-12-07T02:10:00Z,Denver Nuggets,Sacramento Kings,bovada,player_points,Over,Emanuel Sharp,9.5,160,2026-12-07T00:39:24Z
+2026-12-07T00:40:13Z,c7bd9abc529347daa96b4268f0fa8c77,2026-12-07T02:10:00Z,Denver Nuggets,Sacramento Kings,bovada,player_points,Under,Emanuel Sharp,9.5,-215,2026-12-07T00:39:24Z
+2026-12-07T00:40:13Z,c7bd9abc529347daa96b4268f0fa8c77,2026-12-07T02:10:00Z,Denver Nuggets,Sacramento Kings,bovada,player_points,Over,Jamal Murray,20.5,-250,2026-12-07T00:39:24Z
+2026-12-07T00:40:13Z,c7bd9abc529347daa96b4268f0fa8c77,2026-12-07T02:10:00Z,Denver Nuggets,Sacramento Kings,bovada,player_points,Under,Jamal Murray,20.5,185,2026-12-07T00:39:24Z
+2026-12-07T00:40:13Z,c7bd9abc529347daa96b4268f0fa8c77,2026-12-07T02:10:00Z,Denver Nuggets,Sacramento Kings,bovada,player_points,Over,Jamal Murray,21.5,-200,2026-12-07T00:39:24Z
+2026-12-07T00:40:13Z,c7bd9abc529347daa96b4268f0fa8c77,2026-12-07T02:10:00Z,Denver Nuggets,Sacramento Kings,bovada,player_points,Under,Jamal Murray,21.5,150,2026-12-07T00:39:24Z
+2026-12-07T00:40:13Z,c7bd9abc529347daa96b4268f0fa8c77,2026-12-07T02:10:00Z,Denver Nuggets,Sacramento Kings,bovada,player_points,Over,Jamal Murray,22.5,-160,2026-12-07T00:39:24Z
+2026-12-07T00:40:13Z,c7bd9abc529347daa96b4268f0fa8c77,2026-12-07T02:10:00Z,Denver Nuggets,Sacramento Kings,bovada,player_points,Under,Jamal Murray,22.5,120,2026-12-07T00:39:24Z
+2026-12-07T00:40:13Z,c7bd9abc529347daa96b4268f0fa8c77,2026-12-07T02:10:00Z,Denver Nuggets,Sacramento Kings,bovada,player_points,Over,Jamal Murray,23.5,-130,2026-12-07T00:39:24Z
+2026-12-07T00:40:13Z,c7bd9abc529347daa96b4268f0fa8c77,2026-12-07T02:10:00Z,Denver Nuggets,Sacramento Kings,bovada,player_points,Under,Jamal Murray,23.5,100,2026-12-07T00:39:24Z
+2026-12-07T00:40:13Z,c7bd9abc529347daa96b4268f0fa8c77,2026-12-07T02:10:00Z,Denver Nuggets,Sacramento Kings,bovada,player_points,Over,Jamal Murray,24.5,-105,2026-12-07T00:39:24Z
+2026-12-07T00:40:13Z,c7bd9abc529347daa96b4268f0fa8c77,2026-12-07T02:10:00Z,Denver Nuggets,Sacramento Kings,bovada,player_points,Under,Jamal Murray,24.5,-125,2026-12-07T00:39:24Z
+2026-12-07T00:40:13Z,c7bd9abc529347daa96b4268f0fa8c77,2026-12-07T02:10:00Z,Denver Nuggets,Sacramento Kings,bovada,player_points,Over,Jamal Murray,25.5,115,2026-12-07T00:39:24Z
+2026-12-07T00:40:13Z,c7bd9abc529347daa96b4268f0fa8c77,2026-12-07T02:10:00Z,Denver Nuggets,Sacramento Kings,bovada,player_points,Under,Jamal Murray,25.5,-150,2026-12-07T00:39:24Z
+2026-12-07T00:40:13Z,c7bd9abc529347daa96b4268f0fa8c77,2026-12-07T02:10:00Z,Denver Nuggets,Sacramento Kings,bovada,player_points,Over,Jamal Murray,26.5,140,2026-12-07T00:39:24Z
+2026-12-07T00:40:13Z,c7bd9abc529347daa96b4268f0fa8c77,2026-12-07T02:10:00Z,Denver Nuggets,Sacramento Kings,bovada,player_points,Under,Jamal Murray,26.5,-185,2026-12-07T00:39:24Z
+2026-12-07T00:40:13Z,c7bd9abc529347daa96b4268f0fa8c77,2026-12-07T02:10:00Z,Denver Nuggets,Sacramento Kings,bovada,player_points,Over,Jamal Murray,27.5,170,2026-12-07T00:39:24Z
+2026-12-07T00:40:13Z,c7bd9abc529347daa96b4268f0fa8c77,2026-12-07T02:10:00Z,Denver Nuggets,Sacramento Kings,bovada,player_points,Under,Jamal Murray,27.5,-230,2026-12-07T00:39:24Z
+2026-12-07T00:40:13Z,c7bd9abc529347daa96b4268f0fa8c77,2026-12-07T02:10:00Z,Denver Nuggets,Sacramento Kings,bovada,player_points,Over,Jamal Murray,28.5,205,2026-12-07T00:39:24Z
+2026-12-07T00:40:13Z,c7bd9abc529347daa96b4268f0fa8c77,2026-12-07T02:10:00Z,Denver Nuggets,Sacramento Kings,bovada,player_points,Under,Jamal Murray,28.5,-280,2026-12-07T00:39:24Z
+2026-12-07T00:40:13Z,c7bd9abc529347daa96b4268f0fa8c77,2026-12-07T02:10:00Z,Denver Nuggets,Sacramento Kings,bovada,player_points,Over,Julian Strawther,5.5,-260,2026-12-07T00:39:24Z
+2026-12-07T00:40:13Z,c7bd9abc529347daa96b4268f0fa8c77,2026-12-07T02:10:00Z,Denver Nuggets,Sacramento Kings,bovada,player_points,Under,Julian Strawther,5.5,190,2026-12-07T00:39:24Z
+2026-12-07T00:40:13Z,c7bd9abc529347daa96b4268f0fa8c77,2026-12-07T02:10:00Z,Denver Nuggets,Sacramento Kings,bovada,player_points,Over,Julian Strawther,6.5,-170,2026-12-07T00:39:24Z
+2026-12-07T00:40:13Z,c7bd9abc529347daa96b4268f0fa8c77,2026-12-07T02:10:00Z,Denver Nuggets,Sacramento Kings,bovada,player_points,Under,Julian Strawther,6.5,130,2026-12-07T00:39:24Z
+2026-12-07T00:40:13Z,c7bd9abc529347daa96b4268f0fa8c77,2026-12-07T02:10:00Z,Denver Nuggets,Sacramento Kings,bovada,player_points,Over,Julian Strawther,7.5,-120,2026-12-07T00:39:24Z
+2026-12-07T00:40:13Z,c7bd9abc529347daa96b4268f0fa8c77,2026-12-07T02:10:00Z,Denver Nuggets,Sacramento Kings,bovada,player_points,Under,Julian Strawther,7.5,-110,2026-12-07T00:39:24Z
+2026-12-07T00:40:13Z,c7bd9abc529347daa96b4268f0fa8c77,2026-12-07T02:10:00Z,Denver Nuggets,Sacramento Kings,bovada,player_points,Over,Julian Strawther,8.5,115,2026-12-07T00:39:24Z
+2026-12-07T00:40:13Z,c7bd9abc529347daa96b4268f0fa8c77,2026-12-07T02:10:00Z,Denver Nuggets,Sacramento Kings,bovada,player_points,Under,Julian Strawther,8.5,-150,2026-12-07T00:39:24Z
+2026-12-07T00:40:13Z,c7bd9abc529347daa96b4268f0fa8c77,2026-12-07T02:10:00Z,Denver Nuggets,Sacramento Kings,bovada,player_points,Over,Julian Strawther,9.5,160,2026-12-07T00:39:24Z
+2026-12-07T00:40:13Z,c7bd9abc529347daa96b4268f0fa8c77,2026-12-07T02:10:00Z,Denver Nuggets,Sacramento Kings,bovada,player_points,Under,Julian Strawther,9.5,-215,2026-12-07T00:39:24Z
+2026-12-07T00:40:13Z,c7bd9abc529347daa96b4268f0fa8c77,2026-12-07T02:10:00Z,Denver Nuggets,Sacramento Kings,bovada,player_points,Over,Keegan Murray,10.5,-220,2026-12-07T00:39:24Z
+2026-12-07T00:40:13Z,c7bd9abc529347daa96b4268f0fa8c77,2026-12-07T02:10:00Z,Denver Nuggets,Sacramento Kings,bovada,player_points,Under,Keegan Murray,10.5,165,2026-12-07T00:39:24Z
+2026-12-07T00:40:13Z,c7bd9abc529347daa96b4268f0fa8c77,2026-12-07T02:10:00Z,Denver Nuggets,Sacramento Kings,bovada,player_points,Over,Keegan Murray,11.5,-160,2026-12-07T00:39:24Z
+2026-12-07T00:40:13Z,c7bd9abc529347daa96b4268f0fa8c77,2026-12-07T02:10:00Z,Denver Nuggets,Sacramento Kings,bovada,player_points,Under,Keegan Murray,11.5,120,2026-12-07T00:39:24Z
+2026-12-07T00:40:13Z,c7bd9abc529347daa96b4268f0fa8c77,2026-12-07T02:10:00Z,Denver Nuggets,Sacramento Kings,bovada,player_points,Over,Keegan Murray,12.5,-120,2026-12-07T00:39:24Z
+2026-12-07T00:40:13Z,c7bd9abc529347daa96b4268f0fa8c77,2026-12-07T02:10:00Z,Denver Nuggets,Sacramento Kings,bovada,player_points,Under,Keegan Murray,12.5,-110,2026-12-07T00:39:24Z
+2026-12-07T00:40:13Z,c7bd9abc529347daa96b4268f0fa8c77,2026-12-07T02:10:00Z,Denver Nuggets,Sacramento Kings,bovada,player_points,Over,Keegan Murray,13.5,110,2026-12-07T00:39:24Z
+2026-12-07T00:40:13Z,c7bd9abc529347daa96b4268f0fa8c77,2026-12-07T02:10:00Z,Denver Nuggets,Sacramento Kings,bovada,player_points,Under,Keegan Murray,13.5,-145,2026-12-07T00:39:24Z
+2026-12-07T00:40:13Z,c7bd9abc529347daa96b4268f0fa8c77,2026-12-07T02:10:00Z,Denver Nuggets,Sacramento Kings,bovada,player_points,Over,Keegan Murray,14.5,140,2026-12-07T00:39:24Z
+2026-12-07T00:40:13Z,c7bd9abc529347daa96b4268f0fa8c77,2026-12-07T02:10:00Z,Denver Nuggets,Sacramento Kings,bovada,player_points,Under,Keegan Murray,14.5,-185,2026-12-07T00:39:24Z
+2026-12-07T00:40:13Z,c7bd9abc529347daa96b4268f0fa8c77,2026-12-07T02:10:00Z,Denver Nuggets,Sacramento Kings,bovada,player_points,Over,Keegan Murray,15.5,180,2026-12-07T00:39:24Z
+2026-12-07T00:40:13Z,c7bd9abc529347daa96b4268f0fa8c77,2026-12-07T02:10:00Z,Denver Nuggets,Sacramento Kings,bovada,player_points,Under,Keegan Murray,15.5,-245,2026-12-07T00:39:24Z
+2026-12-07T00:40:13Z,c7bd9abc529347daa96b4268f0fa8c77,2026-12-07T02:10:00Z,Denver Nuggets,Sacramento Kings,bovada,player_points,Over,Nikola Jokic,20.5,-245,2026-12-07T00:39:24Z
+2026-12-07T00:40:13Z,c7bd9abc529347daa96b4268f0fa8c77,2026-12-07T02:10:00Z,Denver Nuggets,Sacramento Kings,bovada,player_points,Under,Nikola Jokic,20.5,180,2026-12-07T00:39:24Z
+2026-12-07T00:40:13Z,c7bd9abc529347daa96b4268f0fa8c77,2026-12-07T02:10:00Z,Denver Nuggets,Sacramento Kings,bovada,player_points,Over,Nikola Jokic,21.5,-190,2026-12-07T00:39:24Z
+2026-12-07T00:40:13Z,c7bd9abc529347daa96b4268f0fa8c77,2026-12-07T02:10:00Z,Denver Nuggets,Sacramento Kings,bovada,player_points,Under,Nikola Jokic,21.5,145,2026-12-07T00:39:24Z
+2026-12-07T00:40:13Z,c7bd9abc529347daa96b4268f0fa8c77,2026-12-07T02:10:00Z,Denver Nuggets,Sacramento Kings,bovada,player_points,Over,Nikola Jokic,22.5,-150,2026-12-07T00:39:24Z
+2026-12-07T00:40:13Z,c7bd9abc529347daa96b4268f0fa8c77,2026-12-07T02:10:00Z,Denver Nuggets,Sacramento Kings,bovada,player_points,Under,Nikola Jokic,22.5,115,2026-12-07T00:39:24Z
+2026-12-07T00:40:13Z,c7bd9abc529347daa96b4268f0fa8c77,2026-12-07T02:10:00Z,Denver Nuggets,Sacramento Kings,bovada,player_points,Over,Nikola Jokic,23.5,-125,2026-12-07T00:39:24Z
+2026-12-07T00:40:13Z,c7bd9abc529347daa96b4268f0fa8c77,2026-12-07T02:10:00Z,Denver Nuggets,Sacramento Kings,bovada,player_points,Under,Nikola Jokic,23.5,-105,2026-12-07T00:39:24Z
+2026-12-07T00:40:13Z,c7bd9abc529347daa96b4268f0fa8c77,2026-12-07T02:10:00Z,Denver Nuggets,Sacramento Kings,bovada,player_points,Over,Nikola Jokic,24.5,100,2026-12-07T00:39:24Z
+2026-12-07T00:40:13Z,c7bd9abc529347daa96b4268f0fa8c77,2026-12-07T02:10:00Z,Denver Nuggets,Sacramento Kings,bovada,player_points,Under,Nikola Jokic,24.5,-130,2026-12-07T00:39:24Z
+2026-12-07T00:40:13Z,c7bd9abc529347daa96b4268f0fa8c77,2026-12-07T02:10:00Z,Denver Nuggets,Sacramento Kings,bovada,player_points,Over,Nikola Jokic,25.5,120,2026-12-07T00:39:24Z
+2026-12-07T00:40:13Z,c7bd9abc529347daa96b4268f0fa8c77,2026-12-07T02:10:00Z,Denver Nuggets,Sacramento Kings,bovada,player_points,Under,Nikola Jokic,25.5,-160,2026-12-07T00:39:24Z
+2026-12-07T00:40:13Z,c7bd9abc529347daa96b4268f0fa8c77,2026-12-07T02:10:00Z,Denver Nuggets,Sacramento Kings,bovada,player_points,Over,Nikola Jokic,26.5,145,2026-12-07T00:39:24Z
+2026-12-07T00:40:13Z,c7bd9abc529347daa96b4268f0fa8c77,2026-12-07T02:10:00Z,Denver Nuggets,Sacramento Kings,bovada,player_points,Under,Nikola Jokic,26.5,-190,2026-12-07T00:39:24Z
+2026-12-07T00:40:13Z,c7bd9abc529347daa96b4268f0fa8c77,2026-12-07T02:10:00Z,Denver Nuggets,Sacramento Kings,bovada,player_points,Over,Nikola Jokic,27.5,175,2026-12-07T00:39:24Z
+2026-12-07T00:40:13Z,c7bd9abc529347daa96b4268f0fa8c77,2026-12-07T02:10:00Z,Denver Nuggets,Sacramento Kings,bovada,player_points,Under,Nikola Jokic,27.5,-240,2026-12-07T00:39:24Z
+2026-12-07T00:40:13Z,c7bd9abc529347daa96b4268f0fa8c77,2026-12-07T02:10:00Z,Denver Nuggets,Sacramento Kings,bovada,player_points,Over,Nikola Jokic,28.5,210,2026-12-07T00:39:24Z
+2026-12-07T00:40:13Z,c7bd9abc529347daa96b4268f0fa8c77,2026-12-07T02:10:00Z,Denver Nuggets,Sacramento Kings,bovada,player_points,Under,Nikola Jokic,28.5,-290,2026-12-07T00:39:24Z
+2026-12-07T00:40:13Z,c7bd9abc529347daa96b4268f0fa8c77,2026-12-07T02:10:00Z,Denver Nuggets,Sacramento Kings,bovada,player_rebounds,Over,Aaron Gordon,3.5,-260,2026-12-07T00:39:24Z
+2026-12-07T00:40:13Z,c7bd9abc529347daa96b4268f0fa8c77,2026-12-07T02:10:00Z,Denver Nuggets,Sacramento Kings,bovada,player_rebounds,Under,Aaron Gordon,3.5,190,2026-12-07T00:39:24Z
+2026-12-07T00:40:13Z,c7bd9abc529347daa96b4268f0fa8c77,2026-12-07T02:10:00Z,Denver Nuggets,Sacramento Kings,bovada,player_rebounds,Over,Aaron Gordon,4.5,-125,2026-12-07T00:39:24Z
+2026-12-07T00:40:13Z,c7bd9abc529347daa96b4268f0fa8c77,2026-12-07T02:10:00Z,Denver Nuggets,Sacramento Kings,bovada,player_rebounds,Under,Aaron Gordon,4.5,-105,2026-12-07T00:39:24Z
+2026-12-07T00:40:13Z,c7bd9abc529347daa96b4268f0fa8c77,2026-12-07T02:10:00Z,Denver Nuggets,Sacramento Kings,bovada,player_rebounds,Over,Aaron Gordon,5.5,150,2026-12-07T00:39:24Z
+2026-12-07T00:40:13Z,c7bd9abc529347daa96b4268f0fa8c77,2026-12-07T02:10:00Z,Denver Nuggets,Sacramento Kings,bovada,player_rebounds,Under,Aaron Gordon,5.5,-200,2026-12-07T00:39:24Z
+2026-12-07T00:40:13Z,c7bd9abc529347daa96b4268f0fa8c77,2026-12-07T02:10:00Z,Denver Nuggets,Sacramento Kings,bovada,player_rebounds,Over,Cameron Johnson,2.5,-275,2026-12-07T00:39:24Z
+2026-12-07T00:40:13Z,c7bd9abc529347daa96b4268f0fa8c77,2026-12-07T02:10:00Z,Denver Nuggets,Sacramento Kings,bovada,player_rebounds,Under,Cameron Johnson,2.5,200,2026-12-07T00:39:24Z
+2026-12-07T00:40:13Z,c7bd9abc529347daa96b4268f0fa8c77,2026-12-07T02:10:00Z,Denver Nuggets,Sacramento Kings,bovada,player_rebounds,Over,Cameron Johnson,3.5,-110,2026-12-07T00:39:24Z
+2026-12-07T00:40:13Z,c7bd9abc529347daa96b4268f0fa8c77,2026-12-07T02:10:00Z,Denver Nuggets,Sacramento Kings,bovada,player_rebounds,Under,Cameron Johnson,3.5,-120,2026-12-07T00:39:24Z
+2026-12-07T00:40:13Z,c7bd9abc529347daa96b4268f0fa8c77,2026-12-07T02:10:00Z,Denver Nuggets,Sacramento Kings,bovada,player_rebounds,Over,Cameron Johnson,4.5,180,2026-12-07T00:39:24Z
+2026-12-07T00:40:13Z,c7bd9abc529347daa96b4268f0fa8c77,2026-12-07T02:10:00Z,Denver Nuggets,Sacramento Kings,bovada,player_rebounds,Under,Cameron Johnson,4.5,-245,2026-12-07T00:39:24Z
+2026-12-07T00:40:13Z,c7bd9abc529347daa96b4268f0fa8c77,2026-12-07T02:10:00Z,Denver Nuggets,Sacramento Kings,bovada,player_rebounds,Over,Christian Braun,3.5,-200,2026-12-07T00:39:24Z
+2026-12-07T00:40:13Z,c7bd9abc529347daa96b4268f0fa8c77,2026-12-07T02:10:00Z,Denver Nuggets,Sacramento Kings,bovada,player_rebounds,Under,Christian Braun,3.5,150,2026-12-07T00:39:24Z
+2026-12-07T00:40:13Z,c7bd9abc529347daa96b4268f0fa8c77,2026-12-07T02:10:00Z,Denver Nuggets,Sacramento Kings,bovada,player_rebounds,Over,Christian Braun,4.5,105,2026-12-07T00:39:24Z
+2026-12-07T00:40:13Z,c7bd9abc529347daa96b4268f0fa8c77,2026-12-07T02:10:00Z,Denver Nuggets,Sacramento Kings,bovada,player_rebounds,Under,Christian Braun,4.5,-135,2026-12-07T00:39:24Z
+2026-12-07T00:40:13Z,c7bd9abc529347daa96b4268f0fa8c77,2026-12-07T02:10:00Z,Denver Nuggets,Sacramento Kings,bovada,player_rebounds,Over,Christian Braun,5.5,200,2026-12-07T00:39:24Z
+2026-12-07T00:40:13Z,c7bd9abc529347daa96b4268f0fa8c77,2026-12-07T02:10:00Z,Denver Nuggets,Sacramento Kings,bovada,player_rebounds,Under,Christian Braun,5.5,-275,2026-12-07T00:39:24Z
+2026-12-07T00:40:13Z,c7bd9abc529347daa96b4268f0fa8c77,2026-12-07T02:10:00Z,Denver Nuggets,Sacramento Kings,bovada,player_rebounds,Over,Darius Acuff Jr.,2.5,-200,2026-12-07T00:39:24Z
+2026-12-07T00:40:13Z,c7bd9abc529347daa96b4268f0fa8c77,2026-12-07T02:10:00Z,Denver Nuggets,Sacramento Kings,bovada,player_rebounds,Under,Darius Acuff Jr.,2.5,150,2026-12-07T00:39:24Z
+2026-12-07T00:40:13Z,c7bd9abc529347daa96b4268f0fa8c77,2026-12-07T02:10:00Z,Denver Nuggets,Sacramento Kings,bovada,player_rebounds,Over,Darius Acuff Jr.,3.5,115,2026-12-07T00:39:24Z
+2026-12-07T00:40:13Z,c7bd9abc529347daa96b4268f0fa8c77,2026-12-07T02:10:00Z,Denver Nuggets,Sacramento Kings,bovada,player_rebounds,Under,Darius Acuff Jr.,3.5,-150,2026-12-07T00:39:24Z
+2026-12-07T00:40:13Z,c7bd9abc529347daa96b4268f0fa8c77,2026-12-07T02:10:00Z,Denver Nuggets,Sacramento Kings,bovada,player_rebounds,Over,De'Andre Hunter,3.5,-185,2026-12-07T00:39:24Z
+2026-12-07T00:40:13Z,c7bd9abc529347daa96b4268f0fa8c77,2026-12-07T02:10:00Z,Denver Nuggets,Sacramento Kings,bovada,player_rebounds,Under,De'Andre Hunter,3.5,140,2026-12-07T00:39:24Z
+2026-12-07T00:40:13Z,c7bd9abc529347daa96b4268f0fa8c77,2026-12-07T02:10:00Z,Denver Nuggets,Sacramento Kings,bovada,player_rebounds,Over,De'Andre Hunter,4.5,110,2026-12-07T00:39:24Z
+2026-12-07T00:40:13Z,c7bd9abc529347daa96b4268f0fa8c77,2026-12-07T02:10:00Z,Denver Nuggets,Sacramento Kings,bovada,player_rebounds,Under,De'Andre Hunter,4.5,-145,2026-12-07T00:39:24Z
+2026-12-07T00:40:13Z,c7bd9abc529347daa96b4268f0fa8c77,2026-12-07T02:10:00Z,Denver Nuggets,Sacramento Kings,bovada,player_rebounds,Over,De'Andre Hunter,5.5,210,2026-12-07T00:39:24Z
+2026-12-07T00:40:13Z,c7bd9abc529347daa96b4268f0fa8c77,2026-12-07T02:10:00Z,Denver Nuggets,Sacramento Kings,bovada,player_rebounds,Under,De'Andre Hunter,5.5,-290,2026-12-07T00:39:24Z
+2026-12-07T00:40:13Z,c7bd9abc529347daa96b4268f0fa8c77,2026-12-07T02:10:00Z,Denver Nuggets,Sacramento Kings,bovada,player_rebounds,Over,Domantas Sabonis,9.5,-250,2026-12-07T00:39:24Z
+2026-12-07T00:40:13Z,c7bd9abc529347daa96b4268f0fa8c77,2026-12-07T02:10:00Z,Denver Nuggets,Sacramento Kings,bovada,player_rebounds,Under,Domantas Sabonis,9.5,185,2026-12-07T00:39:24Z
+2026-12-07T00:40:13Z,c7bd9abc529347daa96b4268f0fa8c77,2026-12-07T02:10:00Z,Denver Nuggets,Sacramento Kings,bovada,player_rebounds,Over,Domantas Sabonis,10.5,-160,2026-12-07T00:39:24Z
+2026-12-07T00:40:13Z,c7bd9abc529347daa96b4268f0fa8c77,2026-12-07T02:10:00Z,Denver Nuggets,Sacramento Kings,bovada,player_rebounds,Under,Domantas Sabonis,10.5,120,2026-12-07T00:39:24Z
+2026-12-07T00:40:13Z,c7bd9abc529347daa96b4268f0fa8c77,2026-12-07T02:10:00Z,Denver Nuggets,Sacramento Kings,bovada,player_rebounds,Over,Domantas Sabonis,11.5,100,2026-12-07T00:39:24Z
+2026-12-07T00:40:13Z,c7bd9abc529347daa96b4268f0fa8c77,2026-12-07T02:10:00Z,Denver Nuggets,Sacramento Kings,bovada,player_rebounds,Under,Domantas Sabonis,11.5,-130,2026-12-07T00:39:24Z
+2026-12-07T00:40:13Z,c7bd9abc529347daa96b4268f0fa8c77,2026-12-07T02:10:00Z,Denver Nuggets,Sacramento Kings,bovada,player_rebounds,Over,Domantas Sabonis,12.5,150,2026-12-07T00:39:24Z
+2026-12-07T00:40:13Z,c7bd9abc529347daa96b4268f0fa8c77,2026-12-07T02:10:00Z,Denver Nuggets,Sacramento Kings,bovada,player_rebounds,Under,Domantas Sabonis,12.5,-200,2026-12-07T00:39:24Z
+2026-12-07T00:40:13Z,c7bd9abc529347daa96b4268f0fa8c77,2026-12-07T02:10:00Z,Denver Nuggets,Sacramento Kings,bovada,player_rebounds,Over,Jamal Murray,3.5,-200,2026-12-07T00:39:24Z
+2026-12-07T00:40:13Z,c7bd9abc529347daa96b4268f0fa8c77,2026-12-07T02:10:00Z,Denver Nuggets,Sacramento Kings,bovada,player_rebounds,Under,Jamal Murray,3.5,150,2026-12-07T00:39:24Z
+2026-12-07T00:40:13Z,c7bd9abc529347daa96b4268f0fa8c77,2026-12-07T02:10:00Z,Denver Nuggets,Sacramento Kings,bovada,player_rebounds,Over,Jamal Murray,4.5,105,2026-12-07T00:39:24Z
+2026-12-07T00:40:13Z,c7bd9abc529347daa96b4268f0fa8c77,2026-12-07T02:10:00Z,Denver Nuggets,Sacramento Kings,bovada,player_rebounds,Under,Jamal Murray,4.5,-135,2026-12-07T00:39:24Z
+2026-12-07T00:40:13Z,c7bd9abc529347daa96b4268f0fa8c77,2026-12-07T02:10:00Z,Denver Nuggets,Sacramento Kings,bovada,player_rebounds,Over,Jamal Murray,5.5,200,2026-12-07T00:39:24Z
+2026-12-07T00:40:13Z,c7bd9abc529347daa96b4268f0fa8c77,2026-12-07T02:10:00Z,Denver Nuggets,Sacramento Kings,bovada,player_rebounds,Under,Jamal Murray,5.5,-275,2026-12-07T00:39:24Z
+2026-12-07T00:40:13Z,c7bd9abc529347daa96b4268f0fa8c77,2026-12-07T02:10:00Z,Denver Nuggets,Sacramento Kings,bovada,player_rebounds,Over,Keegan Murray,3.5,-220,2026-12-07T00:39:24Z
+2026-12-07T00:40:13Z,c7bd9abc529347daa96b4268f0fa8c77,2026-12-07T02:10:00Z,Denver Nuggets,Sacramento Kings,bovada,player_rebounds,Under,Keegan Murray,3.5,165,2026-12-07T00:39:24Z
+2026-12-07T00:40:13Z,c7bd9abc529347daa96b4268f0fa8c77,2026-12-07T02:10:00Z,Denver Nuggets,Sacramento Kings,bovada,player_rebounds,Over,Keegan Murray,4.5,-105,2026-12-07T00:39:24Z
+2026-12-07T00:40:13Z,c7bd9abc529347daa96b4268f0fa8c77,2026-12-07T02:10:00Z,Denver Nuggets,Sacramento Kings,bovada,player_rebounds,Under,Keegan Murray,4.5,-125,2026-12-07T00:39:24Z
+2026-12-07T00:40:13Z,c7bd9abc529347daa96b4268f0fa8c77,2026-12-07T02:10:00Z,Denver Nuggets,Sacramento Kings,bovada,player_rebounds,Over,Keegan Murray,5.5,180,2026-12-07T00:39:24Z
+2026-12-07T00:40:13Z,c7bd9abc529347daa96b4268f0fa8c77,2026-12-07T02:10:00Z,Denver Nuggets,Sacramento Kings,bovada,player_rebounds,Under,Keegan Murray,5.5,-245,2026-12-07T00:39:24Z
+2026-12-07T00:40:13Z,c7bd9abc529347daa96b4268f0fa8c77,2026-12-07T02:10:00Z,Denver Nuggets,Sacramento Kings,bovada,player_rebounds,Over,Nikola Jokic,10.5,-185,2026-12-07T00:39:24Z
+2026-12-07T00:40:13Z,c7bd9abc529347daa96b4268f0fa8c77,2026-12-07T02:10:00Z,Denver Nuggets,Sacramento Kings,bovada,player_rebounds,Under,Nikola Jokic,10.5,140,2026-12-07T00:39:24Z
+2026-12-07T00:40:13Z,c7bd9abc529347daa96b4268f0fa8c77,2026-12-07T02:10:00Z,Denver Nuggets,Sacramento Kings,bovada,player_rebounds,Over,Nikola Jokic,11.5,-120,2026-12-07T00:39:24Z
+2026-12-07T00:40:13Z,c7bd9abc529347daa96b4268f0fa8c77,2026-12-07T02:10:00Z,Denver Nuggets,Sacramento Kings,bovada,player_rebounds,Under,Nikola Jokic,11.5,-110,2026-12-07T00:39:24Z
+2026-12-07T00:40:13Z,c7bd9abc529347daa96b4268f0fa8c77,2026-12-07T02:10:00Z,Denver Nuggets,Sacramento Kings,bovada,player_rebounds,Over,Nikola Jokic,12.5,125,2026-12-07T00:39:24Z
+2026-12-07T00:40:13Z,c7bd9abc529347daa96b4268f0fa8c77,2026-12-07T02:10:00Z,Denver Nuggets,Sacramento Kings,bovada,player_rebounds,Under,Nikola Jokic,12.5,-165,2026-12-07T00:39:24Z
+2026-12-07T00:40:13Z,c7bd9abc529347daa96b4268f0fa8c77,2026-12-07T02:10:00Z,Denver Nuggets,Sacramento Kings,bovada,player_rebounds,Over,Nikola Jokic,13.5,190,2026-12-07T00:39:24Z
+2026-12-07T00:40:13Z,c7bd9abc529347daa96b4268f0fa8c77,2026-12-07T02:10:00Z,Denver Nuggets,Sacramento Kings,bovada,player_rebounds,Under,Nikola Jokic,13.5,-260,2026-12-07T00:39:24Z
+2026-12-07T00:40:13Z,c7bd9abc529347daa96b4268f0fa8c77,2026-12-07T02:10:00Z,Denver Nuggets,Sacramento Kings,bovada,player_threes,Over,Aaron Gordon,1.5,170,2026-12-07T00:39:24Z
+2026-12-07T00:40:13Z,c7bd9abc529347daa96b4268f0fa8c77,2026-12-07T02:10:00Z,Denver Nuggets,Sacramento Kings,bovada,player_threes,Under,Aaron Gordon,1.5,-230,2026-12-07T00:39:24Z
+2026-12-07T00:40:13Z,c7bd9abc529347daa96b4268f0fa8c77,2026-12-07T02:10:00Z,Denver Nuggets,Sacramento Kings,bovada,player_threes,Over,Cameron Johnson,1.5,-210,2026-12-07T00:39:24Z
+2026-12-07T00:40:13Z,c7bd9abc529347daa96b4268f0fa8c77,2026-12-07T02:10:00Z,Denver Nuggets,Sacramento Kings,bovada,player_threes,Under,Cameron Johnson,1.5,155,2026-12-07T00:39:24Z
+2026-12-07T00:40:13Z,c7bd9abc529347daa96b4268f0fa8c77,2026-12-07T02:10:00Z,Denver Nuggets,Sacramento Kings,bovada,player_threes,Over,Cameron Johnson,2.5,145,2026-12-07T00:39:24Z
+2026-12-07T00:40:13Z,c7bd9abc529347daa96b4268f0fa8c77,2026-12-07T02:10:00Z,Denver Nuggets,Sacramento Kings,bovada,player_threes,Under,Cameron Johnson,2.5,-190,2026-12-07T00:39:24Z
+2026-12-07T00:40:13Z,c7bd9abc529347daa96b4268f0fa8c77,2026-12-07T02:10:00Z,Denver Nuggets,Sacramento Kings,bovada,player_threes,Over,Christian Braun,1.5,135,2026-12-07T00:39:24Z
+2026-12-07T00:40:13Z,c7bd9abc529347daa96b4268f0fa8c77,2026-12-07T02:10:00Z,Denver Nuggets,Sacramento Kings,bovada,player_threes,Under,Christian Braun,1.5,-180,2026-12-07T00:39:24Z
+2026-12-07T00:40:13Z,c7bd9abc529347daa96b4268f0fa8c77,2026-12-07T02:10:00Z,Denver Nuggets,Sacramento Kings,bovada,player_threes,Over,Darius Acuff Jr.,2.5,-165,2026-12-07T00:39:24Z
+2026-12-07T00:40:13Z,c7bd9abc529347daa96b4268f0fa8c77,2026-12-07T02:10:00Z,Denver Nuggets,Sacramento Kings,bovada,player_threes,Under,Darius Acuff Jr.,2.5,125,2026-12-07T00:39:24Z
+2026-12-07T00:40:13Z,c7bd9abc529347daa96b4268f0fa8c77,2026-12-07T02:10:00Z,Denver Nuggets,Sacramento Kings,bovada,player_threes,Over,Darius Acuff Jr.,3.5,150,2026-12-07T00:39:24Z
+2026-12-07T00:40:13Z,c7bd9abc529347daa96b4268f0fa8c77,2026-12-07T02:10:00Z,Denver Nuggets,Sacramento Kings,bovada,player_threes,Under,Darius Acuff Jr.,3.5,-200,2026-12-07T00:39:24Z
+2026-12-07T00:40:13Z,c7bd9abc529347daa96b4268f0fa8c77,2026-12-07T02:10:00Z,Denver Nuggets,Sacramento Kings,bovada,player_threes,Over,De'Andre Hunter,1.5,-180,2026-12-07T00:39:24Z
+2026-12-07T00:40:13Z,c7bd9abc529347daa96b4268f0fa8c77,2026-12-07T02:10:00Z,Denver Nuggets,Sacramento Kings,bovada,player_threes,Under,De'Andre Hunter,1.5,135,2026-12-07T00:39:24Z
+2026-12-07T00:40:13Z,c7bd9abc529347daa96b4268f0fa8c77,2026-12-07T02:10:00Z,Denver Nuggets,Sacramento Kings,bovada,player_threes,Over,De'Andre Hunter,2.5,170,2026-12-07T00:39:24Z
+2026-12-07T00:40:13Z,c7bd9abc529347daa96b4268f0fa8c77,2026-12-07T02:10:00Z,Denver Nuggets,Sacramento Kings,bovada,player_threes,Under,De'Andre Hunter,2.5,-230,2026-12-07T00:39:24Z
+2026-12-07T00:40:13Z,c7bd9abc529347daa96b4268f0fa8c77,2026-12-07T02:10:00Z,Denver Nuggets,Sacramento Kings,bovada,player_threes,Over,Emanuel Sharp,1.5,-120,2026-12-07T00:39:24Z
+2026-12-07T00:40:13Z,c7bd9abc529347daa96b4268f0fa8c77,2026-12-07T02:10:00Z,Denver Nuggets,Sacramento Kings,bovada,player_threes,Under,Emanuel Sharp,1.5,-110,2026-12-07T00:39:24Z
+2026-12-07T00:40:13Z,c7bd9abc529347daa96b4268f0fa8c77,2026-12-07T02:10:00Z,Denver Nuggets,Sacramento Kings,bovada,player_threes,Over,Jamal Murray,2.5,-125,2026-12-07T00:39:24Z
+2026-12-07T00:40:13Z,c7bd9abc529347daa96b4268f0fa8c77,2026-12-07T02:10:00Z,Denver Nuggets,Sacramento Kings,bovada,player_threes,Under,Jamal Murray,2.5,-105,2026-12-07T00:39:24Z
+2026-12-07T00:40:13Z,c7bd9abc529347daa96b4268f0fa8c77,2026-12-07T02:10:00Z,Denver Nuggets,Sacramento Kings,bovada,player_threes,Over,Jamal Murray,3.5,200,2026-12-07T00:39:24Z
+2026-12-07T00:40:13Z,c7bd9abc529347daa96b4268f0fa8c77,2026-12-07T02:10:00Z,Denver Nuggets,Sacramento Kings,bovada,player_threes,Under,Jamal Murray,3.5,-275,2026-12-07T00:39:24Z
+2026-12-07T00:40:13Z,c7bd9abc529347daa96b4268f0fa8c77,2026-12-07T02:10:00Z,Denver Nuggets,Sacramento Kings,bovada,player_threes,Over,Nikola Jokic,1.5,135,2026-12-07T00:39:24Z
+2026-12-07T00:40:13Z,c7bd9abc529347daa96b4268f0fa8c77,2026-12-07T02:10:00Z,Denver Nuggets,Sacramento Kings,bovada,player_threes,Under,Nikola Jokic,1.5,-180,2026-12-07T00:39:24Z
+2026-12-07T00:40:13Z,c7bd9abc529347daa96b4268f0fa8c77,2026-12-07T02:10:00Z,Denver Nuggets,Sacramento Kings,betmgm,player_assists,Over,Jamal Murray,5.5,-115,2026-12-07T00:39:18Z
+2026-12-07T00:40:13Z,c7bd9abc529347daa96b4268f0fa8c77,2026-12-07T02:10:00Z,Denver Nuggets,Sacramento Kings,betmgm,player_assists,Under,Jamal Murray,5.5,-115,2026-12-07T00:39:18Z
+2026-12-07T00:40:13Z,c7bd9abc529347daa96b4268f0fa8c77,2026-12-07T02:10:00Z,Denver Nuggets,Sacramento Kings,betmgm,player_assists,Over,Nikola Jokic,9.5,105,2026-12-07T00:39:18Z
+2026-12-07T00:40:13Z,c7bd9abc529347daa96b4268f0fa8c77,2026-12-07T02:10:00Z,Denver Nuggets,Sacramento Kings,betmgm,player_assists,Under,Nikola Jokic,9.5,-140,2026-12-07T00:39:18Z
+2026-12-07T00:40:13Z,c7bd9abc529347daa96b4268f0fa8c77,2026-12-07T02:10:00Z,Denver Nuggets,Sacramento Kings,betmgm,player_assists,Over,Christian Braun,2.5,105,2026-12-07T00:39:18Z
+2026-12-07T00:40:13Z,c7bd9abc529347daa96b4268f0fa8c77,2026-12-07T02:10:00Z,Denver Nuggets,Sacramento Kings,betmgm,player_assists,Under,Christian Braun,2.5,-140,2026-12-07T00:39:18Z
+2026-12-07T00:40:13Z,c7bd9abc529347daa96b4268f0fa8c77,2026-12-07T02:10:00Z,Denver Nuggets,Sacramento Kings,betmgm,player_assists,Over,Cameron Johnson,2.5,100,2026-12-07T00:39:18Z
+2026-12-07T00:40:13Z,c7bd9abc529347daa96b4268f0fa8c77,2026-12-07T02:10:00Z,Denver Nuggets,Sacramento Kings,betmgm,player_assists,Under,Cameron Johnson,2.5,-135,2026-12-07T00:39:18Z
+2026-12-07T00:40:13Z,c7bd9abc529347daa96b4268f0fa8c77,2026-12-07T02:10:00Z,Denver Nuggets,Sacramento Kings,betmgm,player_assists,Over,Darius Acuff Jr.,7.5,100,2026-12-07T00:39:18Z
+2026-12-07T00:40:13Z,c7bd9abc529347daa96b4268f0fa8c77,2026-12-07T02:10:00Z,Denver Nuggets,Sacramento Kings,betmgm,player_assists,Under,Darius Acuff Jr.,7.5,-135,2026-12-07T00:39:18Z
+2026-12-07T00:40:13Z,c7bd9abc529347daa96b4268f0fa8c77,2026-12-07T02:10:00Z,Denver Nuggets,Sacramento Kings,betmgm,player_assists,Over,Aaron Gordon,2.5,140,2026-12-07T00:39:18Z
+2026-12-07T00:40:13Z,c7bd9abc529347daa96b4268f0fa8c77,2026-12-07T02:10:00Z,Denver Nuggets,Sacramento Kings,betmgm,player_assists,Under,Aaron Gordon,2.5,-190,2026-12-07T00:39:18Z
+2026-12-07T00:40:13Z,c7bd9abc529347daa96b4268f0fa8c77,2026-12-07T02:10:00Z,Denver Nuggets,Sacramento Kings,betmgm,player_assists,Over,Domantas Sabonis,5.5,100,2026-12-07T00:39:18Z
+2026-12-07T00:40:13Z,c7bd9abc529347daa96b4268f0fa8c77,2026-12-07T02:10:00Z,Denver Nuggets,Sacramento Kings,betmgm,player_assists,Under,Domantas Sabonis,5.5,-135,2026-12-07T00:39:18Z
+2026-12-07T00:40:13Z,c7bd9abc529347daa96b4268f0fa8c77,2026-12-07T02:10:00Z,Denver Nuggets,Sacramento Kings,betmgm,player_points,Over,Cameron Johnson,13.5,-111,2026-12-07T00:39:18Z
+2026-12-07T00:40:13Z,c7bd9abc529347daa96b4268f0fa8c77,2026-12-07T02:10:00Z,Denver Nuggets,Sacramento Kings,betmgm,player_points,Under,Cameron Johnson,13.5,-120,2026-12-07T00:39:18Z
+2026-12-07T00:40:13Z,c7bd9abc529347daa96b4268f0fa8c77,2026-12-07T02:10:00Z,Denver Nuggets,Sacramento Kings,betmgm,player_points,Over,De'Andre Hunter,15.5,-110,2026-12-07T00:39:18Z
+2026-12-07T00:40:13Z,c7bd9abc529347daa96b4268f0fa8c77,2026-12-07T02:10:00Z,Denver Nuggets,Sacramento Kings,betmgm,player_points,Under,De'Andre Hunter,15.5,-120,2026-12-07T00:39:18Z
+2026-12-07T00:40:13Z,c7bd9abc529347daa96b4268f0fa8c77,2026-12-07T02:10:00Z,Denver Nuggets,Sacramento Kings,betmgm,player_points,Over,Keegan Murray,12.5,-115,2026-12-07T00:39:18Z
+2026-12-07T00:40:13Z,c7bd9abc529347daa96b4268f0fa8c77,2026-12-07T02:10:00Z,Denver Nuggets,Sacramento Kings,betmgm,player_points,Under,Keegan Murray,12.5,-115,2026-12-07T00:39:18Z
+2026-12-07T00:40:13Z,c7bd9abc529347daa96b4268f0fa8c77,2026-12-07T02:10:00Z,Denver Nuggets,Sacramento Kings,betmgm,player_points,Over,Aaron Gordon,12.5,-115,2026-12-07T00:39:18Z
+2026-12-07T00:40:13Z,c7bd9abc529347daa96b4268f0fa8c77,2026-12-07T02:10:00Z,Denver Nuggets,Sacramento Kings,betmgm,player_points,Under,Aaron Gordon,12.5,-115,2026-12-07T00:39:18Z
+2026-12-07T00:40:13Z,c7bd9abc529347daa96b4268f0fa8c77,2026-12-07T02:10:00Z,Denver Nuggets,Sacramento Kings,betmgm,player_points,Over,Christian Braun,12.5,120,2026-12-07T00:39:18Z
+2026-12-07T00:40:13Z,c7bd9abc529347daa96b4268f0fa8c77,2026-12-07T02:10:00Z,Denver Nuggets,Sacramento Kings,betmgm,player_points,Under,Christian Braun,12.5,-160,2026-12-07T00:39:18Z
+2026-12-07T00:40:13Z,c7bd9abc529347daa96b4268f0fa8c77,2026-12-07T02:10:00Z,Denver Nuggets,Sacramento Kings,betmgm,player_points,Over,Nikola Jokic,23.5,-120,2026-12-07T00:39:18Z
+2026-12-07T00:40:13Z,c7bd9abc529347daa96b4268f0fa8c77,2026-12-07T02:10:00Z,Denver Nuggets,Sacramento Kings,betmgm,player_points,Under,Nikola Jokic,23.5,-110,2026-12-07T00:39:18Z
+2026-12-07T00:40:13Z,c7bd9abc529347daa96b4268f0fa8c77,2026-12-07T02:10:00Z,Denver Nuggets,Sacramento Kings,betmgm,player_points,Over,Jamal Murray,23.5,-120,2026-12-07T00:39:18Z
+2026-12-07T00:40:13Z,c7bd9abc529347daa96b4268f0fa8c77,2026-12-07T02:10:00Z,Denver Nuggets,Sacramento Kings,betmgm,player_points,Under,Jamal Murray,23.5,-111,2026-12-07T00:39:18Z
+2026-12-07T00:40:13Z,c7bd9abc529347daa96b4268f0fa8c77,2026-12-07T02:10:00Z,Denver Nuggets,Sacramento Kings,betmgm,player_points,Over,Darius Acuff Jr.,24.5,-115,2026-12-07T00:39:18Z
+2026-12-07T00:40:13Z,c7bd9abc529347daa96b4268f0fa8c77,2026-12-07T02:10:00Z,Denver Nuggets,Sacramento Kings,betmgm,player_points,Under,Darius Acuff Jr.,24.5,-115,2026-12-07T00:39:18Z
+2026-12-07T00:40:13Z,c7bd9abc529347daa96b4268f0fa8c77,2026-12-07T02:10:00Z,Denver Nuggets,Sacramento Kings,betmgm,player_points,Over,Domantas Sabonis,14.5,-105,2026-12-07T00:39:18Z
+2026-12-07T00:40:13Z,c7bd9abc529347daa96b4268f0fa8c77,2026-12-07T02:10:00Z,Denver Nuggets,Sacramento Kings,betmgm,player_points,Under,Domantas Sabonis,14.5,-125,2026-12-07T00:39:18Z
+2026-12-07T00:40:13Z,c7bd9abc529347daa96b4268f0fa8c77,2026-12-07T02:10:00Z,Denver Nuggets,Sacramento Kings,betmgm,player_points,Over,DeMar DeRozan,8.5,-115,2026-12-07T00:39:18Z
+2026-12-07T00:40:13Z,c7bd9abc529347daa96b4268f0fa8c77,2026-12-07T02:10:00Z,Denver Nuggets,Sacramento Kings,betmgm,player_points,Under,DeMar DeRozan,8.5,-115,2026-12-07T00:39:18Z
+2026-12-07T00:40:13Z,c7bd9abc529347daa96b4268f0fa8c77,2026-12-07T02:10:00Z,Denver Nuggets,Sacramento Kings,betmgm,player_points,Over,Julian Strawther,7.5,-135,2026-12-07T00:39:18Z
+2026-12-07T00:40:13Z,c7bd9abc529347daa96b4268f0fa8c77,2026-12-07T02:10:00Z,Denver Nuggets,Sacramento Kings,betmgm,player_points,Under,Julian Strawther,7.5,100,2026-12-07T00:39:18Z
+2026-12-07T00:40:13Z,c7bd9abc529347daa96b4268f0fa8c77,2026-12-07T02:10:00Z,Denver Nuggets,Sacramento Kings,betmgm,player_points,Over,Emanuel Sharp,7.5,-125,2026-12-07T00:39:18Z
+2026-12-07T00:40:13Z,c7bd9abc529347daa96b4268f0fa8c77,2026-12-07T02:10:00Z,Denver Nuggets,Sacramento Kings,betmgm,player_points,Under,Emanuel Sharp,7.5,-105,2026-12-07T00:39:18Z
+2026-12-07T00:40:13Z,c7bd9abc529347daa96b4268f0fa8c77,2026-12-07T02:10:00Z,Denver Nuggets,Sacramento Kings,betmgm,player_rebounds,Over,Cameron Johnson,3.5,-110,2026-12-07T00:39:18Z
+2026-12-07T00:40:13Z,c7bd9abc529347daa96b4268f0fa8c77,2026-12-07T02:10:00Z,Denver Nuggets,Sacramento Kings,betmgm,player_rebounds,Under,Cameron Johnson,3.5,-120,2026-12-07T00:39:18Z
+2026-12-07T00:40:13Z,c7bd9abc529347daa96b4268f0fa8c77,2026-12-07T02:10:00Z,Denver Nuggets,Sacramento Kings,betmgm,player_rebounds,Over,Domantas Sabonis,11.5,-110,2026-12-07T00:39:18Z
+2026-12-07T00:40:13Z,c7bd9abc529347daa96b4268f0fa8c77,2026-12-07T02:10:00Z,Denver Nuggets,Sacramento Kings,betmgm,player_rebounds,Under,Domantas Sabonis,11.5,-120,2026-12-07T00:39:18Z
+2026-12-07T00:40:13Z,c7bd9abc529347daa96b4268f0fa8c77,2026-12-07T02:10:00Z,Denver Nuggets,Sacramento Kings,betmgm,player_rebounds,Over,De'Andre Hunter,4.5,100,2026-12-07T00:39:18Z
+2026-12-07T00:40:13Z,c7bd9abc529347daa96b4268f0fa8c77,2026-12-07T02:10:00Z,Denver Nuggets,Sacramento Kings,betmgm,player_rebounds,Under,De'Andre Hunter,4.5,-135,2026-12-07T00:39:18Z
+2026-12-07T00:40:13Z,c7bd9abc529347daa96b4268f0fa8c77,2026-12-07T02:10:00Z,Denver Nuggets,Sacramento Kings,betmgm,player_rebounds,Over,Christian Braun,4.5,-110,2026-12-07T00:39:18Z
+2026-12-07T00:40:13Z,c7bd9abc529347daa96b4268f0fa8c77,2026-12-07T02:10:00Z,Denver Nuggets,Sacramento Kings,betmgm,player_rebounds,Under,Christian Braun,4.5,-120,2026-12-07T00:39:18Z
+2026-12-07T00:40:13Z,c7bd9abc529347daa96b4268f0fa8c77,2026-12-07T02:10:00Z,Denver Nuggets,Sacramento Kings,betmgm,player_rebounds,Over,Nikola Jokic,11.5,-115,2026-12-07T00:39:18Z
+2026-12-07T00:40:13Z,c7bd9abc529347daa96b4268f0fa8c77,2026-12-07T02:10:00Z,Denver Nuggets,Sacramento Kings,betmgm,player_rebounds,Under,Nikola Jokic,11.5,-115,2026-12-07T00:39:18Z
+2026-12-07T00:40:13Z,c7bd9abc529347daa96b4268f0fa8c77,2026-12-07T02:10:00Z,Denver Nuggets,Sacramento Kings,betmgm,player_rebounds,Over,Keegan Murray,4.5,-105,2026-12-07T00:39:18Z
+2026-12-07T00:40:13Z,c7bd9abc529347daa96b4268f0fa8c77,2026-12-07T02:10:00Z,Denver Nuggets,Sacramento Kings,betmgm,player_rebounds,Under,Keegan Murray,4.5,-125,2026-12-07T00:39:18Z
+2026-12-07T00:40:13Z,c7bd9abc529347daa96b4268f0fa8c77,2026-12-07T02:10:00Z,Denver Nuggets,Sacramento Kings,betmgm,player_rebounds,Over,Aaron Gordon,4.5,-118,2026-12-07T00:39:18Z
+2026-12-07T00:40:13Z,c7bd9abc529347daa96b4268f0fa8c77,2026-12-07T02:10:00Z,Denver Nuggets,Sacramento Kings,betmgm,player_rebounds,Under,Aaron Gordon,4.5,-111,2026-12-07T00:39:18Z
+2026-12-07T00:40:13Z,c7bd9abc529347daa96b4268f0fa8c77,2026-12-07T02:10:00Z,Denver Nuggets,Sacramento Kings,betmgm,player_rebounds,Over,Darius Acuff Jr.,3.5,105,2026-12-07T00:39:18Z
+2026-12-07T00:40:13Z,c7bd9abc529347daa96b4268f0fa8c77,2026-12-07T02:10:00Z,Denver Nuggets,Sacramento Kings,betmgm,player_rebounds,Under,Darius Acuff Jr.,3.5,-140,2026-12-07T00:39:18Z
+2026-12-07T00:40:13Z,c7bd9abc529347daa96b4268f0fa8c77,2026-12-07T02:10:00Z,Denver Nuggets,Sacramento Kings,betmgm,player_rebounds,Over,Jamal Murray,4.5,100,2026-12-07T00:39:18Z
+2026-12-07T00:40:13Z,c7bd9abc529347daa96b4268f0fa8c77,2026-12-07T02:10:00Z,Denver Nuggets,Sacramento Kings,betmgm,player_rebounds,Under,Jamal Murray,4.5,-135,2026-12-07T00:39:18Z
+2026-12-07T00:40:13Z,c7bd9abc529347daa96b4268f0fa8c77,2026-12-07T02:10:00Z,Denver Nuggets,Sacramento Kings,betmgm,player_threes,Over,Jamal Murray,2.5,-125,2026-12-07T00:39:18Z
+2026-12-07T00:40:13Z,c7bd9abc529347daa96b4268f0fa8c77,2026-12-07T02:10:00Z,Denver Nuggets,Sacramento Kings,betmgm,player_threes,Under,Jamal Murray,2.5,-105,2026-12-07T00:39:18Z
+2026-12-07T00:40:13Z,c7bd9abc529347daa96b4268f0fa8c77,2026-12-07T02:10:00Z,Denver Nuggets,Sacramento Kings,betmgm,player_threes,Over,Cameron Johnson,2.5,140,2026-12-07T00:39:18Z
+2026-12-07T00:40:13Z,c7bd9abc529347daa96b4268f0fa8c77,2026-12-07T02:10:00Z,Denver Nuggets,Sacramento Kings,betmgm,player_threes,Under,Cameron Johnson,2.5,-190,2026-12-07T00:39:18Z
+2026-12-07T00:40:13Z,c7bd9abc529347daa96b4268f0fa8c77,2026-12-07T02:10:00Z,Denver Nuggets,Sacramento Kings,betmgm,player_threes,Over,De'Andre Hunter,1.5,-165,2026-12-07T00:39:18Z
+2026-12-07T00:40:13Z,c7bd9abc529347daa96b4268f0fa8c77,2026-12-07T02:10:00Z,Denver Nuggets,Sacramento Kings,betmgm,player_threes,Under,De'Andre Hunter,1.5,125,2026-12-07T00:39:18Z
+2026-12-07T00:40:13Z,c7bd9abc529347daa96b4268f0fa8c77,2026-12-07T02:10:00Z,Denver Nuggets,Sacramento Kings,betmgm,player_threes,Over,Darius Acuff Jr.,2.5,-140,2026-12-07T00:39:18Z
+2026-12-07T00:40:13Z,c7bd9abc529347daa96b4268f0fa8c77,2026-12-07T02:10:00Z,Denver Nuggets,Sacramento Kings,betmgm,player_threes,Under,Darius Acuff Jr.,2.5,105,2026-12-07T00:39:18Z
+2026-12-07T00:40:13Z,c7bd9abc529347daa96b4268f0fa8c77,2026-12-07T02:10:00Z,Denver Nuggets,Sacramento Kings,betmgm,player_threes,Over,Christian Braun,1.5,135,2026-12-07T00:39:18Z
+2026-12-07T00:40:13Z,c7bd9abc529347daa96b4268f0fa8c77,2026-12-07T02:10:00Z,Denver Nuggets,Sacramento Kings,betmgm,player_threes,Under,Christian Braun,1.5,-185,2026-12-07T00:39:18Z
+2026-12-07T00:40:13Z,c7bd9abc529347daa96b4268f0fa8c77,2026-12-07T02:10:00Z,Denver Nuggets,Sacramento Kings,betmgm,player_threes,Over,Aaron Gordon,1.5,165,2026-12-07T00:39:18Z
+2026-12-07T00:40:13Z,c7bd9abc529347daa96b4268f0fa8c77,2026-12-07T02:10:00Z,Denver Nuggets,Sacramento Kings,betmgm,player_threes,Under,Aaron Gordon,1.5,-220,2026-12-07T00:39:18Z
+2026-12-07T00:40:13Z,c7bd9abc529347daa96b4268f0fa8c77,2026-12-07T02:10:00Z,Denver Nuggets,Sacramento Kings,betmgm,player_threes,Over,Nikola Jokic,1.5,115,2026-12-07T00:39:18Z
+2026-12-07T00:40:13Z,c7bd9abc529347daa96b4268f0fa8c77,2026-12-07T02:10:00Z,Denver Nuggets,Sacramento Kings,betmgm,player_threes,Under,Nikola Jokic,1.5,-155,2026-12-07T00:39:18Z
+2026-12-07T00:40:13Z,c7bd9abc529347daa96b4268f0fa8c77,2026-12-07T02:10:00Z,Denver Nuggets,Sacramento Kings,betmgm,player_threes,Over,Emanuel Sharp,1.5,-120,2026-12-07T00:39:18Z
+2026-12-07T00:40:13Z,c7bd9abc529347daa96b4268f0fa8c77,2026-12-07T02:10:00Z,Denver Nuggets,Sacramento Kings,betmgm,player_threes,Under,Emanuel Sharp,1.5,-110,2026-12-07T00:39:18Z
+2026-12-07T00:40:13Z,c7bd9abc529347daa96b4268f0fa8c77,2026-12-07T02:10:00Z,Denver Nuggets,Sacramento Kings,fanatics,player_assists,Over,Aaron Gordon,1.5,-185,2026-12-07T00:39:06Z
+2026-12-07T00:40:13Z,c7bd9abc529347daa96b4268f0fa8c77,2026-12-07T02:10:00Z,Denver Nuggets,Sacramento Kings,fanatics,player_assists,Under,Aaron Gordon,1.5,135,2026-12-07T00:39:06Z
+2026-12-07T00:40:13Z,c7bd9abc529347daa96b4268f0fa8c77,2026-12-07T02:10:00Z,Denver Nuggets,Sacramento Kings,fanatics,player_points,Over,Keegan Murray,12.5,-115,2026-12-07T00:39:06Z
+2026-12-07T00:40:13Z,c7bd9abc529347daa96b4268f0fa8c77,2026-12-07T02:10:00Z,Denver Nuggets,Sacramento Kings,fanatics,player_points,Under,Keegan Murray,12.5,-115,2026-12-07T00:39:06Z
+2026-12-07T00:40:13Z,c7bd9abc529347daa96b4268f0fa8c77,2026-12-07T02:10:00Z,Denver Nuggets,Sacramento Kings,fanatics,player_rebounds,Over,Aaron Gordon,4.5,-125,2026-12-07T00:39:06Z
+2026-12-07T00:40:13Z,c7bd9abc529347daa96b4268f0fa8c77,2026-12-07T02:10:00Z,Denver Nuggets,Sacramento Kings,fanatics,player_rebounds,Under,Aaron Gordon,4.5,-105,2026-12-07T00:39:06Z
+2026-12-07T00:40:13Z,c7bd9abc529347daa96b4268f0fa8c77,2026-12-07T02:10:00Z,Denver Nuggets,Sacramento Kings,fanatics,player_threes,Over,Jamal Murray,2.5,-115,2026-12-07T00:39:06Z
+2026-12-07T00:40:13Z,c7bd9abc529347daa96b4268f0fa8c77,2026-12-07T02:10:00Z,Denver Nuggets,Sacramento Kings,fanatics,player_threes,Under,Jamal Murray,2.5,-115,2026-12-07T00:39:06Z
+2026-12-07T00:40:13Z,c7bd9abc529347daa96b4268f0fa8c77,2026-12-07T02:10:00Z,Denver Nuggets,Sacramento Kings,betonlineag,player_assists,Over,Jamal Murray,5.5,-110,2026-12-07T00:39:11Z
+2026-12-07T00:40:13Z,c7bd9abc529347daa96b4268f0fa8c77,2026-12-07T02:10:00Z,Denver Nuggets,Sacramento Kings,betonlineag,player_assists,Under,Jamal Murray,5.5,-118,2026-12-07T00:39:11Z
+2026-12-07T00:40:13Z,c7bd9abc529347daa96b4268f0fa8c77,2026-12-07T02:10:00Z,Denver Nuggets,Sacramento Kings,betonlineag,player_assists,Over,Christian Braun,2.5,103,2026-12-07T00:39:11Z
+2026-12-07T00:40:13Z,c7bd9abc529347daa96b4268f0fa8c77,2026-12-07T02:10:00Z,Denver Nuggets,Sacramento Kings,betonlineag,player_assists,Under,Christian Braun,2.5,-133,2026-12-07T00:39:11Z
+2026-12-07T00:40:13Z,c7bd9abc529347daa96b4268f0fa8c77,2026-12-07T02:10:00Z,Denver Nuggets,Sacramento Kings,betonlineag,player_assists,Over,Darius Acuff Jr.,7.5,-108,2026-12-07T00:39:11Z
+2026-12-07T00:40:13Z,c7bd9abc529347daa96b4268f0fa8c77,2026-12-07T02:10:00Z,Denver Nuggets,Sacramento Kings,betonlineag,player_assists,Under,Darius Acuff Jr.,7.5,-120,2026-12-07T00:39:11Z
+2026-12-07T00:40:13Z,c7bd9abc529347daa96b4268f0fa8c77,2026-12-07T02:10:00Z,Denver Nuggets,Sacramento Kings,betonlineag,player_assists,Over,Cameron Johnson,2.5,112,2026-12-07T00:39:11Z
+2026-12-07T00:40:13Z,c7bd9abc529347daa96b4268f0fa8c77,2026-12-07T02:10:00Z,Denver Nuggets,Sacramento Kings,betonlineag,player_assists,Under,Cameron Johnson,2.5,-145,2026-12-07T00:39:11Z
+2026-12-07T00:40:13Z,c7bd9abc529347daa96b4268f0fa8c77,2026-12-07T02:10:00Z,Denver Nuggets,Sacramento Kings,betonlineag,player_assists,Over,Aaron Gordon,1.5,-185,2026-12-07T00:39:11Z
+2026-12-07T00:40:13Z,c7bd9abc529347daa96b4268f0fa8c77,2026-12-07T02:10:00Z,Denver Nuggets,Sacramento Kings,betonlineag,player_assists,Under,Aaron Gordon,1.5,142,2026-12-07T00:39:11Z
+2026-12-07T00:40:13Z,c7bd9abc529347daa96b4268f0fa8c77,2026-12-07T02:10:00Z,Denver Nuggets,Sacramento Kings,betonlineag,player_assists,Over,Nikola Jokic,9.5,103,2026-12-07T00:39:11Z
+2026-12-07T00:40:13Z,c7bd9abc529347daa96b4268f0fa8c77,2026-12-07T02:10:00Z,Denver Nuggets,Sacramento Kings,betonlineag,player_assists,Under,Nikola Jokic,9.5,-133,2026-12-07T00:39:11Z
+2026-12-07T00:40:13Z,c7bd9abc529347daa96b4268f0fa8c77,2026-12-07T02:10:00Z,Denver Nuggets,Sacramento Kings,betonlineag,player_assists,Over,Domantas Sabonis,5.5,117,2026-12-07T00:39:11Z
+2026-12-07T00:40:13Z,c7bd9abc529347daa96b4268f0fa8c77,2026-12-07T02:10:00Z,Denver Nuggets,Sacramento Kings,betonlineag,player_assists,Under,Domantas Sabonis,5.5,-152,2026-12-07T00:39:11Z
+2026-12-07T00:40:13Z,c7bd9abc529347daa96b4268f0fa8c77,2026-12-07T02:10:00Z,Denver Nuggets,Sacramento Kings,betonlineag,player_assists,Over,Keegan Murray,1.5,-118,2026-12-07T00:39:11Z
+2026-12-07T00:40:13Z,c7bd9abc529347daa96b4268f0fa8c77,2026-12-07T02:10:00Z,Denver Nuggets,Sacramento Kings,betonlineag,player_assists,Under,Keegan Murray,1.5,-110,2026-12-07T00:39:11Z
+2026-12-07T00:40:13Z,c7bd9abc529347daa96b4268f0fa8c77,2026-12-07T02:10:00Z,Denver Nuggets,Sacramento Kings,betonlineag,player_assists,Over,De'Andre Hunter,2.5,128,2026-12-07T00:39:11Z
+2026-12-07T00:40:13Z,c7bd9abc529347daa96b4268f0fa8c77,2026-12-07T02:10:00Z,Denver Nuggets,Sacramento Kings,betonlineag,player_assists,Under,De'Andre Hunter,2.5,-167,2026-12-07T00:39:11Z
+2026-12-07T00:40:13Z,c7bd9abc529347daa96b4268f0fa8c77,2026-12-07T02:10:00Z,Denver Nuggets,Sacramento Kings,betonlineag,player_points,Over,Nikola Jokic,23.5,-122,2026-12-07T00:39:11Z
+2026-12-07T00:40:13Z,c7bd9abc529347daa96b4268f0fa8c77,2026-12-07T02:10:00Z,Denver Nuggets,Sacramento Kings,betonlineag,player_points,Under,Nikola Jokic,23.5,-106,2026-12-07T00:39:11Z
+2026-12-07T00:40:13Z,c7bd9abc529347daa96b4268f0fa8c77,2026-12-07T02:10:00Z,Denver Nuggets,Sacramento Kings,betonlineag,player_points,Over,Domantas Sabonis,13.5,-123,2026-12-07T00:39:11Z
+2026-12-07T00:40:13Z,c7bd9abc529347daa96b4268f0fa8c77,2026-12-07T02:10:00Z,Denver Nuggets,Sacramento Kings,betonlineag,player_points,Under,Domantas Sabonis,13.5,-105,2026-12-07T00:39:11Z
+2026-12-07T00:40:13Z,c7bd9abc529347daa96b4268f0fa8c77,2026-12-07T02:10:00Z,Denver Nuggets,Sacramento Kings,betonlineag,player_points,Over,Christian Braun,11.5,-120,2026-12-07T00:39:11Z
+2026-12-07T00:40:13Z,c7bd9abc529347daa96b4268f0fa8c77,2026-12-07T02:10:00Z,Denver Nuggets,Sacramento Kings,betonlineag,player_points,Under,Christian Braun,11.5,-108,2026-12-07T00:39:11Z
+2026-12-07T00:40:13Z,c7bd9abc529347daa96b4268f0fa8c77,2026-12-07T02:10:00Z,Denver Nuggets,Sacramento Kings,betonlineag,player_points,Over,De'Andre Hunter,15.5,-105,2026-12-07T00:39:11Z
+2026-12-07T00:40:13Z,c7bd9abc529347daa96b4268f0fa8c77,2026-12-07T02:10:00Z,Denver Nuggets,Sacramento Kings,betonlineag,player_points,Under,De'Andre Hunter,15.5,-123,2026-12-07T00:39:11Z
+2026-12-07T00:40:13Z,c7bd9abc529347daa96b4268f0fa8c77,2026-12-07T02:10:00Z,Denver Nuggets,Sacramento Kings,betonlineag,player_points,Over,Keegan Murray,12.5,-116,2026-12-07T00:39:11Z
+2026-12-07T00:40:13Z,c7bd9abc529347daa96b4268f0fa8c77,2026-12-07T02:10:00Z,Denver Nuggets,Sacramento Kings,betonlineag,player_points,Under,Keegan Murray,12.5,-111,2026-12-07T00:39:11Z
+2026-12-07T00:40:13Z,c7bd9abc529347daa96b4268f0fa8c77,2026-12-07T02:10:00Z,Denver Nuggets,Sacramento Kings,betonlineag,player_points,Over,Cameron Johnson,13.5,-108,2026-12-07T00:39:11Z
+2026-12-07T00:40:13Z,c7bd9abc529347daa96b4268f0fa8c77,2026-12-07T02:10:00Z,Denver Nuggets,Sacramento Kings,betonlineag,player_points,Under,Cameron Johnson,13.5,-120,2026-12-07T00:39:11Z
+2026-12-07T00:40:13Z,c7bd9abc529347daa96b4268f0fa8c77,2026-12-07T02:10:00Z,Denver Nuggets,Sacramento Kings,betonlineag,player_points,Over,Jamal Murray,24.5,-114,2026-12-07T00:39:11Z
+2026-12-07T00:40:13Z,c7bd9abc529347daa96b4268f0fa8c77,2026-12-07T02:10:00Z,Denver Nuggets,Sacramento Kings,betonlineag,player_points,Under,Jamal Murray,24.5,-114,2026-12-07T00:39:11Z
+2026-12-07T00:40:13Z,c7bd9abc529347daa96b4268f0fa8c77,2026-12-07T02:10:00Z,Denver Nuggets,Sacramento Kings,betonlineag,player_points,Over,DeMar DeRozan,8.5,-118,2026-12-07T00:39:11Z
+2026-12-07T00:40:13Z,c7bd9abc529347daa96b4268f0fa8c77,2026-12-07T02:10:00Z,Denver Nuggets,Sacramento Kings,betonlineag,player_points,Under,DeMar DeRozan,8.5,-110,2026-12-07T00:39:11Z
+2026-12-07T00:40:13Z,c7bd9abc529347daa96b4268f0fa8c77,2026-12-07T02:10:00Z,Denver Nuggets,Sacramento Kings,betonlineag,player_points,Over,Julian Strawther,7.5,-122,2026-12-07T00:39:11Z
+2026-12-07T00:40:13Z,c7bd9abc529347daa96b4268f0fa8c77,2026-12-07T02:10:00Z,Denver Nuggets,Sacramento Kings,betonlineag,player_points,Under,Julian Strawther,7.5,-106,2026-12-07T00:39:11Z
+2026-12-07T00:40:13Z,c7bd9abc529347daa96b4268f0fa8c77,2026-12-07T02:10:00Z,Denver Nuggets,Sacramento Kings,betonlineag,player_points,Over,Aaron Gordon,12.5,-110,2026-12-07T00:39:11Z
+2026-12-07T00:40:13Z,c7bd9abc529347daa96b4268f0fa8c77,2026-12-07T02:10:00Z,Denver Nuggets,Sacramento Kings,betonlineag,player_points,Under,Aaron Gordon,12.5,-118,2026-12-07T00:39:11Z
+2026-12-07T00:40:13Z,c7bd9abc529347daa96b4268f0fa8c77,2026-12-07T02:10:00Z,Denver Nuggets,Sacramento Kings,betonlineag,player_points,Over,Darius Acuff Jr.,24.5,-114,2026-12-07T00:39:11Z
+2026-12-07T00:40:13Z,c7bd9abc529347daa96b4268f0fa8c77,2026-12-07T02:10:00Z,Denver Nuggets,Sacramento Kings,betonlineag,player_points,Under,Darius Acuff Jr.,24.5,-114,2026-12-07T00:39:11Z
+2026-12-07T00:40:13Z,c7bd9abc529347daa96b4268f0fa8c77,2026-12-07T02:10:00Z,Denver Nuggets,Sacramento Kings,betonlineag,player_points,Over,Emanuel Sharp,7.5,-118,2026-12-07T00:39:11Z
+2026-12-07T00:40:13Z,c7bd9abc529347daa96b4268f0fa8c77,2026-12-07T02:10:00Z,Denver Nuggets,Sacramento Kings,betonlineag,player_points,Under,Emanuel Sharp,7.5,-110,2026-12-07T00:39:11Z
+2026-12-07T00:40:13Z,c7bd9abc529347daa96b4268f0fa8c77,2026-12-07T02:10:00Z,Denver Nuggets,Sacramento Kings,betonlineag,player_points,Over,Maxime Raynaud,6.5,-108,2026-12-07T00:39:11Z
+2026-12-07T00:40:13Z,c7bd9abc529347daa96b4268f0fa8c77,2026-12-07T02:10:00Z,Denver Nuggets,Sacramento Kings,betonlineag,player_points,Under,Maxime Raynaud,6.5,-120,2026-12-07T00:39:11Z
+2026-12-07T00:40:13Z,c7bd9abc529347daa96b4268f0fa8c77,2026-12-07T02:10:00Z,Denver Nuggets,Sacramento Kings,betonlineag,player_rebounds,Over,Aaron Gordon,4.5,-123,2026-12-07T00:39:11Z
+2026-12-07T00:40:13Z,c7bd9abc529347daa96b4268f0fa8c77,2026-12-07T02:10:00Z,Denver Nuggets,Sacramento Kings,betonlineag,player_rebounds,Under,Aaron Gordon,4.5,-104,2026-12-07T00:39:11Z
+2026-12-07T00:40:13Z,c7bd9abc529347daa96b4268f0fa8c77,2026-12-07T02:10:00Z,Denver Nuggets,Sacramento Kings,betonlineag,player_rebounds,Over,Jamal Murray,4.5,106,2026-12-07T00:39:11Z
+2026-12-07T00:40:13Z,c7bd9abc529347daa96b4268f0fa8c77,2026-12-07T02:10:00Z,Denver Nuggets,Sacramento Kings,betonlineag,player_rebounds,Under,Jamal Murray,4.5,-137,2026-12-07T00:39:11Z
+2026-12-07T00:40:13Z,c7bd9abc529347daa96b4268f0fa8c77,2026-12-07T02:10:00Z,Denver Nuggets,Sacramento Kings,betonlineag,player_rebounds,Over,Nikola Jokic,11.5,-118,2026-12-07T00:39:11Z
+2026-12-07T00:40:13Z,c7bd9abc529347daa96b4268f0fa8c77,2026-12-07T02:10:00Z,Denver Nuggets,Sacramento Kings,betonlineag,player_rebounds,Under,Nikola Jokic,11.5,-110,2026-12-07T00:39:11Z
+2026-12-07T00:40:13Z,c7bd9abc529347daa96b4268f0fa8c77,2026-12-07T02:10:00Z,Denver Nuggets,Sacramento Kings,betonlineag,player_rebounds,Over,Domantas Sabonis,11.5,-109,2026-12-07T00:39:11Z
+2026-12-07T00:40:13Z,c7bd9abc529347daa96b4268f0fa8c77,2026-12-07T02:10:00Z,Denver Nuggets,Sacramento Kings,betonlineag,player_rebounds,Under,Domantas Sabonis,11.5,-119,2026-12-07T00:39:11Z
+2026-12-07T00:40:13Z,c7bd9abc529347daa96b4268f0fa8c77,2026-12-07T02:10:00Z,Denver Nuggets,Sacramento Kings,betonlineag,player_rebounds,Over,Darius Acuff Jr.,3.5,112,2026-12-07T00:39:11Z
+2026-12-07T00:40:13Z,c7bd9abc529347daa96b4268f0fa8c77,2026-12-07T02:10:00Z,Denver Nuggets,Sacramento Kings,betonlineag,player_rebounds,Under,Darius Acuff Jr.,3.5,-145,2026-12-07T00:39:11Z
+2026-12-07T00:40:13Z,c7bd9abc529347daa96b4268f0fa8c77,2026-12-07T02:10:00Z,Denver Nuggets,Sacramento Kings,betonlineag,player_rebounds,Over,Keegan Murray,4.5,-108,2026-12-07T00:39:11Z
+2026-12-07T00:40:13Z,c7bd9abc529347daa96b4268f0fa8c77,2026-12-07T02:10:00Z,Denver Nuggets,Sacramento Kings,betonlineag,player_rebounds,Under,Keegan Murray,4.5,-120,2026-12-07T00:39:11Z
+2026-12-07T00:40:13Z,c7bd9abc529347daa96b4268f0fa8c77,2026-12-07T02:10:00Z,Denver Nuggets,Sacramento Kings,betonlineag,player_rebounds,Over,De'Andre Hunter,4.5,107,2026-12-07T00:39:11Z
+2026-12-07T00:40:13Z,c7bd9abc529347daa96b4268f0fa8c77,2026-12-07T02:10:00Z,Denver Nuggets,Sacramento Kings,betonlineag,player_rebounds,Under,De'Andre Hunter,4.5,-139,2026-12-07T00:39:11Z
+2026-12-07T00:40:13Z,c7bd9abc529347daa96b4268f0fa8c77,2026-12-07T02:10:00Z,Denver Nuggets,Sacramento Kings,betonlineag,player_rebounds,Over,Christian Braun,4.5,-101,2026-12-07T00:39:11Z
+2026-12-07T00:40:13Z,c7bd9abc529347daa96b4268f0fa8c77,2026-12-07T02:10:00Z,Denver Nuggets,Sacramento Kings,betonlineag,player_rebounds,Under,Christian Braun,4.5,-128,2026-12-07T00:39:11Z
+2026-12-07T00:40:13Z,c7bd9abc529347daa96b4268f0fa8c77,2026-12-07T02:10:00Z,Denver Nuggets,Sacramento Kings,betonlineag,player_rebounds,Over,Cameron Johnson,3.5,-108,2026-12-07T00:39:11Z
+2026-12-07T00:40:13Z,c7bd9abc529347daa96b4268f0fa8c77,2026-12-07T02:10:00Z,Denver Nuggets,Sacramento Kings,betonlineag,player_rebounds,Under,Cameron Johnson,3.5,-120,2026-12-07T00:39:11Z
+2026-12-07T00:40:13Z,c7bd9abc529347daa96b4268f0fa8c77,2026-12-07T02:10:00Z,Denver Nuggets,Sacramento Kings,betonlineag,player_rebounds,Over,Maxime Raynaud,4.5,100,2026-12-07T00:39:11Z
+2026-12-07T00:40:13Z,c7bd9abc529347daa96b4268f0fa8c77,2026-12-07T02:10:00Z,Denver Nuggets,Sacramento Kings,betonlineag,player_rebounds,Under,Maxime Raynaud,4.5,-130,2026-12-07T00:39:11Z
+2026-12-07T00:40:13Z,c7bd9abc529347daa96b4268f0fa8c77,2026-12-07T02:10:00Z,Denver Nuggets,Sacramento Kings,betonlineag,player_threes,Over,Jamal Murray,2.5,-118,2026-12-07T00:39:11Z
+2026-12-07T00:40:13Z,c7bd9abc529347daa96b4268f0fa8c77,2026-12-07T02:10:00Z,Denver Nuggets,Sacramento Kings,betonlineag,player_threes,Under,Jamal Murray,2.5,-110,2026-12-07T00:39:11Z
+2026-12-07T00:40:13Z,c7bd9abc529347daa96b4268f0fa8c77,2026-12-07T02:10:00Z,Denver Nuggets,Sacramento Kings,betonlineag,player_threes,Over,De'Andre Hunter,1.5,-167,2026-12-07T00:39:11Z
+2026-12-07T00:40:13Z,c7bd9abc529347daa96b4268f0fa8c77,2026-12-07T02:10:00Z,Denver Nuggets,Sacramento Kings,betonlineag,player_threes,Under,De'Andre Hunter,1.5,128,2026-12-07T00:39:11Z
+2026-12-07T00:40:13Z,c7bd9abc529347daa96b4268f0fa8c77,2026-12-07T02:10:00Z,Denver Nuggets,Sacramento Kings,betonlineag,player_threes,Over,Nikola Jokic,1.5,128,2026-12-07T00:39:11Z
+2026-12-07T00:40:13Z,c7bd9abc529347daa96b4268f0fa8c77,2026-12-07T02:10:00Z,Denver Nuggets,Sacramento Kings,betonlineag,player_threes,Under,Nikola Jokic,1.5,-167,2026-12-07T00:39:11Z
+2026-12-07T00:40:13Z,c7bd9abc529347daa96b4268f0fa8c77,2026-12-07T02:10:00Z,Denver Nuggets,Sacramento Kings,betonlineag,player_threes,Over,Christian Braun,1.5,134,2026-12-07T00:39:11Z
+2026-12-07T00:40:13Z,c7bd9abc529347daa96b4268f0fa8c77,2026-12-07T02:10:00Z,Denver Nuggets,Sacramento Kings,betonlineag,player_threes,Under,Christian Braun,1.5,-175,2026-12-07T00:39:11Z
+2026-12-07T00:40:13Z,c7bd9abc529347daa96b4268f0fa8c77,2026-12-07T02:10:00Z,Denver Nuggets,Sacramento Kings,betonlineag,player_threes,Over,Darius Acuff Jr.,2.5,-156,2026-12-07T00:39:11Z
+2026-12-07T00:40:13Z,c7bd9abc529347daa96b4268f0fa8c77,2026-12-07T02:10:00Z,Denver Nuggets,Sacramento Kings,betonlineag,player_threes,Under,Darius Acuff Jr.,2.5,121,2026-12-07T00:39:11Z
+2026-12-07T00:40:13Z,c7bd9abc529347daa96b4268f0fa8c77,2026-12-07T02:10:00Z,Denver Nuggets,Sacramento Kings,betonlineag,player_threes,Over,Aaron Gordon,1.5,174,2026-12-07T00:39:11Z
+2026-12-07T00:40:13Z,c7bd9abc529347daa96b4268f0fa8c77,2026-12-07T02:10:00Z,Denver Nuggets,Sacramento Kings,betonlineag,player_threes,Under,Aaron Gordon,1.5,-233,2026-12-07T00:39:11Z
+2026-12-07T00:40:13Z,c7bd9abc529347daa96b4268f0fa8c77,2026-12-07T02:10:00Z,Denver Nuggets,Sacramento Kings,betonlineag,player_threes,Over,Cameron Johnson,2.5,149,2026-12-07T00:39:11Z
+2026-12-07T00:40:13Z,c7bd9abc529347daa96b4268f0fa8c77,2026-12-07T02:10:00Z,Denver Nuggets,Sacramento Kings,betonlineag,player_threes,Under,Cameron Johnson,2.5,-196,2026-12-07T00:39:11Z
+2026-12-07T00:40:13Z,c7bd9abc529347daa96b4268f0fa8c77,2026-12-07T02:10:00Z,Denver Nuggets,Sacramento Kings,betonlineag,player_threes,Over,Emanuel Sharp,1.5,-116,2026-12-07T00:39:11Z
+2026-12-07T00:40:13Z,c7bd9abc529347daa96b4268f0fa8c77,2026-12-07T02:10:00Z,Denver Nuggets,Sacramento Kings,betonlineag,player_threes,Under,Emanuel Sharp,1.5,-111,2026-12-07T00:39:11Z
+2026-12-07T00:40:13Z,c7bd9abc529347daa96b4268f0fa8c77,2026-12-07T02:10:00Z,Denver Nuggets,Sacramento Kings,betonlineag,player_threes,Over,Julian Strawther,1.5,122,2026-12-07T00:39:11Z
+2026-12-07T00:40:13Z,c7bd9abc529347daa96b4268f0fa8c77,2026-12-07T02:10:00Z,Denver Nuggets,Sacramento Kings,betonlineag,player_threes,Under,Julian Strawther,1.5,-159,2026-12-07T00:39:11Z
+2026-12-07T00:40:13Z,c7bd9abc529347daa96b4268f0fa8c77,2026-12-07T02:10:00Z,Denver Nuggets,Sacramento Kings,betrivers,player_assists,Over,Nikola Jokic,8.5,-148,2026-12-07T00:40:00Z
+2026-12-07T00:40:13Z,c7bd9abc529347daa96b4268f0fa8c77,2026-12-07T02:10:00Z,Denver Nuggets,Sacramento Kings,betrivers,player_assists,Under,Nikola Jokic,8.5,108,2026-12-07T00:40:00Z
+2026-12-07T00:40:13Z,c7bd9abc529347daa96b4268f0fa8c77,2026-12-07T02:10:00Z,Denver Nuggets,Sacramento Kings,betrivers,player_assists,Over,Aaron Gordon,2.5,128,2026-12-07T00:40:00Z
+2026-12-07T00:40:13Z,c7bd9abc529347daa96b4268f0fa8c77,2026-12-07T02:10:00Z,Denver Nuggets,Sacramento Kings,betrivers,player_assists,Under,Aaron Gordon,2.5,-175,2026-12-07T00:40:00Z
+2026-12-07T00:40:13Z,c7bd9abc529347daa96b4268f0fa8c77,2026-12-07T02:10:00Z,Denver Nuggets,Sacramento Kings,betrivers,player_assists,Over,Domantas Sabonis,5.5,120,2026-12-07T00:40:00Z
+2026-12-07T00:40:13Z,c7bd9abc529347daa96b4268f0fa8c77,2026-12-07T02:10:00Z,Denver Nuggets,Sacramento Kings,betrivers,player_assists,Under,Domantas Sabonis,5.5,-162,2026-12-07T00:40:00Z
+2026-12-07T00:40:13Z,c7bd9abc529347daa96b4268f0fa8c77,2026-12-07T02:10:00Z,Denver Nuggets,Sacramento Kings,betrivers,player_assists,Over,Christian Braun,2.5,108,2026-12-07T00:40:00Z
+2026-12-07T00:40:13Z,c7bd9abc529347daa96b4268f0fa8c77,2026-12-07T02:10:00Z,Denver Nuggets,Sacramento Kings,betrivers,player_assists,Under,Christian Braun,2.5,-148,2026-12-07T00:40:00Z
+2026-12-07T00:40:13Z,c7bd9abc529347daa96b4268f0fa8c77,2026-12-07T02:10:00Z,Denver Nuggets,Sacramento Kings,betrivers,player_assists,Over,Darius Acuff Jr.,7.5,-127,2026-12-07T00:40:00Z
+2026-12-07T00:40:13Z,c7bd9abc529347daa96b4268f0fa8c77,2026-12-07T02:10:00Z,Denver Nuggets,Sacramento Kings,betrivers,player_assists,Under,Darius Acuff Jr.,7.5,-107,2026-12-07T00:40:00Z
+2026-12-07T00:40:13Z,c7bd9abc529347daa96b4268f0fa8c77,2026-12-07T02:10:00Z,Denver Nuggets,Sacramento Kings,betrivers,player_assists,Over,Jamal Murray,5.5,-120,2026-12-07T00:40:00Z
+2026-12-07T00:40:13Z,c7bd9abc529347daa96b4268f0fa8c77,2026-12-07T02:10:00Z,Denver Nuggets,Sacramento Kings,betrivers,player_assists,Under,Jamal Murray,5.5,-113,2026-12-07T00:40:00Z
+2026-12-07T00:40:13Z,c7bd9abc529347daa96b4268f0fa8c77,2026-12-07T02:10:00Z,Denver Nuggets,Sacramento Kings,betrivers,player_assists,Over,Cameron Johnson,2.5,132,2026-12-07T00:40:00Z
+2026-12-07T00:40:13Z,c7bd9abc529347daa96b4268f0fa8c77,2026-12-07T02:10:00Z,Denver Nuggets,Sacramento Kings,betrivers,player_assists,Under,Cameron Johnson,2.5,-180,2026-12-07T00:40:00Z
+2026-12-07T00:40:13Z,c7bd9abc529347daa96b4268f0fa8c77,2026-12-07T02:10:00Z,Denver Nuggets,Sacramento Kings,betrivers,player_points,Over,De'Andre Hunter,14.5,-127,2026-12-07T00:40:00Z
+2026-12-07T00:40:13Z,c7bd9abc529347daa96b4268f0fa8c77,2026-12-07T02:10:00Z,Denver Nuggets,Sacramento Kings,betrivers,player_points,Under,De'Andre Hunter,14.5,-108,2026-12-07T00:40:00Z
+2026-12-07T00:40:13Z,c7bd9abc529347daa96b4268f0fa8c77,2026-12-07T02:10:00Z,Denver Nuggets,Sacramento Kings,betrivers,player_points,Over,Nikola Jokic,24.5,-113,2026-12-07T00:40:00Z
+2026-12-07T00:40:13Z,c7bd9abc529347daa96b4268f0fa8c77,2026-12-07T02:10:00Z,Denver Nuggets,Sacramento Kings,betrivers,player_points,Under,Nikola Jokic,24.5,-120,2026-12-07T00:40:00Z
+2026-12-07T00:40:13Z,c7bd9abc529347daa96b4268f0fa8c77,2026-12-07T02:10:00Z,Denver Nuggets,Sacramento Kings,betrivers,player_points,Over,Domantas Sabonis,14.5,-105,2026-12-07T00:40:00Z
+2026-12-07T00:40:13Z,c7bd9abc529347daa96b4268f0fa8c77,2026-12-07T02:10:00Z,Denver Nuggets,Sacramento Kings,betrivers,player_points,Under,Domantas Sabonis,14.5,-130,2026-12-07T00:40:00Z
+2026-12-07T00:40:13Z,c7bd9abc529347daa96b4268f0fa8c77,2026-12-07T02:10:00Z,Denver Nuggets,Sacramento Kings,betrivers,player_points,Over,Emanuel Sharp,7.5,-124,2026-12-07T00:40:00Z
+2026-12-07T00:40:13Z,c7bd9abc529347daa96b4268f0fa8c77,2026-12-07T02:10:00Z,Denver Nuggets,Sacramento Kings,betrivers,player_points,Under,Emanuel Sharp,7.5,-109,2026-12-07T00:40:00Z
+2026-12-07T00:40:13Z,c7bd9abc529347daa96b4268f0fa8c77,2026-12-07T02:10:00Z,Denver Nuggets,Sacramento Kings,betrivers,player_points,Over,Cameron Johnson,13.5,-118,2026-12-07T00:40:00Z
+2026-12-07T00:40:13Z,c7bd9abc529347daa96b4268f0fa8c77,2026-12-07T02:10:00Z,Denver Nuggets,Sacramento Kings,betrivers,player_points,Under,Cameron Johnson,13.5,-115,2026-12-07T00:40:00Z
+2026-12-07T00:40:13Z,c7bd9abc529347daa96b4268f0fa8c77,2026-12-07T02:10:00Z,Denver Nuggets,Sacramento Kings,betrivers,player_points,Over,Christian Braun,12.5,-106,2026-12-07T00:40:00Z
+2026-12-07T00:40:13Z,c7bd9abc529347daa96b4268f0fa8c77,2026-12-07T02:10:00Z,Denver Nuggets,Sacramento Kings,betrivers,player_points,Under,Christian Braun,12.5,-127,2026-12-07T00:40:00Z
+2026-12-07T00:40:13Z,c7bd9abc529347daa96b4268f0fa8c77,2026-12-07T02:10:00Z,Denver Nuggets,Sacramento Kings,betrivers,player_points,Over,Aaron Gordon,12.5,-109,2026-12-07T00:40:00Z
+2026-12-07T00:40:13Z,c7bd9abc529347daa96b4268f0fa8c77,2026-12-07T02:10:00Z,Denver Nuggets,Sacramento Kings,betrivers,player_points,Under,Aaron Gordon,12.5,-124,2026-12-07T00:40:00Z
+2026-12-07T00:40:13Z,c7bd9abc529347daa96b4268f0fa8c77,2026-12-07T02:10:00Z,Denver Nuggets,Sacramento Kings,betrivers,player_points,Over,Julian Strawther,7.5,-130,2026-12-07T00:40:00Z
+2026-12-07T00:40:13Z,c7bd9abc529347daa96b4268f0fa8c77,2026-12-07T02:10:00Z,Denver Nuggets,Sacramento Kings,betrivers,player_points,Under,Julian Strawther,7.5,-104,2026-12-07T00:40:00Z
+2026-12-07T00:40:13Z,c7bd9abc529347daa96b4268f0fa8c77,2026-12-07T02:10:00Z,Denver Nuggets,Sacramento Kings,betrivers,player_points,Over,DeMar DeRozan,8.5,-125,2026-12-07T00:40:00Z
+2026-12-07T00:40:13Z,c7bd9abc529347daa96b4268f0fa8c77,2026-12-07T02:10:00Z,Denver Nuggets,Sacramento Kings,betrivers,player_points,Under,DeMar DeRozan,8.5,-109,2026-12-07T00:40:00Z
+2026-12-07T00:40:13Z,c7bd9abc529347daa96b4268f0fa8c77,2026-12-07T02:10:00Z,Denver Nuggets,Sacramento Kings,betrivers,player_points,Over,Keegan Murray,12.5,-117,2026-12-07T00:40:00Z
+2026-12-07T00:40:13Z,c7bd9abc529347daa96b4268f0fa8c77,2026-12-07T02:10:00Z,Denver Nuggets,Sacramento Kings,betrivers,player_points,Under,Keegan Murray,12.5,-117,2026-12-07T00:40:00Z
+2026-12-07T00:40:13Z,c7bd9abc529347daa96b4268f0fa8c77,2026-12-07T02:10:00Z,Denver Nuggets,Sacramento Kings,betrivers,player_points,Over,Jamal Murray,24.5,-110,2026-12-07T00:40:00Z
+2026-12-07T00:40:13Z,c7bd9abc529347daa96b4268f0fa8c77,2026-12-07T02:10:00Z,Denver Nuggets,Sacramento Kings,betrivers,player_points,Under,Jamal Murray,24.5,-122,2026-12-07T00:40:00Z
+2026-12-07T00:40:13Z,c7bd9abc529347daa96b4268f0fa8c77,2026-12-07T02:10:00Z,Denver Nuggets,Sacramento Kings,betrivers,player_points,Over,Darius Acuff Jr.,24.5,-118,2026-12-07T00:40:00Z
+2026-12-07T00:40:13Z,c7bd9abc529347daa96b4268f0fa8c77,2026-12-07T02:10:00Z,Denver Nuggets,Sacramento Kings,betrivers,player_points,Under,Darius Acuff Jr.,24.5,-114,2026-12-07T00:40:00Z
+2026-12-07T00:40:13Z,c7bd9abc529347daa96b4268f0fa8c77,2026-12-07T02:10:00Z,Denver Nuggets,Sacramento Kings,betrivers,player_rebounds,Over,Domantas Sabonis,12.5,105,2026-12-07T00:40:00Z
+2026-12-07T00:40:13Z,c7bd9abc529347daa96b4268f0fa8c77,2026-12-07T02:10:00Z,Denver Nuggets,Sacramento Kings,betrivers,player_rebounds,Under,Domantas Sabonis,12.5,-143,2026-12-07T00:40:00Z
+2026-12-07T00:40:13Z,c7bd9abc529347daa96b4268f0fa8c77,2026-12-07T02:10:00Z,Denver Nuggets,Sacramento Kings,betrivers,player_rebounds,Over,Jamal Murray,4.5,108,2026-12-07T00:40:00Z
+2026-12-07T00:40:13Z,c7bd9abc529347daa96b4268f0fa8c77,2026-12-07T02:10:00Z,Denver Nuggets,Sacramento Kings,betrivers,player_rebounds,Under,Jamal Murray,4.5,-148,2026-12-07T00:40:00Z
+2026-12-07T00:40:13Z,c7bd9abc529347daa96b4268f0fa8c77,2026-12-07T02:10:00Z,Denver Nuggets,Sacramento Kings,betrivers,player_rebounds,Over,De'Andre Hunter,4.5,100,2026-12-07T00:40:00Z
+2026-12-07T00:40:13Z,c7bd9abc529347daa96b4268f0fa8c77,2026-12-07T02:10:00Z,Denver Nuggets,Sacramento Kings,betrivers,player_rebounds,Under,De'Andre Hunter,4.5,-134,2026-12-07T00:40:00Z
+2026-12-07T00:40:13Z,c7bd9abc529347daa96b4268f0fa8c77,2026-12-07T02:10:00Z,Denver Nuggets,Sacramento Kings,betrivers,player_rebounds,Over,Nikola Jokic,11.5,-112,2026-12-07T00:40:00Z
+2026-12-07T00:40:13Z,c7bd9abc529347daa96b4268f0fa8c77,2026-12-07T02:10:00Z,Denver Nuggets,Sacramento Kings,betrivers,player_rebounds,Under,Nikola Jokic,11.5,-122,2026-12-07T00:40:00Z
+2026-12-07T00:40:13Z,c7bd9abc529347daa96b4268f0fa8c77,2026-12-07T02:10:00Z,Denver Nuggets,Sacramento Kings,betrivers,player_rebounds,Over,Christian Braun,4.5,-110,2026-12-07T00:40:00Z
+2026-12-07T00:40:13Z,c7bd9abc529347daa96b4268f0fa8c77,2026-12-07T02:10:00Z,Denver Nuggets,Sacramento Kings,betrivers,player_rebounds,Under,Christian Braun,4.5,-122,2026-12-07T00:40:00Z
+2026-12-07T00:40:13Z,c7bd9abc529347daa96b4268f0fa8c77,2026-12-07T02:10:00Z,Denver Nuggets,Sacramento Kings,betrivers,player_rebounds,Over,Cameron Johnson,3.5,-120,2026-12-07T00:40:00Z
+2026-12-07T00:40:13Z,c7bd9abc529347daa96b4268f0fa8c77,2026-12-07T02:10:00Z,Denver Nuggets,Sacramento Kings,betrivers,player_rebounds,Under,Cameron Johnson,3.5,-114,2026-12-07T00:40:00Z
+2026-12-07T00:40:13Z,c7bd9abc529347daa96b4268f0fa8c77,2026-12-07T02:10:00Z,Denver Nuggets,Sacramento Kings,betrivers,player_rebounds,Over,Keegan Murray,4.5,-112,2026-12-07T00:40:00Z
+2026-12-07T00:40:13Z,c7bd9abc529347daa96b4268f0fa8c77,2026-12-07T02:10:00Z,Denver Nuggets,Sacramento Kings,betrivers,player_rebounds,Under,Keegan Murray,4.5,-121,2026-12-07T00:40:00Z
+2026-12-07T00:40:13Z,c7bd9abc529347daa96b4268f0fa8c77,2026-12-07T02:10:00Z,Denver Nuggets,Sacramento Kings,betrivers,player_rebounds,Over,Darius Acuff Jr.,3.5,102,2026-12-07T00:40:00Z
+2026-12-07T00:40:13Z,c7bd9abc529347daa96b4268f0fa8c77,2026-12-07T02:10:00Z,Denver Nuggets,Sacramento Kings,betrivers,player_rebounds,Under,Darius Acuff Jr.,3.5,-139,2026-12-07T00:40:00Z
+2026-12-07T00:40:13Z,c7bd9abc529347daa96b4268f0fa8c77,2026-12-07T02:10:00Z,Denver Nuggets,Sacramento Kings,betrivers,player_rebounds,Over,Aaron Gordon,4.5,-150,2026-12-07T00:40:00Z
+2026-12-07T00:40:13Z,c7bd9abc529347daa96b4268f0fa8c77,2026-12-07T02:10:00Z,Denver Nuggets,Sacramento Kings,betrivers,player_rebounds,Under,Aaron Gordon,4.5,110,2026-12-07T00:40:00Z
+2026-12-07T00:40:13Z,c7bd9abc529347daa96b4268f0fa8c77,2026-12-07T02:10:00Z,Denver Nuggets,Sacramento Kings,betrivers,player_threes,Over,Emanuel Sharp,1.5,-136,2026-12-07T00:40:00Z
+2026-12-07T00:40:13Z,c7bd9abc529347daa96b4268f0fa8c77,2026-12-07T02:10:00Z,Denver Nuggets,Sacramento Kings,betrivers,player_threes,Under,Emanuel Sharp,1.5,100,2026-12-07T00:40:00Z
+2026-12-07T00:40:13Z,c7bd9abc529347daa96b4268f0fa8c77,2026-12-07T02:10:00Z,Denver Nuggets,Sacramento Kings,betrivers,player_threes,Over,Cameron Johnson,1.5,-180,2026-12-07T00:40:00Z
+2026-12-07T00:40:13Z,c7bd9abc529347daa96b4268f0fa8c77,2026-12-07T02:10:00Z,Denver Nuggets,Sacramento Kings,betrivers,player_threes,Under,Cameron Johnson,1.5,130,2026-12-07T00:40:00Z
+2026-12-07T00:40:13Z,c7bd9abc529347daa96b4268f0fa8c77,2026-12-07T02:10:00Z,Denver Nuggets,Sacramento Kings,betrivers,player_threes,Over,De'Andre Hunter,1.5,-150,2026-12-07T00:40:00Z
+2026-12-07T00:40:13Z,c7bd9abc529347daa96b4268f0fa8c77,2026-12-07T02:10:00Z,Denver Nuggets,Sacramento Kings,betrivers,player_threes,Under,De'Andre Hunter,1.5,110,2026-12-07T00:40:00Z
+2026-12-07T00:40:13Z,c7bd9abc529347daa96b4268f0fa8c77,2026-12-07T02:10:00Z,Denver Nuggets,Sacramento Kings,betrivers,player_threes,Over,Jamal Murray,2.5,-115,2026-12-07T00:40:00Z
+2026-12-07T00:40:13Z,c7bd9abc529347daa96b4268f0fa8c77,2026-12-07T02:10:00Z,Denver Nuggets,Sacramento Kings,betrivers,player_threes,Under,Jamal Murray,2.5,-117,2026-12-07T00:40:00Z
+2026-12-07T00:40:13Z,c7bd9abc529347daa96b4268f0fa8c77,2026-12-07T02:10:00Z,Denver Nuggets,Sacramento Kings,betrivers,player_threes,Over,Aaron Gordon,1.5,163,2026-12-07T00:40:00Z
+2026-12-07T00:40:13Z,c7bd9abc529347daa96b4268f0fa8c77,2026-12-07T02:10:00Z,Denver Nuggets,Sacramento Kings,betrivers,player_threes,Under,Aaron Gordon,1.5,-230,2026-12-07T00:40:00Z
+2026-12-07T00:40:13Z,c7bd9abc529347daa96b4268f0fa8c77,2026-12-07T02:10:00Z,Denver Nuggets,Sacramento Kings,betrivers,player_threes,Over,Nikola Jokic,1.5,125,2026-12-07T00:40:00Z
+2026-12-07T00:40:13Z,c7bd9abc529347daa96b4268f0fa8c77,2026-12-07T02:10:00Z,Denver Nuggets,Sacramento Kings,betrivers,player_threes,Under,Nikola Jokic,1.5,-175,2026-12-07T00:40:00Z
+2026-12-07T00:40:13Z,c7bd9abc529347daa96b4268f0fa8c77,2026-12-07T02:10:00Z,Denver Nuggets,Sacramento Kings,betrivers,player_threes,Over,Darius Acuff Jr.,2.5,-165,2026-12-07T00:40:00Z
+2026-12-07T00:40:13Z,c7bd9abc529347daa96b4268f0fa8c77,2026-12-07T02:10:00Z,Denver Nuggets,Sacramento Kings,betrivers,player_threes,Under,Darius Acuff Jr.,2.5,120,2026-12-07T00:40:00Z
+2026-12-07T00:40:13Z,c7bd9abc529347daa96b4268f0fa8c77,2026-12-07T02:10:00Z,Denver Nuggets,Sacramento Kings,betrivers,player_threes,Over,Christian Braun,1.5,130,2026-12-07T00:40:00Z
+2026-12-07T00:40:13Z,c7bd9abc529347daa96b4268f0fa8c77,2026-12-07T02:10:00Z,Denver Nuggets,Sacramento Kings,betrivers,player_threes,Under,Christian Braun,1.5,-177,2026-12-07T00:40:00Z
+2026-12-07T00:40:13Z,c7bd9abc529347daa96b4268f0fa8c77,2026-12-07T02:10:00Z,Denver Nuggets,Sacramento Kings,circasports,player_assists,Over,Darius Acuff Jr.,7.5,-110,2026-12-07T00:39:04Z
+2026-12-07T00:40:13Z,c7bd9abc529347daa96b4268f0fa8c77,2026-12-07T02:10:00Z,Denver Nuggets,Sacramento Kings,circasports,player_assists,Under,Darius Acuff Jr.,7.5,-120,2026-12-07T00:39:04Z
+2026-12-07T00:40:13Z,c7bd9abc529347daa96b4268f0fa8c77,2026-12-07T02:10:00Z,Denver Nuggets,Sacramento Kings,circasports,player_assists,Over,Nikola Jokic,9.5,105,2026-12-07T00:39:04Z
+2026-12-07T00:40:13Z,c7bd9abc529347daa96b4268f0fa8c77,2026-12-07T02:10:00Z,Denver Nuggets,Sacramento Kings,circasports,player_assists,Under,Nikola Jokic,9.5,-135,2026-12-07T00:39:04Z
+2026-12-07T00:40:13Z,c7bd9abc529347daa96b4268f0fa8c77,2026-12-07T02:10:00Z,Denver Nuggets,Sacramento Kings,circasports,player_assists,Over,Jamal Murray,5.5,-110,2026-12-07T00:39:04Z
+2026-12-07T00:40:13Z,c7bd9abc529347daa96b4268f0fa8c77,2026-12-07T02:10:00Z,Denver Nuggets,Sacramento Kings,circasports,player_assists,Under,Jamal Murray,5.5,-120,2026-12-07T00:39:04Z
+2026-12-07T00:40:13Z,c7bd9abc529347daa96b4268f0fa8c77,2026-12-07T02:10:00Z,Denver Nuggets,Sacramento Kings,circasports,player_points,Over,Darius Acuff Jr.,24.5,-115,2026-12-07T00:39:04Z
+2026-12-07T00:40:13Z,c7bd9abc529347daa96b4268f0fa8c77,2026-12-07T02:10:00Z,Denver Nuggets,Sacramento Kings,circasports,player_points,Under,Darius Acuff Jr.,24.5,-115,2026-12-07T00:39:04Z
+2026-12-07T00:40:13Z,c7bd9abc529347daa96b4268f0fa8c77,2026-12-07T02:10:00Z,Denver Nuggets,Sacramento Kings,circasports,player_points,Over,Domantas Sabonis,13.5,-140,2026-12-07T00:39:04Z
+2026-12-07T00:40:13Z,c7bd9abc529347daa96b4268f0fa8c77,2026-12-07T02:10:00Z,Denver Nuggets,Sacramento Kings,circasports,player_points,Under,Domantas Sabonis,13.5,110,2026-12-07T00:39:04Z
+2026-12-07T00:40:13Z,c7bd9abc529347daa96b4268f0fa8c77,2026-12-07T02:10:00Z,Denver Nuggets,Sacramento Kings,circasports,player_points,Over,Jamal Murray,24.5,-105,2026-12-07T00:39:04Z
+2026-12-07T00:40:13Z,c7bd9abc529347daa96b4268f0fa8c77,2026-12-07T02:10:00Z,Denver Nuggets,Sacramento Kings,circasports,player_points,Under,Jamal Murray,24.5,-125,2026-12-07T00:39:04Z
+2026-12-07T00:40:13Z,c7bd9abc529347daa96b4268f0fa8c77,2026-12-07T02:10:00Z,Denver Nuggets,Sacramento Kings,circasports,player_points,Over,Nikola Jokic,23.5,-125,2026-12-07T00:39:04Z
+2026-12-07T00:40:13Z,c7bd9abc529347daa96b4268f0fa8c77,2026-12-07T02:10:00Z,Denver Nuggets,Sacramento Kings,circasports,player_points,Under,Nikola Jokic,23.5,-105,2026-12-07T00:39:04Z
+2026-12-07T00:40:13Z,c7bd9abc529347daa96b4268f0fa8c77,2026-12-07T02:10:00Z,Denver Nuggets,Sacramento Kings,circasports,player_points,Over,DeMar DeRozan,8.5,-120,2026-12-07T00:39:04Z
+2026-12-07T00:40:13Z,c7bd9abc529347daa96b4268f0fa8c77,2026-12-07T02:10:00Z,Denver Nuggets,Sacramento Kings,circasports,player_points,Under,DeMar DeRozan,8.5,-110,2026-12-07T00:39:04Z
+2026-12-07T00:40:13Z,c7bd9abc529347daa96b4268f0fa8c77,2026-12-07T02:10:00Z,Denver Nuggets,Sacramento Kings,circasports,player_points,Over,Aaron Gordon,12.5,-105,2026-12-07T00:39:04Z
+2026-12-07T00:40:13Z,c7bd9abc529347daa96b4268f0fa8c77,2026-12-07T02:10:00Z,Denver Nuggets,Sacramento Kings,circasports,player_points,Under,Aaron Gordon,12.5,-125,2026-12-07T00:39:04Z
+2026-12-07T00:40:13Z,c7bd9abc529347daa96b4268f0fa8c77,2026-12-07T02:10:00Z,Denver Nuggets,Sacramento Kings,circasports,player_rebounds,Over,Domantas Sabonis,11.5,-110,2026-12-07T00:39:04Z
+2026-12-07T00:40:13Z,c7bd9abc529347daa96b4268f0fa8c77,2026-12-07T02:10:00Z,Denver Nuggets,Sacramento Kings,circasports,player_rebounds,Under,Domantas Sabonis,11.5,-120,2026-12-07T00:39:04Z
+2026-12-07T00:40:13Z,c7bd9abc529347daa96b4268f0fa8c77,2026-12-07T02:10:00Z,Denver Nuggets,Sacramento Kings,circasports,player_rebounds,Over,Nikola Jokic,11.5,-120,2026-12-07T00:39:04Z
+2026-12-07T00:40:13Z,c7bd9abc529347daa96b4268f0fa8c77,2026-12-07T02:10:00Z,Denver Nuggets,Sacramento Kings,circasports,player_rebounds,Under,Nikola Jokic,11.5,-110,2026-12-07T00:39:04Z
+2026-12-07T00:40:13Z,c7bd9abc529347daa96b4268f0fa8c77,2026-12-07T02:10:00Z,Denver Nuggets,Sacramento Kings,circasports,player_threes,Over,Darius Acuff Jr.,2.5,-155,2026-12-07T00:39:04Z
+2026-12-07T00:40:13Z,c7bd9abc529347daa96b4268f0fa8c77,2026-12-07T02:10:00Z,Denver Nuggets,Sacramento Kings,circasports,player_threes,Under,Darius Acuff Jr.,2.5,125,2026-12-07T00:39:04Z
+2026-12-07T00:40:13Z,c7bd9abc529347daa96b4268f0fa8c77,2026-12-07T02:10:00Z,Denver Nuggets,Sacramento Kings,circasports,player_threes,Over,Jamal Murray,2.5,-130,2026-12-07T00:39:04Z
+2026-12-07T00:40:13Z,c7bd9abc529347daa96b4268f0fa8c77,2026-12-07T02:10:00Z,Denver Nuggets,Sacramento Kings,circasports,player_threes,Under,Jamal Murray,2.5,100,2026-12-07T00:39:04Z
+2026-12-07T00:40:13Z,c7bd9abc529347daa96b4268f0fa8c77,2026-12-07T02:10:00Z,Denver Nuggets,Sacramento Kings,circasports,player_threes,Over,Nikola Jokic,1.5,140,2026-12-07T00:39:04Z
+2026-12-07T00:40:13Z,c7bd9abc529347daa96b4268f0fa8c77,2026-12-07T02:10:00Z,Denver Nuggets,Sacramento Kings,circasports,player_threes,Under,Nikola Jokic,1.5,-170,2026-12-07T00:39:04Z
