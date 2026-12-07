@@ -1,0 +1,517 @@
+{
+ "date": "2026-12-07",
+ "games": [
+  {
+   "game_id": "401937103",
+   "home": "Indiana Pacers",
+   "away": "Miami Heat",
+   "home_short": "Pacers",
+   "away_short": "Heat",
+   "commence": "2026-12-08 00:00:00+00:00",
+   "tip_et": "7:00 PM",
+   "line": {
+    "spread": -1.5,
+    "total": 235.5,
+    "source": "ESPN"
+   },
+   "projection": {
+    "margin": -2.3,
+    "total": 243.0,
+    "home_pts": 120.3,
+    "away_pts": 122.7,
+    "parts": {
+     "players": -0.2,
+     "box": -0.0,
+     "possessions": -3.6,
+     "scores": -3.5
+    }
+   },
+   "matchup": {
+    "pace": 104.7,
+    "home_ortg": 111.9,
+    "away_ortg": 115.4,
+    "four_factors": {
+     "efg": -0.013,
+     "tov": -0.011,
+     "orb": -0.034,
+     "ftr": -0.024,
+     "3p": -0.023
+    },
+    "apm_diff": -0.2,
+    "box_diff": -0.0
+   },
+   "form": {
+    "home": {
+     "n": 10,
+     "w": 4,
+     "l": 6,
+     "margin": -3.1,
+     "pf": 112.9,
+     "pa": 116.0,
+     "cover": 5,
+     "no_cover": 5,
+     "vs_line": 1.8,
+     "over": 5,
+     "under": 5,
+     "streak": "W2"
+    },
+    "away": {
+     "n": 10,
+     "w": 9,
+     "l": 1,
+     "margin": 7.7,
+     "pf": 122.4,
+     "pa": 114.7,
+     "cover": 7,
+     "no_cover": 3,
+     "vs_line": 5.3,
+     "over": 7,
+     "under": 3,
+     "streak": "W4"
+    }
+   },
+   "schedule": {
+    "home_rest": 5.0,
+    "away_rest": 4.0,
+    "home_b2b": 0.0,
+    "away_b2b": 0.0,
+    "home_last5": 1.0,
+    "away_last5": 1.0,
+    "home_km": 0.7,
+    "away_km": 1.7,
+    "home_tz": 0.0,
+    "away_tz": 0.0,
+    "rest_diff": 0.0,
+    "away_prev_away": 0.0
+   },
+   "injuries": {
+    "home": [
+     {
+      "player": "Quenton Jackson",
+      "status": "Out",
+      "mpg": 18.1,
+      "detail": "Foot Fracture"
+     }
+    ],
+    "away": [
+     {
+      "player": "Giannis Antetokounmpo",
+      "status": "Day-To-Day",
+      "mpg": 28.9,
+      "detail": "Toe Left Soreness"
+     },
+     {
+      "player": "Pelle Larsson",
+      "status": "Day-To-Day",
+      "mpg": 17.9,
+      "detail": "Ankle Right Sprain"
+     }
+    ]
+   },
+   "notes": [
+    "Heat: Giannis Antetokounmpo (29 min) day-to-day",
+    "Our projection is 3.8 pts better for Heat than the line",
+    "Our total is 7.5 over the line"
+   ],
+   "call": {
+    "adj_margin": -1.8,
+    "adj_total": 243.0,
+    "fatigue": [
+     "Heat: Giannis Antetokounmpo day-to-day"
+    ],
+    "spread": {
+     "side": "Miami Heat",
+     "line": 1.5,
+     "confidence": 2,
+     "why": "projection Pacers -1.8 vs line +1.5; recent margins favour our side; beating the line lately; caution: Heat: Giannis Antetokounmpo day-to-day"
+    },
+    "total": {
+     "side": "Over",
+     "line": 235.5,
+     "confidence": 2,
+     "why": "adjusted total 243.0 (model 243.0)"
+    }
+   }
+  },
+  {
+   "game_id": "401937104",
+   "home": "Toronto Raptors",
+   "away": "Charlotte Hornets",
+   "home_short": "Raptors",
+   "away_short": "Hornets",
+   "commence": "2026-12-08 00:30:00+00:00",
+   "tip_et": "7:30 PM",
+   "line": {
+    "spread": -6.5,
+    "total": 208.5,
+    "source": "ESPN"
+   },
+   "projection": {
+    "margin": 8.8,
+    "total": 212.1,
+    "home_pts": 110.5,
+    "away_pts": 101.6,
+    "parts": {
+     "players": 6.2,
+     "box": 4.3,
+     "possessions": 6.7,
+     "scores": 7.2
+    }
+   },
+   "matchup": {
+    "pace": 96.0,
+    "home_ortg": 115.0,
+    "away_ortg": 108.1,
+    "four_factors": {
+     "efg": 0.023,
+     "tov": 0.053,
+     "orb": -0.081,
+     "ftr": -0.048,
+     "3p": -0.129
+    },
+    "apm_diff": 6.2,
+    "box_diff": 4.3
+   },
+   "form": {
+    "home": {
+     "n": 10,
+     "w": 3,
+     "l": 7,
+     "margin": -0.9,
+     "pf": 110.2,
+     "pa": 111.1,
+     "cover": 6,
+     "no_cover": 4,
+     "vs_line": 1.2,
+     "over": 6,
+     "under": 4,
+     "streak": "L2"
+    },
+    "away": {
+     "n": 10,
+     "w": 2,
+     "l": 8,
+     "margin": -2.3,
+     "pf": 108.2,
+     "pa": 110.5,
+     "cover": 5,
+     "no_cover": 5,
+     "vs_line": 0.7,
+     "over": 6,
+     "under": 4,
+     "streak": "L1"
+    }
+   },
+   "schedule": {
+    "home_rest": 5.0,
+    "away_rest": 5.0,
+    "home_b2b": 0.0,
+    "away_b2b": 0.0,
+    "home_last5": 1.0,
+    "away_last5": 1.0,
+    "home_km": 2.3,
+    "away_km": 0.7,
+    "home_tz": 1.0,
+    "away_tz": 0.0,
+    "rest_diff": 0.0,
+    "away_prev_away": 0.0
+   },
+   "injuries": {
+    "home": [
+     {
+      "player": "Kawhi Leonard",
+      "status": "Out",
+      "mpg": 11.3,
+      "detail": "Knee Left Inflammation"
+     },
+     {
+      "player": "RJ Barrett",
+      "status": "Out",
+      "mpg": 11.3,
+      "detail": "Hamstring Right Strain"
+     }
+    ],
+    "away": [
+     {
+      "player": "Coby White",
+      "status": "Day-To-Day",
+      "mpg": 25.7,
+      "detail": "Back Soreness"
+     }
+    ]
+   },
+   "notes": [
+    "Hornets: Coby White (26 min) day-to-day"
+   ],
+   "call": {
+    "adj_margin": 9.3,
+    "adj_total": 212.1,
+    "fatigue": [
+     "Hornets: Coby White day-to-day"
+    ],
+    "spread": {
+     "side": "Toronto Raptors",
+     "line": -6.5,
+     "confidence": 1,
+     "why": "projection Raptors +9.3 vs line +6.5"
+    },
+    "total": {
+     "side": "Over",
+     "line": 208.5,
+     "confidence": 2,
+     "why": "adjusted total 212.1 (model 212.1)"
+    }
+   }
+  },
+  {
+   "game_id": "401937105",
+   "home": "Chicago Bulls",
+   "away": "Brooklyn Nets",
+   "home_short": "Bulls",
+   "away_short": "Nets",
+   "commence": "2026-12-08 01:00:00+00:00",
+   "tip_et": "8:00 PM",
+   "line": {
+    "spread": -3.5,
+    "total": 228.5,
+    "source": "ESPN"
+   },
+   "projection": {
+    "margin": 4.4,
+    "total": 231.0,
+    "home_pts": 117.7,
+    "away_pts": 113.3,
+    "parts": {
+     "players": 4.0,
+     "box": 2.8,
+     "possessions": 4.7,
+     "scores": 4.3
+    }
+   },
+   "matchup": {
+    "pace": 103.2,
+    "home_ortg": 117.1,
+    "away_ortg": 112.5,
+    "four_factors": {
+     "efg": 0.026,
+     "tov": -0.0,
+     "orb": 0.013,
+     "ftr": 0.023,
+     "3p": 0.023
+    },
+    "apm_diff": 4.0,
+    "box_diff": 2.8
+   },
+   "form": {
+    "home": {
+     "n": 10,
+     "w": 6,
+     "l": 4,
+     "margin": 3.1,
+     "pf": 117.2,
+     "pa": 114.1,
+     "cover": 7,
+     "no_cover": 3,
+     "vs_line": 9.2,
+     "over": 3,
+     "under": 7,
+     "streak": "L1"
+    },
+    "away": {
+     "n": 10,
+     "w": 3,
+     "l": 7,
+     "margin": -10.4,
+     "pf": 110.9,
+     "pa": 121.3,
+     "cover": 5,
+     "no_cover": 5,
+     "vs_line": -3.9,
+     "over": 7,
+     "under": 3,
+     "streak": "W1"
+    }
+   },
+   "schedule": {
+    "home_rest": 4.0,
+    "away_rest": 5.0,
+    "home_b2b": 0.0,
+    "away_b2b": 0.0,
+    "home_last5": 1.0,
+    "away_last5": 1.0,
+    "home_km": 0.0,
+    "away_km": 1.1,
+    "home_tz": 0.0,
+    "away_tz": 0.0,
+    "rest_diff": 0.0,
+    "away_prev_away": 0.0
+   },
+   "injuries": {
+    "home": [
+     {
+      "player": "Norman Powell",
+      "status": "Out",
+      "mpg": 12.2,
+      "detail": "Hamstring Right Strain"
+     }
+    ],
+    "away": [
+     {
+      "player": "Egor Demin",
+      "status": "Day-To-Day",
+      "mpg": 23.2,
+      "detail": "Back"
+     }
+    ]
+   },
+   "notes": [],
+   "call": {
+    "adj_margin": 4.9,
+    "adj_total": 231.0,
+    "fatigue": [
+     "Nets: Egor Demin day-to-day"
+    ],
+    "spread": {
+     "side": "Chicago Bulls",
+     "line": -3.5,
+     "confidence": 3,
+     "why": "projection Bulls +4.9 vs line +3.5; recent margins favour our side; beating the line lately"
+    },
+    "total": {
+     "side": "Over",
+     "line": 228.5,
+     "confidence": 1,
+     "why": "adjusted total 231.0 (model 231.0)"
+    }
+   }
+  },
+  {
+   "game_id": "401937106",
+   "home": "New Orleans Pelicans",
+   "away": "Golden State Warriors",
+   "home_short": "Pelicans",
+   "away_short": "Warriors",
+   "commence": "2026-12-08 01:00:00+00:00",
+   "tip_et": "8:00 PM",
+   "line": {
+    "spread": 3.5,
+    "total": 232.5,
+    "source": "ESPN"
+   },
+   "projection": {
+    "margin": 3.2,
+    "total": 226.1,
+    "home_pts": 114.6,
+    "away_pts": 111.5,
+    "parts": {
+     "players": 0.2,
+     "box": 8.3,
+     "possessions": -3.6,
+     "scores": -3.5
+    }
+   },
+   "matchup": {
+    "pace": 101.5,
+    "home_ortg": 110.7,
+    "away_ortg": 114.2,
+    "four_factors": {
+     "efg": -0.025,
+     "tov": 0.006,
+     "orb": -0.008,
+     "ftr": 0.009,
+     "3p": -0.143
+    },
+    "apm_diff": 0.2,
+    "box_diff": 8.3
+   },
+   "form": {
+    "home": {
+     "n": 10,
+     "w": 3,
+     "l": 7,
+     "margin": -3.3,
+     "pf": 111.2,
+     "pa": 114.5,
+     "cover": 7,
+     "no_cover": 3,
+     "vs_line": 4.3,
+     "over": 4,
+     "under": 6,
+     "streak": "L1"
+    },
+    "away": {
+     "n": 10,
+     "w": 3,
+     "l": 7,
+     "margin": -12.0,
+     "pf": 100.5,
+     "pa": 112.5,
+     "cover": 2,
+     "no_cover": 8,
+     "vs_line": -9.3,
+     "over": 3,
+     "under": 7,
+     "streak": "L1"
+    }
+   },
+   "schedule": {
+    "home_rest": 5.0,
+    "away_rest": 6.0,
+    "home_b2b": 0.0,
+    "away_b2b": 0.0,
+    "home_last5": 1.0,
+    "away_last5": null,
+    "home_km": 0.0,
+    "away_km": 3.1,
+    "home_tz": 0.0,
+    "away_tz": 2.0,
+    "rest_diff": 0.0,
+    "away_prev_away": 0.0
+   },
+   "injuries": {
+    "home": [],
+    "away": [
+     {
+      "player": "Stephen Curry",
+      "status": "Out",
+      "mpg": 26.0,
+      "detail": "Abdomen Right"
+     },
+     {
+      "player": "Gary Payton II",
+      "status": "Out",
+      "mpg": 13.4,
+      "detail": "Knee Left"
+     }
+    ]
+   },
+   "notes": [
+    "Warriors travelled 3,100 km",
+    "Warriors 2-8 against the spread last 10",
+    "Warriors: Stephen Curry (26 min) out",
+    "Our projection is 6.7 pts better for Pelicans than the line",
+    "Our total is 6.4 under the line"
+   ],
+   "call": {
+    "adj_margin": 4.7,
+    "adj_total": 225.1,
+    "fatigue": [
+     "Warriors travelled 3,100 km",
+     "Warriors without Stephen Curry"
+    ],
+    "spread": {
+     "side": "New Orleans Pelicans",
+     "line": 3.5,
+     "confidence": 2,
+     "why": "projection Pelicans +4.7 vs line -3.5; recent margins favour our side; beating the line lately; against: projection 8.2 pts from the line, model likely missing something; note: fatigue/injury edge (not counted)"
+    },
+    "total": {
+     "side": "Under",
+     "line": 232.5,
+     "confidence": 3,
+     "why": "adjusted total 225.1 (model 226.1); fatigue lowers scoring: Warriors without Stephen Curry"
+    }
+   }
+  }
+ ]
+}
