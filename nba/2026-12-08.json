@@ -1,0 +1,274 @@
+{
+ "date": "2026-12-08",
+ "games": [
+  {
+   "game_id": "401937079",
+   "home": "Atlanta Hawks",
+   "away": "Boston Celtics",
+   "home_short": "Hawks",
+   "away_short": "Celtics",
+   "commence": "2026-12-09 00:00:00+00:00",
+   "tip_et": "7:00 PM",
+   "line": {
+    "spread": 5.5,
+    "total": 216.5,
+    "source": "DK/FD",
+    "bet_spread_open": 5.5,
+    "bet_spread_now": 5.5,
+    "bet_spread_first_snap": "2026-12-08T02:58:26Z",
+    "bet_total_open": 216.5,
+    "bet_total_now": 216.5,
+    "bet_total_first_snap": "2026-12-08T02:58:26Z",
+    "sharp_spread_open": 4.5,
+    "sharp_spread_now": 5.5,
+    "sharp_spread_first_snap": "2026-12-08T02:58:26Z",
+    "sharp_total_open": 216.0,
+    "sharp_total_now": 216.0,
+    "sharp_total_first_snap": "2026-12-08T02:58:26Z",
+    "snapshots": 2
+   },
+   "projection": {
+    "margin": -3.1,
+    "total": 213.9,
+    "home_pts": 105.4,
+    "away_pts": 108.5,
+    "parts": {
+     "players": -3.0,
+     "box": -0.6,
+     "possessions": -3.1,
+     "scores": -3.0
+    }
+   },
+   "matchup": {
+    "pace": 100.2,
+    "home_ortg": 106.8,
+    "away_ortg": 109.9,
+    "four_factors": {
+     "efg": -0.037,
+     "tov": 0.011,
+     "orb": -0.02,
+     "ftr": -0.012,
+     "3p": 0.007
+    },
+    "apm_diff": -3.0,
+    "box_diff": -0.6
+   },
+   "form": {
+    "home": {
+     "n": 10,
+     "w": 7,
+     "l": 3,
+     "margin": 4.9,
+     "pf": 111.0,
+     "pa": 106.1,
+     "cover": 6,
+     "no_cover": 4,
+     "vs_line": 5.0,
+     "over": 3,
+     "under": 7,
+     "streak": "W1"
+    },
+    "away": {
+     "n": 10,
+     "w": 4,
+     "l": 6,
+     "margin": 2.1,
+     "pf": 105.8,
+     "pa": 103.7,
+     "cover": 3,
+     "no_cover": 7,
+     "vs_line": -4.7,
+     "over": 5,
+     "under": 5,
+     "streak": "W3"
+    }
+   },
+   "schedule": {
+    "home_rest": 4.0,
+    "away_rest": 3.0,
+    "home_b2b": 0.0,
+    "away_b2b": 0.0,
+    "home_last5": 1.0,
+    "away_last5": 1.0,
+    "home_km": 0.0,
+    "away_km": 1.0,
+    "home_tz": 0.0,
+    "away_tz": 0.0,
+    "rest_diff": 1.0,
+    "away_prev_away": 0.0
+   },
+   "injuries": {
+    "home": [
+     {
+      "player": "Luguentz Dort",
+      "status": "Out",
+      "mpg": 24.0,
+      "detail": "Shoulder Left Sprain"
+     }
+    ],
+    "away": []
+   },
+   "notes": [
+    "Hawks: Luguentz Dort (24 min) out"
+   ],
+   "call": {
+    "adj_margin": -4.1,
+    "adj_total": 212.9,
+    "fatigue": [
+     "Hawks without Luguentz Dort"
+    ],
+    "spread": {
+     "side": "Atlanta Hawks",
+     "line": 5.5,
+     "confidence": 1,
+     "why": "projection Hawks -4.1 vs line -5.5; beating the line lately; against: fatigue/injuries work against our side; caution: Hawks without Luguentz Dort"
+    },
+    "total": {
+     "side": "Under",
+     "line": 216.5,
+     "confidence": 1,
+     "why": "adjusted total 212.9 (model 213.9); fatigue lowers scoring: Hawks without Luguentz Dort"
+    }
+   }
+  },
+  {
+   "game_id": "401937080",
+   "home": "Memphis Grizzlies",
+   "away": "San Antonio Spurs",
+   "home_short": "Grizzlies",
+   "away_short": "Spurs",
+   "commence": "2026-12-09 02:30:00+00:00",
+   "tip_et": "9:30 PM",
+   "line": {
+    "spread": 8.5,
+    "total": 219.0,
+    "source": "DK/FD",
+    "bet_spread_open": 8.5,
+    "bet_spread_now": 8.5,
+    "bet_spread_first_snap": "2026-12-08T02:58:26Z",
+    "bet_total_open": 219.0,
+    "bet_total_now": 219.0,
+    "bet_total_first_snap": "2026-12-08T02:58:26Z",
+    "sharp_spread_open": 8.5,
+    "sharp_spread_now": 8.5,
+    "sharp_spread_first_snap": "2026-12-08T02:58:26Z",
+    "sharp_total_open": 219.5,
+    "sharp_total_now": 219.5,
+    "sharp_total_first_snap": "2026-12-08T02:58:26Z",
+    "snapshots": 2
+   },
+   "projection": {
+    "margin": -11.3,
+    "total": 226.7,
+    "home_pts": 107.7,
+    "away_pts": 119.0,
+    "parts": {
+     "players": -5.0,
+     "box": -10.8,
+     "possessions": -3.9,
+     "scores": -3.9
+    }
+   },
+   "matchup": {
+    "pace": 100.0,
+    "home_ortg": 110.8,
+    "away_ortg": 114.7,
+    "four_factors": {
+     "efg": -0.03,
+     "tov": -0.006,
+     "orb": -0.038,
+     "ftr": -0.066,
+     "3p": 0.012
+    },
+    "apm_diff": -5.0,
+    "box_diff": -10.8
+   },
+   "form": {
+    "home": {
+     "n": 10,
+     "w": 6,
+     "l": 4,
+     "margin": 4.3,
+     "pf": 107.4,
+     "pa": 103.1,
+     "cover": 6,
+     "no_cover": 4,
+     "vs_line": 5.5,
+     "over": 3,
+     "under": 7,
+     "streak": "W1"
+    },
+    "away": {
+     "n": 10,
+     "w": 7,
+     "l": 3,
+     "margin": 6.9,
+     "pf": 116.4,
+     "pa": 109.5,
+     "cover": 3,
+     "no_cover": 7,
+     "vs_line": -3.1,
+     "over": 7,
+     "under": 3,
+     "streak": "W2"
+    }
+   },
+   "schedule": {
+    "home_rest": 3.0,
+    "away_rest": 4.0,
+    "home_b2b": 0.0,
+    "away_b2b": 0.0,
+    "home_last5": 1.0,
+    "away_last5": 1.0,
+    "home_km": 3.0,
+    "away_km": 0.7,
+    "home_tz": 2.0,
+    "away_tz": 0.0,
+    "rest_diff": -1.0,
+    "away_prev_away": 0.0
+   },
+   "injuries": {
+    "home": [
+     {
+      "player": "Cedric Coward",
+      "status": "Day-To-Day",
+      "mpg": 29.2,
+      "detail": "Calf Right Soreness"
+     },
+     {
+      "player": "Ty Jerome",
+      "status": "Day-To-Day",
+      "mpg": 21.7,
+      "detail": "Hamstring"
+     }
+    ],
+    "away": []
+   },
+   "notes": [
+    "Grizzlies travelled 3,000 km",
+    "Grizzlies: Cedric Coward (29 min) day-to-day",
+    "Our total is 7.7 over the line"
+   ],
+   "call": {
+    "adj_margin": -12.8,
+    "adj_total": 226.7,
+    "fatigue": [
+     "Grizzlies travelled 3,000 km",
+     "Grizzlies: Cedric Coward day-to-day, Ty Jerome day-to-day"
+    ],
+    "spread": {
+     "side": "San Antonio Spurs",
+     "line": -8.5,
+     "confidence": 1,
+     "why": "projection Grizzlies -12.8 vs line -8.5; against: other side beating the line lately; note: fatigue/injury edge (not counted)"
+    },
+    "total": {
+     "side": "Over",
+     "line": 219.0,
+     "confidence": 2,
+     "why": "adjusted total 226.7 (model 226.7)"
+    }
+   }
+  }
+ ]
+}
