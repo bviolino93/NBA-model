@@ -81137,3 +81137,339 @@ snapshot_utc,event_id,commence_time,home_team,away_team,book,market,outcome,play
 2026-12-08T02:58:26Z,c3b57d1696c9a70238a581ec77f73205,2026-12-09T02:40:00Z,Memphis Grizzlies,San Antonio Spurs,betus,spreads,San Antonio Spurs,,-8.5,-110,2026-12-08T02:57:51Z
 2026-12-08T02:58:26Z,c3b57d1696c9a70238a581ec77f73205,2026-12-09T02:40:00Z,Memphis Grizzlies,San Antonio Spurs,betus,totals,Over,,219.5,-110,2026-12-08T02:57:51Z
 2026-12-08T02:58:26Z,c3b57d1696c9a70238a581ec77f73205,2026-12-09T02:40:00Z,Memphis Grizzlies,San Antonio Spurs,betus,totals,Under,,219.5,-110,2026-12-08T02:57:51Z
+2026-12-08T06:16:25Z,d227a4aed470de9d15141e0e5fd3191e,2026-12-09T00:10:00Z,Atlanta Hawks,Boston Celtics,draftkings,h2h,Atlanta Hawks,,,165,2026-12-08T06:14:08Z
+2026-12-08T06:16:25Z,d227a4aed470de9d15141e0e5fd3191e,2026-12-09T00:10:00Z,Atlanta Hawks,Boston Celtics,draftkings,h2h,Boston Celtics,,,-197,2026-12-08T06:14:08Z
+2026-12-08T06:16:25Z,d227a4aed470de9d15141e0e5fd3191e,2026-12-09T00:10:00Z,Atlanta Hawks,Boston Celtics,draftkings,spreads,Atlanta Hawks,,5.5,-115,2026-12-08T06:14:08Z
+2026-12-08T06:16:25Z,d227a4aed470de9d15141e0e5fd3191e,2026-12-09T00:10:00Z,Atlanta Hawks,Boston Celtics,draftkings,spreads,Boston Celtics,,-5.5,-105,2026-12-08T06:14:08Z
+2026-12-08T06:16:25Z,d227a4aed470de9d15141e0e5fd3191e,2026-12-09T00:10:00Z,Atlanta Hawks,Boston Celtics,draftkings,totals,Over,,216.5,-108,2026-12-08T06:14:08Z
+2026-12-08T06:16:25Z,d227a4aed470de9d15141e0e5fd3191e,2026-12-09T00:10:00Z,Atlanta Hawks,Boston Celtics,draftkings,totals,Under,,216.5,-112,2026-12-08T06:14:08Z
+2026-12-08T06:16:25Z,d227a4aed470de9d15141e0e5fd3191e,2026-12-09T00:10:00Z,Atlanta Hawks,Boston Celtics,pmu_fr,h2h,Atlanta Hawks,,,160,2026-12-08T06:16:24Z
+2026-12-08T06:16:25Z,d227a4aed470de9d15141e0e5fd3191e,2026-12-09T00:10:00Z,Atlanta Hawks,Boston Celtics,pmu_fr,h2h,Boston Celtics,,,-250,2026-12-08T06:16:24Z
+2026-12-08T06:16:25Z,d227a4aed470de9d15141e0e5fd3191e,2026-12-09T00:10:00Z,Atlanta Hawks,Boston Celtics,pmu_fr,totals,Over,,216.5,-134,2026-12-08T06:16:24Z
+2026-12-08T06:16:25Z,d227a4aed470de9d15141e0e5fd3191e,2026-12-09T00:10:00Z,Atlanta Hawks,Boston Celtics,pmu_fr,totals,Under,,216.5,-143,2026-12-08T06:16:24Z
+2026-12-08T06:16:25Z,d227a4aed470de9d15141e0e5fd3191e,2026-12-09T00:10:00Z,Atlanta Hawks,Boston Celtics,betrivers,h2h,Atlanta Hawks,,,175,2026-12-08T06:16:05Z
+2026-12-08T06:16:25Z,d227a4aed470de9d15141e0e5fd3191e,2026-12-09T00:10:00Z,Atlanta Hawks,Boston Celtics,betrivers,h2h,Boston Celtics,,,-215,2026-12-08T06:16:05Z
+2026-12-08T06:16:25Z,d227a4aed470de9d15141e0e5fd3191e,2026-12-09T00:10:00Z,Atlanta Hawks,Boston Celtics,betrivers,spreads,Atlanta Hawks,,5.5,-112,2026-12-08T06:16:05Z
+2026-12-08T06:16:25Z,d227a4aed470de9d15141e0e5fd3191e,2026-12-09T00:10:00Z,Atlanta Hawks,Boston Celtics,betrivers,spreads,Boston Celtics,,-5.5,-110,2026-12-08T06:16:05Z
+2026-12-08T06:16:25Z,d227a4aed470de9d15141e0e5fd3191e,2026-12-09T00:10:00Z,Atlanta Hawks,Boston Celtics,betrivers,totals,Over,,216.5,-108,2026-12-08T06:16:05Z
+2026-12-08T06:16:25Z,d227a4aed470de9d15141e0e5fd3191e,2026-12-09T00:10:00Z,Atlanta Hawks,Boston Celtics,betrivers,totals,Under,,216.5,-115,2026-12-08T06:16:05Z
+2026-12-08T06:16:25Z,d227a4aed470de9d15141e0e5fd3191e,2026-12-09T00:10:00Z,Atlanta Hawks,Boston Celtics,unibet_nl,h2h,Atlanta Hawks,,,175,2026-12-08T06:15:38Z
+2026-12-08T06:16:25Z,d227a4aed470de9d15141e0e5fd3191e,2026-12-09T00:10:00Z,Atlanta Hawks,Boston Celtics,unibet_nl,h2h,Boston Celtics,,,-210,2026-12-08T06:15:38Z
+2026-12-08T06:16:25Z,d227a4aed470de9d15141e0e5fd3191e,2026-12-09T00:10:00Z,Atlanta Hawks,Boston Celtics,unibet_nl,spreads,Atlanta Hawks,,5.5,-112,2026-12-08T06:15:38Z
+2026-12-08T06:16:25Z,d227a4aed470de9d15141e0e5fd3191e,2026-12-09T00:10:00Z,Atlanta Hawks,Boston Celtics,unibet_nl,spreads,Boston Celtics,,-5.5,-110,2026-12-08T06:15:38Z
+2026-12-08T06:16:25Z,d227a4aed470de9d15141e0e5fd3191e,2026-12-09T00:10:00Z,Atlanta Hawks,Boston Celtics,unibet_nl,totals,Over,,216.5,-108,2026-12-08T06:15:38Z
+2026-12-08T06:16:25Z,d227a4aed470de9d15141e0e5fd3191e,2026-12-09T00:10:00Z,Atlanta Hawks,Boston Celtics,unibet_nl,totals,Under,,216.5,-115,2026-12-08T06:15:38Z
+2026-12-08T06:16:25Z,d227a4aed470de9d15141e0e5fd3191e,2026-12-09T00:10:00Z,Atlanta Hawks,Boston Celtics,leovegas_se,h2h,Atlanta Hawks,,,170,2026-12-08T06:15:47Z
+2026-12-08T06:16:25Z,d227a4aed470de9d15141e0e5fd3191e,2026-12-09T00:10:00Z,Atlanta Hawks,Boston Celtics,leovegas_se,h2h,Boston Celtics,,,-225,2026-12-08T06:15:47Z
+2026-12-08T06:16:25Z,d227a4aed470de9d15141e0e5fd3191e,2026-12-09T00:10:00Z,Atlanta Hawks,Boston Celtics,leovegas_se,spreads,Atlanta Hawks,,5.5,-114,2026-12-08T06:15:47Z
+2026-12-08T06:16:25Z,d227a4aed470de9d15141e0e5fd3191e,2026-12-09T00:10:00Z,Atlanta Hawks,Boston Celtics,leovegas_se,spreads,Boston Celtics,,-5.5,-112,2026-12-08T06:15:47Z
+2026-12-08T06:16:25Z,d227a4aed470de9d15141e0e5fd3191e,2026-12-09T00:10:00Z,Atlanta Hawks,Boston Celtics,unibet_se,h2h,Atlanta Hawks,,,175,2026-12-08T06:15:38Z
+2026-12-08T06:16:25Z,d227a4aed470de9d15141e0e5fd3191e,2026-12-09T00:10:00Z,Atlanta Hawks,Boston Celtics,unibet_se,h2h,Boston Celtics,,,-210,2026-12-08T06:15:38Z
+2026-12-08T06:16:25Z,d227a4aed470de9d15141e0e5fd3191e,2026-12-09T00:10:00Z,Atlanta Hawks,Boston Celtics,unibet_se,spreads,Atlanta Hawks,,5.5,-112,2026-12-08T06:15:38Z
+2026-12-08T06:16:25Z,d227a4aed470de9d15141e0e5fd3191e,2026-12-09T00:10:00Z,Atlanta Hawks,Boston Celtics,unibet_se,spreads,Boston Celtics,,-5.5,-110,2026-12-08T06:15:38Z
+2026-12-08T06:16:25Z,d227a4aed470de9d15141e0e5fd3191e,2026-12-09T00:10:00Z,Atlanta Hawks,Boston Celtics,onexbet,h2h,Atlanta Hawks,,,165,2026-12-08T06:15:54Z
+2026-12-08T06:16:25Z,d227a4aed470de9d15141e0e5fd3191e,2026-12-09T00:10:00Z,Atlanta Hawks,Boston Celtics,onexbet,h2h,Boston Celtics,,,-193,2026-12-08T06:15:54Z
+2026-12-08T06:16:25Z,d227a4aed470de9d15141e0e5fd3191e,2026-12-09T00:10:00Z,Atlanta Hawks,Boston Celtics,onexbet,spreads,Atlanta Hawks,,5.5,-110,2026-12-08T06:15:54Z
+2026-12-08T06:16:25Z,d227a4aed470de9d15141e0e5fd3191e,2026-12-09T00:10:00Z,Atlanta Hawks,Boston Celtics,onexbet,spreads,Boston Celtics,,-5.5,-105,2026-12-08T06:15:54Z
+2026-12-08T06:16:25Z,d227a4aed470de9d15141e0e5fd3191e,2026-12-09T00:10:00Z,Atlanta Hawks,Boston Celtics,onexbet,totals,Over,,216.5,-106,2026-12-08T06:15:54Z
+2026-12-08T06:16:25Z,d227a4aed470de9d15141e0e5fd3191e,2026-12-09T00:10:00Z,Atlanta Hawks,Boston Celtics,onexbet,totals,Under,,216.5,-109,2026-12-08T06:15:54Z
+2026-12-08T06:16:25Z,d227a4aed470de9d15141e0e5fd3191e,2026-12-09T00:10:00Z,Atlanta Hawks,Boston Celtics,fanduel,h2h,Atlanta Hawks,,,176,2026-12-08T06:16:15Z
+2026-12-08T06:16:25Z,d227a4aed470de9d15141e0e5fd3191e,2026-12-09T00:10:00Z,Atlanta Hawks,Boston Celtics,fanduel,h2h,Boston Celtics,,,-210,2026-12-08T06:16:15Z
+2026-12-08T06:16:25Z,d227a4aed470de9d15141e0e5fd3191e,2026-12-09T00:10:00Z,Atlanta Hawks,Boston Celtics,fanduel,spreads,Atlanta Hawks,,5.5,-110,2026-12-08T06:16:15Z
+2026-12-08T06:16:25Z,d227a4aed470de9d15141e0e5fd3191e,2026-12-09T00:10:00Z,Atlanta Hawks,Boston Celtics,fanduel,spreads,Boston Celtics,,-5.5,-110,2026-12-08T06:16:15Z
+2026-12-08T06:16:25Z,d227a4aed470de9d15141e0e5fd3191e,2026-12-09T00:10:00Z,Atlanta Hawks,Boston Celtics,fanduel,totals,Over,,216.5,-108,2026-12-08T06:16:15Z
+2026-12-08T06:16:25Z,d227a4aed470de9d15141e0e5fd3191e,2026-12-09T00:10:00Z,Atlanta Hawks,Boston Celtics,fanduel,totals,Under,,216.5,-112,2026-12-08T06:16:15Z
+2026-12-08T06:16:25Z,d227a4aed470de9d15141e0e5fd3191e,2026-12-09T00:10:00Z,Atlanta Hawks,Boston Celtics,sport888,h2h,Atlanta Hawks,,,175,2026-12-08T06:16:24Z
+2026-12-08T06:16:25Z,d227a4aed470de9d15141e0e5fd3191e,2026-12-09T00:10:00Z,Atlanta Hawks,Boston Celtics,sport888,h2h,Boston Celtics,,,-225,2026-12-08T06:16:24Z
+2026-12-08T06:16:25Z,d227a4aed470de9d15141e0e5fd3191e,2026-12-09T00:10:00Z,Atlanta Hawks,Boston Celtics,sport888,spreads,Atlanta Hawks,,5.5,-110,2026-12-08T06:16:24Z
+2026-12-08T06:16:25Z,d227a4aed470de9d15141e0e5fd3191e,2026-12-09T00:10:00Z,Atlanta Hawks,Boston Celtics,sport888,spreads,Boston Celtics,,-5.5,-110,2026-12-08T06:16:24Z
+2026-12-08T06:16:25Z,d227a4aed470de9d15141e0e5fd3191e,2026-12-09T00:10:00Z,Atlanta Hawks,Boston Celtics,sport888,totals,Over,,216.5,-110,2026-12-08T06:16:24Z
+2026-12-08T06:16:25Z,d227a4aed470de9d15141e0e5fd3191e,2026-12-09T00:10:00Z,Atlanta Hawks,Boston Celtics,sport888,totals,Under,,216.5,-110,2026-12-08T06:16:24Z
+2026-12-08T06:16:25Z,d227a4aed470de9d15141e0e5fd3191e,2026-12-09T00:10:00Z,Atlanta Hawks,Boston Celtics,unibet_fr,h2h,Atlanta Hawks,,,145,2026-12-08T06:16:25Z
+2026-12-08T06:16:25Z,d227a4aed470de9d15141e0e5fd3191e,2026-12-09T00:10:00Z,Atlanta Hawks,Boston Celtics,unibet_fr,h2h,Boston Celtics,,,-250,2026-12-08T06:16:25Z
+2026-12-08T06:16:25Z,d227a4aed470de9d15141e0e5fd3191e,2026-12-09T00:10:00Z,Atlanta Hawks,Boston Celtics,williamhill,h2h,Atlanta Hawks,,,175,2026-12-08T06:15:46Z
+2026-12-08T06:16:25Z,d227a4aed470de9d15141e0e5fd3191e,2026-12-09T00:10:00Z,Atlanta Hawks,Boston Celtics,williamhill,h2h,Boston Celtics,,,-225,2026-12-08T06:15:46Z
+2026-12-08T06:16:25Z,d227a4aed470de9d15141e0e5fd3191e,2026-12-09T00:10:00Z,Atlanta Hawks,Boston Celtics,williamhill,spreads,Atlanta Hawks,,5.5,-110,2026-12-08T06:15:46Z
+2026-12-08T06:16:25Z,d227a4aed470de9d15141e0e5fd3191e,2026-12-09T00:10:00Z,Atlanta Hawks,Boston Celtics,williamhill,spreads,Boston Celtics,,-5.5,-110,2026-12-08T06:15:46Z
+2026-12-08T06:16:25Z,d227a4aed470de9d15141e0e5fd3191e,2026-12-09T00:10:00Z,Atlanta Hawks,Boston Celtics,williamhill,totals,Over,,216.5,-110,2026-12-08T06:15:46Z
+2026-12-08T06:16:25Z,d227a4aed470de9d15141e0e5fd3191e,2026-12-09T00:10:00Z,Atlanta Hawks,Boston Celtics,williamhill,totals,Under,,216.5,-110,2026-12-08T06:15:46Z
+2026-12-08T06:16:25Z,d227a4aed470de9d15141e0e5fd3191e,2026-12-09T00:10:00Z,Atlanta Hawks,Boston Celtics,betclic_fr,h2h,Atlanta Hawks,,,168,2026-12-08T06:12:31Z
+2026-12-08T06:16:25Z,d227a4aed470de9d15141e0e5fd3191e,2026-12-09T00:10:00Z,Atlanta Hawks,Boston Celtics,betclic_fr,h2h,Boston Celtics,,,-233,2026-12-08T06:12:31Z
+2026-12-08T06:16:25Z,d227a4aed470de9d15141e0e5fd3191e,2026-12-09T00:10:00Z,Atlanta Hawks,Boston Celtics,codere_it,h2h,Atlanta Hawks,,,165,2026-12-08T06:16:14Z
+2026-12-08T06:16:25Z,d227a4aed470de9d15141e0e5fd3191e,2026-12-09T00:10:00Z,Atlanta Hawks,Boston Celtics,codere_it,h2h,Boston Celtics,,,-222,2026-12-08T06:16:14Z
+2026-12-08T06:16:25Z,d227a4aed470de9d15141e0e5fd3191e,2026-12-09T00:10:00Z,Atlanta Hawks,Boston Celtics,codere_it,totals,Over,,216.5,-118,2026-12-08T06:16:14Z
+2026-12-08T06:16:25Z,d227a4aed470de9d15141e0e5fd3191e,2026-12-09T00:10:00Z,Atlanta Hawks,Boston Celtics,codere_it,totals,Under,,216.5,-122,2026-12-08T06:16:14Z
+2026-12-08T06:16:25Z,d227a4aed470de9d15141e0e5fd3191e,2026-12-09T00:10:00Z,Atlanta Hawks,Boston Celtics,lowvig,h2h,Atlanta Hawks,,,171,2026-12-08T06:15:47Z
+2026-12-08T06:16:25Z,d227a4aed470de9d15141e0e5fd3191e,2026-12-09T00:10:00Z,Atlanta Hawks,Boston Celtics,lowvig,h2h,Boston Celtics,,,-195,2026-12-08T06:15:47Z
+2026-12-08T06:16:25Z,d227a4aed470de9d15141e0e5fd3191e,2026-12-09T00:10:00Z,Atlanta Hawks,Boston Celtics,lowvig,spreads,Atlanta Hawks,,5.0,-101,2026-12-08T06:15:47Z
+2026-12-08T06:16:25Z,d227a4aed470de9d15141e0e5fd3191e,2026-12-09T00:10:00Z,Atlanta Hawks,Boston Celtics,lowvig,spreads,Boston Celtics,,-5.0,-111,2026-12-08T06:15:47Z
+2026-12-08T06:16:25Z,d227a4aed470de9d15141e0e5fd3191e,2026-12-09T00:10:00Z,Atlanta Hawks,Boston Celtics,lowvig,totals,Over,,216.0,-113,2026-12-08T06:15:47Z
+2026-12-08T06:16:25Z,d227a4aed470de9d15141e0e5fd3191e,2026-12-09T00:10:00Z,Atlanta Hawks,Boston Celtics,lowvig,totals,Under,,216.0,-102,2026-12-08T06:15:47Z
+2026-12-08T06:16:25Z,d227a4aed470de9d15141e0e5fd3191e,2026-12-09T00:10:00Z,Atlanta Hawks,Boston Celtics,betonlineag,h2h,Atlanta Hawks,,,170,2026-12-08T06:15:48Z
+2026-12-08T06:16:25Z,d227a4aed470de9d15141e0e5fd3191e,2026-12-09T00:10:00Z,Atlanta Hawks,Boston Celtics,betonlineag,h2h,Boston Celtics,,,-195,2026-12-08T06:15:48Z
+2026-12-08T06:16:25Z,d227a4aed470de9d15141e0e5fd3191e,2026-12-09T00:10:00Z,Atlanta Hawks,Boston Celtics,betonlineag,spreads,Atlanta Hawks,,5.0,-105,2026-12-08T06:15:48Z
+2026-12-08T06:16:25Z,d227a4aed470de9d15141e0e5fd3191e,2026-12-09T00:10:00Z,Atlanta Hawks,Boston Celtics,betonlineag,spreads,Boston Celtics,,-5.0,-115,2026-12-08T06:15:48Z
+2026-12-08T06:16:25Z,d227a4aed470de9d15141e0e5fd3191e,2026-12-09T00:10:00Z,Atlanta Hawks,Boston Celtics,betonlineag,totals,Over,,216.0,-115,2026-12-08T06:15:48Z
+2026-12-08T06:16:25Z,d227a4aed470de9d15141e0e5fd3191e,2026-12-09T00:10:00Z,Atlanta Hawks,Boston Celtics,betonlineag,totals,Under,,216.0,-105,2026-12-08T06:15:48Z
+2026-12-08T06:16:25Z,d227a4aed470de9d15141e0e5fd3191e,2026-12-09T00:10:00Z,Atlanta Hawks,Boston Celtics,gtbets,h2h,Atlanta Hawks,,,165,2026-12-08T06:16:07Z
+2026-12-08T06:16:25Z,d227a4aed470de9d15141e0e5fd3191e,2026-12-09T00:10:00Z,Atlanta Hawks,Boston Celtics,gtbets,h2h,Boston Celtics,,,-195,2026-12-08T06:16:07Z
+2026-12-08T06:16:25Z,d227a4aed470de9d15141e0e5fd3191e,2026-12-09T00:10:00Z,Atlanta Hawks,Boston Celtics,gtbets,spreads,Atlanta Hawks,,5.5,-109,2026-12-08T06:16:07Z
+2026-12-08T06:16:25Z,d227a4aed470de9d15141e0e5fd3191e,2026-12-09T00:10:00Z,Atlanta Hawks,Boston Celtics,gtbets,spreads,Boston Celtics,,-5.5,-109,2026-12-08T06:16:07Z
+2026-12-08T06:16:25Z,d227a4aed470de9d15141e0e5fd3191e,2026-12-09T00:10:00Z,Atlanta Hawks,Boston Celtics,gtbets,totals,Over,,216.5,-109,2026-12-08T06:16:07Z
+2026-12-08T06:16:25Z,d227a4aed470de9d15141e0e5fd3191e,2026-12-09T00:10:00Z,Atlanta Hawks,Boston Celtics,gtbets,totals,Under,,216.5,-109,2026-12-08T06:16:07Z
+2026-12-08T06:16:25Z,d227a4aed470de9d15141e0e5fd3191e,2026-12-09T00:10:00Z,Atlanta Hawks,Boston Celtics,tipico_de,h2h,Atlanta Hawks,,,160,2026-12-08T06:13:27Z
+2026-12-08T06:16:25Z,d227a4aed470de9d15141e0e5fd3191e,2026-12-09T00:10:00Z,Atlanta Hawks,Boston Celtics,tipico_de,h2h,Boston Celtics,,,-213,2026-12-08T06:13:27Z
+2026-12-08T06:16:25Z,d227a4aed470de9d15141e0e5fd3191e,2026-12-09T00:10:00Z,Atlanta Hawks,Boston Celtics,tipico_de,spreads,Atlanta Hawks,,5.5,-133,2026-12-08T06:13:27Z
+2026-12-08T06:16:25Z,d227a4aed470de9d15141e0e5fd3191e,2026-12-09T00:10:00Z,Atlanta Hawks,Boston Celtics,tipico_de,spreads,Boston Celtics,,-5.5,-105,2026-12-08T06:13:27Z
+2026-12-08T06:16:25Z,d227a4aed470de9d15141e0e5fd3191e,2026-12-09T00:10:00Z,Atlanta Hawks,Boston Celtics,tipico_de,totals,Over,,215.5,-120,2026-12-08T06:13:27Z
+2026-12-08T06:16:25Z,d227a4aed470de9d15141e0e5fd3191e,2026-12-09T00:10:00Z,Atlanta Hawks,Boston Celtics,tipico_de,totals,Under,,215.5,-115,2026-12-08T06:13:27Z
+2026-12-08T06:16:25Z,d227a4aed470de9d15141e0e5fd3191e,2026-12-09T00:10:00Z,Atlanta Hawks,Boston Celtics,marathonbet,h2h,Atlanta Hawks,,,160,2026-12-08T06:15:23Z
+2026-12-08T06:16:25Z,d227a4aed470de9d15141e0e5fd3191e,2026-12-09T00:10:00Z,Atlanta Hawks,Boston Celtics,marathonbet,h2h,Boston Celtics,,,-204,2026-12-08T06:15:23Z
+2026-12-08T06:16:25Z,d227a4aed470de9d15141e0e5fd3191e,2026-12-09T00:10:00Z,Atlanta Hawks,Boston Celtics,marathonbet,spreads,Atlanta Hawks,,5.5,-118,2026-12-08T06:15:23Z
+2026-12-08T06:16:25Z,d227a4aed470de9d15141e0e5fd3191e,2026-12-09T00:10:00Z,Atlanta Hawks,Boston Celtics,marathonbet,spreads,Boston Celtics,,-5.5,-111,2026-12-08T06:15:23Z
+2026-12-08T06:16:25Z,d227a4aed470de9d15141e0e5fd3191e,2026-12-09T00:10:00Z,Atlanta Hawks,Boston Celtics,marathonbet,totals,Over,,216.5,-111,2026-12-08T06:15:23Z
+2026-12-08T06:16:25Z,d227a4aed470de9d15141e0e5fd3191e,2026-12-09T00:10:00Z,Atlanta Hawks,Boston Celtics,marathonbet,totals,Under,,216.5,-115,2026-12-08T06:15:23Z
+2026-12-08T06:16:25Z,d227a4aed470de9d15141e0e5fd3191e,2026-12-09T00:10:00Z,Atlanta Hawks,Boston Celtics,winamax_de,h2h,Atlanta Hawks,,,170,2026-12-08T06:16:08Z
+2026-12-08T06:16:25Z,d227a4aed470de9d15141e0e5fd3191e,2026-12-09T00:10:00Z,Atlanta Hawks,Boston Celtics,winamax_de,h2h,Boston Celtics,,,-208,2026-12-08T06:16:08Z
+2026-12-08T06:16:25Z,d227a4aed470de9d15141e0e5fd3191e,2026-12-09T00:10:00Z,Atlanta Hawks,Boston Celtics,winamax_fr,h2h,Atlanta Hawks,,,145,2026-12-08T06:15:34Z
+2026-12-08T06:16:25Z,d227a4aed470de9d15141e0e5fd3191e,2026-12-09T00:10:00Z,Atlanta Hawks,Boston Celtics,winamax_fr,h2h,Boston Celtics,,,-250,2026-12-08T06:15:34Z
+2026-12-08T06:16:25Z,d227a4aed470de9d15141e0e5fd3191e,2026-12-09T00:10:00Z,Atlanta Hawks,Boston Celtics,nordicbet,h2h,Atlanta Hawks,,,153,2026-12-08T06:16:07Z
+2026-12-08T06:16:25Z,d227a4aed470de9d15141e0e5fd3191e,2026-12-09T00:10:00Z,Atlanta Hawks,Boston Celtics,nordicbet,h2h,Boston Celtics,,,-200,2026-12-08T06:16:07Z
+2026-12-08T06:16:25Z,d227a4aed470de9d15141e0e5fd3191e,2026-12-09T00:10:00Z,Atlanta Hawks,Boston Celtics,nordicbet,spreads,Atlanta Hawks,,5.5,-114,2026-12-08T06:16:07Z
+2026-12-08T06:16:25Z,d227a4aed470de9d15141e0e5fd3191e,2026-12-09T00:10:00Z,Atlanta Hawks,Boston Celtics,nordicbet,spreads,Boston Celtics,,-5.5,-114,2026-12-08T06:16:07Z
+2026-12-08T06:16:25Z,d227a4aed470de9d15141e0e5fd3191e,2026-12-09T00:10:00Z,Atlanta Hawks,Boston Celtics,nordicbet,totals,Over,,216.5,-116,2026-12-08T06:16:07Z
+2026-12-08T06:16:25Z,d227a4aed470de9d15141e0e5fd3191e,2026-12-09T00:10:00Z,Atlanta Hawks,Boston Celtics,nordicbet,totals,Under,,216.5,-111,2026-12-08T06:16:07Z
+2026-12-08T06:16:25Z,d227a4aed470de9d15141e0e5fd3191e,2026-12-09T00:10:00Z,Atlanta Hawks,Boston Celtics,betsson,h2h,Atlanta Hawks,,,153,2026-12-08T06:15:27Z
+2026-12-08T06:16:25Z,d227a4aed470de9d15141e0e5fd3191e,2026-12-09T00:10:00Z,Atlanta Hawks,Boston Celtics,betsson,h2h,Boston Celtics,,,-200,2026-12-08T06:15:27Z
+2026-12-08T06:16:25Z,d227a4aed470de9d15141e0e5fd3191e,2026-12-09T00:10:00Z,Atlanta Hawks,Boston Celtics,betsson,spreads,Atlanta Hawks,,5.5,-114,2026-12-08T06:15:27Z
+2026-12-08T06:16:25Z,d227a4aed470de9d15141e0e5fd3191e,2026-12-09T00:10:00Z,Atlanta Hawks,Boston Celtics,betsson,spreads,Boston Celtics,,-5.5,-114,2026-12-08T06:15:27Z
+2026-12-08T06:16:25Z,d227a4aed470de9d15141e0e5fd3191e,2026-12-09T00:10:00Z,Atlanta Hawks,Boston Celtics,betsson,totals,Over,,216.5,-116,2026-12-08T06:15:27Z
+2026-12-08T06:16:25Z,d227a4aed470de9d15141e0e5fd3191e,2026-12-09T00:10:00Z,Atlanta Hawks,Boston Celtics,betsson,totals,Under,,216.5,-111,2026-12-08T06:15:27Z
+2026-12-08T06:16:25Z,d227a4aed470de9d15141e0e5fd3191e,2026-12-09T00:10:00Z,Atlanta Hawks,Boston Celtics,betfair_ex_eu,h2h,Atlanta Hawks,,,180,2026-12-08T06:16:13Z
+2026-12-08T06:16:25Z,d227a4aed470de9d15141e0e5fd3191e,2026-12-09T00:10:00Z,Atlanta Hawks,Boston Celtics,betfair_ex_eu,h2h,Boston Celtics,,,-185,2026-12-08T06:16:13Z
+2026-12-08T06:16:25Z,d227a4aed470de9d15141e0e5fd3191e,2026-12-09T00:10:00Z,Atlanta Hawks,Boston Celtics,betfair_ex_eu,h2h_lay,Atlanta Hawks,,,186,2026-12-08T06:16:13Z
+2026-12-08T06:16:25Z,d227a4aed470de9d15141e0e5fd3191e,2026-12-09T00:10:00Z,Atlanta Hawks,Boston Celtics,betfair_ex_eu,h2h_lay,Boston Celtics,,,-182,2026-12-08T06:16:13Z
+2026-12-08T06:16:25Z,d227a4aed470de9d15141e0e5fd3191e,2026-12-09T00:10:00Z,Atlanta Hawks,Boston Celtics,betmgm,h2h,Atlanta Hawks,,,170,2026-12-08T06:15:50Z
+2026-12-08T06:16:25Z,d227a4aed470de9d15141e0e5fd3191e,2026-12-09T00:10:00Z,Atlanta Hawks,Boston Celtics,betmgm,h2h,Boston Celtics,,,-210,2026-12-08T06:15:50Z
+2026-12-08T06:16:25Z,d227a4aed470de9d15141e0e5fd3191e,2026-12-09T00:10:00Z,Atlanta Hawks,Boston Celtics,betmgm,totals,Over,,216.5,-108,2026-12-08T06:15:50Z
+2026-12-08T06:16:25Z,d227a4aed470de9d15141e0e5fd3191e,2026-12-09T00:10:00Z,Atlanta Hawks,Boston Celtics,betmgm,totals,Under,,216.5,-110,2026-12-08T06:15:50Z
+2026-12-08T06:16:25Z,d227a4aed470de9d15141e0e5fd3191e,2026-12-09T00:10:00Z,Atlanta Hawks,Boston Celtics,bovada,h2h,Atlanta Hawks,,,165,2026-12-08T06:15:06Z
+2026-12-08T06:16:25Z,d227a4aed470de9d15141e0e5fd3191e,2026-12-09T00:10:00Z,Atlanta Hawks,Boston Celtics,bovada,h2h,Boston Celtics,,,-195,2026-12-08T06:15:06Z
+2026-12-08T06:16:25Z,d227a4aed470de9d15141e0e5fd3191e,2026-12-09T00:10:00Z,Atlanta Hawks,Boston Celtics,bovada,spreads,Atlanta Hawks,,5.0,-110,2026-12-08T06:15:06Z
+2026-12-08T06:16:25Z,d227a4aed470de9d15141e0e5fd3191e,2026-12-09T00:10:00Z,Atlanta Hawks,Boston Celtics,bovada,spreads,Boston Celtics,,-5.0,-110,2026-12-08T06:15:06Z
+2026-12-08T06:16:25Z,d227a4aed470de9d15141e0e5fd3191e,2026-12-09T00:10:00Z,Atlanta Hawks,Boston Celtics,bovada,totals,Over,,216.0,-110,2026-12-08T06:15:06Z
+2026-12-08T06:16:25Z,d227a4aed470de9d15141e0e5fd3191e,2026-12-09T00:10:00Z,Atlanta Hawks,Boston Celtics,bovada,totals,Under,,216.0,-110,2026-12-08T06:15:06Z
+2026-12-08T06:16:25Z,d227a4aed470de9d15141e0e5fd3191e,2026-12-09T00:10:00Z,Atlanta Hawks,Boston Celtics,fanatics,h2h,Atlanta Hawks,,,165,2026-12-08T06:15:38Z
+2026-12-08T06:16:25Z,d227a4aed470de9d15141e0e5fd3191e,2026-12-09T00:10:00Z,Atlanta Hawks,Boston Celtics,fanatics,h2h,Boston Celtics,,,-200,2026-12-08T06:15:38Z
+2026-12-08T06:16:25Z,d227a4aed470de9d15141e0e5fd3191e,2026-12-09T00:10:00Z,Atlanta Hawks,Boston Celtics,fanatics,spreads,Atlanta Hawks,,5.5,-115,2026-12-08T06:15:38Z
+2026-12-08T06:16:25Z,d227a4aed470de9d15141e0e5fd3191e,2026-12-09T00:10:00Z,Atlanta Hawks,Boston Celtics,fanatics,spreads,Boston Celtics,,-5.5,-105,2026-12-08T06:15:38Z
+2026-12-08T06:16:25Z,d227a4aed470de9d15141e0e5fd3191e,2026-12-09T00:10:00Z,Atlanta Hawks,Boston Celtics,fanatics,totals,Over,,216.5,-110,2026-12-08T06:15:38Z
+2026-12-08T06:16:25Z,d227a4aed470de9d15141e0e5fd3191e,2026-12-09T00:10:00Z,Atlanta Hawks,Boston Celtics,fanatics,totals,Under,,216.5,-110,2026-12-08T06:15:38Z
+2026-12-08T06:16:25Z,d227a4aed470de9d15141e0e5fd3191e,2026-12-09T00:10:00Z,Atlanta Hawks,Boston Celtics,circasports,h2h,Atlanta Hawks,,,175,2026-12-08T06:15:40Z
+2026-12-08T06:16:25Z,d227a4aed470de9d15141e0e5fd3191e,2026-12-09T00:10:00Z,Atlanta Hawks,Boston Celtics,circasports,h2h,Boston Celtics,,,-200,2026-12-08T06:15:40Z
+2026-12-08T06:16:25Z,d227a4aed470de9d15141e0e5fd3191e,2026-12-09T00:10:00Z,Atlanta Hawks,Boston Celtics,circasports,spreads,Atlanta Hawks,,5.5,-110,2026-12-08T06:15:40Z
+2026-12-08T06:16:25Z,d227a4aed470de9d15141e0e5fd3191e,2026-12-09T00:10:00Z,Atlanta Hawks,Boston Celtics,circasports,spreads,Boston Celtics,,-5.5,-110,2026-12-08T06:15:40Z
+2026-12-08T06:16:25Z,d227a4aed470de9d15141e0e5fd3191e,2026-12-09T00:10:00Z,Atlanta Hawks,Boston Celtics,circasports,totals,Over,,216.5,-110,2026-12-08T06:15:40Z
+2026-12-08T06:16:25Z,d227a4aed470de9d15141e0e5fd3191e,2026-12-09T00:10:00Z,Atlanta Hawks,Boston Celtics,circasports,totals,Under,,216.5,-110,2026-12-08T06:15:40Z
+2026-12-08T06:16:25Z,d227a4aed470de9d15141e0e5fd3191e,2026-12-09T00:10:00Z,Atlanta Hawks,Boston Celtics,betanysports,h2h,Atlanta Hawks,,,165,2026-12-08T06:16:13Z
+2026-12-08T06:16:25Z,d227a4aed470de9d15141e0e5fd3191e,2026-12-09T00:10:00Z,Atlanta Hawks,Boston Celtics,betanysports,h2h,Boston Celtics,,,-195,2026-12-08T06:16:13Z
+2026-12-08T06:16:25Z,d227a4aed470de9d15141e0e5fd3191e,2026-12-09T00:10:00Z,Atlanta Hawks,Boston Celtics,betanysports,spreads,Atlanta Hawks,,5.5,-110,2026-12-08T06:16:13Z
+2026-12-08T06:16:25Z,d227a4aed470de9d15141e0e5fd3191e,2026-12-09T00:10:00Z,Atlanta Hawks,Boston Celtics,betanysports,spreads,Boston Celtics,,-5.5,-110,2026-12-08T06:16:13Z
+2026-12-08T06:16:25Z,d227a4aed470de9d15141e0e5fd3191e,2026-12-09T00:10:00Z,Atlanta Hawks,Boston Celtics,betanysports,totals,Over,,216.0,-110,2026-12-08T06:16:13Z
+2026-12-08T06:16:25Z,d227a4aed470de9d15141e0e5fd3191e,2026-12-09T00:10:00Z,Atlanta Hawks,Boston Celtics,betanysports,totals,Under,,216.0,-110,2026-12-08T06:16:13Z
+2026-12-08T06:16:25Z,d227a4aed470de9d15141e0e5fd3191e,2026-12-09T00:10:00Z,Atlanta Hawks,Boston Celtics,mybookieag,h2h,Atlanta Hawks,,,163,2026-12-08T06:15:55Z
+2026-12-08T06:16:25Z,d227a4aed470de9d15141e0e5fd3191e,2026-12-09T00:10:00Z,Atlanta Hawks,Boston Celtics,mybookieag,h2h,Boston Celtics,,,-204,2026-12-08T06:15:55Z
+2026-12-08T06:16:25Z,d227a4aed470de9d15141e0e5fd3191e,2026-12-09T00:10:00Z,Atlanta Hawks,Boston Celtics,mybookieag,spreads,Atlanta Hawks,,5.0,-110,2026-12-08T06:15:55Z
+2026-12-08T06:16:25Z,d227a4aed470de9d15141e0e5fd3191e,2026-12-09T00:10:00Z,Atlanta Hawks,Boston Celtics,mybookieag,spreads,Boston Celtics,,-5.0,-110,2026-12-08T06:15:55Z
+2026-12-08T06:16:25Z,d227a4aed470de9d15141e0e5fd3191e,2026-12-09T00:10:00Z,Atlanta Hawks,Boston Celtics,mybookieag,totals,Over,,216.5,-110,2026-12-08T06:15:55Z
+2026-12-08T06:16:25Z,d227a4aed470de9d15141e0e5fd3191e,2026-12-09T00:10:00Z,Atlanta Hawks,Boston Celtics,mybookieag,totals,Under,,216.5,-110,2026-12-08T06:15:55Z
+2026-12-08T06:16:25Z,d227a4aed470de9d15141e0e5fd3191e,2026-12-09T00:10:00Z,Atlanta Hawks,Boston Celtics,williamhill_us,h2h,Atlanta Hawks,,,170,2026-12-08T06:16:24Z
+2026-12-08T06:16:25Z,d227a4aed470de9d15141e0e5fd3191e,2026-12-09T00:10:00Z,Atlanta Hawks,Boston Celtics,williamhill_us,h2h,Boston Celtics,,,-205,2026-12-08T06:16:24Z
+2026-12-08T06:16:25Z,d227a4aed470de9d15141e0e5fd3191e,2026-12-09T00:10:00Z,Atlanta Hawks,Boston Celtics,williamhill_us,spreads,Atlanta Hawks,,5.5,-112,2026-12-08T06:16:24Z
+2026-12-08T06:16:25Z,d227a4aed470de9d15141e0e5fd3191e,2026-12-09T00:10:00Z,Atlanta Hawks,Boston Celtics,williamhill_us,spreads,Boston Celtics,,-5.5,-107,2026-12-08T06:16:24Z
+2026-12-08T06:16:25Z,d227a4aed470de9d15141e0e5fd3191e,2026-12-09T00:10:00Z,Atlanta Hawks,Boston Celtics,williamhill_us,totals,Over,,216.5,-108,2026-12-08T06:16:24Z
+2026-12-08T06:16:25Z,d227a4aed470de9d15141e0e5fd3191e,2026-12-09T00:10:00Z,Atlanta Hawks,Boston Celtics,williamhill_us,totals,Under,,216.5,-112,2026-12-08T06:16:24Z
+2026-12-08T06:16:25Z,d227a4aed470de9d15141e0e5fd3191e,2026-12-09T00:10:00Z,Atlanta Hawks,Boston Celtics,pinnacle,h2h,Atlanta Hawks,,,164,2026-12-08T06:16:12Z
+2026-12-08T06:16:25Z,d227a4aed470de9d15141e0e5fd3191e,2026-12-09T00:10:00Z,Atlanta Hawks,Boston Celtics,pinnacle,h2h,Boston Celtics,,,-188,2026-12-08T06:16:12Z
+2026-12-08T06:16:25Z,d227a4aed470de9d15141e0e5fd3191e,2026-12-09T00:10:00Z,Atlanta Hawks,Boston Celtics,pinnacle,spreads,Atlanta Hawks,,5.5,-114,2026-12-08T06:16:12Z
+2026-12-08T06:16:25Z,d227a4aed470de9d15141e0e5fd3191e,2026-12-09T00:10:00Z,Atlanta Hawks,Boston Celtics,pinnacle,spreads,Boston Celtics,,-5.5,101,2026-12-08T06:16:12Z
+2026-12-08T06:16:25Z,d227a4aed470de9d15141e0e5fd3191e,2026-12-09T00:10:00Z,Atlanta Hawks,Boston Celtics,pinnacle,totals,Over,,216.0,-109,2026-12-08T06:16:12Z
+2026-12-08T06:16:25Z,d227a4aed470de9d15141e0e5fd3191e,2026-12-09T00:10:00Z,Atlanta Hawks,Boston Celtics,pinnacle,totals,Under,,216.0,-105,2026-12-08T06:16:12Z
+2026-12-08T06:16:25Z,d227a4aed470de9d15141e0e5fd3191e,2026-12-09T00:10:00Z,Atlanta Hawks,Boston Celtics,everygame,h2h,Atlanta Hawks,,,170,2026-12-08T06:12:37Z
+2026-12-08T06:16:25Z,d227a4aed470de9d15141e0e5fd3191e,2026-12-09T00:10:00Z,Atlanta Hawks,Boston Celtics,everygame,h2h,Boston Celtics,,,-200,2026-12-08T06:12:37Z
+2026-12-08T06:16:25Z,d227a4aed470de9d15141e0e5fd3191e,2026-12-09T00:10:00Z,Atlanta Hawks,Boston Celtics,everygame,spreads,Atlanta Hawks,,5.5,-110,2026-12-08T06:12:37Z
+2026-12-08T06:16:25Z,d227a4aed470de9d15141e0e5fd3191e,2026-12-09T00:10:00Z,Atlanta Hawks,Boston Celtics,everygame,spreads,Boston Celtics,,-5.5,-110,2026-12-08T06:12:37Z
+2026-12-08T06:16:25Z,d227a4aed470de9d15141e0e5fd3191e,2026-12-09T00:10:00Z,Atlanta Hawks,Boston Celtics,everygame,totals,Over,,216.5,-110,2026-12-08T06:12:37Z
+2026-12-08T06:16:25Z,d227a4aed470de9d15141e0e5fd3191e,2026-12-09T00:10:00Z,Atlanta Hawks,Boston Celtics,everygame,totals,Under,,216.5,-110,2026-12-08T06:12:37Z
+2026-12-08T06:16:25Z,d227a4aed470de9d15141e0e5fd3191e,2026-12-09T00:10:00Z,Atlanta Hawks,Boston Celtics,betus,h2h,Atlanta Hawks,,,167,2026-12-08T06:15:54Z
+2026-12-08T06:16:25Z,d227a4aed470de9d15141e0e5fd3191e,2026-12-09T00:10:00Z,Atlanta Hawks,Boston Celtics,betus,h2h,Boston Celtics,,,-195,2026-12-08T06:15:54Z
+2026-12-08T06:16:25Z,d227a4aed470de9d15141e0e5fd3191e,2026-12-09T00:10:00Z,Atlanta Hawks,Boston Celtics,betus,spreads,Atlanta Hawks,,5.0,-105,2026-12-08T06:15:54Z
+2026-12-08T06:16:25Z,d227a4aed470de9d15141e0e5fd3191e,2026-12-09T00:10:00Z,Atlanta Hawks,Boston Celtics,betus,spreads,Boston Celtics,,-5.0,-115,2026-12-08T06:15:54Z
+2026-12-08T06:16:25Z,d227a4aed470de9d15141e0e5fd3191e,2026-12-09T00:10:00Z,Atlanta Hawks,Boston Celtics,betus,totals,Over,,216.5,-110,2026-12-08T06:15:54Z
+2026-12-08T06:16:25Z,d227a4aed470de9d15141e0e5fd3191e,2026-12-09T00:10:00Z,Atlanta Hawks,Boston Celtics,betus,totals,Under,,216.5,-110,2026-12-08T06:15:54Z
+2026-12-08T06:16:25Z,c3b57d1696c9a70238a581ec77f73205,2026-12-09T02:40:00Z,Memphis Grizzlies,San Antonio Spurs,draftkings,h2h,Memphis Grizzlies,,,283,2026-12-08T06:14:08Z
+2026-12-08T06:16:25Z,c3b57d1696c9a70238a581ec77f73205,2026-12-09T02:40:00Z,Memphis Grizzlies,San Antonio Spurs,draftkings,h2h,San Antonio Spurs,,,-354,2026-12-08T06:14:08Z
+2026-12-08T06:16:25Z,c3b57d1696c9a70238a581ec77f73205,2026-12-09T02:40:00Z,Memphis Grizzlies,San Antonio Spurs,draftkings,spreads,Memphis Grizzlies,,8.5,-112,2026-12-08T06:14:08Z
+2026-12-08T06:16:25Z,c3b57d1696c9a70238a581ec77f73205,2026-12-09T02:40:00Z,Memphis Grizzlies,San Antonio Spurs,draftkings,spreads,San Antonio Spurs,,-8.5,-108,2026-12-08T06:14:08Z
+2026-12-08T06:16:25Z,c3b57d1696c9a70238a581ec77f73205,2026-12-09T02:40:00Z,Memphis Grizzlies,San Antonio Spurs,draftkings,totals,Over,,219.5,-108,2026-12-08T06:14:08Z
+2026-12-08T06:16:25Z,c3b57d1696c9a70238a581ec77f73205,2026-12-09T02:40:00Z,Memphis Grizzlies,San Antonio Spurs,draftkings,totals,Under,,219.5,-112,2026-12-08T06:14:08Z
+2026-12-08T06:16:25Z,c3b57d1696c9a70238a581ec77f73205,2026-12-09T02:40:00Z,Memphis Grizzlies,San Antonio Spurs,fanduel,h2h,Memphis Grizzlies,,,280,2026-12-08T06:16:15Z
+2026-12-08T06:16:25Z,c3b57d1696c9a70238a581ec77f73205,2026-12-09T02:40:00Z,Memphis Grizzlies,San Antonio Spurs,fanduel,h2h,San Antonio Spurs,,,-350,2026-12-08T06:16:15Z
+2026-12-08T06:16:25Z,c3b57d1696c9a70238a581ec77f73205,2026-12-09T02:40:00Z,Memphis Grizzlies,San Antonio Spurs,fanduel,spreads,Memphis Grizzlies,,8.5,-106,2026-12-08T06:16:15Z
+2026-12-08T06:16:25Z,c3b57d1696c9a70238a581ec77f73205,2026-12-09T02:40:00Z,Memphis Grizzlies,San Antonio Spurs,fanduel,spreads,San Antonio Spurs,,-8.5,-114,2026-12-08T06:16:15Z
+2026-12-08T06:16:25Z,c3b57d1696c9a70238a581ec77f73205,2026-12-09T02:40:00Z,Memphis Grizzlies,San Antonio Spurs,fanduel,totals,Over,,218.5,-115,2026-12-08T06:16:15Z
+2026-12-08T06:16:25Z,c3b57d1696c9a70238a581ec77f73205,2026-12-09T02:40:00Z,Memphis Grizzlies,San Antonio Spurs,fanduel,totals,Under,,218.5,-105,2026-12-08T06:16:15Z
+2026-12-08T06:16:25Z,c3b57d1696c9a70238a581ec77f73205,2026-12-09T02:40:00Z,Memphis Grizzlies,San Antonio Spurs,pmu_fr,h2h,Memphis Grizzlies,,,260,2026-12-08T06:16:24Z
+2026-12-08T06:16:25Z,c3b57d1696c9a70238a581ec77f73205,2026-12-09T02:40:00Z,Memphis Grizzlies,San Antonio Spurs,pmu_fr,h2h,San Antonio Spurs,,,-455,2026-12-08T06:16:24Z
+2026-12-08T06:16:25Z,c3b57d1696c9a70238a581ec77f73205,2026-12-09T02:40:00Z,Memphis Grizzlies,San Antonio Spurs,pmu_fr,totals,Over,,219.5,-139,2026-12-08T06:16:24Z
+2026-12-08T06:16:25Z,c3b57d1696c9a70238a581ec77f73205,2026-12-09T02:40:00Z,Memphis Grizzlies,San Antonio Spurs,pmu_fr,totals,Under,,219.5,-139,2026-12-08T06:16:24Z
+2026-12-08T06:16:25Z,c3b57d1696c9a70238a581ec77f73205,2026-12-09T02:40:00Z,Memphis Grizzlies,San Antonio Spurs,betrivers,h2h,Memphis Grizzlies,,,280,2026-12-08T06:16:05Z
+2026-12-08T06:16:25Z,c3b57d1696c9a70238a581ec77f73205,2026-12-09T02:40:00Z,Memphis Grizzlies,San Antonio Spurs,betrivers,h2h,San Antonio Spurs,,,-375,2026-12-08T06:16:05Z
+2026-12-08T06:16:25Z,c3b57d1696c9a70238a581ec77f73205,2026-12-09T02:40:00Z,Memphis Grizzlies,San Antonio Spurs,betrivers,spreads,Memphis Grizzlies,,8.5,-110,2026-12-08T06:16:05Z
+2026-12-08T06:16:25Z,c3b57d1696c9a70238a581ec77f73205,2026-12-09T02:40:00Z,Memphis Grizzlies,San Antonio Spurs,betrivers,spreads,San Antonio Spurs,,-8.5,-112,2026-12-08T06:16:05Z
+2026-12-08T06:16:25Z,c3b57d1696c9a70238a581ec77f73205,2026-12-09T02:40:00Z,Memphis Grizzlies,San Antonio Spurs,betrivers,totals,Over,,219.5,-112,2026-12-08T06:16:05Z
+2026-12-08T06:16:25Z,c3b57d1696c9a70238a581ec77f73205,2026-12-09T02:40:00Z,Memphis Grizzlies,San Antonio Spurs,betrivers,totals,Under,,219.5,-110,2026-12-08T06:16:05Z
+2026-12-08T06:16:25Z,c3b57d1696c9a70238a581ec77f73205,2026-12-09T02:40:00Z,Memphis Grizzlies,San Antonio Spurs,unibet_se,h2h,Memphis Grizzlies,,,280,2026-12-08T06:15:38Z
+2026-12-08T06:16:25Z,c3b57d1696c9a70238a581ec77f73205,2026-12-09T02:40:00Z,Memphis Grizzlies,San Antonio Spurs,unibet_se,h2h,San Antonio Spurs,,,-345,2026-12-08T06:15:38Z
+2026-12-08T06:16:25Z,c3b57d1696c9a70238a581ec77f73205,2026-12-09T02:40:00Z,Memphis Grizzlies,San Antonio Spurs,unibet_se,spreads,Memphis Grizzlies,,8.5,-110,2026-12-08T06:15:38Z
+2026-12-08T06:16:25Z,c3b57d1696c9a70238a581ec77f73205,2026-12-09T02:40:00Z,Memphis Grizzlies,San Antonio Spurs,unibet_se,spreads,San Antonio Spurs,,-8.5,-112,2026-12-08T06:15:38Z
+2026-12-08T06:16:25Z,c3b57d1696c9a70238a581ec77f73205,2026-12-09T02:40:00Z,Memphis Grizzlies,San Antonio Spurs,leovegas_se,h2h,Memphis Grizzlies,,,275,2026-12-08T06:15:47Z
+2026-12-08T06:16:25Z,c3b57d1696c9a70238a581ec77f73205,2026-12-09T02:40:00Z,Memphis Grizzlies,San Antonio Spurs,leovegas_se,h2h,San Antonio Spurs,,,-385,2026-12-08T06:15:47Z
+2026-12-08T06:16:25Z,c3b57d1696c9a70238a581ec77f73205,2026-12-09T02:40:00Z,Memphis Grizzlies,San Antonio Spurs,leovegas_se,spreads,Memphis Grizzlies,,8.5,-113,2026-12-08T06:15:47Z
+2026-12-08T06:16:25Z,c3b57d1696c9a70238a581ec77f73205,2026-12-09T02:40:00Z,Memphis Grizzlies,San Antonio Spurs,leovegas_se,spreads,San Antonio Spurs,,-8.5,-113,2026-12-08T06:15:47Z
+2026-12-08T06:16:25Z,c3b57d1696c9a70238a581ec77f73205,2026-12-09T02:40:00Z,Memphis Grizzlies,San Antonio Spurs,unibet_nl,h2h,Memphis Grizzlies,,,280,2026-12-08T06:15:38Z
+2026-12-08T06:16:25Z,c3b57d1696c9a70238a581ec77f73205,2026-12-09T02:40:00Z,Memphis Grizzlies,San Antonio Spurs,unibet_nl,h2h,San Antonio Spurs,,,-345,2026-12-08T06:15:38Z
+2026-12-08T06:16:25Z,c3b57d1696c9a70238a581ec77f73205,2026-12-09T02:40:00Z,Memphis Grizzlies,San Antonio Spurs,unibet_nl,spreads,Memphis Grizzlies,,8.5,-110,2026-12-08T06:15:38Z
+2026-12-08T06:16:25Z,c3b57d1696c9a70238a581ec77f73205,2026-12-09T02:40:00Z,Memphis Grizzlies,San Antonio Spurs,unibet_nl,spreads,San Antonio Spurs,,-8.5,-112,2026-12-08T06:15:38Z
+2026-12-08T06:16:25Z,c3b57d1696c9a70238a581ec77f73205,2026-12-09T02:40:00Z,Memphis Grizzlies,San Antonio Spurs,unibet_nl,totals,Over,,219.5,-112,2026-12-08T06:15:38Z
+2026-12-08T06:16:25Z,c3b57d1696c9a70238a581ec77f73205,2026-12-09T02:40:00Z,Memphis Grizzlies,San Antonio Spurs,unibet_nl,totals,Under,,219.5,-110,2026-12-08T06:15:38Z
+2026-12-08T06:16:25Z,c3b57d1696c9a70238a581ec77f73205,2026-12-09T02:40:00Z,Memphis Grizzlies,San Antonio Spurs,unibet_fr,h2h,Memphis Grizzlies,,,250,2026-12-08T06:16:25Z
+2026-12-08T06:16:25Z,c3b57d1696c9a70238a581ec77f73205,2026-12-09T02:40:00Z,Memphis Grizzlies,San Antonio Spurs,unibet_fr,h2h,San Antonio Spurs,,,-476,2026-12-08T06:16:25Z
+2026-12-08T06:16:25Z,c3b57d1696c9a70238a581ec77f73205,2026-12-09T02:40:00Z,Memphis Grizzlies,San Antonio Spurs,sport888,h2h,Memphis Grizzlies,,,300,2026-12-08T06:16:24Z
+2026-12-08T06:16:25Z,c3b57d1696c9a70238a581ec77f73205,2026-12-09T02:40:00Z,Memphis Grizzlies,San Antonio Spurs,sport888,h2h,San Antonio Spurs,,,-400,2026-12-08T06:16:24Z
+2026-12-08T06:16:25Z,c3b57d1696c9a70238a581ec77f73205,2026-12-09T02:40:00Z,Memphis Grizzlies,San Antonio Spurs,sport888,spreads,Memphis Grizzlies,,8.5,-110,2026-12-08T06:16:24Z
+2026-12-08T06:16:25Z,c3b57d1696c9a70238a581ec77f73205,2026-12-09T02:40:00Z,Memphis Grizzlies,San Antonio Spurs,sport888,spreads,San Antonio Spurs,,-8.5,-110,2026-12-08T06:16:24Z
+2026-12-08T06:16:25Z,c3b57d1696c9a70238a581ec77f73205,2026-12-09T02:40:00Z,Memphis Grizzlies,San Antonio Spurs,sport888,totals,Over,,219.5,-110,2026-12-08T06:16:24Z
+2026-12-08T06:16:25Z,c3b57d1696c9a70238a581ec77f73205,2026-12-09T02:40:00Z,Memphis Grizzlies,San Antonio Spurs,sport888,totals,Under,,219.5,-110,2026-12-08T06:16:24Z
+2026-12-08T06:16:25Z,c3b57d1696c9a70238a581ec77f73205,2026-12-09T02:40:00Z,Memphis Grizzlies,San Antonio Spurs,williamhill,h2h,Memphis Grizzlies,,,300,2026-12-08T06:15:46Z
+2026-12-08T06:16:25Z,c3b57d1696c9a70238a581ec77f73205,2026-12-09T02:40:00Z,Memphis Grizzlies,San Antonio Spurs,williamhill,h2h,San Antonio Spurs,,,-400,2026-12-08T06:15:46Z
+2026-12-08T06:16:25Z,c3b57d1696c9a70238a581ec77f73205,2026-12-09T02:40:00Z,Memphis Grizzlies,San Antonio Spurs,williamhill,spreads,Memphis Grizzlies,,8.5,-110,2026-12-08T06:15:46Z
+2026-12-08T06:16:25Z,c3b57d1696c9a70238a581ec77f73205,2026-12-09T02:40:00Z,Memphis Grizzlies,San Antonio Spurs,williamhill,spreads,San Antonio Spurs,,-8.5,-110,2026-12-08T06:15:46Z
+2026-12-08T06:16:25Z,c3b57d1696c9a70238a581ec77f73205,2026-12-09T02:40:00Z,Memphis Grizzlies,San Antonio Spurs,williamhill,totals,Over,,219.5,-110,2026-12-08T06:15:46Z
+2026-12-08T06:16:25Z,c3b57d1696c9a70238a581ec77f73205,2026-12-09T02:40:00Z,Memphis Grizzlies,San Antonio Spurs,williamhill,totals,Under,,219.5,-110,2026-12-08T06:15:46Z
+2026-12-08T06:16:25Z,c3b57d1696c9a70238a581ec77f73205,2026-12-09T02:40:00Z,Memphis Grizzlies,San Antonio Spurs,betclic_fr,h2h,Memphis Grizzlies,,,235,2026-12-08T06:12:31Z
+2026-12-08T06:16:25Z,c3b57d1696c9a70238a581ec77f73205,2026-12-09T02:40:00Z,Memphis Grizzlies,San Antonio Spurs,betclic_fr,h2h,San Antonio Spurs,,,-435,2026-12-08T06:12:31Z
+2026-12-08T06:16:25Z,c3b57d1696c9a70238a581ec77f73205,2026-12-09T02:40:00Z,Memphis Grizzlies,San Antonio Spurs,codere_it,h2h,Memphis Grizzlies,,,240,2026-12-08T06:16:14Z
+2026-12-08T06:16:25Z,c3b57d1696c9a70238a581ec77f73205,2026-12-09T02:40:00Z,Memphis Grizzlies,San Antonio Spurs,codere_it,h2h,San Antonio Spurs,,,-417,2026-12-08T06:16:14Z
+2026-12-08T06:16:25Z,c3b57d1696c9a70238a581ec77f73205,2026-12-09T02:40:00Z,Memphis Grizzlies,San Antonio Spurs,codere_it,totals,Over,,219.5,-123,2026-12-08T06:16:14Z
+2026-12-08T06:16:25Z,c3b57d1696c9a70238a581ec77f73205,2026-12-09T02:40:00Z,Memphis Grizzlies,San Antonio Spurs,codere_it,totals,Under,,219.5,-122,2026-12-08T06:16:14Z
+2026-12-08T06:16:25Z,c3b57d1696c9a70238a581ec77f73205,2026-12-09T02:40:00Z,Memphis Grizzlies,San Antonio Spurs,onexbet,h2h,Memphis Grizzlies,,,272,2026-12-08T06:15:55Z
+2026-12-08T06:16:25Z,c3b57d1696c9a70238a581ec77f73205,2026-12-09T02:40:00Z,Memphis Grizzlies,San Antonio Spurs,onexbet,h2h,San Antonio Spurs,,,-330,2026-12-08T06:15:55Z
+2026-12-08T06:16:25Z,c3b57d1696c9a70238a581ec77f73205,2026-12-09T02:40:00Z,Memphis Grizzlies,San Antonio Spurs,onexbet,spreads,Memphis Grizzlies,,8.5,-107,2026-12-08T06:15:55Z
+2026-12-08T06:16:25Z,c3b57d1696c9a70238a581ec77f73205,2026-12-09T02:40:00Z,Memphis Grizzlies,San Antonio Spurs,onexbet,spreads,San Antonio Spurs,,-8.5,-108,2026-12-08T06:15:55Z
+2026-12-08T06:16:25Z,c3b57d1696c9a70238a581ec77f73205,2026-12-09T02:40:00Z,Memphis Grizzlies,San Antonio Spurs,onexbet,totals,Over,,219.5,-110,2026-12-08T06:15:55Z
+2026-12-08T06:16:25Z,c3b57d1696c9a70238a581ec77f73205,2026-12-09T02:40:00Z,Memphis Grizzlies,San Antonio Spurs,onexbet,totals,Under,,219.5,-105,2026-12-08T06:15:55Z
+2026-12-08T06:16:25Z,c3b57d1696c9a70238a581ec77f73205,2026-12-09T02:40:00Z,Memphis Grizzlies,San Antonio Spurs,gtbets,h2h,Memphis Grizzlies,,,280,2026-12-08T06:16:07Z
+2026-12-08T06:16:25Z,c3b57d1696c9a70238a581ec77f73205,2026-12-09T02:40:00Z,Memphis Grizzlies,San Antonio Spurs,gtbets,h2h,San Antonio Spurs,,,-350,2026-12-08T06:16:07Z
+2026-12-08T06:16:25Z,c3b57d1696c9a70238a581ec77f73205,2026-12-09T02:40:00Z,Memphis Grizzlies,San Antonio Spurs,gtbets,spreads,Memphis Grizzlies,,8.5,-109,2026-12-08T06:16:07Z
+2026-12-08T06:16:25Z,c3b57d1696c9a70238a581ec77f73205,2026-12-09T02:40:00Z,Memphis Grizzlies,San Antonio Spurs,gtbets,spreads,San Antonio Spurs,,-8.5,-109,2026-12-08T06:16:07Z
+2026-12-08T06:16:25Z,c3b57d1696c9a70238a581ec77f73205,2026-12-09T02:40:00Z,Memphis Grizzlies,San Antonio Spurs,gtbets,totals,Over,,219.5,-109,2026-12-08T06:16:07Z
+2026-12-08T06:16:25Z,c3b57d1696c9a70238a581ec77f73205,2026-12-09T02:40:00Z,Memphis Grizzlies,San Antonio Spurs,gtbets,totals,Under,,219.5,-109,2026-12-08T06:16:07Z
+2026-12-08T06:16:25Z,c3b57d1696c9a70238a581ec77f73205,2026-12-09T02:40:00Z,Memphis Grizzlies,San Antonio Spurs,tipico_de,h2h,Memphis Grizzlies,,,280,2026-12-08T06:13:27Z
+2026-12-08T06:16:25Z,c3b57d1696c9a70238a581ec77f73205,2026-12-09T02:40:00Z,Memphis Grizzlies,San Antonio Spurs,tipico_de,h2h,San Antonio Spurs,,,-400,2026-12-08T06:13:27Z
+2026-12-08T06:16:25Z,c3b57d1696c9a70238a581ec77f73205,2026-12-09T02:40:00Z,Memphis Grizzlies,San Antonio Spurs,tipico_de,spreads,Memphis Grizzlies,,8.5,-111,2026-12-08T06:13:27Z
+2026-12-08T06:16:25Z,c3b57d1696c9a70238a581ec77f73205,2026-12-09T02:40:00Z,Memphis Grizzlies,San Antonio Spurs,tipico_de,spreads,San Antonio Spurs,,-8.5,-125,2026-12-08T06:13:27Z
+2026-12-08T06:16:25Z,c3b57d1696c9a70238a581ec77f73205,2026-12-09T02:40:00Z,Memphis Grizzlies,San Antonio Spurs,tipico_de,totals,Over,,218.5,-125,2026-12-08T06:13:27Z
+2026-12-08T06:16:25Z,c3b57d1696c9a70238a581ec77f73205,2026-12-09T02:40:00Z,Memphis Grizzlies,San Antonio Spurs,tipico_de,totals,Under,,218.5,-111,2026-12-08T06:13:27Z
+2026-12-08T06:16:25Z,c3b57d1696c9a70238a581ec77f73205,2026-12-09T02:40:00Z,Memphis Grizzlies,San Antonio Spurs,marathonbet,h2h,Memphis Grizzlies,,,265,2026-12-08T06:15:23Z
+2026-12-08T06:16:25Z,c3b57d1696c9a70238a581ec77f73205,2026-12-09T02:40:00Z,Memphis Grizzlies,San Antonio Spurs,marathonbet,h2h,San Antonio Spurs,,,-357,2026-12-08T06:15:23Z
+2026-12-08T06:16:25Z,c3b57d1696c9a70238a581ec77f73205,2026-12-09T02:40:00Z,Memphis Grizzlies,San Antonio Spurs,marathonbet,spreads,Memphis Grizzlies,,8.5,-114,2026-12-08T06:15:23Z
+2026-12-08T06:16:25Z,c3b57d1696c9a70238a581ec77f73205,2026-12-09T02:40:00Z,Memphis Grizzlies,San Antonio Spurs,marathonbet,spreads,San Antonio Spurs,,-8.5,-115,2026-12-08T06:15:23Z
+2026-12-08T06:16:25Z,c3b57d1696c9a70238a581ec77f73205,2026-12-09T02:40:00Z,Memphis Grizzlies,San Antonio Spurs,marathonbet,totals,Over,,218.5,-127,2026-12-08T06:15:23Z
+2026-12-08T06:16:25Z,c3b57d1696c9a70238a581ec77f73205,2026-12-09T02:40:00Z,Memphis Grizzlies,San Antonio Spurs,marathonbet,totals,Under,,218.5,-101,2026-12-08T06:15:23Z
+2026-12-08T06:16:25Z,c3b57d1696c9a70238a581ec77f73205,2026-12-09T02:40:00Z,Memphis Grizzlies,San Antonio Spurs,winamax_de,h2h,Memphis Grizzlies,,,275,2026-12-08T06:16:08Z
+2026-12-08T06:16:25Z,c3b57d1696c9a70238a581ec77f73205,2026-12-09T02:40:00Z,Memphis Grizzlies,San Antonio Spurs,winamax_de,h2h,San Antonio Spurs,,,-370,2026-12-08T06:16:08Z
+2026-12-08T06:16:25Z,c3b57d1696c9a70238a581ec77f73205,2026-12-09T02:40:00Z,Memphis Grizzlies,San Antonio Spurs,winamax_fr,h2h,Memphis Grizzlies,,,235,2026-12-08T06:15:34Z
+2026-12-08T06:16:25Z,c3b57d1696c9a70238a581ec77f73205,2026-12-09T02:40:00Z,Memphis Grizzlies,San Antonio Spurs,winamax_fr,h2h,San Antonio Spurs,,,-455,2026-12-08T06:15:34Z
+2026-12-08T06:16:25Z,c3b57d1696c9a70238a581ec77f73205,2026-12-09T02:40:00Z,Memphis Grizzlies,San Antonio Spurs,betonlineag,h2h,Memphis Grizzlies,,,274,2026-12-08T06:15:48Z
+2026-12-08T06:16:25Z,c3b57d1696c9a70238a581ec77f73205,2026-12-09T02:40:00Z,Memphis Grizzlies,San Antonio Spurs,betonlineag,h2h,San Antonio Spurs,,,-340,2026-12-08T06:15:48Z
+2026-12-08T06:16:25Z,c3b57d1696c9a70238a581ec77f73205,2026-12-09T02:40:00Z,Memphis Grizzlies,San Antonio Spurs,betonlineag,spreads,Memphis Grizzlies,,8.0,-105,2026-12-08T06:15:48Z
+2026-12-08T06:16:25Z,c3b57d1696c9a70238a581ec77f73205,2026-12-09T02:40:00Z,Memphis Grizzlies,San Antonio Spurs,betonlineag,spreads,San Antonio Spurs,,-8.0,-115,2026-12-08T06:15:48Z
+2026-12-08T06:16:25Z,c3b57d1696c9a70238a581ec77f73205,2026-12-09T02:40:00Z,Memphis Grizzlies,San Antonio Spurs,betonlineag,totals,Over,,219.5,-110,2026-12-08T06:15:48Z
+2026-12-08T06:16:25Z,c3b57d1696c9a70238a581ec77f73205,2026-12-09T02:40:00Z,Memphis Grizzlies,San Antonio Spurs,betonlineag,totals,Under,,219.5,-110,2026-12-08T06:15:48Z
+2026-12-08T06:16:25Z,c3b57d1696c9a70238a581ec77f73205,2026-12-09T02:40:00Z,Memphis Grizzlies,San Antonio Spurs,lowvig,h2h,Memphis Grizzlies,,,278,2026-12-08T06:15:47Z
+2026-12-08T06:16:25Z,c3b57d1696c9a70238a581ec77f73205,2026-12-09T02:40:00Z,Memphis Grizzlies,San Antonio Spurs,lowvig,h2h,San Antonio Spurs,,,-336,2026-12-08T06:15:47Z
+2026-12-08T06:16:25Z,c3b57d1696c9a70238a581ec77f73205,2026-12-09T02:40:00Z,Memphis Grizzlies,San Antonio Spurs,lowvig,spreads,Memphis Grizzlies,,8.0,-101,2026-12-08T06:15:47Z
+2026-12-08T06:16:25Z,c3b57d1696c9a70238a581ec77f73205,2026-12-09T02:40:00Z,Memphis Grizzlies,San Antonio Spurs,lowvig,spreads,San Antonio Spurs,,-8.0,-111,2026-12-08T06:15:47Z
+2026-12-08T06:16:25Z,c3b57d1696c9a70238a581ec77f73205,2026-12-09T02:40:00Z,Memphis Grizzlies,San Antonio Spurs,lowvig,totals,Over,,219.5,-107,2026-12-08T06:15:47Z
+2026-12-08T06:16:25Z,c3b57d1696c9a70238a581ec77f73205,2026-12-09T02:40:00Z,Memphis Grizzlies,San Antonio Spurs,lowvig,totals,Under,,219.5,-107,2026-12-08T06:15:47Z
+2026-12-08T06:16:25Z,c3b57d1696c9a70238a581ec77f73205,2026-12-09T02:40:00Z,Memphis Grizzlies,San Antonio Spurs,williamhill_us,h2h,Memphis Grizzlies,,,270,2026-12-08T06:16:24Z
+2026-12-08T06:16:25Z,c3b57d1696c9a70238a581ec77f73205,2026-12-09T02:40:00Z,Memphis Grizzlies,San Antonio Spurs,williamhill_us,h2h,San Antonio Spurs,,,-350,2026-12-08T06:16:24Z
+2026-12-08T06:16:25Z,c3b57d1696c9a70238a581ec77f73205,2026-12-09T02:40:00Z,Memphis Grizzlies,San Antonio Spurs,williamhill_us,spreads,Memphis Grizzlies,,8.5,-112,2026-12-08T06:16:24Z
+2026-12-08T06:16:25Z,c3b57d1696c9a70238a581ec77f73205,2026-12-09T02:40:00Z,Memphis Grizzlies,San Antonio Spurs,williamhill_us,spreads,San Antonio Spurs,,-8.5,-108,2026-12-08T06:16:24Z
+2026-12-08T06:16:25Z,c3b57d1696c9a70238a581ec77f73205,2026-12-09T02:40:00Z,Memphis Grizzlies,San Antonio Spurs,williamhill_us,totals,Over,,219.5,-107,2026-12-08T06:16:24Z
+2026-12-08T06:16:25Z,c3b57d1696c9a70238a581ec77f73205,2026-12-09T02:40:00Z,Memphis Grizzlies,San Antonio Spurs,williamhill_us,totals,Under,,219.5,-114,2026-12-08T06:16:24Z
+2026-12-08T06:16:25Z,c3b57d1696c9a70238a581ec77f73205,2026-12-09T02:40:00Z,Memphis Grizzlies,San Antonio Spurs,nordicbet,h2h,Memphis Grizzlies,,,260,2026-12-08T06:16:07Z
+2026-12-08T06:16:25Z,c3b57d1696c9a70238a581ec77f73205,2026-12-09T02:40:00Z,Memphis Grizzlies,San Antonio Spurs,nordicbet,h2h,San Antonio Spurs,,,-400,2026-12-08T06:16:07Z
+2026-12-08T06:16:25Z,c3b57d1696c9a70238a581ec77f73205,2026-12-09T02:40:00Z,Memphis Grizzlies,San Antonio Spurs,nordicbet,totals,Over,,219.5,-116,2026-12-08T06:16:07Z
+2026-12-08T06:16:25Z,c3b57d1696c9a70238a581ec77f73205,2026-12-09T02:40:00Z,Memphis Grizzlies,San Antonio Spurs,nordicbet,totals,Under,,219.5,-111,2026-12-08T06:16:07Z
+2026-12-08T06:16:25Z,c3b57d1696c9a70238a581ec77f73205,2026-12-09T02:40:00Z,Memphis Grizzlies,San Antonio Spurs,betsson,h2h,Memphis Grizzlies,,,260,2026-12-08T06:15:27Z
+2026-12-08T06:16:25Z,c3b57d1696c9a70238a581ec77f73205,2026-12-09T02:40:00Z,Memphis Grizzlies,San Antonio Spurs,betsson,h2h,San Antonio Spurs,,,-400,2026-12-08T06:15:27Z
+2026-12-08T06:16:25Z,c3b57d1696c9a70238a581ec77f73205,2026-12-09T02:40:00Z,Memphis Grizzlies,San Antonio Spurs,betsson,totals,Over,,219.5,-116,2026-12-08T06:15:27Z
+2026-12-08T06:16:25Z,c3b57d1696c9a70238a581ec77f73205,2026-12-09T02:40:00Z,Memphis Grizzlies,San Antonio Spurs,betsson,totals,Under,,219.5,-111,2026-12-08T06:15:27Z
+2026-12-08T06:16:25Z,c3b57d1696c9a70238a581ec77f73205,2026-12-09T02:40:00Z,Memphis Grizzlies,San Antonio Spurs,betfair_ex_eu,h2h,Memphis Grizzlies,,,295,2026-12-08T06:16:13Z
+2026-12-08T06:16:25Z,c3b57d1696c9a70238a581ec77f73205,2026-12-09T02:40:00Z,Memphis Grizzlies,San Antonio Spurs,betfair_ex_eu,h2h,San Antonio Spurs,,,-312,2026-12-08T06:16:13Z
+2026-12-08T06:16:25Z,c3b57d1696c9a70238a581ec77f73205,2026-12-09T02:40:00Z,Memphis Grizzlies,San Antonio Spurs,betfair_ex_eu,h2h_lay,Memphis Grizzlies,,,320,2026-12-08T06:16:13Z
+2026-12-08T06:16:25Z,c3b57d1696c9a70238a581ec77f73205,2026-12-09T02:40:00Z,Memphis Grizzlies,San Antonio Spurs,betfair_ex_eu,h2h_lay,San Antonio Spurs,,,-294,2026-12-08T06:16:13Z
+2026-12-08T06:16:25Z,c3b57d1696c9a70238a581ec77f73205,2026-12-09T02:40:00Z,Memphis Grizzlies,San Antonio Spurs,betmgm,h2h,Memphis Grizzlies,,,270,2026-12-08T06:15:50Z
+2026-12-08T06:16:25Z,c3b57d1696c9a70238a581ec77f73205,2026-12-09T02:40:00Z,Memphis Grizzlies,San Antonio Spurs,betmgm,h2h,San Antonio Spurs,,,-325,2026-12-08T06:15:50Z
+2026-12-08T06:16:25Z,c3b57d1696c9a70238a581ec77f73205,2026-12-09T02:40:00Z,Memphis Grizzlies,San Antonio Spurs,betmgm,totals,Over,,219.5,-108,2026-12-08T06:15:50Z
+2026-12-08T06:16:25Z,c3b57d1696c9a70238a581ec77f73205,2026-12-09T02:40:00Z,Memphis Grizzlies,San Antonio Spurs,betmgm,totals,Under,,219.5,-112,2026-12-08T06:15:50Z
+2026-12-08T06:16:25Z,c3b57d1696c9a70238a581ec77f73205,2026-12-09T02:40:00Z,Memphis Grizzlies,San Antonio Spurs,bovada,h2h,Memphis Grizzlies,,,275,2026-12-08T06:15:06Z
+2026-12-08T06:16:25Z,c3b57d1696c9a70238a581ec77f73205,2026-12-09T02:40:00Z,Memphis Grizzlies,San Antonio Spurs,bovada,h2h,San Antonio Spurs,,,-350,2026-12-08T06:15:06Z
+2026-12-08T06:16:25Z,c3b57d1696c9a70238a581ec77f73205,2026-12-09T02:40:00Z,Memphis Grizzlies,San Antonio Spurs,bovada,spreads,Memphis Grizzlies,,8.5,-110,2026-12-08T06:15:06Z
+2026-12-08T06:16:25Z,c3b57d1696c9a70238a581ec77f73205,2026-12-09T02:40:00Z,Memphis Grizzlies,San Antonio Spurs,bovada,spreads,San Antonio Spurs,,-8.5,-110,2026-12-08T06:15:06Z
+2026-12-08T06:16:25Z,c3b57d1696c9a70238a581ec77f73205,2026-12-09T02:40:00Z,Memphis Grizzlies,San Antonio Spurs,bovada,totals,Over,,219.0,-110,2026-12-08T06:15:06Z
+2026-12-08T06:16:25Z,c3b57d1696c9a70238a581ec77f73205,2026-12-09T02:40:00Z,Memphis Grizzlies,San Antonio Spurs,bovada,totals,Under,,219.0,-110,2026-12-08T06:15:06Z
+2026-12-08T06:16:25Z,c3b57d1696c9a70238a581ec77f73205,2026-12-09T02:40:00Z,Memphis Grizzlies,San Antonio Spurs,fanatics,h2h,Memphis Grizzlies,,,275,2026-12-08T06:15:38Z
+2026-12-08T06:16:25Z,c3b57d1696c9a70238a581ec77f73205,2026-12-09T02:40:00Z,Memphis Grizzlies,San Antonio Spurs,fanatics,h2h,San Antonio Spurs,,,-350,2026-12-08T06:15:38Z
+2026-12-08T06:16:25Z,c3b57d1696c9a70238a581ec77f73205,2026-12-09T02:40:00Z,Memphis Grizzlies,San Antonio Spurs,fanatics,spreads,Memphis Grizzlies,,8.5,-110,2026-12-08T06:15:38Z
+2026-12-08T06:16:25Z,c3b57d1696c9a70238a581ec77f73205,2026-12-09T02:40:00Z,Memphis Grizzlies,San Antonio Spurs,fanatics,spreads,San Antonio Spurs,,-8.5,-110,2026-12-08T06:15:38Z
+2026-12-08T06:16:25Z,c3b57d1696c9a70238a581ec77f73205,2026-12-09T02:40:00Z,Memphis Grizzlies,San Antonio Spurs,fanatics,totals,Over,,219.0,-110,2026-12-08T06:15:38Z
+2026-12-08T06:16:25Z,c3b57d1696c9a70238a581ec77f73205,2026-12-09T02:40:00Z,Memphis Grizzlies,San Antonio Spurs,fanatics,totals,Under,,219.0,-110,2026-12-08T06:15:38Z
+2026-12-08T06:16:25Z,c3b57d1696c9a70238a581ec77f73205,2026-12-09T02:40:00Z,Memphis Grizzlies,San Antonio Spurs,circasports,h2h,Memphis Grizzlies,,,290,2026-12-08T06:15:40Z
+2026-12-08T06:16:25Z,c3b57d1696c9a70238a581ec77f73205,2026-12-09T02:40:00Z,Memphis Grizzlies,San Antonio Spurs,circasports,h2h,San Antonio Spurs,,,-350,2026-12-08T06:15:40Z
+2026-12-08T06:16:25Z,c3b57d1696c9a70238a581ec77f73205,2026-12-09T02:40:00Z,Memphis Grizzlies,San Antonio Spurs,circasports,spreads,Memphis Grizzlies,,8.5,-110,2026-12-08T06:15:40Z
+2026-12-08T06:16:25Z,c3b57d1696c9a70238a581ec77f73205,2026-12-09T02:40:00Z,Memphis Grizzlies,San Antonio Spurs,circasports,spreads,San Antonio Spurs,,-8.5,-110,2026-12-08T06:15:40Z
+2026-12-08T06:16:25Z,c3b57d1696c9a70238a581ec77f73205,2026-12-09T02:40:00Z,Memphis Grizzlies,San Antonio Spurs,circasports,totals,Over,,219.5,-110,2026-12-08T06:15:40Z
+2026-12-08T06:16:25Z,c3b57d1696c9a70238a581ec77f73205,2026-12-09T02:40:00Z,Memphis Grizzlies,San Antonio Spurs,circasports,totals,Under,,219.5,-110,2026-12-08T06:15:40Z
+2026-12-08T06:16:25Z,c3b57d1696c9a70238a581ec77f73205,2026-12-09T02:40:00Z,Memphis Grizzlies,San Antonio Spurs,betanysports,h2h,Memphis Grizzlies,,,297,2026-12-08T06:16:13Z
+2026-12-08T06:16:25Z,c3b57d1696c9a70238a581ec77f73205,2026-12-09T02:40:00Z,Memphis Grizzlies,San Antonio Spurs,betanysports,h2h,San Antonio Spurs,,,-375,2026-12-08T06:16:13Z
+2026-12-08T06:16:25Z,c3b57d1696c9a70238a581ec77f73205,2026-12-09T02:40:00Z,Memphis Grizzlies,San Antonio Spurs,betanysports,spreads,Memphis Grizzlies,,8.5,-110,2026-12-08T06:16:13Z
+2026-12-08T06:16:25Z,c3b57d1696c9a70238a581ec77f73205,2026-12-09T02:40:00Z,Memphis Grizzlies,San Antonio Spurs,betanysports,spreads,San Antonio Spurs,,-8.5,-110,2026-12-08T06:16:13Z
+2026-12-08T06:16:25Z,c3b57d1696c9a70238a581ec77f73205,2026-12-09T02:40:00Z,Memphis Grizzlies,San Antonio Spurs,betanysports,totals,Over,,219.5,-110,2026-12-08T06:16:13Z
+2026-12-08T06:16:25Z,c3b57d1696c9a70238a581ec77f73205,2026-12-09T02:40:00Z,Memphis Grizzlies,San Antonio Spurs,betanysports,totals,Under,,219.5,-110,2026-12-08T06:16:13Z
+2026-12-08T06:16:25Z,c3b57d1696c9a70238a581ec77f73205,2026-12-09T02:40:00Z,Memphis Grizzlies,San Antonio Spurs,mybookieag,h2h,Memphis Grizzlies,,,270,2026-12-08T06:15:55Z
+2026-12-08T06:16:25Z,c3b57d1696c9a70238a581ec77f73205,2026-12-09T02:40:00Z,Memphis Grizzlies,San Antonio Spurs,mybookieag,h2h,San Antonio Spurs,,,-360,2026-12-08T06:15:55Z
+2026-12-08T06:16:25Z,c3b57d1696c9a70238a581ec77f73205,2026-12-09T02:40:00Z,Memphis Grizzlies,San Antonio Spurs,mybookieag,spreads,Memphis Grizzlies,,8.5,-110,2026-12-08T06:15:55Z
+2026-12-08T06:16:25Z,c3b57d1696c9a70238a581ec77f73205,2026-12-09T02:40:00Z,Memphis Grizzlies,San Antonio Spurs,mybookieag,spreads,San Antonio Spurs,,-8.5,-110,2026-12-08T06:15:55Z
+2026-12-08T06:16:25Z,c3b57d1696c9a70238a581ec77f73205,2026-12-09T02:40:00Z,Memphis Grizzlies,San Antonio Spurs,mybookieag,totals,Over,,219.5,-110,2026-12-08T06:15:55Z
+2026-12-08T06:16:25Z,c3b57d1696c9a70238a581ec77f73205,2026-12-09T02:40:00Z,Memphis Grizzlies,San Antonio Spurs,mybookieag,totals,Under,,219.5,-110,2026-12-08T06:15:55Z
+2026-12-08T06:16:25Z,c3b57d1696c9a70238a581ec77f73205,2026-12-09T02:40:00Z,Memphis Grizzlies,San Antonio Spurs,pinnacle,h2h,Memphis Grizzlies,,,281,2026-12-08T06:16:12Z
+2026-12-08T06:16:25Z,c3b57d1696c9a70238a581ec77f73205,2026-12-09T02:40:00Z,Memphis Grizzlies,San Antonio Spurs,pinnacle,h2h,San Antonio Spurs,,,-342,2026-12-08T06:16:12Z
+2026-12-08T06:16:25Z,c3b57d1696c9a70238a581ec77f73205,2026-12-09T02:40:00Z,Memphis Grizzlies,San Antonio Spurs,pinnacle,spreads,Memphis Grizzlies,,8.5,-106,2026-12-08T06:16:12Z
+2026-12-08T06:16:25Z,c3b57d1696c9a70238a581ec77f73205,2026-12-09T02:40:00Z,Memphis Grizzlies,San Antonio Spurs,pinnacle,spreads,San Antonio Spurs,,-8.5,-106,2026-12-08T06:16:12Z
+2026-12-08T06:16:25Z,c3b57d1696c9a70238a581ec77f73205,2026-12-09T02:40:00Z,Memphis Grizzlies,San Antonio Spurs,pinnacle,totals,Over,,219.5,-104,2026-12-08T06:16:12Z
+2026-12-08T06:16:25Z,c3b57d1696c9a70238a581ec77f73205,2026-12-09T02:40:00Z,Memphis Grizzlies,San Antonio Spurs,pinnacle,totals,Under,,219.5,-110,2026-12-08T06:16:12Z
+2026-12-08T06:16:25Z,c3b57d1696c9a70238a581ec77f73205,2026-12-09T02:40:00Z,Memphis Grizzlies,San Antonio Spurs,everygame,h2h,Memphis Grizzlies,,,280,2026-12-08T06:12:37Z
+2026-12-08T06:16:25Z,c3b57d1696c9a70238a581ec77f73205,2026-12-09T02:40:00Z,Memphis Grizzlies,San Antonio Spurs,everygame,h2h,San Antonio Spurs,,,-350,2026-12-08T06:12:37Z
+2026-12-08T06:16:25Z,c3b57d1696c9a70238a581ec77f73205,2026-12-09T02:40:00Z,Memphis Grizzlies,San Antonio Spurs,everygame,spreads,Memphis Grizzlies,,8.5,-110,2026-12-08T06:12:37Z
+2026-12-08T06:16:25Z,c3b57d1696c9a70238a581ec77f73205,2026-12-09T02:40:00Z,Memphis Grizzlies,San Antonio Spurs,everygame,spreads,San Antonio Spurs,,-8.5,-110,2026-12-08T06:12:37Z
+2026-12-08T06:16:25Z,c3b57d1696c9a70238a581ec77f73205,2026-12-09T02:40:00Z,Memphis Grizzlies,San Antonio Spurs,everygame,totals,Over,,219.0,-110,2026-12-08T06:12:37Z
+2026-12-08T06:16:25Z,c3b57d1696c9a70238a581ec77f73205,2026-12-09T02:40:00Z,Memphis Grizzlies,San Antonio Spurs,everygame,totals,Under,,219.0,-110,2026-12-08T06:12:37Z
+2026-12-08T06:16:25Z,c3b57d1696c9a70238a581ec77f73205,2026-12-09T02:40:00Z,Memphis Grizzlies,San Antonio Spurs,betus,h2h,Memphis Grizzlies,,,275,2026-12-08T06:15:54Z
+2026-12-08T06:16:25Z,c3b57d1696c9a70238a581ec77f73205,2026-12-09T02:40:00Z,Memphis Grizzlies,San Antonio Spurs,betus,h2h,San Antonio Spurs,,,-340,2026-12-08T06:15:54Z
+2026-12-08T06:16:25Z,c3b57d1696c9a70238a581ec77f73205,2026-12-09T02:40:00Z,Memphis Grizzlies,San Antonio Spurs,betus,spreads,Memphis Grizzlies,,8.5,-110,2026-12-08T06:15:54Z
+2026-12-08T06:16:25Z,c3b57d1696c9a70238a581ec77f73205,2026-12-09T02:40:00Z,Memphis Grizzlies,San Antonio Spurs,betus,spreads,San Antonio Spurs,,-8.5,-110,2026-12-08T06:15:54Z
+2026-12-08T06:16:25Z,c3b57d1696c9a70238a581ec77f73205,2026-12-09T02:40:00Z,Memphis Grizzlies,San Antonio Spurs,betus,totals,Over,,219.5,-110,2026-12-08T06:15:54Z
+2026-12-08T06:16:25Z,c3b57d1696c9a70238a581ec77f73205,2026-12-09T02:40:00Z,Memphis Grizzlies,San Antonio Spurs,betus,totals,Under,,219.5,-110,2026-12-08T06:15:54Z
