@@ -11,21 +11,21 @@
    "tip_et": "7:00 PM",
    "line": {
     "spread": 5.5,
-    "total": 216.5,
+    "total": 217.5,
     "source": "DK/FD",
     "bet_spread_open": 5.5,
     "bet_spread_now": 5.5,
     "bet_spread_first_snap": "2026-12-08T02:58:26Z",
     "bet_total_open": 216.5,
-    "bet_total_now": 216.5,
+    "bet_total_now": 217.5,
     "bet_total_first_snap": "2026-12-08T02:58:26Z",
     "sharp_spread_open": 4.5,
-    "sharp_spread_now": 5.5,
+    "sharp_spread_now": 5.0,
     "sharp_spread_first_snap": "2026-12-08T02:58:26Z",
     "sharp_total_open": 216.0,
-    "sharp_total_now": 216.0,
+    "sharp_total_now": 218.0,
     "sharp_total_first_snap": "2026-12-08T02:58:26Z",
-    "snapshots": 2
+    "snapshots": 3
    },
    "projection": {
     "margin": -3.1,
@@ -109,7 +109,8 @@
     "away": []
    },
    "notes": [
-    "Hawks: Luguentz Dort (24 min) out"
+    "Hawks: Luguentz Dort (24 min) out",
+    "Total moved up 1.0 (216.5 to 217.5)"
    ],
    "call": {
     "adj_margin": -4.1,
@@ -125,8 +126,8 @@
     },
     "total": {
      "side": "Under",
-     "line": 216.5,
-     "confidence": 1,
+     "line": 217.5,
+     "confidence": 2,
      "why": "adjusted total 212.9 (model 213.9); fatigue lowers scoring: Hawks without Luguentz Dort"
     }
    }
@@ -140,31 +141,31 @@
    "commence": "2026-12-09 02:30:00+00:00",
    "tip_et": "9:30 PM",
    "line": {
-    "spread": 8.5,
-    "total": 219.0,
+    "spread": 9.5,
+    "total": 216.5,
     "source": "DK/FD",
     "bet_spread_open": 8.5,
-    "bet_spread_now": 8.5,
+    "bet_spread_now": 9.5,
     "bet_spread_first_snap": "2026-12-08T02:58:26Z",
     "bet_total_open": 219.0,
-    "bet_total_now": 219.0,
+    "bet_total_now": 216.5,
     "bet_total_first_snap": "2026-12-08T02:58:26Z",
     "sharp_spread_open": 8.5,
-    "sharp_spread_now": 8.5,
+    "sharp_spread_now": 9.5,
     "sharp_spread_first_snap": "2026-12-08T02:58:26Z",
     "sharp_total_open": 219.5,
-    "sharp_total_now": 219.5,
+    "sharp_total_now": 217.0,
     "sharp_total_first_snap": "2026-12-08T02:58:26Z",
-    "snapshots": 2
+    "snapshots": 3
    },
    "projection": {
-    "margin": -11.3,
-    "total": 226.7,
-    "home_pts": 107.7,
+    "margin": -12.0,
+    "total": 226.1,
+    "home_pts": 107.0,
     "away_pts": 119.0,
     "parts": {
-     "players": -5.0,
-     "box": -10.8,
+     "players": -5.3,
+     "box": -12.8,
      "possessions": -3.9,
      "scores": -3.9
     }
@@ -180,8 +181,8 @@
      "ftr": -0.066,
      "3p": 0.012
     },
-    "apm_diff": -5.0,
-    "box_diff": -10.8
+    "apm_diff": -5.3,
+    "box_diff": -12.8
    },
    "form": {
     "home": {
@@ -237,36 +238,45 @@
      },
      {
       "player": "Ty Jerome",
-      "status": "Day-To-Day",
+      "status": "Out",
       "mpg": 21.7,
-      "detail": "Hamstring"
+      "detail": "Hamstring Right Strain"
      }
     ],
-    "away": []
+    "away": [
+     {
+      "player": "Luke Kornet",
+      "status": "Out",
+      "mpg": 15.3,
+      "detail": "Personal"
+     }
+    ]
    },
    "notes": [
     "Grizzlies travelled 3,000 km",
     "Grizzlies: Cedric Coward (29 min) day-to-day",
-    "Our total is 7.7 over the line"
+    "Spread moved 1.0 toward Spurs (+8.5 to +9.5)",
+    "Total moved down 2.5 (219.0 to 216.5)",
+    "Our total is 9.6 over the line"
    ],
    "call": {
-    "adj_margin": -12.8,
-    "adj_total": 226.7,
+    "adj_margin": -13.0,
+    "adj_total": 226.1,
     "fatigue": [
      "Grizzlies travelled 3,000 km",
-     "Grizzlies: Cedric Coward day-to-day, Ty Jerome day-to-day"
+     "Grizzlies: Cedric Coward day-to-day"
     ],
     "spread": {
      "side": "San Antonio Spurs",
-     "line": -8.5,
-     "confidence": 1,
-     "why": "projection Grizzlies -12.8 vs line -8.5; against: other side beating the line lately; note: fatigue/injury edge (not counted)"
+     "line": -9.5,
+     "confidence": 2,
+     "why": "projection Grizzlies -13.0 vs line -9.5; line moving our way; against: other side beating the line lately; note: fatigue/injury edge (not counted)"
     },
     "total": {
      "side": "Over",
-     "line": 219.0,
+     "line": 216.5,
      "confidence": 2,
-     "why": "adjusted total 226.7 (model 226.7)"
+     "why": "adjusted total 226.1 (model 226.1)"
     }
    }
   }
