@@ -1,0 +1,154 @@
+{
+ "date": "2026-12-11",
+ "games": [
+  {
+   "game_id": "401909456",
+   "home": "Boston Celtics",
+   "away": "San Antonio Spurs",
+   "home_short": "Celtics",
+   "away_short": "Spurs",
+   "commence": "2026-12-12 01:00:00+00:00",
+   "tip_et": "8:00 PM",
+   "line": {
+    "spread": 1.5,
+    "total": 211.5,
+    "source": "DK/FD",
+    "bet_spread_open": 1.5,
+    "bet_spread_now": 1.5,
+    "bet_spread_first_snap": "2026-12-11T06:35:25Z",
+    "bet_total_open": 211.5,
+    "bet_total_now": 211.5,
+    "bet_total_first_snap": "2026-12-11T06:35:25Z",
+    "sharp_spread_open": 2.0,
+    "sharp_spread_now": 2.0,
+    "sharp_spread_first_snap": "2026-12-11T06:35:25Z",
+    "sharp_total_open": 213.0,
+    "sharp_total_now": 213.0,
+    "sharp_total_first_snap": "2026-12-11T06:35:25Z",
+    "snapshots": 1
+   },
+   "projection": {
+    "margin": -1.1,
+    "total": 215.3,
+    "home_pts": 107.1,
+    "away_pts": 108.2,
+    "parts": {
+     "players": -0.2,
+     "box": -3.2,
+     "possessions": -1.6,
+     "scores": -1.8
+    }
+   },
+   "matchup": {
+    "pace": 97.4,
+    "home_ortg": 108.6,
+    "away_ortg": 110.2,
+    "four_factors": {
+     "efg": 0.0,
+     "tov": 0.001,
+     "orb": 0.016,
+     "ftr": -0.076,
+     "3p": -0.001
+    },
+    "apm_diff": -0.2,
+    "box_diff": -3.2
+   },
+   "form": {
+    "home": {
+     "n": 10,
+     "w": 5,
+     "l": 5,
+     "margin": 4.5,
+     "pf": 106.4,
+     "pa": 101.9,
+     "cover": 4,
+     "no_cover": 6,
+     "vs_line": -2.0,
+     "over": 4,
+     "under": 6,
+     "streak": "W4"
+    },
+    "away": {
+     "n": 10,
+     "w": 8,
+     "l": 2,
+     "margin": 9.9,
+     "pf": 118.0,
+     "pa": 108.1,
+     "cover": 4,
+     "no_cover": 6,
+     "vs_line": -0.1,
+     "over": 7,
+     "under": 3,
+     "streak": "W3"
+    }
+   },
+   "schedule": {
+    "home_rest": 3.0,
+    "away_rest": 3.0,
+    "home_b2b": 0.0,
+    "away_b2b": 0.0,
+    "home_last5": 1.0,
+    "away_last5": 1.0,
+    "home_km": 1.5,
+    "away_km": 1.8,
+    "home_tz": 0.0,
+    "away_tz": 1.0,
+    "rest_diff": 0.0,
+    "away_prev_away": 0.0
+   },
+   "injuries": {
+    "home": [],
+    "away": [
+     {
+      "player": "Victor Wembanyama",
+      "status": "Day-To-Day",
+      "mpg": 27.2,
+      "detail": "Knee Left"
+     },
+     {
+      "player": "Keldon Johnson",
+      "status": "Out",
+      "mpg": 22.5,
+      "detail": "Hamstring Right Strain"
+     },
+     {
+      "player": "Luke Kornet",
+      "status": "Out",
+      "mpg": 13.9,
+      "detail": "Personal"
+     },
+     {
+      "player": "Dylan Harper",
+      "status": "Day-To-Day",
+      "mpg": 12.5,
+      "detail": "Ankle Right"
+     }
+    ]
+   },
+   "notes": [
+    "Spurs: Victor Wembanyama (27 min) day-to-day",
+    "Pinnacle total 213.0 vs DK/FD 211.5"
+   ],
+   "call": {
+    "adj_margin": -0.6,
+    "adj_total": 215.3,
+    "fatigue": [
+     "Spurs: Victor Wembanyama day-to-day"
+    ],
+    "spread": {
+     "side": "Boston Celtics",
+     "line": 1.5,
+     "confidence": 1,
+     "why": "projection Celtics -0.6 vs line -1.5; against: recent margins favour the other side"
+    },
+    "total": {
+     "side": "Over",
+     "line": 211.5,
+     "confidence": 1,
+     "why": "adjusted total 215.3 (model 215.3)"
+    }
+   }
+  }
+ ]
+}
