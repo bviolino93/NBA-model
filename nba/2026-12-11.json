@@ -10,14 +10,14 @@
    "commence": "2026-12-12 01:00:00+00:00",
    "tip_et": "8:00 PM",
    "line": {
-    "spread": 1.5,
-    "total": 211.5,
+    "spread": 2.0,
+    "total": 213.0,
     "source": "DK/FD",
     "bet_spread_open": 1.5,
-    "bet_spread_now": 1.5,
+    "bet_spread_now": 2.0,
     "bet_spread_first_snap": "2026-12-11T06:35:25Z",
     "bet_total_open": 211.5,
-    "bet_total_now": 211.5,
+    "bet_total_now": 213.0,
     "bet_total_first_snap": "2026-12-11T06:35:25Z",
     "sharp_spread_open": 2.0,
     "sharp_spread_now": 2.0,
@@ -25,7 +25,7 @@
     "sharp_total_open": 213.0,
     "sharp_total_now": 213.0,
     "sharp_total_first_snap": "2026-12-11T06:35:25Z",
-    "snapshots": 1
+    "snapshots": 2
    },
    "projection": {
     "margin": -1.1,
@@ -128,7 +128,7 @@
    },
    "notes": [
     "Spurs: Victor Wembanyama (27 min) day-to-day",
-    "Pinnacle total 213.0 vs DK/FD 211.5"
+    "Total moved up 1.5 (211.5 to 213.0)"
    ],
    "call": {
     "adj_margin": -0.6,
@@ -138,13 +138,13 @@
     ],
     "spread": {
      "side": "Boston Celtics",
-     "line": 1.5,
+     "line": 2.0,
      "confidence": 1,
-     "why": "projection Celtics -0.6 vs line -1.5; against: recent margins favour the other side"
+     "why": "projection Celtics -0.6 vs line -2.0; against: recent margins favour the other side"
     },
     "total": {
      "side": "Over",
-     "line": 211.5,
+     "line": 213.0,
      "confidence": 1,
      "why": "adjusted total 215.3 (model 215.3)"
     }
