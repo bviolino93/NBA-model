@@ -86397,3 +86397,131 @@ snapshot_utc,event_id,commence_time,home_team,away_team,book,market,outcome,play
 2026-12-10T07:55:19Z,34ff61dda661c447d568b9cfa765c26d,2026-12-11T03:40:00Z,Los Angeles Clippers,Houston Rockets,everygame,spreads,Los Angeles Clippers,,9.0,-110,2026-12-10T07:54:47Z
 2026-12-10T07:55:19Z,34ff61dda661c447d568b9cfa765c26d,2026-12-11T03:40:00Z,Los Angeles Clippers,Houston Rockets,everygame,totals,Over,,221.5,-110,2026-12-10T07:54:47Z
 2026-12-10T07:55:19Z,34ff61dda661c447d568b9cfa765c26d,2026-12-11T03:40:00Z,Los Angeles Clippers,Houston Rockets,everygame,totals,Under,,221.5,-110,2026-12-10T07:54:47Z
+2026-12-11T06:35:25Z,dbacd94b21acb42d8ed42a76ed0f7a73,2026-12-12T01:10:00Z,Boston Celtics,San Antonio Spurs,fanduel,h2h,Boston Celtics,,,114,2026-12-11T06:34:19Z
+2026-12-11T06:35:25Z,dbacd94b21acb42d8ed42a76ed0f7a73,2026-12-12T01:10:00Z,Boston Celtics,San Antonio Spurs,fanduel,h2h,San Antonio Spurs,,,-134,2026-12-11T06:34:19Z
+2026-12-11T06:35:25Z,dbacd94b21acb42d8ed42a76ed0f7a73,2026-12-12T01:10:00Z,Boston Celtics,San Antonio Spurs,fanduel,spreads,Boston Celtics,,1.5,-104,2026-12-11T06:34:19Z
+2026-12-11T06:35:25Z,dbacd94b21acb42d8ed42a76ed0f7a73,2026-12-12T01:10:00Z,Boston Celtics,San Antonio Spurs,fanduel,spreads,San Antonio Spurs,,-1.5,-118,2026-12-11T06:34:19Z
+2026-12-11T06:35:25Z,dbacd94b21acb42d8ed42a76ed0f7a73,2026-12-12T01:10:00Z,Boston Celtics,San Antonio Spurs,fanduel,totals,Over,,211.5,-115,2026-12-11T06:34:19Z
+2026-12-11T06:35:25Z,dbacd94b21acb42d8ed42a76ed0f7a73,2026-12-12T01:10:00Z,Boston Celtics,San Antonio Spurs,fanduel,totals,Under,,211.5,-105,2026-12-11T06:34:19Z
+2026-12-11T06:35:25Z,dbacd94b21acb42d8ed42a76ed0f7a73,2026-12-12T01:10:00Z,Boston Celtics,San Antonio Spurs,draftkings,h2h,Boston Celtics,,,110,2026-12-11T06:35:06Z
+2026-12-11T06:35:25Z,dbacd94b21acb42d8ed42a76ed0f7a73,2026-12-12T01:10:00Z,Boston Celtics,San Antonio Spurs,draftkings,h2h,San Antonio Spurs,,,-130,2026-12-11T06:35:06Z
+2026-12-11T06:35:25Z,dbacd94b21acb42d8ed42a76ed0f7a73,2026-12-12T01:10:00Z,Boston Celtics,San Antonio Spurs,draftkings,spreads,Boston Celtics,,1.5,-110,2026-12-11T06:35:06Z
+2026-12-11T06:35:25Z,dbacd94b21acb42d8ed42a76ed0f7a73,2026-12-12T01:10:00Z,Boston Celtics,San Antonio Spurs,draftkings,spreads,San Antonio Spurs,,-1.5,-110,2026-12-11T06:35:06Z
+2026-12-11T06:35:25Z,dbacd94b21acb42d8ed42a76ed0f7a73,2026-12-12T01:10:00Z,Boston Celtics,San Antonio Spurs,draftkings,totals,Over,,211.5,-110,2026-12-11T06:35:06Z
+2026-12-11T06:35:25Z,dbacd94b21acb42d8ed42a76ed0f7a73,2026-12-12T01:10:00Z,Boston Celtics,San Antonio Spurs,draftkings,totals,Under,,211.5,-110,2026-12-11T06:35:06Z
+2026-12-11T06:35:25Z,dbacd94b21acb42d8ed42a76ed0f7a73,2026-12-12T01:10:00Z,Boston Celtics,San Antonio Spurs,unibet_se,h2h,Boston Celtics,,,120,2026-12-11T06:35:21Z
+2026-12-11T06:35:25Z,dbacd94b21acb42d8ed42a76ed0f7a73,2026-12-12T01:10:00Z,Boston Celtics,San Antonio Spurs,unibet_se,h2h,San Antonio Spurs,,,-143,2026-12-11T06:35:21Z
+2026-12-11T06:35:25Z,dbacd94b21acb42d8ed42a76ed0f7a73,2026-12-12T01:10:00Z,Boston Celtics,San Antonio Spurs,unibet_se,spreads,Boston Celtics,,2.5,-110,2026-12-11T06:35:21Z
+2026-12-11T06:35:25Z,dbacd94b21acb42d8ed42a76ed0f7a73,2026-12-12T01:10:00Z,Boston Celtics,San Antonio Spurs,unibet_se,spreads,San Antonio Spurs,,-2.5,-112,2026-12-11T06:35:21Z
+2026-12-11T06:35:25Z,dbacd94b21acb42d8ed42a76ed0f7a73,2026-12-12T01:10:00Z,Boston Celtics,San Antonio Spurs,pmu_fr,h2h,Boston Celtics,,,110,2026-12-11T06:34:35Z
+2026-12-11T06:35:25Z,dbacd94b21acb42d8ed42a76ed0f7a73,2026-12-12T01:10:00Z,Boston Celtics,San Antonio Spurs,pmu_fr,h2h,San Antonio Spurs,,,-165,2026-12-11T06:34:35Z
+2026-12-11T06:35:25Z,dbacd94b21acb42d8ed42a76ed0f7a73,2026-12-12T01:10:00Z,Boston Celtics,San Antonio Spurs,pmu_fr,totals,Over,,212.5,-134,2026-12-11T06:34:35Z
+2026-12-11T06:35:25Z,dbacd94b21acb42d8ed42a76ed0f7a73,2026-12-12T01:10:00Z,Boston Celtics,San Antonio Spurs,pmu_fr,totals,Under,,212.5,-148,2026-12-11T06:34:35Z
+2026-12-11T06:35:25Z,dbacd94b21acb42d8ed42a76ed0f7a73,2026-12-12T01:10:00Z,Boston Celtics,San Antonio Spurs,leovegas_se,h2h,Boston Celtics,,,118,2026-12-11T06:35:23Z
+2026-12-11T06:35:25Z,dbacd94b21acb42d8ed42a76ed0f7a73,2026-12-12T01:10:00Z,Boston Celtics,San Antonio Spurs,leovegas_se,h2h,San Antonio Spurs,,,-150,2026-12-11T06:35:23Z
+2026-12-11T06:35:25Z,dbacd94b21acb42d8ed42a76ed0f7a73,2026-12-12T01:10:00Z,Boston Celtics,San Antonio Spurs,leovegas_se,spreads,Boston Celtics,,2.5,-112,2026-12-11T06:35:23Z
+2026-12-11T06:35:25Z,dbacd94b21acb42d8ed42a76ed0f7a73,2026-12-12T01:10:00Z,Boston Celtics,San Antonio Spurs,leovegas_se,spreads,San Antonio Spurs,,-2.5,-114,2026-12-11T06:35:23Z
+2026-12-11T06:35:25Z,dbacd94b21acb42d8ed42a76ed0f7a73,2026-12-12T01:10:00Z,Boston Celtics,San Antonio Spurs,betrivers,h2h,Boston Celtics,,,120,2026-12-11T06:34:52Z
+2026-12-11T06:35:25Z,dbacd94b21acb42d8ed42a76ed0f7a73,2026-12-12T01:10:00Z,Boston Celtics,San Antonio Spurs,betrivers,h2h,San Antonio Spurs,,,-148,2026-12-11T06:34:52Z
+2026-12-11T06:35:25Z,dbacd94b21acb42d8ed42a76ed0f7a73,2026-12-12T01:10:00Z,Boston Celtics,San Antonio Spurs,betrivers,spreads,Boston Celtics,,2.5,-110,2026-12-11T06:34:52Z
+2026-12-11T06:35:25Z,dbacd94b21acb42d8ed42a76ed0f7a73,2026-12-12T01:10:00Z,Boston Celtics,San Antonio Spurs,betrivers,spreads,San Antonio Spurs,,-2.5,-112,2026-12-11T06:34:52Z
+2026-12-11T06:35:25Z,dbacd94b21acb42d8ed42a76ed0f7a73,2026-12-12T01:10:00Z,Boston Celtics,San Antonio Spurs,betrivers,totals,Over,,212.5,-107,2026-12-11T06:34:52Z
+2026-12-11T06:35:25Z,dbacd94b21acb42d8ed42a76ed0f7a73,2026-12-12T01:10:00Z,Boston Celtics,San Antonio Spurs,betrivers,totals,Under,,212.5,-115,2026-12-11T06:34:52Z
+2026-12-11T06:35:25Z,dbacd94b21acb42d8ed42a76ed0f7a73,2026-12-12T01:10:00Z,Boston Celtics,San Antonio Spurs,unibet_nl,h2h,Boston Celtics,,,120,2026-12-11T06:34:51Z
+2026-12-11T06:35:25Z,dbacd94b21acb42d8ed42a76ed0f7a73,2026-12-12T01:10:00Z,Boston Celtics,San Antonio Spurs,unibet_nl,h2h,San Antonio Spurs,,,-143,2026-12-11T06:34:51Z
+2026-12-11T06:35:25Z,dbacd94b21acb42d8ed42a76ed0f7a73,2026-12-12T01:10:00Z,Boston Celtics,San Antonio Spurs,unibet_nl,spreads,Boston Celtics,,2.5,-110,2026-12-11T06:34:51Z
+2026-12-11T06:35:25Z,dbacd94b21acb42d8ed42a76ed0f7a73,2026-12-12T01:10:00Z,Boston Celtics,San Antonio Spurs,unibet_nl,spreads,San Antonio Spurs,,-2.5,-112,2026-12-11T06:34:51Z
+2026-12-11T06:35:25Z,dbacd94b21acb42d8ed42a76ed0f7a73,2026-12-12T01:10:00Z,Boston Celtics,San Antonio Spurs,unibet_nl,totals,Over,,212.5,-107,2026-12-11T06:34:51Z
+2026-12-11T06:35:25Z,dbacd94b21acb42d8ed42a76ed0f7a73,2026-12-12T01:10:00Z,Boston Celtics,San Antonio Spurs,unibet_nl,totals,Under,,212.5,-115,2026-12-11T06:34:51Z
+2026-12-11T06:35:25Z,dbacd94b21acb42d8ed42a76ed0f7a73,2026-12-12T01:10:00Z,Boston Celtics,San Antonio Spurs,onexbet,h2h,Boston Celtics,,,114,2026-12-11T06:35:14Z
+2026-12-11T06:35:25Z,dbacd94b21acb42d8ed42a76ed0f7a73,2026-12-12T01:10:00Z,Boston Celtics,San Antonio Spurs,onexbet,h2h,San Antonio Spurs,,,-132,2026-12-11T06:35:14Z
+2026-12-11T06:35:25Z,dbacd94b21acb42d8ed42a76ed0f7a73,2026-12-12T01:10:00Z,Boston Celtics,San Antonio Spurs,onexbet,spreads,Boston Celtics,,1.5,-102,2026-12-11T06:35:14Z
+2026-12-11T06:35:25Z,dbacd94b21acb42d8ed42a76ed0f7a73,2026-12-12T01:10:00Z,Boston Celtics,San Antonio Spurs,onexbet,spreads,San Antonio Spurs,,-1.5,-114,2026-12-11T06:35:14Z
+2026-12-11T06:35:25Z,dbacd94b21acb42d8ed42a76ed0f7a73,2026-12-12T01:10:00Z,Boston Celtics,San Antonio Spurs,onexbet,totals,Over,,212.5,-109,2026-12-11T06:35:14Z
+2026-12-11T06:35:25Z,dbacd94b21acb42d8ed42a76ed0f7a73,2026-12-12T01:10:00Z,Boston Celtics,San Antonio Spurs,onexbet,totals,Under,,212.5,-106,2026-12-11T06:35:14Z
+2026-12-11T06:35:25Z,dbacd94b21acb42d8ed42a76ed0f7a73,2026-12-12T01:10:00Z,Boston Celtics,San Antonio Spurs,williamhill,h2h,Boston Celtics,,,115,2026-12-11T06:34:35Z
+2026-12-11T06:35:25Z,dbacd94b21acb42d8ed42a76ed0f7a73,2026-12-12T01:10:00Z,Boston Celtics,San Antonio Spurs,williamhill,h2h,San Antonio Spurs,,,-143,2026-12-11T06:34:35Z
+2026-12-11T06:35:25Z,dbacd94b21acb42d8ed42a76ed0f7a73,2026-12-12T01:10:00Z,Boston Celtics,San Antonio Spurs,williamhill,spreads,Boston Celtics,,1.5,100,2026-12-11T06:34:35Z
+2026-12-11T06:35:25Z,dbacd94b21acb42d8ed42a76ed0f7a73,2026-12-12T01:10:00Z,Boston Celtics,San Antonio Spurs,williamhill,spreads,San Antonio Spurs,,-1.5,-138,2026-12-11T06:34:35Z
+2026-12-11T06:35:25Z,dbacd94b21acb42d8ed42a76ed0f7a73,2026-12-12T01:10:00Z,Boston Celtics,San Antonio Spurs,williamhill,totals,Over,,212.5,-110,2026-12-11T06:34:35Z
+2026-12-11T06:35:25Z,dbacd94b21acb42d8ed42a76ed0f7a73,2026-12-12T01:10:00Z,Boston Celtics,San Antonio Spurs,williamhill,totals,Under,,212.5,-110,2026-12-11T06:34:35Z
+2026-12-11T06:35:25Z,dbacd94b21acb42d8ed42a76ed0f7a73,2026-12-12T01:10:00Z,Boston Celtics,San Antonio Spurs,sport888,h2h,Boston Celtics,,,115,2026-12-11T06:34:51Z
+2026-12-11T06:35:25Z,dbacd94b21acb42d8ed42a76ed0f7a73,2026-12-12T01:10:00Z,Boston Celtics,San Antonio Spurs,sport888,h2h,San Antonio Spurs,,,-143,2026-12-11T06:34:51Z
+2026-12-11T06:35:25Z,dbacd94b21acb42d8ed42a76ed0f7a73,2026-12-12T01:10:00Z,Boston Celtics,San Antonio Spurs,sport888,spreads,Boston Celtics,,1.5,100,2026-12-11T06:34:51Z
+2026-12-11T06:35:25Z,dbacd94b21acb42d8ed42a76ed0f7a73,2026-12-12T01:10:00Z,Boston Celtics,San Antonio Spurs,sport888,spreads,San Antonio Spurs,,-1.5,-138,2026-12-11T06:34:51Z
+2026-12-11T06:35:25Z,dbacd94b21acb42d8ed42a76ed0f7a73,2026-12-12T01:10:00Z,Boston Celtics,San Antonio Spurs,sport888,totals,Over,,212.5,-110,2026-12-11T06:34:51Z
+2026-12-11T06:35:25Z,dbacd94b21acb42d8ed42a76ed0f7a73,2026-12-12T01:10:00Z,Boston Celtics,San Antonio Spurs,sport888,totals,Under,,212.5,-110,2026-12-11T06:34:51Z
+2026-12-11T06:35:25Z,dbacd94b21acb42d8ed42a76ed0f7a73,2026-12-12T01:10:00Z,Boston Celtics,San Antonio Spurs,gtbets,h2h,Boston Celtics,,,110,2026-12-11T06:34:51Z
+2026-12-11T06:35:25Z,dbacd94b21acb42d8ed42a76ed0f7a73,2026-12-12T01:10:00Z,Boston Celtics,San Antonio Spurs,gtbets,h2h,San Antonio Spurs,,,-132,2026-12-11T06:34:51Z
+2026-12-11T06:35:25Z,dbacd94b21acb42d8ed42a76ed0f7a73,2026-12-12T01:10:00Z,Boston Celtics,San Antonio Spurs,gtbets,spreads,Boston Celtics,,1.5,-109,2026-12-11T06:34:51Z
+2026-12-11T06:35:25Z,dbacd94b21acb42d8ed42a76ed0f7a73,2026-12-12T01:10:00Z,Boston Celtics,San Antonio Spurs,gtbets,spreads,San Antonio Spurs,,-1.5,-109,2026-12-11T06:34:51Z
+2026-12-11T06:35:25Z,dbacd94b21acb42d8ed42a76ed0f7a73,2026-12-12T01:10:00Z,Boston Celtics,San Antonio Spurs,gtbets,totals,Over,,211.5,-109,2026-12-11T06:34:51Z
+2026-12-11T06:35:25Z,dbacd94b21acb42d8ed42a76ed0f7a73,2026-12-12T01:10:00Z,Boston Celtics,San Antonio Spurs,gtbets,totals,Under,,211.5,-109,2026-12-11T06:34:51Z
+2026-12-11T06:35:25Z,dbacd94b21acb42d8ed42a76ed0f7a73,2026-12-12T01:10:00Z,Boston Celtics,San Antonio Spurs,fanatics,h2h,Boston Celtics,,,115,2026-12-11T06:34:34Z
+2026-12-11T06:35:25Z,dbacd94b21acb42d8ed42a76ed0f7a73,2026-12-12T01:10:00Z,Boston Celtics,San Antonio Spurs,fanatics,h2h,San Antonio Spurs,,,-140,2026-12-11T06:34:34Z
+2026-12-11T06:35:25Z,dbacd94b21acb42d8ed42a76ed0f7a73,2026-12-12T01:10:00Z,Boston Celtics,San Antonio Spurs,fanatics,spreads,Boston Celtics,,2.5,-115,2026-12-11T06:34:34Z
+2026-12-11T06:35:25Z,dbacd94b21acb42d8ed42a76ed0f7a73,2026-12-12T01:10:00Z,Boston Celtics,San Antonio Spurs,fanatics,spreads,San Antonio Spurs,,-2.5,-105,2026-12-11T06:34:34Z
+2026-12-11T06:35:25Z,dbacd94b21acb42d8ed42a76ed0f7a73,2026-12-12T01:10:00Z,Boston Celtics,San Antonio Spurs,fanatics,totals,Over,,213.0,-110,2026-12-11T06:34:34Z
+2026-12-11T06:35:25Z,dbacd94b21acb42d8ed42a76ed0f7a73,2026-12-12T01:10:00Z,Boston Celtics,San Antonio Spurs,fanatics,totals,Under,,213.0,-110,2026-12-11T06:34:34Z
+2026-12-11T06:35:25Z,dbacd94b21acb42d8ed42a76ed0f7a73,2026-12-12T01:10:00Z,Boston Celtics,San Antonio Spurs,bovada,h2h,Boston Celtics,,,110,2026-12-11T06:34:56Z
+2026-12-11T06:35:25Z,dbacd94b21acb42d8ed42a76ed0f7a73,2026-12-12T01:10:00Z,Boston Celtics,San Antonio Spurs,bovada,h2h,San Antonio Spurs,,,-130,2026-12-11T06:34:56Z
+2026-12-11T06:35:25Z,dbacd94b21acb42d8ed42a76ed0f7a73,2026-12-12T01:10:00Z,Boston Celtics,San Antonio Spurs,bovada,spreads,Boston Celtics,,2.0,-110,2026-12-11T06:34:56Z
+2026-12-11T06:35:25Z,dbacd94b21acb42d8ed42a76ed0f7a73,2026-12-12T01:10:00Z,Boston Celtics,San Antonio Spurs,bovada,spreads,San Antonio Spurs,,-2.0,-110,2026-12-11T06:34:56Z
+2026-12-11T06:35:25Z,dbacd94b21acb42d8ed42a76ed0f7a73,2026-12-12T01:10:00Z,Boston Celtics,San Antonio Spurs,bovada,totals,Over,,213.0,-110,2026-12-11T06:34:56Z
+2026-12-11T06:35:25Z,dbacd94b21acb42d8ed42a76ed0f7a73,2026-12-12T01:10:00Z,Boston Celtics,San Antonio Spurs,bovada,totals,Under,,213.0,-110,2026-12-11T06:34:56Z
+2026-12-11T06:35:25Z,dbacd94b21acb42d8ed42a76ed0f7a73,2026-12-12T01:10:00Z,Boston Celtics,San Antonio Spurs,betfair_ex_eu,h2h,Boston Celtics,,,124,2026-12-11T06:35:06Z
+2026-12-11T06:35:25Z,dbacd94b21acb42d8ed42a76ed0f7a73,2026-12-12T01:10:00Z,Boston Celtics,San Antonio Spurs,betfair_ex_eu,h2h,San Antonio Spurs,,,-125,2026-12-11T06:35:06Z
+2026-12-11T06:35:25Z,dbacd94b21acb42d8ed42a76ed0f7a73,2026-12-12T01:10:00Z,Boston Celtics,San Antonio Spurs,betfair_ex_eu,h2h_lay,Boston Celtics,,,126,2026-12-11T06:35:06Z
+2026-12-11T06:35:25Z,dbacd94b21acb42d8ed42a76ed0f7a73,2026-12-12T01:10:00Z,Boston Celtics,San Antonio Spurs,betfair_ex_eu,h2h_lay,San Antonio Spurs,,,-123,2026-12-11T06:35:06Z
+2026-12-11T06:35:25Z,dbacd94b21acb42d8ed42a76ed0f7a73,2026-12-12T01:10:00Z,Boston Celtics,San Antonio Spurs,marathonbet,h2h,Boston Celtics,,,110,2026-12-11T06:34:35Z
+2026-12-11T06:35:25Z,dbacd94b21acb42d8ed42a76ed0f7a73,2026-12-12T01:10:00Z,Boston Celtics,San Antonio Spurs,marathonbet,h2h,San Antonio Spurs,,,-137,2026-12-11T06:34:35Z
+2026-12-11T06:35:25Z,dbacd94b21acb42d8ed42a76ed0f7a73,2026-12-12T01:10:00Z,Boston Celtics,San Antonio Spurs,nordicbet,h2h,Boston Celtics,,,105,2026-12-11T06:34:21Z
+2026-12-11T06:35:25Z,dbacd94b21acb42d8ed42a76ed0f7a73,2026-12-12T01:10:00Z,Boston Celtics,San Antonio Spurs,nordicbet,h2h,San Antonio Spurs,,,-133,2026-12-11T06:34:21Z
+2026-12-11T06:35:25Z,dbacd94b21acb42d8ed42a76ed0f7a73,2026-12-12T01:10:00Z,Boston Celtics,San Antonio Spurs,nordicbet,totals,Over,,212.5,-116,2026-12-11T06:34:21Z
+2026-12-11T06:35:25Z,dbacd94b21acb42d8ed42a76ed0f7a73,2026-12-12T01:10:00Z,Boston Celtics,San Antonio Spurs,nordicbet,totals,Under,,212.5,-111,2026-12-11T06:34:21Z
+2026-12-11T06:35:25Z,dbacd94b21acb42d8ed42a76ed0f7a73,2026-12-12T01:10:00Z,Boston Celtics,San Antonio Spurs,betsson,h2h,Boston Celtics,,,105,2026-12-11T06:33:20Z
+2026-12-11T06:35:25Z,dbacd94b21acb42d8ed42a76ed0f7a73,2026-12-12T01:10:00Z,Boston Celtics,San Antonio Spurs,betsson,h2h,San Antonio Spurs,,,-133,2026-12-11T06:33:20Z
+2026-12-11T06:35:25Z,dbacd94b21acb42d8ed42a76ed0f7a73,2026-12-12T01:10:00Z,Boston Celtics,San Antonio Spurs,betsson,totals,Over,,212.5,-116,2026-12-11T06:33:20Z
+2026-12-11T06:35:25Z,dbacd94b21acb42d8ed42a76ed0f7a73,2026-12-12T01:10:00Z,Boston Celtics,San Antonio Spurs,betsson,totals,Under,,212.5,-111,2026-12-11T06:33:20Z
+2026-12-11T06:35:25Z,dbacd94b21acb42d8ed42a76ed0f7a73,2026-12-12T01:10:00Z,Boston Celtics,San Antonio Spurs,lowvig,h2h,Boston Celtics,,,126,2026-12-11T06:33:36Z
+2026-12-11T06:35:25Z,dbacd94b21acb42d8ed42a76ed0f7a73,2026-12-12T01:10:00Z,Boston Celtics,San Antonio Spurs,lowvig,h2h,San Antonio Spurs,,,-143,2026-12-11T06:33:36Z
+2026-12-11T06:35:25Z,dbacd94b21acb42d8ed42a76ed0f7a73,2026-12-12T01:10:00Z,Boston Celtics,San Antonio Spurs,lowvig,spreads,Boston Celtics,,2.5,-104,2026-12-11T06:33:36Z
+2026-12-11T06:35:25Z,dbacd94b21acb42d8ed42a76ed0f7a73,2026-12-12T01:10:00Z,Boston Celtics,San Antonio Spurs,lowvig,spreads,San Antonio Spurs,,-2.5,-108,2026-12-11T06:33:36Z
+2026-12-11T06:35:25Z,dbacd94b21acb42d8ed42a76ed0f7a73,2026-12-12T01:10:00Z,Boston Celtics,San Antonio Spurs,lowvig,totals,Over,,213.0,-113,2026-12-11T06:33:36Z
+2026-12-11T06:35:25Z,dbacd94b21acb42d8ed42a76ed0f7a73,2026-12-12T01:10:00Z,Boston Celtics,San Antonio Spurs,lowvig,totals,Under,,213.0,-102,2026-12-11T06:33:36Z
+2026-12-11T06:35:25Z,dbacd94b21acb42d8ed42a76ed0f7a73,2026-12-12T01:10:00Z,Boston Celtics,San Antonio Spurs,betonlineag,h2h,Boston Celtics,,,124,2026-12-11T06:34:52Z
+2026-12-11T06:35:25Z,dbacd94b21acb42d8ed42a76ed0f7a73,2026-12-12T01:10:00Z,Boston Celtics,San Antonio Spurs,betonlineag,h2h,San Antonio Spurs,,,-144,2026-12-11T06:34:52Z
+2026-12-11T06:35:25Z,dbacd94b21acb42d8ed42a76ed0f7a73,2026-12-12T01:10:00Z,Boston Celtics,San Antonio Spurs,betonlineag,spreads,Boston Celtics,,2.5,-108,2026-12-11T06:34:52Z
+2026-12-11T06:35:25Z,dbacd94b21acb42d8ed42a76ed0f7a73,2026-12-12T01:10:00Z,Boston Celtics,San Antonio Spurs,betonlineag,spreads,San Antonio Spurs,,-2.5,-112,2026-12-11T06:34:52Z
+2026-12-11T06:35:25Z,dbacd94b21acb42d8ed42a76ed0f7a73,2026-12-12T01:10:00Z,Boston Celtics,San Antonio Spurs,betonlineag,totals,Over,,213.0,-115,2026-12-11T06:34:52Z
+2026-12-11T06:35:25Z,dbacd94b21acb42d8ed42a76ed0f7a73,2026-12-12T01:10:00Z,Boston Celtics,San Antonio Spurs,betonlineag,totals,Under,,213.0,-105,2026-12-11T06:34:52Z
+2026-12-11T06:35:25Z,dbacd94b21acb42d8ed42a76ed0f7a73,2026-12-12T01:10:00Z,Boston Celtics,San Antonio Spurs,williamhill_us,h2h,Boston Celtics,,,112,2026-12-11T06:34:58Z
+2026-12-11T06:35:25Z,dbacd94b21acb42d8ed42a76ed0f7a73,2026-12-12T01:10:00Z,Boston Celtics,San Antonio Spurs,williamhill_us,h2h,San Antonio Spurs,,,-137,2026-12-11T06:34:58Z
+2026-12-11T06:35:25Z,dbacd94b21acb42d8ed42a76ed0f7a73,2026-12-12T01:10:00Z,Boston Celtics,San Antonio Spurs,williamhill_us,spreads,Boston Celtics,,1.5,-108,2026-12-11T06:34:58Z
+2026-12-11T06:35:25Z,dbacd94b21acb42d8ed42a76ed0f7a73,2026-12-12T01:10:00Z,Boston Celtics,San Antonio Spurs,williamhill_us,spreads,San Antonio Spurs,,-1.5,-110,2026-12-11T06:34:58Z
+2026-12-11T06:35:25Z,dbacd94b21acb42d8ed42a76ed0f7a73,2026-12-12T01:10:00Z,Boston Celtics,San Antonio Spurs,williamhill_us,totals,Over,,212.5,-110,2026-12-11T06:34:58Z
+2026-12-11T06:35:25Z,dbacd94b21acb42d8ed42a76ed0f7a73,2026-12-12T01:10:00Z,Boston Celtics,San Antonio Spurs,williamhill_us,totals,Under,,212.5,-111,2026-12-11T06:34:58Z
+2026-12-11T06:35:25Z,dbacd94b21acb42d8ed42a76ed0f7a73,2026-12-12T01:10:00Z,Boston Celtics,San Antonio Spurs,betmgm,h2h,Boston Celtics,,,115,2026-12-11T06:34:51Z
+2026-12-11T06:35:25Z,dbacd94b21acb42d8ed42a76ed0f7a73,2026-12-12T01:10:00Z,Boston Celtics,San Antonio Spurs,betmgm,h2h,San Antonio Spurs,,,-135,2026-12-11T06:34:51Z
+2026-12-11T06:35:25Z,dbacd94b21acb42d8ed42a76ed0f7a73,2026-12-12T01:10:00Z,Boston Celtics,San Antonio Spurs,betmgm,spreads,Boston Celtics,,2.5,-118,2026-12-11T06:34:51Z
+2026-12-11T06:35:25Z,dbacd94b21acb42d8ed42a76ed0f7a73,2026-12-12T01:10:00Z,Boston Celtics,San Antonio Spurs,betmgm,spreads,San Antonio Spurs,,-2.5,-102,2026-12-11T06:34:51Z
+2026-12-11T06:35:25Z,dbacd94b21acb42d8ed42a76ed0f7a73,2026-12-12T01:10:00Z,Boston Celtics,San Antonio Spurs,betmgm,totals,Over,,212.5,-110,2026-12-11T06:34:51Z
+2026-12-11T06:35:25Z,dbacd94b21acb42d8ed42a76ed0f7a73,2026-12-12T01:10:00Z,Boston Celtics,San Antonio Spurs,betmgm,totals,Under,,212.5,-108,2026-12-11T06:34:51Z
+2026-12-11T06:35:25Z,dbacd94b21acb42d8ed42a76ed0f7a73,2026-12-12T01:10:00Z,Boston Celtics,San Antonio Spurs,circasports,h2h,Boston Celtics,,,115,2026-12-11T06:35:02Z
+2026-12-11T06:35:25Z,dbacd94b21acb42d8ed42a76ed0f7a73,2026-12-12T01:10:00Z,Boston Celtics,San Antonio Spurs,circasports,h2h,San Antonio Spurs,,,-135,2026-12-11T06:35:02Z
+2026-12-11T06:35:25Z,dbacd94b21acb42d8ed42a76ed0f7a73,2026-12-12T01:10:00Z,Boston Celtics,San Antonio Spurs,circasports,spreads,Boston Celtics,,2.0,-110,2026-12-11T06:35:02Z
+2026-12-11T06:35:25Z,dbacd94b21acb42d8ed42a76ed0f7a73,2026-12-12T01:10:00Z,Boston Celtics,San Antonio Spurs,circasports,spreads,San Antonio Spurs,,-2.0,-110,2026-12-11T06:35:02Z
+2026-12-11T06:35:25Z,dbacd94b21acb42d8ed42a76ed0f7a73,2026-12-12T01:10:00Z,Boston Celtics,San Antonio Spurs,circasports,totals,Over,,212.0,-110,2026-12-11T06:35:02Z
+2026-12-11T06:35:25Z,dbacd94b21acb42d8ed42a76ed0f7a73,2026-12-12T01:10:00Z,Boston Celtics,San Antonio Spurs,circasports,totals,Under,,212.0,-110,2026-12-11T06:35:02Z
+2026-12-11T06:35:25Z,dbacd94b21acb42d8ed42a76ed0f7a73,2026-12-12T01:10:00Z,Boston Celtics,San Antonio Spurs,pinnacle,h2h,Boston Celtics,,,113,2026-12-11T06:35:13Z
+2026-12-11T06:35:25Z,dbacd94b21acb42d8ed42a76ed0f7a73,2026-12-12T01:10:00Z,Boston Celtics,San Antonio Spurs,pinnacle,h2h,San Antonio Spurs,,,-125,2026-12-11T06:35:13Z
+2026-12-11T06:35:25Z,dbacd94b21acb42d8ed42a76ed0f7a73,2026-12-12T01:10:00Z,Boston Celtics,San Antonio Spurs,pinnacle,spreads,Boston Celtics,,2.0,-104,2026-12-11T06:35:13Z
+2026-12-11T06:35:25Z,dbacd94b21acb42d8ed42a76ed0f7a73,2026-12-12T01:10:00Z,Boston Celtics,San Antonio Spurs,pinnacle,spreads,San Antonio Spurs,,-2.0,-106,2026-12-11T06:35:13Z
+2026-12-11T06:35:25Z,dbacd94b21acb42d8ed42a76ed0f7a73,2026-12-12T01:10:00Z,Boston Celtics,San Antonio Spurs,pinnacle,totals,Over,,213.0,-105,2026-12-11T06:35:13Z
+2026-12-11T06:35:25Z,dbacd94b21acb42d8ed42a76ed0f7a73,2026-12-12T01:10:00Z,Boston Celtics,San Antonio Spurs,pinnacle,totals,Under,,213.0,-107,2026-12-11T06:35:13Z
+2026-12-11T06:35:25Z,dbacd94b21acb42d8ed42a76ed0f7a73,2026-12-12T01:10:00Z,Boston Celtics,San Antonio Spurs,betus,h2h,Boston Celtics,,,124,2026-12-11T06:34:51Z
+2026-12-11T06:35:25Z,dbacd94b21acb42d8ed42a76ed0f7a73,2026-12-12T01:10:00Z,Boston Celtics,San Antonio Spurs,betus,h2h,San Antonio Spurs,,,-144,2026-12-11T06:34:51Z
+2026-12-11T06:35:25Z,dbacd94b21acb42d8ed42a76ed0f7a73,2026-12-12T01:10:00Z,Boston Celtics,San Antonio Spurs,betus,spreads,Boston Celtics,,2.5,-108,2026-12-11T06:34:51Z
+2026-12-11T06:35:25Z,dbacd94b21acb42d8ed42a76ed0f7a73,2026-12-12T01:10:00Z,Boston Celtics,San Antonio Spurs,betus,spreads,San Antonio Spurs,,-2.5,-112,2026-12-11T06:34:51Z
+2026-12-11T06:35:25Z,dbacd94b21acb42d8ed42a76ed0f7a73,2026-12-12T01:10:00Z,Boston Celtics,San Antonio Spurs,betus,totals,Over,,213.0,-115,2026-12-11T06:34:51Z
+2026-12-11T06:35:25Z,dbacd94b21acb42d8ed42a76ed0f7a73,2026-12-12T01:10:00Z,Boston Celtics,San Antonio Spurs,betus,totals,Under,,213.0,-105,2026-12-11T06:34:51Z
