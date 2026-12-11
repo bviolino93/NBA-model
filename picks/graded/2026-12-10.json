@@ -393,9 +393,12 @@
    "price": -110,
    "why": "projection Lakers +7.7 vs line +6.5; against: other side beating the line lately; caution: Lakers without Luka Doncic",
    "commence": "2026-12-11T03:00:00+00:00",
-   "final": null,
-   "result": "",
-   "profit": 0.0
+   "final": [
+    119.0,
+    120.0
+   ],
+   "result": "L",
+   "profit": -0.0
   },
   {
    "sport": "nba",
@@ -409,9 +412,12 @@
    "price": -110,
    "why": "adjusted total 221.9 (model 223.9); fatigue lowers scoring: Lakers without Luka Doncic; Jazz without Lauri Markkanen",
    "commence": "2026-12-11T03:00:00+00:00",
-   "final": null,
-   "result": "",
-   "profit": 0.0
+   "final": [
+    119.0,
+    120.0
+   ],
+   "result": "L",
+   "profit": -0.0
   },
   {
    "sport": "nba",
@@ -463,8 +469,11 @@
    "price": -110,
    "why": "projection Clippers -10.7 vs line -9.0; recent margins favour our side; beating the line lately",
    "commence": "2026-12-11T03:30:00+00:00",
-   "final": null,
-   "result": "",
+   "final": [
+    113.0,
+    127.0
+   ],
+   "result": "W",
    "profit": 0.0
   },
   {
@@ -479,9 +488,12 @@
    "price": -110,
    "why": "adjusted total 218.2 (model 218.2)",
    "commence": "2026-12-11T03:30:00+00:00",
-   "final": null,
-   "result": "",
-   "profit": 0.0
+   "final": [
+    113.0,
+    127.0
+   ],
+   "result": "L",
+   "profit": -0.0
   },
   {
    "sport": "cbb",
