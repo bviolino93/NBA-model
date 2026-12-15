@@ -11,21 +11,21 @@
    "tip_et": "8:00 PM",
    "line": {
     "spread": 4.5,
-    "total": 226.0,
+    "total": 225.0,
     "source": "DK/FD",
     "bet_spread_open": 4.5,
     "bet_spread_now": 4.5,
     "bet_spread_first_snap": "2026-12-15T10:48:11Z",
     "bet_total_open": 226.0,
-    "bet_total_now": 226.0,
+    "bet_total_now": 225.0,
     "bet_total_first_snap": "2026-12-15T10:48:11Z",
     "sharp_spread_open": 4.5,
     "sharp_spread_now": 4.5,
     "sharp_spread_first_snap": "2026-12-15T10:48:11Z",
     "sharp_total_open": 226.0,
-    "sharp_total_now": 226.0,
+    "sharp_total_now": 224.5,
     "sharp_total_first_snap": "2026-12-15T10:48:11Z",
-    "snapshots": 1
+    "snapshots": 2
    },
    "projection": {
     "margin": -4.5,
@@ -128,7 +128,8 @@
    },
    "notes": [
     "Cavaliers 2-8 against the spread last 10",
-    "Our total is 5.8 over the line"
+    "Total moved down 1.0 (226.0 to 225.0)",
+    "Our total is 6.8 over the line"
    ],
    "call": {
     "adj_margin": -4.5,
@@ -142,7 +143,7 @@
     },
     "total": {
      "side": "Over",
-     "line": 226.0,
+     "line": 225.0,
      "confidence": 2,
      "why": "adjusted total 231.8 (model 231.8)"
     }
@@ -158,21 +159,21 @@
    "tip_et": "11:00 PM",
    "line": {
     "spread": 1.5,
-    "total": 231.5,
+    "total": 232.5,
     "source": "DK/FD",
     "bet_spread_open": 1.5,
     "bet_spread_now": 1.5,
     "bet_spread_first_snap": "2026-12-15T10:48:11Z",
     "bet_total_open": 231.5,
-    "bet_total_now": 231.5,
+    "bet_total_now": 232.5,
     "bet_total_first_snap": "2026-12-15T10:48:11Z",
     "sharp_spread_open": 1.5,
     "sharp_spread_now": 1.5,
     "sharp_spread_first_snap": "2026-12-15T10:48:11Z",
     "sharp_total_open": 232.0,
-    "sharp_total_now": 232.0,
+    "sharp_total_now": 233.0,
     "sharp_total_first_snap": "2026-12-15T10:48:11Z",
-    "snapshots": 1
+    "snapshots": 2
    },
    "projection": {
     "margin": -2.1,
@@ -270,7 +271,7 @@
    "notes": [
     "Blazers: Toumani Camara (34 min) day-to-day",
     "Blazers: Damian Lillard (28 min) out",
-    "Our total is 4.3 over the line"
+    "Total moved up 1.0 (231.5 to 232.5)"
    ],
    "call": {
     "adj_margin": -3.6,
@@ -287,7 +288,7 @@
     },
     "total": {
      "side": "Over",
-     "line": 231.5,
+     "line": 232.5,
      "confidence": 1,
      "why": "adjusted total 234.8 (model 235.8); caution: Blazers without Damian Lillard"
     }
