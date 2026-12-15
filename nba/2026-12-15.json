@@ -1,0 +1,297 @@
+{
+ "date": "2026-12-15",
+ "games": [
+  {
+   "game_id": "401910115",
+   "home": "Cleveland Cavaliers",
+   "away": "San Antonio Spurs",
+   "home_short": "Cavaliers",
+   "away_short": "Spurs",
+   "commence": "2026-12-16 01:00:00+00:00",
+   "tip_et": "8:00 PM",
+   "line": {
+    "spread": 4.5,
+    "total": 226.0,
+    "source": "DK/FD",
+    "bet_spread_open": 4.5,
+    "bet_spread_now": 4.5,
+    "bet_spread_first_snap": "2026-12-15T10:48:11Z",
+    "bet_total_open": 226.0,
+    "bet_total_now": 226.0,
+    "bet_total_first_snap": "2026-12-15T10:48:11Z",
+    "sharp_spread_open": 4.5,
+    "sharp_spread_now": 4.5,
+    "sharp_spread_first_snap": "2026-12-15T10:48:11Z",
+    "sharp_total_open": 226.0,
+    "sharp_total_now": 226.0,
+    "sharp_total_first_snap": "2026-12-15T10:48:11Z",
+    "snapshots": 1
+   },
+   "projection": {
+    "margin": -4.5,
+    "total": 231.8,
+    "home_pts": 113.7,
+    "away_pts": 118.2,
+    "parts": {
+     "players": -6.2,
+     "box": 0.5,
+     "possessions": -8.7,
+     "scores": -8.7
+    }
+   },
+   "matchup": {
+    "pace": 100.4,
+    "home_ortg": 109.1,
+    "away_ortg": 117.8,
+    "four_factors": {
+     "efg": -0.051,
+     "tov": -0.012,
+     "orb": -0.007,
+     "ftr": -0.059,
+     "3p": -0.005
+    },
+    "apm_diff": -6.2,
+    "box_diff": 0.5
+   },
+   "form": {
+    "home": {
+     "n": 10,
+     "w": 2,
+     "l": 8,
+     "margin": -11.0,
+     "pf": 110.1,
+     "pa": 121.1,
+     "cover": 2,
+     "no_cover": 8,
+     "vs_line": -13.5,
+     "over": 5,
+     "under": 5,
+     "streak": "L3"
+    },
+    "away": {
+     "n": 10,
+     "w": 7,
+     "l": 3,
+     "margin": 5.9,
+     "pf": 113.7,
+     "pa": 107.8,
+     "cover": 3,
+     "no_cover": 7,
+     "vs_line": -1.8,
+     "over": 6,
+     "under": 4,
+     "streak": "W1"
+    }
+   },
+   "schedule": {
+    "home_rest": 3.0,
+    "away_rest": 2.0,
+    "home_b2b": 0.0,
+    "away_b2b": 0.0,
+    "home_last5": 2.0,
+    "away_last5": 2.0,
+    "home_km": 0.0,
+    "away_km": 2.0,
+    "home_tz": 0.0,
+    "away_tz": 1.0,
+    "rest_diff": 1.0,
+    "away_prev_away": 0.0
+   },
+   "injuries": {
+    "home": [],
+    "away": [
+     {
+      "player": "De'Aaron Fox",
+      "status": "Out",
+      "mpg": 20.9,
+      "detail": "Hamstring Right Strain"
+     },
+     {
+      "player": "Keldon Johnson",
+      "status": "Out",
+      "mpg": 17.5,
+      "detail": "Hamstring Right Strain"
+     },
+     {
+      "player": "Dylan Harper",
+      "status": "Day-To-Day",
+      "mpg": 15.7,
+      "detail": "Ankle Right Soreness"
+     },
+     {
+      "player": "Luke Kornet",
+      "status": "Out",
+      "mpg": 12.5,
+      "detail": "Personal"
+     }
+    ]
+   },
+   "notes": [
+    "Cavaliers 2-8 against the spread last 10",
+    "Our total is 5.8 over the line"
+   ],
+   "call": {
+    "adj_margin": -4.5,
+    "adj_total": 231.8,
+    "fatigue": [],
+    "spread": {
+     "side": "San Antonio Spurs",
+     "line": -4.5,
+     "confidence": 3,
+     "why": "projection Cavaliers -4.5 vs line -4.5; recent margins favour our side; beating the line lately"
+    },
+    "total": {
+     "side": "Over",
+     "line": 226.0,
+     "confidence": 2,
+     "why": "adjusted total 231.8 (model 231.8)"
+    }
+   }
+  },
+  {
+   "game_id": "401910116",
+   "home": "Portland Trail Blazers",
+   "away": "Denver Nuggets",
+   "home_short": "Blazers",
+   "away_short": "Nuggets",
+   "commence": "2026-12-16 04:00:00+00:00",
+   "tip_et": "11:00 PM",
+   "line": {
+    "spread": 1.5,
+    "total": 231.5,
+    "source": "DK/FD",
+    "bet_spread_open": 1.5,
+    "bet_spread_now": 1.5,
+    "bet_spread_first_snap": "2026-12-15T10:48:11Z",
+    "bet_total_open": 231.5,
+    "bet_total_now": 231.5,
+    "bet_total_first_snap": "2026-12-15T10:48:11Z",
+    "sharp_spread_open": 1.5,
+    "sharp_spread_now": 1.5,
+    "sharp_spread_first_snap": "2026-12-15T10:48:11Z",
+    "sharp_total_open": 232.0,
+    "sharp_total_now": 232.0,
+    "sharp_total_first_snap": "2026-12-15T10:48:11Z",
+    "snapshots": 1
+   },
+   "projection": {
+    "margin": -2.1,
+    "total": 235.8,
+    "home_pts": 116.9,
+    "away_pts": 119.0,
+    "parts": {
+     "players": -0.3,
+     "box": -7.4,
+     "possessions": 4.0,
+     "scores": 3.8
+    }
+   },
+   "matchup": {
+    "pace": 101.0,
+    "home_ortg": 115.4,
+    "away_ortg": 111.5,
+    "four_factors": {
+     "efg": 0.008,
+     "tov": -0.026,
+     "orb": 0.082,
+     "ftr": -0.076,
+     "3p": 0.141
+    },
+    "apm_diff": -0.3,
+    "box_diff": -7.4
+   },
+   "form": {
+    "home": {
+     "n": 10,
+     "w": 5,
+     "l": 5,
+     "margin": -0.9,
+     "pf": 108.7,
+     "pa": 109.6,
+     "cover": 3,
+     "no_cover": 7,
+     "vs_line": -4.8,
+     "over": 4,
+     "under": 6,
+     "streak": "L3"
+    },
+    "away": {
+     "n": 10,
+     "w": 5,
+     "l": 5,
+     "margin": -3.1,
+     "pf": 118.1,
+     "pa": 121.2,
+     "cover": 3,
+     "no_cover": 7,
+     "vs_line": -8.4,
+     "over": 4,
+     "under": 6,
+     "streak": "W1"
+    }
+   },
+   "schedule": {
+    "home_rest": 3.0,
+    "away_rest": 3.0,
+    "home_b2b": 0.0,
+    "away_b2b": 0.0,
+    "home_last5": 2.0,
+    "away_last5": 2.0,
+    "home_km": 0.0,
+    "away_km": 1.0,
+    "home_tz": 0.0,
+    "away_tz": -1.0,
+    "rest_diff": 0.0,
+    "away_prev_away": 0.0
+   },
+   "injuries": {
+    "home": [
+     {
+      "player": "Toumani Camara",
+      "status": "Day-To-Day",
+      "mpg": 33.7,
+      "detail": "Illness"
+     },
+     {
+      "player": "Damian Lillard",
+      "status": "Out",
+      "mpg": 28.0,
+      "detail": "Calf Right Soreness"
+     },
+     {
+      "player": "Jrue Holiday",
+      "status": "Out",
+      "mpg": 21.6,
+      "detail": "Shoulder Left Strain"
+     }
+    ],
+    "away": []
+   },
+   "notes": [
+    "Blazers: Toumani Camara (34 min) day-to-day",
+    "Blazers: Damian Lillard (28 min) out",
+    "Our total is 4.3 over the line"
+   ],
+   "call": {
+    "adj_margin": -3.6,
+    "adj_total": 234.8,
+    "fatigue": [
+     "Blazers without Damian Lillard",
+     "Blazers: Toumani Camara day-to-day"
+    ],
+    "spread": {
+     "side": "Denver Nuggets",
+     "line": -1.5,
+     "confidence": 1,
+     "why": "projection Blazers -3.6 vs line -1.5; against: other side beating the line lately; note: fatigue/injury edge (not counted)"
+    },
+    "total": {
+     "side": "Over",
+     "line": 231.5,
+     "confidence": 1,
+     "why": "adjusted total 234.8 (model 235.8); caution: Blazers without Damian Lillard"
+    }
+   }
+  }
+ ]
+}
