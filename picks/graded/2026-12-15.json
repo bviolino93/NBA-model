@@ -51,8 +51,11 @@
    "price": -110,
    "why": "projection Blazers -3.6 vs line -1.5; against: other side beating the line lately; note: fatigue/injury edge (not counted)",
    "commence": "2026-12-16T04:00:00+00:00",
-   "final": null,
-   "result": "",
+   "final": [
+    111.0,
+    120.0
+   ],
+   "result": "W",
    "profit": 0.0
   },
   {
@@ -67,9 +70,12 @@
    "price": -110,
    "why": "adjusted total 234.8 (model 235.8); caution: Blazers without Damian Lillard",
    "commence": "2026-12-16T04:00:00+00:00",
-   "final": null,
-   "result": "",
-   "profit": 0.0
+   "final": [
+    111.0,
+    120.0
+   ],
+   "result": "L",
+   "profit": -0.0
   },
   {
    "sport": "cbb",
