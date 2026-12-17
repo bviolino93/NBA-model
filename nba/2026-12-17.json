@@ -1,0 +1,419 @@
+{
+ "date": "2026-12-17",
+ "games": [
+  {
+   "game_id": "401910131",
+   "home": "Philadelphia 76ers",
+   "away": "Dallas Mavericks",
+   "home_short": "76ers",
+   "away_short": "Mavericks",
+   "commence": "2026-12-18 00:00:00+00:00",
+   "tip_et": "7:00 PM",
+   "line": {
+    "spread": -8.5,
+    "total": 225.5,
+    "source": "ESPN"
+   },
+   "projection": {
+    "margin": -2.6,
+    "total": 234.2,
+    "home_pts": 115.8,
+    "away_pts": 118.4,
+    "parts": {
+     "players": -4.5,
+     "box": 2.7,
+     "possessions": -0.4,
+     "scores": -0.2
+    }
+   },
+   "matchup": {
+    "pace": 100.8,
+    "home_ortg": 112.4,
+    "away_ortg": 112.8,
+    "four_factors": {
+     "efg": -0.014,
+     "tov": -0.0,
+     "orb": -0.033,
+     "ftr": -0.011,
+     "3p": -0.01
+    },
+    "apm_diff": -4.5,
+    "box_diff": 2.7
+   },
+   "form": {
+    "home": {
+     "n": 10,
+     "w": 4,
+     "l": 6,
+     "margin": -7.8,
+     "pf": 104.0,
+     "pa": 111.8,
+     "cover": 4,
+     "no_cover": 6,
+     "vs_line": -7.0,
+     "over": 4,
+     "under": 6,
+     "streak": "L4"
+    },
+    "away": {
+     "n": 10,
+     "w": 7,
+     "l": 3,
+     "margin": 5.1,
+     "pf": 115.0,
+     "pa": 109.9,
+     "cover": 7,
+     "no_cover": 3,
+     "vs_line": 5.2,
+     "over": 4,
+     "under": 6,
+     "streak": "W3"
+    }
+   },
+   "schedule": {
+    "home_rest": 3.0,
+    "away_rest": 1.0,
+    "home_b2b": 0.0,
+    "away_b2b": 1.0,
+    "home_last5": 2.0,
+    "away_last5": 2.0,
+    "home_km": 1.4,
+    "away_km": 0.1,
+    "home_tz": 0.0,
+    "away_tz": 0.0,
+    "rest_diff": 2.0,
+    "away_prev_away": 1.0
+   },
+   "injuries": {
+    "home": [
+     {
+      "player": "Jaylen Brown",
+      "status": "Out",
+      "mpg": 22.0,
+      "detail": "Hamstring Left"
+     }
+    ],
+    "away": [
+     {
+      "player": "Kyrie Irving",
+      "status": "Day-To-Day",
+      "mpg": 24.7,
+      "detail": "Knee Left Soreness"
+     },
+     {
+      "player": "P.J. Washington",
+      "status": "Out",
+      "mpg": 20.9,
+      "detail": "Finger Left Sprain"
+     }
+    ]
+   },
+   "notes": [
+    "Mavericks on a back-to-back after a road game",
+    "76ers has 2 more days of rest",
+    "Mavericks: Kyrie Irving (25 min) day-to-day",
+    "Our projection is 11.1 pts better for Mavericks than the line",
+    "Our total is 8.7 over the line"
+   ],
+   "call": {
+    "adj_margin": 0.9,
+    "adj_total": 232.2,
+    "fatigue": [
+     "Mavericks on a back-to-back after a road game",
+     "Mavericks: Kyrie Irving day-to-day"
+    ],
+    "spread": {
+     "side": "Dallas Mavericks",
+     "line": 8.5,
+     "confidence": 2,
+     "why": "projection 76ers +0.9 vs line +8.5; recent margins favour our side; beating the line lately; against: fatigue/injuries work against our side; caution: Mavericks on a back-to-back after a road game; caution: Mavericks: Kyrie Irving day-to-day"
+    },
+    "total": {
+     "side": "Over",
+     "line": 225.5,
+     "confidence": 1,
+     "why": "adjusted total 232.2 (model 234.2); caution: Mavericks on a back-to-back after a road game"
+    }
+   }
+  },
+  {
+   "game_id": "401910130",
+   "home": "Indiana Pacers",
+   "away": "Portland Trail Blazers",
+   "home_short": "Pacers",
+   "away_short": "Blazers",
+   "commence": "2026-12-18 00:00:00+00:00",
+   "tip_et": "7:00 PM",
+   "line": {
+    "spread": 2.5,
+    "total": 228.5,
+    "source": "ESPN"
+   },
+   "projection": {
+    "margin": 3.4,
+    "total": 233.6,
+    "home_pts": 118.5,
+    "away_pts": 115.1,
+    "parts": {
+     "players": 6.2,
+     "box": 3.2,
+     "possessions": -1.5,
+     "scores": -1.5
+    }
+   },
+   "matchup": {
+    "pace": 102.5,
+    "home_ortg": 110.0,
+    "away_ortg": 111.5,
+    "four_factors": {
+     "efg": 0.006,
+     "tov": 0.018,
+     "orb": -0.073,
+     "ftr": 0.024,
+     "3p": -0.111
+    },
+    "apm_diff": 6.2,
+    "box_diff": 3.2
+   },
+   "form": {
+    "home": {
+     "n": 10,
+     "w": 6,
+     "l": 4,
+     "margin": 6.2,
+     "pf": 117.0,
+     "pa": 110.8,
+     "cover": 6,
+     "no_cover": 4,
+     "vs_line": 6.7,
+     "over": 6,
+     "under": 4,
+     "streak": "W2"
+    },
+    "away": {
+     "n": 10,
+     "w": 5,
+     "l": 5,
+     "margin": -1.7,
+     "pf": 110.2,
+     "pa": 111.9,
+     "cover": 3,
+     "no_cover": 7,
+     "vs_line": -5.3,
+     "over": 4,
+     "under": 6,
+     "streak": "L4"
+    }
+   },
+   "schedule": {
+    "home_rest": 1.0,
+    "away_rest": 2.0,
+    "home_b2b": 1.0,
+    "away_b2b": 0.0,
+    "home_last5": 2.0,
+    "away_last5": 2.0,
+    "home_km": 0.0,
+    "away_km": 3.0,
+    "home_tz": 0.0,
+    "away_tz": 3.0,
+    "rest_diff": -1.0,
+    "away_prev_away": 0.0
+   },
+   "injuries": {
+    "home": [
+     {
+      "player": "Tyrese Haliburton",
+      "status": "Day-To-Day",
+      "mpg": 27.0,
+      "detail": "Leg Left Soreness"
+     }
+    ],
+    "away": [
+     {
+      "player": "Damian Lillard",
+      "status": "Out",
+      "mpg": 28.0,
+      "detail": "Calf Right Soreness"
+     },
+     {
+      "player": "Jrue Holiday",
+      "status": "Out",
+      "mpg": 18.5,
+      "detail": "Shoulder Left Strain"
+     }
+    ]
+   },
+   "notes": [
+    "Pacers on a back-to-back",
+    "Blazers travelled 3,000 km",
+    "Pacers: Tyrese Haliburton (27 min) day-to-day",
+    "Blazers: Damian Lillard (28 min) out",
+    "Our projection is 5.9 pts better for Pacers than the line",
+    "Our total is 5.1 over the line"
+   ],
+   "call": {
+    "adj_margin": 2.4,
+    "adj_total": 230.6,
+    "fatigue": [
+     "Pacers on a back-to-back",
+     "Pacers: Tyrese Haliburton day-to-day",
+     "Blazers travelled 3,000 km",
+     "Blazers without Damian Lillard"
+    ],
+    "spread": {
+     "side": "Indiana Pacers",
+     "line": 2.5,
+     "confidence": 2,
+     "why": "projection Pacers +2.4 vs line -2.5; recent margins favour our side; beating the line lately; against: fatigue/injuries work against our side; caution: Pacers on a back-to-back; caution: Pacers: Tyrese Haliburton day-to-day"
+    },
+    "total": {
+     "side": "Over",
+     "line": 228.5,
+     "confidence": 1,
+     "why": "adjusted total 230.6 (model 233.6); caution: Pacers on a back-to-back; Blazers without Damian Lillard"
+    }
+   }
+  },
+  {
+   "game_id": "401910132",
+   "home": "Denver Nuggets",
+   "away": "Atlanta Hawks",
+   "home_short": "Nuggets",
+   "away_short": "Hawks",
+   "commence": "2026-12-18 02:00:00+00:00",
+   "tip_et": "9:00 PM",
+   "line": {
+    "spread": -4.5,
+    "total": 233.5,
+    "source": "ESPN"
+   },
+   "projection": {
+    "margin": 8.4,
+    "total": 239.7,
+    "home_pts": 124.0,
+    "away_pts": 115.6,
+    "parts": {
+     "players": 4.9,
+     "box": 17.6,
+     "possessions": 0.7,
+     "scores": 0.8
+    }
+   },
+   "matchup": {
+    "pace": 102.6,
+    "home_ortg": 113.3,
+    "away_ortg": 112.6,
+    "four_factors": {
+     "efg": 0.019,
+     "tov": -0.003,
+     "orb": -0.073,
+     "ftr": 0.086,
+     "3p": -0.077
+    },
+    "apm_diff": 4.9,
+    "box_diff": 17.6
+   },
+   "form": {
+    "home": {
+     "n": 10,
+     "w": 5,
+     "l": 5,
+     "margin": -3.1,
+     "pf": 116.8,
+     "pa": 119.9,
+     "cover": 3,
+     "no_cover": 7,
+     "vs_line": -8.7,
+     "over": 3,
+     "under": 7,
+     "streak": "W2"
+    },
+    "away": {
+     "n": 10,
+     "w": 6,
+     "l": 4,
+     "margin": 2.0,
+     "pf": 108.7,
+     "pa": 106.7,
+     "cover": 6,
+     "no_cover": 4,
+     "vs_line": 3.8,
+     "over": 4,
+     "under": 6,
+     "streak": "L1"
+    }
+   },
+   "schedule": {
+    "home_rest": 2.0,
+    "away_rest": 3.0,
+    "home_b2b": 0.0,
+    "away_b2b": 0.0,
+    "home_last5": 2.0,
+    "away_last5": 2.0,
+    "home_km": 1.6,
+    "away_km": 0.9,
+    "home_tz": 1.0,
+    "away_tz": 0.0,
+    "rest_diff": -1.0,
+    "away_prev_away": 0.0
+   },
+   "injuries": {
+    "home": [
+     {
+      "player": "Rui Hachimura",
+      "status": "Day-To-Day",
+      "mpg": 27.5,
+      "detail": "Not Injury Related"
+     },
+     {
+      "player": "Derrick Jones Jr.",
+      "status": "Day-To-Day",
+      "mpg": 26.9,
+      "detail": "Not Injury Related"
+     },
+     {
+      "player": "Kris Dunn",
+      "status": "Day-To-Day",
+      "mpg": 20.6,
+      "detail": "Not Injury Related"
+     }
+    ],
+    "away": [
+     {
+      "player": "Jalen Johnson",
+      "status": "Out",
+      "mpg": 28.2,
+      "detail": "Ankle Left Sprain"
+     }
+    ]
+   },
+   "notes": [
+    "Nuggets: Rui Hachimura (28 min) day-to-day",
+    "Nuggets: Derrick Jones Jr. (27 min) day-to-day",
+    "Hawks: Jalen Johnson (28 min) out",
+    "Our projection is 3.9 pts better for Nuggets than the line",
+    "Our total is 6.2 over the line"
+   ],
+   "call": {
+    "adj_margin": 7.9,
+    "adj_total": 238.7,
+    "fatigue": [
+     "Nuggets: Rui Hachimura day-to-day, Derrick Jones Jr. day-to-day, Kris Dunn day-to-day",
+     "Hawks without Jalen Johnson"
+    ],
+    "spread": {
+     "side": "Denver Nuggets",
+     "line": -4.5,
+     "confidence": 1,
+     "why": "projection Nuggets +7.9 vs line +4.5; against: recent margins favour the other side; against: other side beating the line lately; caution: Nuggets: Rui Hachimura day-to-day, Derrick Jones Jr. day-to-day, Kris Dunn day-to-day"
+    },
+    "total": {
+     "side": "Over",
+     "line": 233.5,
+     "confidence": 1,
+     "why": "adjusted total 238.7 (model 239.7); caution: Hawks without Jalen Johnson"
+    }
+   }
+  }
+ ]
+}
