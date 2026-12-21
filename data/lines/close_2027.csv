@@ -6049,3 +6049,35 @@ snapshot_utc,event_id,commence_time,home_team,away_team,book,market,outcome,play
 2026-12-20T22:47:37Z,0f149fbe9cee55717a879f879613bbc2,2026-12-21T03:10:00Z,Los Angeles Clippers,Indiana Pacers,pinnacle,spreads,Los Angeles Clippers,,4.5,-101,2026-12-20T22:47:21Z
 2026-12-20T22:47:37Z,0f149fbe9cee55717a879f879613bbc2,2026-12-21T03:10:00Z,Los Angeles Clippers,Indiana Pacers,pinnacle,totals,Over,,225.0,-104,2026-12-20T22:47:21Z
 2026-12-20T22:47:37Z,0f149fbe9cee55717a879f879613bbc2,2026-12-21T03:10:00Z,Los Angeles Clippers,Indiana Pacers,pinnacle,totals,Under,,225.0,-108,2026-12-20T22:47:21Z
+2026-12-21T01:34:55Z,0f149fbe9cee55717a879f879613bbc2,2026-12-21T03:10:00Z,Los Angeles Clippers,Indiana Pacers,fanduel,spreads,Indiana Pacers,,-4.5,-115,2026-12-21T01:34:46Z
+2026-12-21T01:34:55Z,0f149fbe9cee55717a879f879613bbc2,2026-12-21T03:10:00Z,Los Angeles Clippers,Indiana Pacers,fanduel,spreads,Los Angeles Clippers,,4.5,-105,2026-12-21T01:34:46Z
+2026-12-21T01:34:55Z,0f149fbe9cee55717a879f879613bbc2,2026-12-21T03:10:00Z,Los Angeles Clippers,Indiana Pacers,fanduel,totals,Over,,225.5,-106,2026-12-21T01:34:46Z
+2026-12-21T01:34:55Z,0f149fbe9cee55717a879f879613bbc2,2026-12-21T03:10:00Z,Los Angeles Clippers,Indiana Pacers,fanduel,totals,Under,,225.5,-114,2026-12-21T01:34:46Z
+2026-12-21T01:34:55Z,0f149fbe9cee55717a879f879613bbc2,2026-12-21T03:10:00Z,Los Angeles Clippers,Indiana Pacers,lowvig,spreads,Indiana Pacers,,-4.5,-111,2026-12-21T01:34:47Z
+2026-12-21T01:34:55Z,0f149fbe9cee55717a879f879613bbc2,2026-12-21T03:10:00Z,Los Angeles Clippers,Indiana Pacers,lowvig,spreads,Los Angeles Clippers,,4.5,-101,2026-12-21T01:34:47Z
+2026-12-21T01:34:55Z,0f149fbe9cee55717a879f879613bbc2,2026-12-21T03:10:00Z,Los Angeles Clippers,Indiana Pacers,lowvig,totals,Over,,225.5,-107,2026-12-21T01:34:47Z
+2026-12-21T01:34:55Z,0f149fbe9cee55717a879f879613bbc2,2026-12-21T03:10:00Z,Los Angeles Clippers,Indiana Pacers,lowvig,totals,Under,,225.5,-107,2026-12-21T01:34:47Z
+2026-12-21T01:34:55Z,0f149fbe9cee55717a879f879613bbc2,2026-12-21T03:10:00Z,Los Angeles Clippers,Indiana Pacers,betonlineag,spreads,Indiana Pacers,,-4.5,-115,2026-12-21T01:34:25Z
+2026-12-21T01:34:55Z,0f149fbe9cee55717a879f879613bbc2,2026-12-21T03:10:00Z,Los Angeles Clippers,Indiana Pacers,betonlineag,spreads,Los Angeles Clippers,,4.5,-105,2026-12-21T01:34:25Z
+2026-12-21T01:34:55Z,0f149fbe9cee55717a879f879613bbc2,2026-12-21T03:10:00Z,Los Angeles Clippers,Indiana Pacers,betonlineag,totals,Over,,225.5,-110,2026-12-21T01:34:25Z
+2026-12-21T01:34:55Z,0f149fbe9cee55717a879f879613bbc2,2026-12-21T03:10:00Z,Los Angeles Clippers,Indiana Pacers,betonlineag,totals,Under,,225.5,-110,2026-12-21T01:34:25Z
+2026-12-21T01:34:55Z,0f149fbe9cee55717a879f879613bbc2,2026-12-21T03:10:00Z,Los Angeles Clippers,Indiana Pacers,draftkings,spreads,Indiana Pacers,,-5.5,-103,2026-12-21T01:34:39Z
+2026-12-21T01:34:55Z,0f149fbe9cee55717a879f879613bbc2,2026-12-21T03:10:00Z,Los Angeles Clippers,Indiana Pacers,draftkings,spreads,Los Angeles Clippers,,5.5,-117,2026-12-21T01:34:39Z
+2026-12-21T01:34:55Z,0f149fbe9cee55717a879f879613bbc2,2026-12-21T03:10:00Z,Los Angeles Clippers,Indiana Pacers,draftkings,totals,Over,,225.5,-110,2026-12-21T01:34:39Z
+2026-12-21T01:34:55Z,0f149fbe9cee55717a879f879613bbc2,2026-12-21T03:10:00Z,Los Angeles Clippers,Indiana Pacers,draftkings,totals,Under,,225.5,-110,2026-12-21T01:34:39Z
+2026-12-21T01:34:55Z,0f149fbe9cee55717a879f879613bbc2,2026-12-21T03:10:00Z,Los Angeles Clippers,Indiana Pacers,williamhill_us,spreads,Indiana Pacers,,-5.0,-107,2026-12-21T01:33:58Z
+2026-12-21T01:34:55Z,0f149fbe9cee55717a879f879613bbc2,2026-12-21T03:10:00Z,Los Angeles Clippers,Indiana Pacers,williamhill_us,spreads,Los Angeles Clippers,,5.0,-112,2026-12-21T01:33:58Z
+2026-12-21T01:34:55Z,0f149fbe9cee55717a879f879613bbc2,2026-12-21T03:10:00Z,Los Angeles Clippers,Indiana Pacers,williamhill_us,totals,Over,,225.5,-110,2026-12-21T01:33:58Z
+2026-12-21T01:34:55Z,0f149fbe9cee55717a879f879613bbc2,2026-12-21T03:10:00Z,Los Angeles Clippers,Indiana Pacers,williamhill_us,totals,Under,,225.5,-108,2026-12-21T01:33:58Z
+2026-12-21T01:34:55Z,0f149fbe9cee55717a879f879613bbc2,2026-12-21T03:10:00Z,Los Angeles Clippers,Indiana Pacers,betmgm,spreads,Indiana Pacers,,-4.5,-115,2026-12-21T01:33:40Z
+2026-12-21T01:34:55Z,0f149fbe9cee55717a879f879613bbc2,2026-12-21T03:10:00Z,Los Angeles Clippers,Indiana Pacers,betmgm,spreads,Los Angeles Clippers,,4.5,-105,2026-12-21T01:33:40Z
+2026-12-21T01:34:55Z,0f149fbe9cee55717a879f879613bbc2,2026-12-21T03:10:00Z,Los Angeles Clippers,Indiana Pacers,betmgm,totals,Over,,225.5,-108,2026-12-21T01:33:40Z
+2026-12-21T01:34:55Z,0f149fbe9cee55717a879f879613bbc2,2026-12-21T03:10:00Z,Los Angeles Clippers,Indiana Pacers,betmgm,totals,Under,,225.5,-110,2026-12-21T01:33:40Z
+2026-12-21T01:34:55Z,0f149fbe9cee55717a879f879613bbc2,2026-12-21T03:10:00Z,Los Angeles Clippers,Indiana Pacers,matchbook,spreads,Indiana Pacers,,-4.5,-105,2026-12-21T01:34:53Z
+2026-12-21T01:34:55Z,0f149fbe9cee55717a879f879613bbc2,2026-12-21T03:10:00Z,Los Angeles Clippers,Indiana Pacers,matchbook,spreads,Los Angeles Clippers,,4.5,100,2026-12-21T01:34:53Z
+2026-12-21T01:34:55Z,0f149fbe9cee55717a879f879613bbc2,2026-12-21T03:10:00Z,Los Angeles Clippers,Indiana Pacers,matchbook,totals,Over,,225.5,-102,2026-12-21T01:34:53Z
+2026-12-21T01:34:55Z,0f149fbe9cee55717a879f879613bbc2,2026-12-21T03:10:00Z,Los Angeles Clippers,Indiana Pacers,matchbook,totals,Under,,225.5,-108,2026-12-21T01:34:53Z
+2026-12-21T01:34:55Z,0f149fbe9cee55717a879f879613bbc2,2026-12-21T03:10:00Z,Los Angeles Clippers,Indiana Pacers,pinnacle,spreads,Indiana Pacers,,-4.5,-112,2026-12-21T01:34:53Z
+2026-12-21T01:34:55Z,0f149fbe9cee55717a879f879613bbc2,2026-12-21T03:10:00Z,Los Angeles Clippers,Indiana Pacers,pinnacle,spreads,Los Angeles Clippers,,4.5,102,2026-12-21T01:34:53Z
+2026-12-21T01:34:55Z,0f149fbe9cee55717a879f879613bbc2,2026-12-21T03:10:00Z,Los Angeles Clippers,Indiana Pacers,pinnacle,totals,Over,,225.0,-113,2026-12-21T01:34:53Z
+2026-12-21T01:34:55Z,0f149fbe9cee55717a879f879613bbc2,2026-12-21T03:10:00Z,Los Angeles Clippers,Indiana Pacers,pinnacle,totals,Under,,225.0,100,2026-12-21T01:34:53Z
