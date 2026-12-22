@@ -11,17 +11,30 @@
    "tip_et": "7:00 PM",
    "line": {
     "spread": -1.5,
-    "total": 222.5,
-    "source": "ESPN"
+    "total": 221.5,
+    "source": "DK/FD",
+    "bet_spread_open": -1.5,
+    "bet_spread_now": -1.5,
+    "bet_spread_first_snap": "2026-12-22T19:54:35Z",
+    "bet_total_open": 221.5,
+    "bet_total_now": 221.5,
+    "bet_total_first_snap": "2026-12-22T19:54:35Z",
+    "sharp_spread_open": -1.0,
+    "sharp_spread_now": -1.0,
+    "sharp_spread_first_snap": "2026-12-22T19:54:35Z",
+    "sharp_total_open": 221.5,
+    "sharp_total_now": 221.5,
+    "sharp_total_first_snap": "2026-12-22T19:54:35Z",
+    "snapshots": 1
    },
    "projection": {
-    "margin": -0.9,
+    "margin": -0.8,
     "total": 227.7,
     "home_pts": 113.4,
-    "away_pts": 114.3,
+    "away_pts": 114.2,
     "parts": {
-     "players": -3.6,
-     "box": 8.2,
+     "players": -3.9,
+     "box": 7.9,
      "possessions": -4.8,
      "scores": -5.2
     }
@@ -37,8 +50,8 @@
      "ftr": 0.039,
      "3p": 0.026
     },
-    "apm_diff": -3.6,
-    "box_diff": 8.2
+    "apm_diff": -3.9,
+    "box_diff": 7.9
    },
    "form": {
     "home": {
@@ -87,12 +100,6 @@
    "injuries": {
     "home": [
      {
-      "player": "Will Riley",
-      "status": "Day-To-Day",
-      "mpg": 20.7,
-      "detail": "Toe Right Soreness"
-     },
-     {
       "player": "Tre Johnson",
       "status": "Day-To-Day",
       "mpg": 14.9,
@@ -123,13 +130,12 @@
    "notes": [
     "Raptors: Scottie Barnes (25 min) out",
     "Raptors: Jakob Poeltl (25 min) day-to-day",
-    "Our total is 5.2 over the line"
+    "Our total is 6.2 over the line"
    ],
    "call": {
-    "adj_margin": 0.1,
+    "adj_margin": 0.7,
     "adj_total": 226.7,
     "fatigue": [
-     "Wizards: Will Riley day-to-day",
      "Raptors without Scottie Barnes",
      "Raptors: Jakob Poeltl day-to-day"
     ],
@@ -137,11 +143,11 @@
      "side": "Toronto Raptors",
      "line": 1.5,
      "confidence": 2,
-     "why": "projection Wizards +0.1 vs line +1.5; recent margins favour our side; beating the line lately; against: fatigue/injuries work against our side; caution: Raptors without Scottie Barnes; caution: Raptors: Jakob Poeltl day-to-day"
+     "why": "projection Wizards +0.7 vs line +1.5; recent margins favour our side; beating the line lately; against: fatigue/injuries work against our side; caution: Raptors without Scottie Barnes; caution: Raptors: Jakob Poeltl day-to-day"
     },
     "total": {
      "side": "Over",
-     "line": 222.5,
+     "line": 221.5,
      "confidence": 1,
      "why": "adjusted total 226.7 (model 227.7); caution: Raptors without Scottie Barnes"
     }
@@ -157,17 +163,30 @@
    "tip_et": "8:00 PM",
    "line": {
     "spread": -1.5,
-    "total": 219.5,
-    "source": "ESPN"
+    "total": 218.5,
+    "source": "DK/FD",
+    "bet_spread_open": -1.5,
+    "bet_spread_now": -1.5,
+    "bet_spread_first_snap": "2026-12-22T19:54:35Z",
+    "bet_total_open": 218.5,
+    "bet_total_now": 218.5,
+    "bet_total_first_snap": "2026-12-22T19:54:35Z",
+    "sharp_spread_open": -1.5,
+    "sharp_spread_now": -1.5,
+    "sharp_spread_first_snap": "2026-12-22T19:54:35Z",
+    "sharp_total_open": 218.5,
+    "sharp_total_now": 218.5,
+    "sharp_total_first_snap": "2026-12-22T19:54:35Z",
+    "snapshots": 1
    },
    "projection": {
-    "margin": 0.7,
-    "total": 220.6,
-    "home_pts": 110.6,
-    "away_pts": 110.0,
+    "margin": -0.7,
+    "total": 220.5,
+    "home_pts": 109.9,
+    "away_pts": 110.6,
     "parts": {
-     "players": -4.0,
-     "box": 4.2,
+     "players": -4.4,
+     "box": 4.6,
      "possessions": 1.1,
      "scores": 1.3
     }
@@ -183,8 +202,8 @@
      "ftr": 0.03,
      "3p": -0.085
     },
-    "apm_diff": -4.0,
-    "box_diff": 4.2
+    "apm_diff": -4.4,
+    "box_diff": 4.6
    },
    "form": {
     "home": {
@@ -245,28 +264,37 @@
       "detail": "Ankle Left Sprain"
      }
     ],
-    "away": []
+    "away": [
+     {
+      "player": "John Collins",
+      "status": "Day-To-Day",
+      "mpg": 27.0,
+      "detail": "Hamstring"
+     }
+    ]
    },
    "notes": [
-    "Thunder: Ajay Mitchell (27 min) out"
+    "Thunder: Ajay Mitchell (27 min) out",
+    "Pistons: John Collins (27 min) day-to-day"
    ],
    "call": {
-    "adj_margin": -0.3,
-    "adj_total": 219.6,
+    "adj_margin": -1.2,
+    "adj_total": 219.5,
     "fatigue": [
-     "Thunder without Ajay Mitchell"
+     "Thunder without Ajay Mitchell",
+     "Pistons: John Collins day-to-day"
     ],
     "spread": {
      "side": "Detroit Pistons",
      "line": 1.5,
-     "confidence": 2,
-     "why": "projection Thunder -0.3 vs line +1.5; beating the line lately; note: fatigue/injury edge (not counted)"
+     "confidence": 1,
+     "why": "projection Thunder -1.2 vs line +1.5; beating the line lately; caution: Pistons: John Collins day-to-day"
     },
     "total": {
      "side": "Over",
-     "line": 219.5,
+     "line": 218.5,
      "confidence": 1,
-     "why": "adjusted total 219.6 (model 220.6); caution: Thunder without Ajay Mitchell"
+     "why": "adjusted total 219.5 (model 220.5); caution: Thunder without Ajay Mitchell"
     }
    }
   },
@@ -279,9 +307,22 @@
    "commence": "2026-12-23 03:30:00+00:00",
    "tip_et": "10:30 PM",
    "line": {
-    "spread": -3.5,
-    "total": 227.5,
-    "source": "ESPN"
+    "spread": -3.0,
+    "total": 227.0,
+    "source": "DK/FD",
+    "bet_spread_open": -3.0,
+    "bet_spread_now": -3.0,
+    "bet_spread_first_snap": "2026-12-22T19:54:35Z",
+    "bet_total_open": 227.0,
+    "bet_total_now": 227.0,
+    "bet_total_first_snap": "2026-12-22T19:54:35Z",
+    "sharp_spread_open": -3.0,
+    "sharp_spread_now": -3.0,
+    "sharp_spread_first_snap": "2026-12-22T19:54:35Z",
+    "sharp_total_open": 227.5,
+    "sharp_total_now": 227.5,
+    "sharp_total_first_snap": "2026-12-22T19:54:35Z",
+    "snapshots": 1
    },
    "projection": {
     "margin": 0.1,
@@ -410,8 +451,7 @@
    "notes": [
     "Warriors travelled 3,000 km",
     "Warriors: Stephen Curry (26 min) day-to-day",
-    "Mavericks 8-2 against the spread last 10",
-    "Our projection is 3.4 pts better for Mavericks than the line"
+    "Mavericks 8-2 against the spread last 10"
    ],
    "call": {
     "adj_margin": -0.4,
@@ -423,13 +463,13 @@
     ],
     "spread": {
      "side": "Dallas Mavericks",
-     "line": 3.5,
+     "line": 3.0,
      "confidence": 2,
-     "why": "projection Warriors -0.4 vs line +3.5; recent margins favour our side; beating the line lately; caution: Mavericks: Naji Marshall day-to-day"
+     "why": "projection Warriors -0.4 vs line +3.0; recent margins favour our side; beating the line lately; caution: Mavericks: Naji Marshall day-to-day"
     },
     "total": {
      "side": "Over",
-     "line": 227.5,
+     "line": 227.0,
      "confidence": 1,
      "why": "adjusted total 228.0 (model 228.0)"
     }
