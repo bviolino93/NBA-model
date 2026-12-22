@@ -6401,3 +6401,35 @@ snapshot_utc,event_id,commence_time,home_team,away_team,book,market,outcome,play
 2026-12-21T22:46:03Z,9536629c7d2edf902f2dd7eac0729c35,2026-12-22T03:40:00Z,Los Angeles Clippers,Denver Nuggets,pinnacle,spreads,Los Angeles Clippers,,11.0,-108,2026-12-21T22:45:57Z
 2026-12-21T22:46:03Z,9536629c7d2edf902f2dd7eac0729c35,2026-12-22T03:40:00Z,Los Angeles Clippers,Denver Nuggets,pinnacle,totals,Over,,232.0,-106,2026-12-21T22:45:57Z
 2026-12-21T22:46:03Z,9536629c7d2edf902f2dd7eac0729c35,2026-12-22T03:40:00Z,Los Angeles Clippers,Denver Nuggets,pinnacle,totals,Under,,232.0,-106,2026-12-21T22:45:57Z
+2026-12-22T03:31:51Z,9536629c7d2edf902f2dd7eac0729c35,2026-12-22T03:40:00Z,Los Angeles Clippers,Denver Nuggets,fanduel,spreads,Denver Nuggets,,-10.5,-110,2026-12-22T03:31:41Z
+2026-12-22T03:31:51Z,9536629c7d2edf902f2dd7eac0729c35,2026-12-22T03:40:00Z,Los Angeles Clippers,Denver Nuggets,fanduel,spreads,Los Angeles Clippers,,10.5,-110,2026-12-22T03:31:41Z
+2026-12-22T03:31:51Z,9536629c7d2edf902f2dd7eac0729c35,2026-12-22T03:40:00Z,Los Angeles Clippers,Denver Nuggets,fanduel,totals,Over,,230.5,-110,2026-12-22T03:31:41Z
+2026-12-22T03:31:51Z,9536629c7d2edf902f2dd7eac0729c35,2026-12-22T03:40:00Z,Los Angeles Clippers,Denver Nuggets,fanduel,totals,Under,,230.5,-110,2026-12-22T03:31:41Z
+2026-12-22T03:31:51Z,9536629c7d2edf902f2dd7eac0729c35,2026-12-22T03:40:00Z,Los Angeles Clippers,Denver Nuggets,draftkings,spreads,Denver Nuggets,,-10.5,-108,2026-12-22T03:31:21Z
+2026-12-22T03:31:51Z,9536629c7d2edf902f2dd7eac0729c35,2026-12-22T03:40:00Z,Los Angeles Clippers,Denver Nuggets,draftkings,spreads,Los Angeles Clippers,,10.5,-112,2026-12-22T03:31:21Z
+2026-12-22T03:31:51Z,9536629c7d2edf902f2dd7eac0729c35,2026-12-22T03:40:00Z,Los Angeles Clippers,Denver Nuggets,draftkings,totals,Over,,229.5,-112,2026-12-22T03:31:21Z
+2026-12-22T03:31:51Z,9536629c7d2edf902f2dd7eac0729c35,2026-12-22T03:40:00Z,Los Angeles Clippers,Denver Nuggets,draftkings,totals,Under,,229.5,-108,2026-12-22T03:31:21Z
+2026-12-22T03:31:51Z,9536629c7d2edf902f2dd7eac0729c35,2026-12-22T03:40:00Z,Los Angeles Clippers,Denver Nuggets,williamhill_us,spreads,Denver Nuggets,,-10.5,-108,2026-12-22T03:31:20Z
+2026-12-22T03:31:51Z,9536629c7d2edf902f2dd7eac0729c35,2026-12-22T03:40:00Z,Los Angeles Clippers,Denver Nuggets,williamhill_us,spreads,Los Angeles Clippers,,10.5,-110,2026-12-22T03:31:20Z
+2026-12-22T03:31:51Z,9536629c7d2edf902f2dd7eac0729c35,2026-12-22T03:40:00Z,Los Angeles Clippers,Denver Nuggets,williamhill_us,totals,Over,,230.5,-106,2026-12-22T03:31:20Z
+2026-12-22T03:31:51Z,9536629c7d2edf902f2dd7eac0729c35,2026-12-22T03:40:00Z,Los Angeles Clippers,Denver Nuggets,williamhill_us,totals,Under,,230.5,-114,2026-12-22T03:31:20Z
+2026-12-22T03:31:51Z,9536629c7d2edf902f2dd7eac0729c35,2026-12-22T03:40:00Z,Los Angeles Clippers,Denver Nuggets,matchbook,spreads,Denver Nuggets,,-10.0,-109,2026-12-22T03:31:48Z
+2026-12-22T03:31:51Z,9536629c7d2edf902f2dd7eac0729c35,2026-12-22T03:40:00Z,Los Angeles Clippers,Denver Nuggets,matchbook,spreads,Los Angeles Clippers,,10.0,-102,2026-12-22T03:31:48Z
+2026-12-22T03:31:51Z,9536629c7d2edf902f2dd7eac0729c35,2026-12-22T03:40:00Z,Los Angeles Clippers,Denver Nuggets,matchbook,totals,Over,,230.5,-105,2026-12-22T03:31:48Z
+2026-12-22T03:31:51Z,9536629c7d2edf902f2dd7eac0729c35,2026-12-22T03:40:00Z,Los Angeles Clippers,Denver Nuggets,matchbook,totals,Under,,230.5,100,2026-12-22T03:31:48Z
+2026-12-22T03:31:51Z,9536629c7d2edf902f2dd7eac0729c35,2026-12-22T03:40:00Z,Los Angeles Clippers,Denver Nuggets,betmgm,spreads,Denver Nuggets,,-10.5,-108,2026-12-22T03:27:55Z
+2026-12-22T03:31:51Z,9536629c7d2edf902f2dd7eac0729c35,2026-12-22T03:40:00Z,Los Angeles Clippers,Denver Nuggets,betmgm,spreads,Los Angeles Clippers,,10.5,-110,2026-12-22T03:27:55Z
+2026-12-22T03:31:51Z,9536629c7d2edf902f2dd7eac0729c35,2026-12-22T03:40:00Z,Los Angeles Clippers,Denver Nuggets,betmgm,totals,Over,,230.5,-108,2026-12-22T03:27:55Z
+2026-12-22T03:31:51Z,9536629c7d2edf902f2dd7eac0729c35,2026-12-22T03:40:00Z,Los Angeles Clippers,Denver Nuggets,betmgm,totals,Under,,230.5,-110,2026-12-22T03:27:55Z
+2026-12-22T03:31:51Z,9536629c7d2edf902f2dd7eac0729c35,2026-12-22T03:40:00Z,Los Angeles Clippers,Denver Nuggets,lowvig,spreads,Denver Nuggets,,-10.5,-106,2026-12-22T03:31:21Z
+2026-12-22T03:31:51Z,9536629c7d2edf902f2dd7eac0729c35,2026-12-22T03:40:00Z,Los Angeles Clippers,Denver Nuggets,lowvig,spreads,Los Angeles Clippers,,10.5,-106,2026-12-22T03:31:21Z
+2026-12-22T03:31:51Z,9536629c7d2edf902f2dd7eac0729c35,2026-12-22T03:40:00Z,Los Angeles Clippers,Denver Nuggets,lowvig,totals,Over,,230.5,-107,2026-12-22T03:31:21Z
+2026-12-22T03:31:51Z,9536629c7d2edf902f2dd7eac0729c35,2026-12-22T03:40:00Z,Los Angeles Clippers,Denver Nuggets,lowvig,totals,Under,,230.5,-107,2026-12-22T03:31:21Z
+2026-12-22T03:31:51Z,9536629c7d2edf902f2dd7eac0729c35,2026-12-22T03:40:00Z,Los Angeles Clippers,Denver Nuggets,betonlineag,spreads,Denver Nuggets,,-10.5,-110,2026-12-22T03:31:13Z
+2026-12-22T03:31:51Z,9536629c7d2edf902f2dd7eac0729c35,2026-12-22T03:40:00Z,Los Angeles Clippers,Denver Nuggets,betonlineag,spreads,Los Angeles Clippers,,10.5,-110,2026-12-22T03:31:13Z
+2026-12-22T03:31:51Z,9536629c7d2edf902f2dd7eac0729c35,2026-12-22T03:40:00Z,Los Angeles Clippers,Denver Nuggets,betonlineag,totals,Over,,230.5,-110,2026-12-22T03:31:13Z
+2026-12-22T03:31:51Z,9536629c7d2edf902f2dd7eac0729c35,2026-12-22T03:40:00Z,Los Angeles Clippers,Denver Nuggets,betonlineag,totals,Under,,230.5,-110,2026-12-22T03:31:13Z
+2026-12-22T03:31:51Z,9536629c7d2edf902f2dd7eac0729c35,2026-12-22T03:40:00Z,Los Angeles Clippers,Denver Nuggets,pinnacle,spreads,Denver Nuggets,,-10.0,-105,2026-12-22T03:31:40Z
+2026-12-22T03:31:51Z,9536629c7d2edf902f2dd7eac0729c35,2026-12-22T03:40:00Z,Los Angeles Clippers,Denver Nuggets,pinnacle,spreads,Los Angeles Clippers,,10.0,-105,2026-12-22T03:31:40Z
+2026-12-22T03:31:51Z,9536629c7d2edf902f2dd7eac0729c35,2026-12-22T03:40:00Z,Los Angeles Clippers,Denver Nuggets,pinnacle,totals,Over,,231.0,-112,2026-12-22T03:31:40Z
+2026-12-22T03:31:51Z,9536629c7d2edf902f2dd7eac0729c35,2026-12-22T03:40:00Z,Los Angeles Clippers,Denver Nuggets,pinnacle,totals,Under,,231.0,-101,2026-12-22T03:31:40Z
