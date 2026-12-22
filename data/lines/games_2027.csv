@@ -115563,3 +115563,907 @@ snapshot_utc,event_id,commence_time,home_team,away_team,book,market,outcome,play
 2026-12-21T21:39:36Z,9536629c7d2edf902f2dd7eac0729c35,2026-12-22T03:40:00Z,Los Angeles Clippers,Denver Nuggets,pinnacle,spreads,Los Angeles Clippers,,11.0,-108,2026-12-21T21:39:35Z
 2026-12-21T21:39:36Z,9536629c7d2edf902f2dd7eac0729c35,2026-12-22T03:40:00Z,Los Angeles Clippers,Denver Nuggets,pinnacle,totals,Over,,232.0,-108,2026-12-21T21:39:35Z
 2026-12-21T21:39:36Z,9536629c7d2edf902f2dd7eac0729c35,2026-12-22T03:40:00Z,Los Angeles Clippers,Denver Nuggets,pinnacle,totals,Under,,232.0,-104,2026-12-21T21:39:35Z
+2026-12-22T01:00:11Z,5a32e711737a0a8e2e2e1882a3d375b9,2026-12-22T01:10:00Z,New Orleans Pelicans,Memphis Grizzlies,fanduel,h2h,Memphis Grizzlies,,,-166,2026-12-22T00:59:52Z
+2026-12-22T01:00:11Z,5a32e711737a0a8e2e2e1882a3d375b9,2026-12-22T01:10:00Z,New Orleans Pelicans,Memphis Grizzlies,fanduel,h2h,New Orleans Pelicans,,,140,2026-12-22T00:59:52Z
+2026-12-22T01:00:11Z,5a32e711737a0a8e2e2e1882a3d375b9,2026-12-22T01:10:00Z,New Orleans Pelicans,Memphis Grizzlies,fanduel,spreads,Memphis Grizzlies,,-4.5,-106,2026-12-22T00:59:52Z
+2026-12-22T01:00:11Z,5a32e711737a0a8e2e2e1882a3d375b9,2026-12-22T01:10:00Z,New Orleans Pelicans,Memphis Grizzlies,fanduel,spreads,New Orleans Pelicans,,4.5,-114,2026-12-22T00:59:52Z
+2026-12-22T01:00:11Z,5a32e711737a0a8e2e2e1882a3d375b9,2026-12-22T01:10:00Z,New Orleans Pelicans,Memphis Grizzlies,fanduel,totals,Over,,230.5,-104,2026-12-22T00:59:52Z
+2026-12-22T01:00:11Z,5a32e711737a0a8e2e2e1882a3d375b9,2026-12-22T01:10:00Z,New Orleans Pelicans,Memphis Grizzlies,fanduel,totals,Under,,230.5,-118,2026-12-22T00:59:52Z
+2026-12-22T01:00:11Z,5a32e711737a0a8e2e2e1882a3d375b9,2026-12-22T01:10:00Z,New Orleans Pelicans,Memphis Grizzlies,betfair_ex_eu,h2h,Memphis Grizzlies,,,-159,2026-12-22T01:00:09Z
+2026-12-22T01:00:11Z,5a32e711737a0a8e2e2e1882a3d375b9,2026-12-22T01:10:00Z,New Orleans Pelicans,Memphis Grizzlies,betfair_ex_eu,h2h,New Orleans Pelicans,,,156,2026-12-22T01:00:09Z
+2026-12-22T01:00:11Z,5a32e711737a0a8e2e2e1882a3d375b9,2026-12-22T01:10:00Z,New Orleans Pelicans,Memphis Grizzlies,betfair_ex_eu,h2h_lay,Memphis Grizzlies,,,-156,2026-12-22T01:00:09Z
+2026-12-22T01:00:11Z,5a32e711737a0a8e2e2e1882a3d375b9,2026-12-22T01:10:00Z,New Orleans Pelicans,Memphis Grizzlies,betfair_ex_eu,h2h_lay,New Orleans Pelicans,,,160,2026-12-22T01:00:09Z
+2026-12-22T01:00:11Z,5a32e711737a0a8e2e2e1882a3d375b9,2026-12-22T01:10:00Z,New Orleans Pelicans,Memphis Grizzlies,sport888,h2h,Memphis Grizzlies,,,-188,2026-12-22T00:59:33Z
+2026-12-22T01:00:11Z,5a32e711737a0a8e2e2e1882a3d375b9,2026-12-22T01:10:00Z,New Orleans Pelicans,Memphis Grizzlies,sport888,h2h,New Orleans Pelicans,,,150,2026-12-22T00:59:33Z
+2026-12-22T01:00:11Z,5a32e711737a0a8e2e2e1882a3d375b9,2026-12-22T01:10:00Z,New Orleans Pelicans,Memphis Grizzlies,sport888,spreads,Memphis Grizzlies,,-3.5,-110,2026-12-22T00:59:33Z
+2026-12-22T01:00:11Z,5a32e711737a0a8e2e2e1882a3d375b9,2026-12-22T01:10:00Z,New Orleans Pelicans,Memphis Grizzlies,sport888,spreads,New Orleans Pelicans,,3.5,-110,2026-12-22T00:59:33Z
+2026-12-22T01:00:11Z,5a32e711737a0a8e2e2e1882a3d375b9,2026-12-22T01:10:00Z,New Orleans Pelicans,Memphis Grizzlies,sport888,totals,Over,,229.5,-110,2026-12-22T00:59:33Z
+2026-12-22T01:00:11Z,5a32e711737a0a8e2e2e1882a3d375b9,2026-12-22T01:10:00Z,New Orleans Pelicans,Memphis Grizzlies,sport888,totals,Under,,229.5,-110,2026-12-22T00:59:33Z
+2026-12-22T01:00:11Z,5a32e711737a0a8e2e2e1882a3d375b9,2026-12-22T01:10:00Z,New Orleans Pelicans,Memphis Grizzlies,unibet_fr,h2h,Memphis Grizzlies,,,-189,2026-12-22T00:59:07Z
+2026-12-22T01:00:11Z,5a32e711737a0a8e2e2e1882a3d375b9,2026-12-22T01:10:00Z,New Orleans Pelicans,Memphis Grizzlies,unibet_fr,h2h,New Orleans Pelicans,,,130,2026-12-22T00:59:07Z
+2026-12-22T01:00:11Z,5a32e711737a0a8e2e2e1882a3d375b9,2026-12-22T01:10:00Z,New Orleans Pelicans,Memphis Grizzlies,fanatics,h2h,Memphis Grizzlies,,,-180,2026-12-22T00:59:53Z
+2026-12-22T01:00:11Z,5a32e711737a0a8e2e2e1882a3d375b9,2026-12-22T01:10:00Z,New Orleans Pelicans,Memphis Grizzlies,fanatics,h2h,New Orleans Pelicans,,,150,2026-12-22T00:59:53Z
+2026-12-22T01:00:11Z,5a32e711737a0a8e2e2e1882a3d375b9,2026-12-22T01:10:00Z,New Orleans Pelicans,Memphis Grizzlies,fanatics,spreads,Memphis Grizzlies,,-4.5,-110,2026-12-22T00:59:53Z
+2026-12-22T01:00:11Z,5a32e711737a0a8e2e2e1882a3d375b9,2026-12-22T01:10:00Z,New Orleans Pelicans,Memphis Grizzlies,fanatics,spreads,New Orleans Pelicans,,4.5,-110,2026-12-22T00:59:53Z
+2026-12-22T01:00:11Z,5a32e711737a0a8e2e2e1882a3d375b9,2026-12-22T01:10:00Z,New Orleans Pelicans,Memphis Grizzlies,fanatics,totals,Over,,229.0,-110,2026-12-22T00:59:53Z
+2026-12-22T01:00:11Z,5a32e711737a0a8e2e2e1882a3d375b9,2026-12-22T01:10:00Z,New Orleans Pelicans,Memphis Grizzlies,fanatics,totals,Under,,229.0,-110,2026-12-22T00:59:53Z
+2026-12-22T01:00:11Z,5a32e711737a0a8e2e2e1882a3d375b9,2026-12-22T01:10:00Z,New Orleans Pelicans,Memphis Grizzlies,codere_it,h2h,Memphis Grizzlies,,,-169,2026-12-22T00:59:53Z
+2026-12-22T01:00:11Z,5a32e711737a0a8e2e2e1882a3d375b9,2026-12-22T01:10:00Z,New Orleans Pelicans,Memphis Grizzlies,codere_it,h2h,New Orleans Pelicans,,,138,2026-12-22T00:59:53Z
+2026-12-22T01:00:11Z,5a32e711737a0a8e2e2e1882a3d375b9,2026-12-22T01:10:00Z,New Orleans Pelicans,Memphis Grizzlies,codere_it,totals,Over,,229.5,-116,2026-12-22T00:59:53Z
+2026-12-22T01:00:11Z,5a32e711737a0a8e2e2e1882a3d375b9,2026-12-22T01:10:00Z,New Orleans Pelicans,Memphis Grizzlies,codere_it,totals,Under,,229.5,-114,2026-12-22T00:59:53Z
+2026-12-22T01:00:11Z,5a32e711737a0a8e2e2e1882a3d375b9,2026-12-22T01:10:00Z,New Orleans Pelicans,Memphis Grizzlies,betclic_fr,h2h,Memphis Grizzlies,,,-182,2026-12-22T01:00:04Z
+2026-12-22T01:00:11Z,5a32e711737a0a8e2e2e1882a3d375b9,2026-12-22T01:10:00Z,New Orleans Pelicans,Memphis Grizzlies,betclic_fr,h2h,New Orleans Pelicans,,,130,2026-12-22T01:00:04Z
+2026-12-22T01:00:11Z,5a32e711737a0a8e2e2e1882a3d375b9,2026-12-22T01:10:00Z,New Orleans Pelicans,Memphis Grizzlies,williamhill,h2h,Memphis Grizzlies,,,-188,2026-12-22T00:59:16Z
+2026-12-22T01:00:11Z,5a32e711737a0a8e2e2e1882a3d375b9,2026-12-22T01:10:00Z,New Orleans Pelicans,Memphis Grizzlies,williamhill,h2h,New Orleans Pelicans,,,150,2026-12-22T00:59:16Z
+2026-12-22T01:00:11Z,5a32e711737a0a8e2e2e1882a3d375b9,2026-12-22T01:10:00Z,New Orleans Pelicans,Memphis Grizzlies,williamhill,spreads,Memphis Grizzlies,,-3.5,-110,2026-12-22T00:59:16Z
+2026-12-22T01:00:11Z,5a32e711737a0a8e2e2e1882a3d375b9,2026-12-22T01:10:00Z,New Orleans Pelicans,Memphis Grizzlies,williamhill,spreads,New Orleans Pelicans,,3.5,-110,2026-12-22T00:59:16Z
+2026-12-22T01:00:11Z,5a32e711737a0a8e2e2e1882a3d375b9,2026-12-22T01:10:00Z,New Orleans Pelicans,Memphis Grizzlies,williamhill,totals,Over,,229.5,-110,2026-12-22T00:59:16Z
+2026-12-22T01:00:11Z,5a32e711737a0a8e2e2e1882a3d375b9,2026-12-22T01:10:00Z,New Orleans Pelicans,Memphis Grizzlies,williamhill,totals,Under,,229.5,-110,2026-12-22T00:59:16Z
+2026-12-22T01:00:11Z,5a32e711737a0a8e2e2e1882a3d375b9,2026-12-22T01:10:00Z,New Orleans Pelicans,Memphis Grizzlies,mybookieag,h2h,Memphis Grizzlies,,,-166,2026-12-22T01:00:01Z
+2026-12-22T01:00:11Z,5a32e711737a0a8e2e2e1882a3d375b9,2026-12-22T01:10:00Z,New Orleans Pelicans,Memphis Grizzlies,mybookieag,h2h,New Orleans Pelicans,,,140,2026-12-22T01:00:01Z
+2026-12-22T01:00:11Z,5a32e711737a0a8e2e2e1882a3d375b9,2026-12-22T01:10:00Z,New Orleans Pelicans,Memphis Grizzlies,mybookieag,spreads,Memphis Grizzlies,,-4.0,-110,2026-12-22T01:00:01Z
+2026-12-22T01:00:11Z,5a32e711737a0a8e2e2e1882a3d375b9,2026-12-22T01:10:00Z,New Orleans Pelicans,Memphis Grizzlies,mybookieag,spreads,New Orleans Pelicans,,4.0,-110,2026-12-22T01:00:01Z
+2026-12-22T01:00:11Z,5a32e711737a0a8e2e2e1882a3d375b9,2026-12-22T01:10:00Z,New Orleans Pelicans,Memphis Grizzlies,mybookieag,totals,Over,,229.5,-110,2026-12-22T01:00:01Z
+2026-12-22T01:00:11Z,5a32e711737a0a8e2e2e1882a3d375b9,2026-12-22T01:10:00Z,New Orleans Pelicans,Memphis Grizzlies,mybookieag,totals,Under,,229.5,-110,2026-12-22T01:00:01Z
+2026-12-22T01:00:11Z,5a32e711737a0a8e2e2e1882a3d375b9,2026-12-22T01:10:00Z,New Orleans Pelicans,Memphis Grizzlies,unibet_se,h2h,Memphis Grizzlies,,,-175,2026-12-22T00:59:53Z
+2026-12-22T01:00:11Z,5a32e711737a0a8e2e2e1882a3d375b9,2026-12-22T01:10:00Z,New Orleans Pelicans,Memphis Grizzlies,unibet_se,h2h,New Orleans Pelicans,,,150,2026-12-22T00:59:53Z
+2026-12-22T01:00:11Z,5a32e711737a0a8e2e2e1882a3d375b9,2026-12-22T01:10:00Z,New Orleans Pelicans,Memphis Grizzlies,unibet_se,spreads,Memphis Grizzlies,,-3.5,-118,2026-12-22T00:59:53Z
+2026-12-22T01:00:11Z,5a32e711737a0a8e2e2e1882a3d375b9,2026-12-22T01:10:00Z,New Orleans Pelicans,Memphis Grizzlies,unibet_se,spreads,New Orleans Pelicans,,3.5,-105,2026-12-22T00:59:53Z
+2026-12-22T01:00:11Z,5a32e711737a0a8e2e2e1882a3d375b9,2026-12-22T01:10:00Z,New Orleans Pelicans,Memphis Grizzlies,leovegas_se,h2h,Memphis Grizzlies,,,-186,2026-12-22T00:59:54Z
+2026-12-22T01:00:11Z,5a32e711737a0a8e2e2e1882a3d375b9,2026-12-22T01:10:00Z,New Orleans Pelicans,Memphis Grizzlies,leovegas_se,h2h,New Orleans Pelicans,,,145,2026-12-22T00:59:54Z
+2026-12-22T01:00:11Z,5a32e711737a0a8e2e2e1882a3d375b9,2026-12-22T01:10:00Z,New Orleans Pelicans,Memphis Grizzlies,leovegas_se,spreads,Memphis Grizzlies,,-3.5,-120,2026-12-22T00:59:54Z
+2026-12-22T01:00:11Z,5a32e711737a0a8e2e2e1882a3d375b9,2026-12-22T01:10:00Z,New Orleans Pelicans,Memphis Grizzlies,leovegas_se,spreads,New Orleans Pelicans,,3.5,-107,2026-12-22T00:59:54Z
+2026-12-22T01:00:11Z,5a32e711737a0a8e2e2e1882a3d375b9,2026-12-22T01:10:00Z,New Orleans Pelicans,Memphis Grizzlies,unibet_nl,h2h,Memphis Grizzlies,,,-175,2026-12-22T00:59:56Z
+2026-12-22T01:00:11Z,5a32e711737a0a8e2e2e1882a3d375b9,2026-12-22T01:10:00Z,New Orleans Pelicans,Memphis Grizzlies,unibet_nl,h2h,New Orleans Pelicans,,,150,2026-12-22T00:59:56Z
+2026-12-22T01:00:11Z,5a32e711737a0a8e2e2e1882a3d375b9,2026-12-22T01:10:00Z,New Orleans Pelicans,Memphis Grizzlies,unibet_nl,spreads,Memphis Grizzlies,,-3.5,-118,2026-12-22T00:59:56Z
+2026-12-22T01:00:11Z,5a32e711737a0a8e2e2e1882a3d375b9,2026-12-22T01:10:00Z,New Orleans Pelicans,Memphis Grizzlies,unibet_nl,spreads,New Orleans Pelicans,,3.5,-105,2026-12-22T00:59:56Z
+2026-12-22T01:00:11Z,5a32e711737a0a8e2e2e1882a3d375b9,2026-12-22T01:10:00Z,New Orleans Pelicans,Memphis Grizzlies,unibet_nl,totals,Over,,229.5,-107,2026-12-22T00:59:56Z
+2026-12-22T01:00:11Z,5a32e711737a0a8e2e2e1882a3d375b9,2026-12-22T01:10:00Z,New Orleans Pelicans,Memphis Grizzlies,unibet_nl,totals,Under,,229.5,-115,2026-12-22T00:59:56Z
+2026-12-22T01:00:11Z,5a32e711737a0a8e2e2e1882a3d375b9,2026-12-22T01:10:00Z,New Orleans Pelicans,Memphis Grizzlies,betrivers,h2h,Memphis Grizzlies,,,-180,2026-12-22T00:59:52Z
+2026-12-22T01:00:11Z,5a32e711737a0a8e2e2e1882a3d375b9,2026-12-22T01:10:00Z,New Orleans Pelicans,Memphis Grizzlies,betrivers,h2h,New Orleans Pelicans,,,148,2026-12-22T00:59:52Z
+2026-12-22T01:00:11Z,5a32e711737a0a8e2e2e1882a3d375b9,2026-12-22T01:10:00Z,New Orleans Pelicans,Memphis Grizzlies,betrivers,spreads,Memphis Grizzlies,,-3.5,-118,2026-12-22T00:59:52Z
+2026-12-22T01:00:11Z,5a32e711737a0a8e2e2e1882a3d375b9,2026-12-22T01:10:00Z,New Orleans Pelicans,Memphis Grizzlies,betrivers,spreads,New Orleans Pelicans,,3.5,-105,2026-12-22T00:59:52Z
+2026-12-22T01:00:11Z,5a32e711737a0a8e2e2e1882a3d375b9,2026-12-22T01:10:00Z,New Orleans Pelicans,Memphis Grizzlies,betrivers,totals,Over,,229.5,-107,2026-12-22T00:59:52Z
+2026-12-22T01:00:11Z,5a32e711737a0a8e2e2e1882a3d375b9,2026-12-22T01:10:00Z,New Orleans Pelicans,Memphis Grizzlies,betrivers,totals,Under,,229.5,-115,2026-12-22T00:59:52Z
+2026-12-22T01:00:11Z,5a32e711737a0a8e2e2e1882a3d375b9,2026-12-22T01:10:00Z,New Orleans Pelicans,Memphis Grizzlies,pmu_fr,h2h,Memphis Grizzlies,,,-210,2026-12-22T00:59:33Z
+2026-12-22T01:00:11Z,5a32e711737a0a8e2e2e1882a3d375b9,2026-12-22T01:10:00Z,New Orleans Pelicans,Memphis Grizzlies,pmu_fr,h2h,New Orleans Pelicans,,,135,2026-12-22T00:59:33Z
+2026-12-22T01:00:11Z,5a32e711737a0a8e2e2e1882a3d375b9,2026-12-22T01:10:00Z,New Orleans Pelicans,Memphis Grizzlies,pmu_fr,totals,Over,,229.5,-134,2026-12-22T00:59:33Z
+2026-12-22T01:00:11Z,5a32e711737a0a8e2e2e1882a3d375b9,2026-12-22T01:10:00Z,New Orleans Pelicans,Memphis Grizzlies,pmu_fr,totals,Under,,229.5,-148,2026-12-22T00:59:33Z
+2026-12-22T01:00:11Z,5a32e711737a0a8e2e2e1882a3d375b9,2026-12-22T01:10:00Z,New Orleans Pelicans,Memphis Grizzlies,nordicbet,h2h,Memphis Grizzlies,,,-172,2026-12-22T00:59:27Z
+2026-12-22T01:00:11Z,5a32e711737a0a8e2e2e1882a3d375b9,2026-12-22T01:10:00Z,New Orleans Pelicans,Memphis Grizzlies,nordicbet,h2h,New Orleans Pelicans,,,133,2026-12-22T00:59:27Z
+2026-12-22T01:00:11Z,5a32e711737a0a8e2e2e1882a3d375b9,2026-12-22T01:10:00Z,New Orleans Pelicans,Memphis Grizzlies,nordicbet,spreads,Memphis Grizzlies,,-3.5,-120,2026-12-22T00:59:27Z
+2026-12-22T01:00:11Z,5a32e711737a0a8e2e2e1882a3d375b9,2026-12-22T01:10:00Z,New Orleans Pelicans,Memphis Grizzlies,nordicbet,spreads,New Orleans Pelicans,,3.5,-108,2026-12-22T00:59:27Z
+2026-12-22T01:00:11Z,5a32e711737a0a8e2e2e1882a3d375b9,2026-12-22T01:10:00Z,New Orleans Pelicans,Memphis Grizzlies,nordicbet,totals,Over,,229.5,-116,2026-12-22T00:59:27Z
+2026-12-22T01:00:11Z,5a32e711737a0a8e2e2e1882a3d375b9,2026-12-22T01:10:00Z,New Orleans Pelicans,Memphis Grizzlies,nordicbet,totals,Under,,229.5,-111,2026-12-22T00:59:27Z
+2026-12-22T01:00:11Z,5a32e711737a0a8e2e2e1882a3d375b9,2026-12-22T01:10:00Z,New Orleans Pelicans,Memphis Grizzlies,coolbet,h2h,Memphis Grizzlies,,,-175,2026-12-22T01:00:07Z
+2026-12-22T01:00:11Z,5a32e711737a0a8e2e2e1882a3d375b9,2026-12-22T01:10:00Z,New Orleans Pelicans,Memphis Grizzlies,coolbet,h2h,New Orleans Pelicans,,,148,2026-12-22T01:00:07Z
+2026-12-22T01:00:11Z,5a32e711737a0a8e2e2e1882a3d375b9,2026-12-22T01:10:00Z,New Orleans Pelicans,Memphis Grizzlies,coolbet,spreads,Memphis Grizzlies,,-4.0,-110,2026-12-22T01:00:07Z
+2026-12-22T01:00:11Z,5a32e711737a0a8e2e2e1882a3d375b9,2026-12-22T01:10:00Z,New Orleans Pelicans,Memphis Grizzlies,coolbet,spreads,New Orleans Pelicans,,4.0,-108,2026-12-22T01:00:07Z
+2026-12-22T01:00:11Z,5a32e711737a0a8e2e2e1882a3d375b9,2026-12-22T01:10:00Z,New Orleans Pelicans,Memphis Grizzlies,coolbet,totals,Over,,229.5,-108,2026-12-22T01:00:07Z
+2026-12-22T01:00:11Z,5a32e711737a0a8e2e2e1882a3d375b9,2026-12-22T01:10:00Z,New Orleans Pelicans,Memphis Grizzlies,coolbet,totals,Under,,229.5,-110,2026-12-22T01:00:07Z
+2026-12-22T01:00:11Z,5a32e711737a0a8e2e2e1882a3d375b9,2026-12-22T01:10:00Z,New Orleans Pelicans,Memphis Grizzlies,betsson,h2h,Memphis Grizzlies,,,-172,2026-12-22T00:58:38Z
+2026-12-22T01:00:11Z,5a32e711737a0a8e2e2e1882a3d375b9,2026-12-22T01:10:00Z,New Orleans Pelicans,Memphis Grizzlies,betsson,h2h,New Orleans Pelicans,,,133,2026-12-22T00:58:38Z
+2026-12-22T01:00:11Z,5a32e711737a0a8e2e2e1882a3d375b9,2026-12-22T01:10:00Z,New Orleans Pelicans,Memphis Grizzlies,betsson,spreads,Memphis Grizzlies,,-3.5,-120,2026-12-22T00:58:38Z
+2026-12-22T01:00:11Z,5a32e711737a0a8e2e2e1882a3d375b9,2026-12-22T01:10:00Z,New Orleans Pelicans,Memphis Grizzlies,betsson,spreads,New Orleans Pelicans,,3.5,-108,2026-12-22T00:58:38Z
+2026-12-22T01:00:11Z,5a32e711737a0a8e2e2e1882a3d375b9,2026-12-22T01:10:00Z,New Orleans Pelicans,Memphis Grizzlies,betsson,totals,Over,,229.5,-116,2026-12-22T00:58:38Z
+2026-12-22T01:00:11Z,5a32e711737a0a8e2e2e1882a3d375b9,2026-12-22T01:10:00Z,New Orleans Pelicans,Memphis Grizzlies,betsson,totals,Under,,229.5,-111,2026-12-22T00:58:38Z
+2026-12-22T01:00:11Z,5a32e711737a0a8e2e2e1882a3d375b9,2026-12-22T01:10:00Z,New Orleans Pelicans,Memphis Grizzlies,draftkings,h2h,Memphis Grizzlies,,,-169,2026-12-22T00:59:06Z
+2026-12-22T01:00:11Z,5a32e711737a0a8e2e2e1882a3d375b9,2026-12-22T01:10:00Z,New Orleans Pelicans,Memphis Grizzlies,draftkings,h2h,New Orleans Pelicans,,,142,2026-12-22T00:59:06Z
+2026-12-22T01:00:11Z,5a32e711737a0a8e2e2e1882a3d375b9,2026-12-22T01:10:00Z,New Orleans Pelicans,Memphis Grizzlies,draftkings,spreads,Memphis Grizzlies,,-3.5,-115,2026-12-22T00:59:06Z
+2026-12-22T01:00:11Z,5a32e711737a0a8e2e2e1882a3d375b9,2026-12-22T01:10:00Z,New Orleans Pelicans,Memphis Grizzlies,draftkings,spreads,New Orleans Pelicans,,3.5,-105,2026-12-22T00:59:06Z
+2026-12-22T01:00:11Z,5a32e711737a0a8e2e2e1882a3d375b9,2026-12-22T01:10:00Z,New Orleans Pelicans,Memphis Grizzlies,draftkings,totals,Over,,230.5,-108,2026-12-22T00:59:06Z
+2026-12-22T01:00:11Z,5a32e711737a0a8e2e2e1882a3d375b9,2026-12-22T01:10:00Z,New Orleans Pelicans,Memphis Grizzlies,draftkings,totals,Under,,230.5,-112,2026-12-22T00:59:06Z
+2026-12-22T01:00:11Z,5a32e711737a0a8e2e2e1882a3d375b9,2026-12-22T01:10:00Z,New Orleans Pelicans,Memphis Grizzlies,onexbet,h2h,Memphis Grizzlies,,,-173,2026-12-22T00:50:37Z
+2026-12-22T01:00:11Z,5a32e711737a0a8e2e2e1882a3d375b9,2026-12-22T01:10:00Z,New Orleans Pelicans,Memphis Grizzlies,onexbet,h2h,New Orleans Pelicans,,,148,2026-12-22T00:50:37Z
+2026-12-22T01:00:11Z,5a32e711737a0a8e2e2e1882a3d375b9,2026-12-22T01:10:00Z,New Orleans Pelicans,Memphis Grizzlies,winamax_de,h2h,Memphis Grizzlies,,,-167,2026-12-22T00:59:26Z
+2026-12-22T01:00:11Z,5a32e711737a0a8e2e2e1882a3d375b9,2026-12-22T01:10:00Z,New Orleans Pelicans,Memphis Grizzlies,winamax_de,h2h,New Orleans Pelicans,,,140,2026-12-22T00:59:26Z
+2026-12-22T01:00:11Z,5a32e711737a0a8e2e2e1882a3d375b9,2026-12-22T01:10:00Z,New Orleans Pelicans,Memphis Grizzlies,winamax_fr,h2h,Memphis Grizzlies,,,-172,2026-12-22T00:59:44Z
+2026-12-22T01:00:11Z,5a32e711737a0a8e2e2e1882a3d375b9,2026-12-22T01:10:00Z,New Orleans Pelicans,Memphis Grizzlies,winamax_fr,h2h,New Orleans Pelicans,,,125,2026-12-22T00:59:44Z
+2026-12-22T01:00:11Z,5a32e711737a0a8e2e2e1882a3d375b9,2026-12-22T01:10:00Z,New Orleans Pelicans,Memphis Grizzlies,williamhill_us,h2h,Memphis Grizzlies,,,-170,2026-12-22T00:59:53Z
+2026-12-22T01:00:11Z,5a32e711737a0a8e2e2e1882a3d375b9,2026-12-22T01:10:00Z,New Orleans Pelicans,Memphis Grizzlies,williamhill_us,h2h,New Orleans Pelicans,,,142,2026-12-22T00:59:53Z
+2026-12-22T01:00:11Z,5a32e711737a0a8e2e2e1882a3d375b9,2026-12-22T01:10:00Z,New Orleans Pelicans,Memphis Grizzlies,williamhill_us,spreads,Memphis Grizzlies,,-4.0,-107,2026-12-22T00:59:53Z
+2026-12-22T01:00:11Z,5a32e711737a0a8e2e2e1882a3d375b9,2026-12-22T01:10:00Z,New Orleans Pelicans,Memphis Grizzlies,williamhill_us,spreads,New Orleans Pelicans,,4.0,-111,2026-12-22T00:59:53Z
+2026-12-22T01:00:11Z,5a32e711737a0a8e2e2e1882a3d375b9,2026-12-22T01:10:00Z,New Orleans Pelicans,Memphis Grizzlies,williamhill_us,totals,Over,,230.5,-108,2026-12-22T00:59:53Z
+2026-12-22T01:00:11Z,5a32e711737a0a8e2e2e1882a3d375b9,2026-12-22T01:10:00Z,New Orleans Pelicans,Memphis Grizzlies,williamhill_us,totals,Under,,230.5,-112,2026-12-22T00:59:53Z
+2026-12-22T01:00:11Z,5a32e711737a0a8e2e2e1882a3d375b9,2026-12-22T01:10:00Z,New Orleans Pelicans,Memphis Grizzlies,matchbook,h2h,Memphis Grizzlies,,,-161,2026-12-22T01:00:11Z
+2026-12-22T01:00:11Z,5a32e711737a0a8e2e2e1882a3d375b9,2026-12-22T01:10:00Z,New Orleans Pelicans,Memphis Grizzlies,matchbook,h2h,New Orleans Pelicans,,,158,2026-12-22T01:00:11Z
+2026-12-22T01:00:11Z,5a32e711737a0a8e2e2e1882a3d375b9,2026-12-22T01:10:00Z,New Orleans Pelicans,Memphis Grizzlies,matchbook,h2h_lay,Memphis Grizzlies,,,-156,2026-12-22T01:00:11Z
+2026-12-22T01:00:11Z,5a32e711737a0a8e2e2e1882a3d375b9,2026-12-22T01:10:00Z,New Orleans Pelicans,Memphis Grizzlies,matchbook,h2h_lay,New Orleans Pelicans,,,160,2026-12-22T01:00:11Z
+2026-12-22T01:00:11Z,5a32e711737a0a8e2e2e1882a3d375b9,2026-12-22T01:10:00Z,New Orleans Pelicans,Memphis Grizzlies,matchbook,spreads,Memphis Grizzlies,,-4.0,-104,2026-12-22T01:00:11Z
+2026-12-22T01:00:11Z,5a32e711737a0a8e2e2e1882a3d375b9,2026-12-22T01:10:00Z,New Orleans Pelicans,Memphis Grizzlies,matchbook,spreads,New Orleans Pelicans,,4.0,-104,2026-12-22T01:00:11Z
+2026-12-22T01:00:11Z,5a32e711737a0a8e2e2e1882a3d375b9,2026-12-22T01:10:00Z,New Orleans Pelicans,Memphis Grizzlies,matchbook,totals,Over,,228.5,-110,2026-12-22T01:00:11Z
+2026-12-22T01:00:11Z,5a32e711737a0a8e2e2e1882a3d375b9,2026-12-22T01:10:00Z,New Orleans Pelicans,Memphis Grizzlies,matchbook,totals,Under,,228.5,100,2026-12-22T01:00:11Z
+2026-12-22T01:00:11Z,5a32e711737a0a8e2e2e1882a3d375b9,2026-12-22T01:10:00Z,New Orleans Pelicans,Memphis Grizzlies,lowvig,h2h,Memphis Grizzlies,,,-165,2026-12-22T01:00:08Z
+2026-12-22T01:00:11Z,5a32e711737a0a8e2e2e1882a3d375b9,2026-12-22T01:10:00Z,New Orleans Pelicans,Memphis Grizzlies,lowvig,h2h,New Orleans Pelicans,,,146,2026-12-22T01:00:08Z
+2026-12-22T01:00:11Z,5a32e711737a0a8e2e2e1882a3d375b9,2026-12-22T01:10:00Z,New Orleans Pelicans,Memphis Grizzlies,lowvig,spreads,Memphis Grizzlies,,-3.5,-111,2026-12-22T01:00:08Z
+2026-12-22T01:00:11Z,5a32e711737a0a8e2e2e1882a3d375b9,2026-12-22T01:10:00Z,New Orleans Pelicans,Memphis Grizzlies,lowvig,spreads,New Orleans Pelicans,,3.5,-101,2026-12-22T01:00:08Z
+2026-12-22T01:00:11Z,5a32e711737a0a8e2e2e1882a3d375b9,2026-12-22T01:10:00Z,New Orleans Pelicans,Memphis Grizzlies,lowvig,totals,Over,,229.0,-107,2026-12-22T01:00:08Z
+2026-12-22T01:00:11Z,5a32e711737a0a8e2e2e1882a3d375b9,2026-12-22T01:10:00Z,New Orleans Pelicans,Memphis Grizzlies,lowvig,totals,Under,,229.0,-107,2026-12-22T01:00:08Z
+2026-12-22T01:00:11Z,5a32e711737a0a8e2e2e1882a3d375b9,2026-12-22T01:10:00Z,New Orleans Pelicans,Memphis Grizzlies,gtbets,h2h,Memphis Grizzlies,,,-165,2026-12-22T00:59:54Z
+2026-12-22T01:00:11Z,5a32e711737a0a8e2e2e1882a3d375b9,2026-12-22T01:10:00Z,New Orleans Pelicans,Memphis Grizzlies,gtbets,h2h,New Orleans Pelicans,,,140,2026-12-22T00:59:54Z
+2026-12-22T01:00:11Z,5a32e711737a0a8e2e2e1882a3d375b9,2026-12-22T01:10:00Z,New Orleans Pelicans,Memphis Grizzlies,gtbets,spreads,Memphis Grizzlies,,-3.5,-114,2026-12-22T00:59:54Z
+2026-12-22T01:00:11Z,5a32e711737a0a8e2e2e1882a3d375b9,2026-12-22T01:10:00Z,New Orleans Pelicans,Memphis Grizzlies,gtbets,spreads,New Orleans Pelicans,,3.5,-104,2026-12-22T00:59:54Z
+2026-12-22T01:00:11Z,5a32e711737a0a8e2e2e1882a3d375b9,2026-12-22T01:10:00Z,New Orleans Pelicans,Memphis Grizzlies,gtbets,totals,Over,,229.5,-109,2026-12-22T00:59:54Z
+2026-12-22T01:00:11Z,5a32e711737a0a8e2e2e1882a3d375b9,2026-12-22T01:10:00Z,New Orleans Pelicans,Memphis Grizzlies,gtbets,totals,Under,,229.5,-109,2026-12-22T00:59:54Z
+2026-12-22T01:00:11Z,5a32e711737a0a8e2e2e1882a3d375b9,2026-12-22T01:10:00Z,New Orleans Pelicans,Memphis Grizzlies,betonlineag,h2h,Memphis Grizzlies,,,-165,2026-12-22T00:59:54Z
+2026-12-22T01:00:11Z,5a32e711737a0a8e2e2e1882a3d375b9,2026-12-22T01:10:00Z,New Orleans Pelicans,Memphis Grizzlies,betonlineag,h2h,New Orleans Pelicans,,,145,2026-12-22T00:59:54Z
+2026-12-22T01:00:11Z,5a32e711737a0a8e2e2e1882a3d375b9,2026-12-22T01:10:00Z,New Orleans Pelicans,Memphis Grizzlies,betonlineag,spreads,Memphis Grizzlies,,-3.5,-115,2026-12-22T00:59:54Z
+2026-12-22T01:00:11Z,5a32e711737a0a8e2e2e1882a3d375b9,2026-12-22T01:10:00Z,New Orleans Pelicans,Memphis Grizzlies,betonlineag,spreads,New Orleans Pelicans,,3.5,-105,2026-12-22T00:59:54Z
+2026-12-22T01:00:11Z,5a32e711737a0a8e2e2e1882a3d375b9,2026-12-22T01:10:00Z,New Orleans Pelicans,Memphis Grizzlies,betonlineag,totals,Over,,229.0,-110,2026-12-22T00:59:54Z
+2026-12-22T01:00:11Z,5a32e711737a0a8e2e2e1882a3d375b9,2026-12-22T01:10:00Z,New Orleans Pelicans,Memphis Grizzlies,betonlineag,totals,Under,,229.0,-110,2026-12-22T00:59:54Z
+2026-12-22T01:00:11Z,5a32e711737a0a8e2e2e1882a3d375b9,2026-12-22T01:10:00Z,New Orleans Pelicans,Memphis Grizzlies,tipico_de,h2h,Memphis Grizzlies,,,-182,2026-12-22T00:59:10Z
+2026-12-22T01:00:11Z,5a32e711737a0a8e2e2e1882a3d375b9,2026-12-22T01:10:00Z,New Orleans Pelicans,Memphis Grizzlies,tipico_de,h2h,New Orleans Pelicans,,,140,2026-12-22T00:59:10Z
+2026-12-22T01:00:11Z,5a32e711737a0a8e2e2e1882a3d375b9,2026-12-22T01:10:00Z,New Orleans Pelicans,Memphis Grizzlies,tipico_de,spreads,Memphis Grizzlies,,-4.5,-105,2026-12-22T00:59:10Z
+2026-12-22T01:00:11Z,5a32e711737a0a8e2e2e1882a3d375b9,2026-12-22T01:10:00Z,New Orleans Pelicans,Memphis Grizzlies,tipico_de,spreads,New Orleans Pelicans,,4.5,-133,2026-12-22T00:59:10Z
+2026-12-22T01:00:11Z,5a32e711737a0a8e2e2e1882a3d375b9,2026-12-22T01:10:00Z,New Orleans Pelicans,Memphis Grizzlies,tipico_de,totals,Over,,228.5,-120,2026-12-22T00:59:10Z
+2026-12-22T01:00:11Z,5a32e711737a0a8e2e2e1882a3d375b9,2026-12-22T01:10:00Z,New Orleans Pelicans,Memphis Grizzlies,tipico_de,totals,Under,,228.5,-115,2026-12-22T00:59:10Z
+2026-12-22T01:00:11Z,5a32e711737a0a8e2e2e1882a3d375b9,2026-12-22T01:10:00Z,New Orleans Pelicans,Memphis Grizzlies,marathonbet,h2h,Memphis Grizzlies,,,-189,2026-12-22T01:00:06Z
+2026-12-22T01:00:11Z,5a32e711737a0a8e2e2e1882a3d375b9,2026-12-22T01:10:00Z,New Orleans Pelicans,Memphis Grizzlies,marathonbet,h2h,New Orleans Pelicans,,,140,2026-12-22T01:00:06Z
+2026-12-22T01:00:11Z,5a32e711737a0a8e2e2e1882a3d375b9,2026-12-22T01:10:00Z,New Orleans Pelicans,Memphis Grizzlies,marathonbet,spreads,Memphis Grizzlies,,-3.5,-120,2026-12-22T01:00:06Z
+2026-12-22T01:00:11Z,5a32e711737a0a8e2e2e1882a3d375b9,2026-12-22T01:10:00Z,New Orleans Pelicans,Memphis Grizzlies,marathonbet,spreads,New Orleans Pelicans,,3.5,-110,2026-12-22T01:00:06Z
+2026-12-22T01:00:11Z,5a32e711737a0a8e2e2e1882a3d375b9,2026-12-22T01:10:00Z,New Orleans Pelicans,Memphis Grizzlies,marathonbet,totals,Over,,227.5,-118,2026-12-22T01:00:06Z
+2026-12-22T01:00:11Z,5a32e711737a0a8e2e2e1882a3d375b9,2026-12-22T01:10:00Z,New Orleans Pelicans,Memphis Grizzlies,marathonbet,totals,Under,,227.5,-111,2026-12-22T01:00:06Z
+2026-12-22T01:00:11Z,5a32e711737a0a8e2e2e1882a3d375b9,2026-12-22T01:10:00Z,New Orleans Pelicans,Memphis Grizzlies,circasports,h2h,Memphis Grizzlies,,,-160,2026-12-22T00:59:53Z
+2026-12-22T01:00:11Z,5a32e711737a0a8e2e2e1882a3d375b9,2026-12-22T01:10:00Z,New Orleans Pelicans,Memphis Grizzlies,circasports,h2h,New Orleans Pelicans,,,140,2026-12-22T00:59:53Z
+2026-12-22T01:00:11Z,5a32e711737a0a8e2e2e1882a3d375b9,2026-12-22T01:10:00Z,New Orleans Pelicans,Memphis Grizzlies,circasports,spreads,Memphis Grizzlies,,-4.0,-105,2026-12-22T00:59:53Z
+2026-12-22T01:00:11Z,5a32e711737a0a8e2e2e1882a3d375b9,2026-12-22T01:10:00Z,New Orleans Pelicans,Memphis Grizzlies,circasports,spreads,New Orleans Pelicans,,4.0,-115,2026-12-22T00:59:53Z
+2026-12-22T01:00:11Z,5a32e711737a0a8e2e2e1882a3d375b9,2026-12-22T01:10:00Z,New Orleans Pelicans,Memphis Grizzlies,circasports,totals,Over,,230.0,-110,2026-12-22T00:59:53Z
+2026-12-22T01:00:11Z,5a32e711737a0a8e2e2e1882a3d375b9,2026-12-22T01:10:00Z,New Orleans Pelicans,Memphis Grizzlies,circasports,totals,Under,,230.0,-110,2026-12-22T00:59:53Z
+2026-12-22T01:00:11Z,5a32e711737a0a8e2e2e1882a3d375b9,2026-12-22T01:10:00Z,New Orleans Pelicans,Memphis Grizzlies,bovada,h2h,Memphis Grizzlies,,,-165,2026-12-22T00:59:12Z
+2026-12-22T01:00:11Z,5a32e711737a0a8e2e2e1882a3d375b9,2026-12-22T01:10:00Z,New Orleans Pelicans,Memphis Grizzlies,bovada,h2h,New Orleans Pelicans,,,140,2026-12-22T00:59:12Z
+2026-12-22T01:00:11Z,5a32e711737a0a8e2e2e1882a3d375b9,2026-12-22T01:10:00Z,New Orleans Pelicans,Memphis Grizzlies,bovada,spreads,Memphis Grizzlies,,-4.0,-105,2026-12-22T00:59:12Z
+2026-12-22T01:00:11Z,5a32e711737a0a8e2e2e1882a3d375b9,2026-12-22T01:10:00Z,New Orleans Pelicans,Memphis Grizzlies,bovada,spreads,New Orleans Pelicans,,4.0,-115,2026-12-22T00:59:12Z
+2026-12-22T01:00:11Z,5a32e711737a0a8e2e2e1882a3d375b9,2026-12-22T01:10:00Z,New Orleans Pelicans,Memphis Grizzlies,bovada,totals,Over,,229.0,-110,2026-12-22T00:59:12Z
+2026-12-22T01:00:11Z,5a32e711737a0a8e2e2e1882a3d375b9,2026-12-22T01:10:00Z,New Orleans Pelicans,Memphis Grizzlies,bovada,totals,Under,,229.0,-110,2026-12-22T00:59:12Z
+2026-12-22T01:00:11Z,5a32e711737a0a8e2e2e1882a3d375b9,2026-12-22T01:10:00Z,New Orleans Pelicans,Memphis Grizzlies,betmgm,h2h,Memphis Grizzlies,,,-165,2026-12-22T00:59:52Z
+2026-12-22T01:00:11Z,5a32e711737a0a8e2e2e1882a3d375b9,2026-12-22T01:10:00Z,New Orleans Pelicans,Memphis Grizzlies,betmgm,h2h,New Orleans Pelicans,,,140,2026-12-22T00:59:52Z
+2026-12-22T01:00:11Z,5a32e711737a0a8e2e2e1882a3d375b9,2026-12-22T01:10:00Z,New Orleans Pelicans,Memphis Grizzlies,betmgm,spreads,Memphis Grizzlies,,-3.5,-115,2026-12-22T00:59:52Z
+2026-12-22T01:00:11Z,5a32e711737a0a8e2e2e1882a3d375b9,2026-12-22T01:10:00Z,New Orleans Pelicans,Memphis Grizzlies,betmgm,spreads,New Orleans Pelicans,,3.5,-102,2026-12-22T00:59:52Z
+2026-12-22T01:00:11Z,5a32e711737a0a8e2e2e1882a3d375b9,2026-12-22T01:10:00Z,New Orleans Pelicans,Memphis Grizzlies,betmgm,totals,Over,,229.5,-108,2026-12-22T00:59:52Z
+2026-12-22T01:00:11Z,5a32e711737a0a8e2e2e1882a3d375b9,2026-12-22T01:10:00Z,New Orleans Pelicans,Memphis Grizzlies,betmgm,totals,Under,,229.5,-110,2026-12-22T00:59:52Z
+2026-12-22T01:00:11Z,5a32e711737a0a8e2e2e1882a3d375b9,2026-12-22T01:10:00Z,New Orleans Pelicans,Memphis Grizzlies,everygame,h2h,Memphis Grizzlies,,,-165,2026-12-22T00:52:01Z
+2026-12-22T01:00:11Z,5a32e711737a0a8e2e2e1882a3d375b9,2026-12-22T01:10:00Z,New Orleans Pelicans,Memphis Grizzlies,everygame,h2h,New Orleans Pelicans,,,145,2026-12-22T00:52:01Z
+2026-12-22T01:00:11Z,5a32e711737a0a8e2e2e1882a3d375b9,2026-12-22T01:10:00Z,New Orleans Pelicans,Memphis Grizzlies,everygame,spreads,Memphis Grizzlies,,-4.0,-105,2026-12-22T00:52:01Z
+2026-12-22T01:00:11Z,5a32e711737a0a8e2e2e1882a3d375b9,2026-12-22T01:10:00Z,New Orleans Pelicans,Memphis Grizzlies,everygame,spreads,New Orleans Pelicans,,4.0,-115,2026-12-22T00:52:01Z
+2026-12-22T01:00:11Z,5a32e711737a0a8e2e2e1882a3d375b9,2026-12-22T01:10:00Z,New Orleans Pelicans,Memphis Grizzlies,everygame,totals,Over,,229.5,-110,2026-12-22T00:52:01Z
+2026-12-22T01:00:11Z,5a32e711737a0a8e2e2e1882a3d375b9,2026-12-22T01:10:00Z,New Orleans Pelicans,Memphis Grizzlies,everygame,totals,Under,,229.5,-110,2026-12-22T00:52:01Z
+2026-12-22T01:00:11Z,5a32e711737a0a8e2e2e1882a3d375b9,2026-12-22T01:10:00Z,New Orleans Pelicans,Memphis Grizzlies,betus,h2h,Memphis Grizzlies,,,-165,2026-12-22T00:59:52Z
+2026-12-22T01:00:11Z,5a32e711737a0a8e2e2e1882a3d375b9,2026-12-22T01:10:00Z,New Orleans Pelicans,Memphis Grizzlies,betus,h2h,New Orleans Pelicans,,,142,2026-12-22T00:59:52Z
+2026-12-22T01:00:11Z,5a32e711737a0a8e2e2e1882a3d375b9,2026-12-22T01:10:00Z,New Orleans Pelicans,Memphis Grizzlies,betus,spreads,Memphis Grizzlies,,-4.0,-105,2026-12-22T00:59:52Z
+2026-12-22T01:00:11Z,5a32e711737a0a8e2e2e1882a3d375b9,2026-12-22T01:10:00Z,New Orleans Pelicans,Memphis Grizzlies,betus,spreads,New Orleans Pelicans,,4.0,-115,2026-12-22T00:59:52Z
+2026-12-22T01:00:11Z,5a32e711737a0a8e2e2e1882a3d375b9,2026-12-22T01:10:00Z,New Orleans Pelicans,Memphis Grizzlies,betus,totals,Over,,229.0,-110,2026-12-22T00:59:52Z
+2026-12-22T01:00:11Z,5a32e711737a0a8e2e2e1882a3d375b9,2026-12-22T01:10:00Z,New Orleans Pelicans,Memphis Grizzlies,betus,totals,Under,,229.0,-110,2026-12-22T00:59:52Z
+2026-12-22T01:00:11Z,5a32e711737a0a8e2e2e1882a3d375b9,2026-12-22T01:10:00Z,New Orleans Pelicans,Memphis Grizzlies,betanysports,h2h,Memphis Grizzlies,,,-170,2026-12-22T00:59:53Z
+2026-12-22T01:00:11Z,5a32e711737a0a8e2e2e1882a3d375b9,2026-12-22T01:10:00Z,New Orleans Pelicans,Memphis Grizzlies,betanysports,h2h,New Orleans Pelicans,,,150,2026-12-22T00:59:53Z
+2026-12-22T01:00:11Z,5a32e711737a0a8e2e2e1882a3d375b9,2026-12-22T01:10:00Z,New Orleans Pelicans,Memphis Grizzlies,betanysports,spreads,Memphis Grizzlies,,-4.0,-105,2026-12-22T00:59:53Z
+2026-12-22T01:00:11Z,5a32e711737a0a8e2e2e1882a3d375b9,2026-12-22T01:10:00Z,New Orleans Pelicans,Memphis Grizzlies,betanysports,spreads,New Orleans Pelicans,,4.0,-115,2026-12-22T00:59:53Z
+2026-12-22T01:00:11Z,5a32e711737a0a8e2e2e1882a3d375b9,2026-12-22T01:10:00Z,New Orleans Pelicans,Memphis Grizzlies,betanysports,totals,Over,,229.0,-110,2026-12-22T00:59:53Z
+2026-12-22T01:00:11Z,5a32e711737a0a8e2e2e1882a3d375b9,2026-12-22T01:10:00Z,New Orleans Pelicans,Memphis Grizzlies,betanysports,totals,Under,,229.0,-110,2026-12-22T00:59:53Z
+2026-12-22T01:00:11Z,5a32e711737a0a8e2e2e1882a3d375b9,2026-12-22T01:10:00Z,New Orleans Pelicans,Memphis Grizzlies,pinnacle,h2h,Memphis Grizzlies,,,-158,2026-12-22T01:00:08Z
+2026-12-22T01:00:11Z,5a32e711737a0a8e2e2e1882a3d375b9,2026-12-22T01:10:00Z,New Orleans Pelicans,Memphis Grizzlies,pinnacle,h2h,New Orleans Pelicans,,,145,2026-12-22T01:00:08Z
+2026-12-22T01:00:11Z,5a32e711737a0a8e2e2e1882a3d375b9,2026-12-22T01:10:00Z,New Orleans Pelicans,Memphis Grizzlies,pinnacle,spreads,Memphis Grizzlies,,-3.5,-111,2026-12-22T01:00:08Z
+2026-12-22T01:00:11Z,5a32e711737a0a8e2e2e1882a3d375b9,2026-12-22T01:10:00Z,New Orleans Pelicans,Memphis Grizzlies,pinnacle,spreads,New Orleans Pelicans,,3.5,100,2026-12-22T01:00:08Z
+2026-12-22T01:00:11Z,5a32e711737a0a8e2e2e1882a3d375b9,2026-12-22T01:10:00Z,New Orleans Pelicans,Memphis Grizzlies,pinnacle,totals,Over,,229.0,-108,2026-12-22T01:00:08Z
+2026-12-22T01:00:11Z,5a32e711737a0a8e2e2e1882a3d375b9,2026-12-22T01:10:00Z,New Orleans Pelicans,Memphis Grizzlies,pinnacle,totals,Under,,229.0,-104,2026-12-22T01:00:08Z
+2026-12-22T01:00:11Z,ed4c5282f50add2243a234ceedcd6f90,2026-12-22T01:10:00Z,San Antonio Spurs,Milwaukee Bucks,fanduel,h2h,Milwaukee Bucks,,,450,2026-12-22T00:59:52Z
+2026-12-22T01:00:11Z,ed4c5282f50add2243a234ceedcd6f90,2026-12-22T01:10:00Z,San Antonio Spurs,Milwaukee Bucks,fanduel,h2h,San Antonio Spurs,,,-600,2026-12-22T00:59:52Z
+2026-12-22T01:00:11Z,ed4c5282f50add2243a234ceedcd6f90,2026-12-22T01:10:00Z,San Antonio Spurs,Milwaukee Bucks,fanduel,spreads,Milwaukee Bucks,,12.5,-110,2026-12-22T00:59:52Z
+2026-12-22T01:00:11Z,ed4c5282f50add2243a234ceedcd6f90,2026-12-22T01:10:00Z,San Antonio Spurs,Milwaukee Bucks,fanduel,spreads,San Antonio Spurs,,-12.5,-110,2026-12-22T00:59:52Z
+2026-12-22T01:00:11Z,ed4c5282f50add2243a234ceedcd6f90,2026-12-22T01:10:00Z,San Antonio Spurs,Milwaukee Bucks,fanduel,totals,Over,,223.5,-105,2026-12-22T00:59:52Z
+2026-12-22T01:00:11Z,ed4c5282f50add2243a234ceedcd6f90,2026-12-22T01:10:00Z,San Antonio Spurs,Milwaukee Bucks,fanduel,totals,Under,,223.5,-115,2026-12-22T00:59:52Z
+2026-12-22T01:00:11Z,ed4c5282f50add2243a234ceedcd6f90,2026-12-22T01:10:00Z,San Antonio Spurs,Milwaukee Bucks,betfair_ex_eu,h2h,Milwaukee Bucks,,,490,2026-12-22T01:00:09Z
+2026-12-22T01:00:11Z,ed4c5282f50add2243a234ceedcd6f90,2026-12-22T01:10:00Z,San Antonio Spurs,Milwaukee Bucks,betfair_ex_eu,h2h,San Antonio Spurs,,,-526,2026-12-22T01:00:09Z
+2026-12-22T01:00:11Z,ed4c5282f50add2243a234ceedcd6f90,2026-12-22T01:10:00Z,San Antonio Spurs,Milwaukee Bucks,betfair_ex_eu,h2h_lay,Milwaukee Bucks,,,540,2026-12-22T01:00:09Z
+2026-12-22T01:00:11Z,ed4c5282f50add2243a234ceedcd6f90,2026-12-22T01:10:00Z,San Antonio Spurs,Milwaukee Bucks,betfair_ex_eu,h2h_lay,San Antonio Spurs,,,-476,2026-12-22T01:00:09Z
+2026-12-22T01:00:11Z,ed4c5282f50add2243a234ceedcd6f90,2026-12-22T01:10:00Z,San Antonio Spurs,Milwaukee Bucks,codere_it,h2h,Milwaukee Bucks,,,440,2026-12-22T00:59:52Z
+2026-12-22T01:00:11Z,ed4c5282f50add2243a234ceedcd6f90,2026-12-22T01:10:00Z,San Antonio Spurs,Milwaukee Bucks,codere_it,h2h,San Antonio Spurs,,,-667,2026-12-22T00:59:52Z
+2026-12-22T01:00:11Z,ed4c5282f50add2243a234ceedcd6f90,2026-12-22T01:10:00Z,San Antonio Spurs,Milwaukee Bucks,codere_it,totals,Over,,223.5,-111,2026-12-22T00:59:52Z
+2026-12-22T01:00:11Z,ed4c5282f50add2243a234ceedcd6f90,2026-12-22T01:10:00Z,San Antonio Spurs,Milwaukee Bucks,codere_it,totals,Under,,223.5,-119,2026-12-22T00:59:52Z
+2026-12-22T01:00:11Z,ed4c5282f50add2243a234ceedcd6f90,2026-12-22T01:10:00Z,San Antonio Spurs,Milwaukee Bucks,sport888,h2h,Milwaukee Bucks,,,380,2026-12-22T00:59:33Z
+2026-12-22T01:00:11Z,ed4c5282f50add2243a234ceedcd6f90,2026-12-22T01:10:00Z,San Antonio Spurs,Milwaukee Bucks,sport888,h2h,San Antonio Spurs,,,-549,2026-12-22T00:59:33Z
+2026-12-22T01:00:11Z,ed4c5282f50add2243a234ceedcd6f90,2026-12-22T01:10:00Z,San Antonio Spurs,Milwaukee Bucks,sport888,spreads,Milwaukee Bucks,,11.5,-110,2026-12-22T00:59:33Z
+2026-12-22T01:00:11Z,ed4c5282f50add2243a234ceedcd6f90,2026-12-22T01:10:00Z,San Antonio Spurs,Milwaukee Bucks,sport888,spreads,San Antonio Spurs,,-11.5,-110,2026-12-22T00:59:33Z
+2026-12-22T01:00:11Z,ed4c5282f50add2243a234ceedcd6f90,2026-12-22T01:10:00Z,San Antonio Spurs,Milwaukee Bucks,sport888,totals,Over,,223.5,-110,2026-12-22T00:59:33Z
+2026-12-22T01:00:11Z,ed4c5282f50add2243a234ceedcd6f90,2026-12-22T01:10:00Z,San Antonio Spurs,Milwaukee Bucks,sport888,totals,Under,,223.5,-110,2026-12-22T00:59:33Z
+2026-12-22T01:00:11Z,ed4c5282f50add2243a234ceedcd6f90,2026-12-22T01:10:00Z,San Antonio Spurs,Milwaukee Bucks,unibet_fr,h2h,Milwaukee Bucks,,,395,2026-12-22T00:59:07Z
+2026-12-22T01:00:11Z,ed4c5282f50add2243a234ceedcd6f90,2026-12-22T01:10:00Z,San Antonio Spurs,Milwaukee Bucks,unibet_fr,h2h,San Antonio Spurs,,,-769,2026-12-22T00:59:07Z
+2026-12-22T01:00:11Z,ed4c5282f50add2243a234ceedcd6f90,2026-12-22T01:10:00Z,San Antonio Spurs,Milwaukee Bucks,fanatics,h2h,Milwaukee Bucks,,,430,2026-12-22T00:59:53Z
+2026-12-22T01:00:11Z,ed4c5282f50add2243a234ceedcd6f90,2026-12-22T01:10:00Z,San Antonio Spurs,Milwaukee Bucks,fanatics,h2h,San Antonio Spurs,,,-600,2026-12-22T00:59:53Z
+2026-12-22T01:00:11Z,ed4c5282f50add2243a234ceedcd6f90,2026-12-22T01:10:00Z,San Antonio Spurs,Milwaukee Bucks,fanatics,spreads,Milwaukee Bucks,,12.5,-110,2026-12-22T00:59:53Z
+2026-12-22T01:00:11Z,ed4c5282f50add2243a234ceedcd6f90,2026-12-22T01:10:00Z,San Antonio Spurs,Milwaukee Bucks,fanatics,spreads,San Antonio Spurs,,-12.5,-110,2026-12-22T00:59:53Z
+2026-12-22T01:00:11Z,ed4c5282f50add2243a234ceedcd6f90,2026-12-22T01:10:00Z,San Antonio Spurs,Milwaukee Bucks,fanatics,totals,Over,,223.0,-110,2026-12-22T00:59:53Z
+2026-12-22T01:00:11Z,ed4c5282f50add2243a234ceedcd6f90,2026-12-22T01:10:00Z,San Antonio Spurs,Milwaukee Bucks,fanatics,totals,Under,,223.0,-110,2026-12-22T00:59:53Z
+2026-12-22T01:00:11Z,ed4c5282f50add2243a234ceedcd6f90,2026-12-22T01:10:00Z,San Antonio Spurs,Milwaukee Bucks,williamhill,h2h,Milwaukee Bucks,,,380,2026-12-22T00:59:16Z
+2026-12-22T01:00:11Z,ed4c5282f50add2243a234ceedcd6f90,2026-12-22T01:10:00Z,San Antonio Spurs,Milwaukee Bucks,williamhill,h2h,San Antonio Spurs,,,-550,2026-12-22T00:59:16Z
+2026-12-22T01:00:11Z,ed4c5282f50add2243a234ceedcd6f90,2026-12-22T01:10:00Z,San Antonio Spurs,Milwaukee Bucks,williamhill,spreads,Milwaukee Bucks,,11.5,-110,2026-12-22T00:59:16Z
+2026-12-22T01:00:11Z,ed4c5282f50add2243a234ceedcd6f90,2026-12-22T01:10:00Z,San Antonio Spurs,Milwaukee Bucks,williamhill,spreads,San Antonio Spurs,,-11.5,-110,2026-12-22T00:59:16Z
+2026-12-22T01:00:11Z,ed4c5282f50add2243a234ceedcd6f90,2026-12-22T01:10:00Z,San Antonio Spurs,Milwaukee Bucks,williamhill,totals,Over,,223.5,-110,2026-12-22T00:59:16Z
+2026-12-22T01:00:11Z,ed4c5282f50add2243a234ceedcd6f90,2026-12-22T01:10:00Z,San Antonio Spurs,Milwaukee Bucks,williamhill,totals,Under,,223.5,-110,2026-12-22T00:59:16Z
+2026-12-22T01:00:11Z,ed4c5282f50add2243a234ceedcd6f90,2026-12-22T01:10:00Z,San Antonio Spurs,Milwaukee Bucks,draftkings,h2h,Milwaukee Bucks,,,443,2026-12-22T00:59:06Z
+2026-12-22T01:00:11Z,ed4c5282f50add2243a234ceedcd6f90,2026-12-22T01:10:00Z,San Antonio Spurs,Milwaukee Bucks,draftkings,h2h,San Antonio Spurs,,,-597,2026-12-22T00:59:06Z
+2026-12-22T01:00:11Z,ed4c5282f50add2243a234ceedcd6f90,2026-12-22T01:10:00Z,San Antonio Spurs,Milwaukee Bucks,draftkings,spreads,Milwaukee Bucks,,12.5,-112,2026-12-22T00:59:06Z
+2026-12-22T01:00:11Z,ed4c5282f50add2243a234ceedcd6f90,2026-12-22T01:10:00Z,San Antonio Spurs,Milwaukee Bucks,draftkings,spreads,San Antonio Spurs,,-12.5,-108,2026-12-22T00:59:06Z
+2026-12-22T01:00:11Z,ed4c5282f50add2243a234ceedcd6f90,2026-12-22T01:10:00Z,San Antonio Spurs,Milwaukee Bucks,draftkings,totals,Over,,223.5,-107,2026-12-22T00:59:06Z
+2026-12-22T01:00:11Z,ed4c5282f50add2243a234ceedcd6f90,2026-12-22T01:10:00Z,San Antonio Spurs,Milwaukee Bucks,draftkings,totals,Under,,223.5,-113,2026-12-22T00:59:06Z
+2026-12-22T01:00:11Z,ed4c5282f50add2243a234ceedcd6f90,2026-12-22T01:10:00Z,San Antonio Spurs,Milwaukee Bucks,mybookieag,h2h,Milwaukee Bucks,,,470,2026-12-22T01:00:01Z
+2026-12-22T01:00:11Z,ed4c5282f50add2243a234ceedcd6f90,2026-12-22T01:10:00Z,San Antonio Spurs,Milwaukee Bucks,mybookieag,h2h,San Antonio Spurs,,,-625,2026-12-22T01:00:01Z
+2026-12-22T01:00:11Z,ed4c5282f50add2243a234ceedcd6f90,2026-12-22T01:10:00Z,San Antonio Spurs,Milwaukee Bucks,mybookieag,spreads,Milwaukee Bucks,,12.5,-110,2026-12-22T01:00:01Z
+2026-12-22T01:00:11Z,ed4c5282f50add2243a234ceedcd6f90,2026-12-22T01:10:00Z,San Antonio Spurs,Milwaukee Bucks,mybookieag,spreads,San Antonio Spurs,,-12.5,-110,2026-12-22T01:00:01Z
+2026-12-22T01:00:11Z,ed4c5282f50add2243a234ceedcd6f90,2026-12-22T01:10:00Z,San Antonio Spurs,Milwaukee Bucks,mybookieag,totals,Over,,223.5,-110,2026-12-22T01:00:01Z
+2026-12-22T01:00:11Z,ed4c5282f50add2243a234ceedcd6f90,2026-12-22T01:10:00Z,San Antonio Spurs,Milwaukee Bucks,mybookieag,totals,Under,,223.5,-110,2026-12-22T01:00:01Z
+2026-12-22T01:00:11Z,ed4c5282f50add2243a234ceedcd6f90,2026-12-22T01:10:00Z,San Antonio Spurs,Milwaukee Bucks,betclic_fr,h2h,Milwaukee Bucks,,,400,2026-12-22T01:00:04Z
+2026-12-22T01:00:11Z,ed4c5282f50add2243a234ceedcd6f90,2026-12-22T01:10:00Z,San Antonio Spurs,Milwaukee Bucks,betclic_fr,h2h,San Antonio Spurs,,,-714,2026-12-22T01:00:04Z
+2026-12-22T01:00:11Z,ed4c5282f50add2243a234ceedcd6f90,2026-12-22T01:10:00Z,San Antonio Spurs,Milwaukee Bucks,nordicbet,h2h,Milwaukee Bucks,,,400,2026-12-22T00:59:27Z
+2026-12-22T01:00:11Z,ed4c5282f50add2243a234ceedcd6f90,2026-12-22T01:10:00Z,San Antonio Spurs,Milwaukee Bucks,nordicbet,h2h,San Antonio Spurs,,,-667,2026-12-22T00:59:27Z
+2026-12-22T01:00:11Z,ed4c5282f50add2243a234ceedcd6f90,2026-12-22T01:10:00Z,San Antonio Spurs,Milwaukee Bucks,nordicbet,totals,Over,,223.5,-111,2026-12-22T00:59:27Z
+2026-12-22T01:00:11Z,ed4c5282f50add2243a234ceedcd6f90,2026-12-22T01:10:00Z,San Antonio Spurs,Milwaukee Bucks,nordicbet,totals,Under,,223.5,-116,2026-12-22T00:59:27Z
+2026-12-22T01:00:11Z,ed4c5282f50add2243a234ceedcd6f90,2026-12-22T01:10:00Z,San Antonio Spurs,Milwaukee Bucks,coolbet,h2h,Milwaukee Bucks,,,420,2026-12-22T01:00:07Z
+2026-12-22T01:00:11Z,ed4c5282f50add2243a234ceedcd6f90,2026-12-22T01:10:00Z,San Antonio Spurs,Milwaukee Bucks,coolbet,h2h,San Antonio Spurs,,,-556,2026-12-22T01:00:07Z
+2026-12-22T01:00:11Z,ed4c5282f50add2243a234ceedcd6f90,2026-12-22T01:10:00Z,San Antonio Spurs,Milwaukee Bucks,coolbet,spreads,Milwaukee Bucks,,12.0,-110,2026-12-22T01:00:07Z
+2026-12-22T01:00:11Z,ed4c5282f50add2243a234ceedcd6f90,2026-12-22T01:10:00Z,San Antonio Spurs,Milwaukee Bucks,coolbet,spreads,San Antonio Spurs,,-12.0,-108,2026-12-22T01:00:07Z
+2026-12-22T01:00:11Z,ed4c5282f50add2243a234ceedcd6f90,2026-12-22T01:10:00Z,San Antonio Spurs,Milwaukee Bucks,coolbet,totals,Over,,223.5,-105,2026-12-22T01:00:07Z
+2026-12-22T01:00:11Z,ed4c5282f50add2243a234ceedcd6f90,2026-12-22T01:10:00Z,San Antonio Spurs,Milwaukee Bucks,coolbet,totals,Under,,223.5,-111,2026-12-22T01:00:07Z
+2026-12-22T01:00:11Z,ed4c5282f50add2243a234ceedcd6f90,2026-12-22T01:10:00Z,San Antonio Spurs,Milwaukee Bucks,betsson,h2h,Milwaukee Bucks,,,400,2026-12-22T00:58:38Z
+2026-12-22T01:00:11Z,ed4c5282f50add2243a234ceedcd6f90,2026-12-22T01:10:00Z,San Antonio Spurs,Milwaukee Bucks,betsson,h2h,San Antonio Spurs,,,-667,2026-12-22T00:58:38Z
+2026-12-22T01:00:11Z,ed4c5282f50add2243a234ceedcd6f90,2026-12-22T01:10:00Z,San Antonio Spurs,Milwaukee Bucks,betsson,totals,Over,,223.5,-111,2026-12-22T00:58:38Z
+2026-12-22T01:00:11Z,ed4c5282f50add2243a234ceedcd6f90,2026-12-22T01:10:00Z,San Antonio Spurs,Milwaukee Bucks,betsson,totals,Under,,223.5,-116,2026-12-22T00:58:38Z
+2026-12-22T01:00:11Z,ed4c5282f50add2243a234ceedcd6f90,2026-12-22T01:10:00Z,San Antonio Spurs,Milwaukee Bucks,marathonbet,h2h,Milwaukee Bucks,,,440,2026-12-22T01:00:06Z
+2026-12-22T01:00:11Z,ed4c5282f50add2243a234ceedcd6f90,2026-12-22T01:10:00Z,San Antonio Spurs,Milwaukee Bucks,marathonbet,h2h,San Antonio Spurs,,,-769,2026-12-22T01:00:06Z
+2026-12-22T01:00:11Z,ed4c5282f50add2243a234ceedcd6f90,2026-12-22T01:10:00Z,San Antonio Spurs,Milwaukee Bucks,marathonbet,spreads,Milwaukee Bucks,,12.5,-115,2026-12-22T01:00:06Z
+2026-12-22T01:00:11Z,ed4c5282f50add2243a234ceedcd6f90,2026-12-22T01:10:00Z,San Antonio Spurs,Milwaukee Bucks,marathonbet,spreads,San Antonio Spurs,,-12.5,-115,2026-12-22T01:00:06Z
+2026-12-22T01:00:11Z,ed4c5282f50add2243a234ceedcd6f90,2026-12-22T01:10:00Z,San Antonio Spurs,Milwaukee Bucks,marathonbet,totals,Over,,221.5,-116,2026-12-22T01:00:06Z
+2026-12-22T01:00:11Z,ed4c5282f50add2243a234ceedcd6f90,2026-12-22T01:10:00Z,San Antonio Spurs,Milwaukee Bucks,marathonbet,totals,Under,,221.5,-112,2026-12-22T01:00:06Z
+2026-12-22T01:00:11Z,ed4c5282f50add2243a234ceedcd6f90,2026-12-22T01:10:00Z,San Antonio Spurs,Milwaukee Bucks,leovegas_se,h2h,Milwaukee Bucks,,,460,2026-12-22T00:59:54Z
+2026-12-22T01:00:11Z,ed4c5282f50add2243a234ceedcd6f90,2026-12-22T01:10:00Z,San Antonio Spurs,Milwaukee Bucks,leovegas_se,h2h,San Antonio Spurs,,,-715,2026-12-22T00:59:54Z
+2026-12-22T01:00:11Z,ed4c5282f50add2243a234ceedcd6f90,2026-12-22T01:10:00Z,San Antonio Spurs,Milwaukee Bucks,leovegas_se,spreads,Milwaukee Bucks,,12.5,-117,2026-12-22T00:59:54Z
+2026-12-22T01:00:11Z,ed4c5282f50add2243a234ceedcd6f90,2026-12-22T01:10:00Z,San Antonio Spurs,Milwaukee Bucks,leovegas_se,spreads,San Antonio Spurs,,-12.5,-109,2026-12-22T00:59:54Z
+2026-12-22T01:00:11Z,ed4c5282f50add2243a234ceedcd6f90,2026-12-22T01:10:00Z,San Antonio Spurs,Milwaukee Bucks,pmu_fr,h2h,Milwaukee Bucks,,,430,2026-12-22T00:59:33Z
+2026-12-22T01:00:11Z,ed4c5282f50add2243a234ceedcd6f90,2026-12-22T01:10:00Z,San Antonio Spurs,Milwaukee Bucks,pmu_fr,h2h,San Antonio Spurs,,,-1000,2026-12-22T00:59:33Z
+2026-12-22T01:00:11Z,ed4c5282f50add2243a234ceedcd6f90,2026-12-22T01:10:00Z,San Antonio Spurs,Milwaukee Bucks,pmu_fr,totals,Over,,223.5,-137,2026-12-22T00:59:33Z
+2026-12-22T01:00:11Z,ed4c5282f50add2243a234ceedcd6f90,2026-12-22T01:10:00Z,San Antonio Spurs,Milwaukee Bucks,pmu_fr,totals,Under,,223.5,-141,2026-12-22T00:59:33Z
+2026-12-22T01:00:11Z,ed4c5282f50add2243a234ceedcd6f90,2026-12-22T01:10:00Z,San Antonio Spurs,Milwaukee Bucks,betrivers,h2h,Milwaukee Bucks,,,475,2026-12-22T00:59:52Z
+2026-12-22T01:00:11Z,ed4c5282f50add2243a234ceedcd6f90,2026-12-22T01:10:00Z,San Antonio Spurs,Milwaukee Bucks,betrivers,h2h,San Antonio Spurs,,,-670,2026-12-22T00:59:52Z
+2026-12-22T01:00:11Z,ed4c5282f50add2243a234ceedcd6f90,2026-12-22T01:10:00Z,San Antonio Spurs,Milwaukee Bucks,betrivers,spreads,Milwaukee Bucks,,12.5,-114,2026-12-22T00:59:52Z
+2026-12-22T01:00:11Z,ed4c5282f50add2243a234ceedcd6f90,2026-12-22T01:10:00Z,San Antonio Spurs,Milwaukee Bucks,betrivers,spreads,San Antonio Spurs,,-12.5,-108,2026-12-22T00:59:52Z
+2026-12-22T01:00:11Z,ed4c5282f50add2243a234ceedcd6f90,2026-12-22T01:10:00Z,San Antonio Spurs,Milwaukee Bucks,betrivers,totals,Over,,223.5,-110,2026-12-22T00:59:52Z
+2026-12-22T01:00:11Z,ed4c5282f50add2243a234ceedcd6f90,2026-12-22T01:10:00Z,San Antonio Spurs,Milwaukee Bucks,betrivers,totals,Under,,223.5,-112,2026-12-22T00:59:52Z
+2026-12-22T01:00:11Z,ed4c5282f50add2243a234ceedcd6f90,2026-12-22T01:10:00Z,San Antonio Spurs,Milwaukee Bucks,unibet_se,h2h,Milwaukee Bucks,,,480,2026-12-22T00:59:53Z
+2026-12-22T01:00:11Z,ed4c5282f50add2243a234ceedcd6f90,2026-12-22T01:10:00Z,San Antonio Spurs,Milwaukee Bucks,unibet_se,h2h,San Antonio Spurs,,,-590,2026-12-22T00:59:53Z
+2026-12-22T01:00:11Z,ed4c5282f50add2243a234ceedcd6f90,2026-12-22T01:10:00Z,San Antonio Spurs,Milwaukee Bucks,unibet_se,spreads,Milwaukee Bucks,,12.5,-114,2026-12-22T00:59:53Z
+2026-12-22T01:00:11Z,ed4c5282f50add2243a234ceedcd6f90,2026-12-22T01:10:00Z,San Antonio Spurs,Milwaukee Bucks,unibet_se,spreads,San Antonio Spurs,,-12.5,-108,2026-12-22T00:59:53Z
+2026-12-22T01:00:11Z,ed4c5282f50add2243a234ceedcd6f90,2026-12-22T01:10:00Z,San Antonio Spurs,Milwaukee Bucks,unibet_nl,h2h,Milwaukee Bucks,,,480,2026-12-22T00:59:56Z
+2026-12-22T01:00:11Z,ed4c5282f50add2243a234ceedcd6f90,2026-12-22T01:10:00Z,San Antonio Spurs,Milwaukee Bucks,unibet_nl,h2h,San Antonio Spurs,,,-590,2026-12-22T00:59:56Z
+2026-12-22T01:00:11Z,ed4c5282f50add2243a234ceedcd6f90,2026-12-22T01:10:00Z,San Antonio Spurs,Milwaukee Bucks,unibet_nl,spreads,Milwaukee Bucks,,12.5,-114,2026-12-22T00:59:56Z
+2026-12-22T01:00:11Z,ed4c5282f50add2243a234ceedcd6f90,2026-12-22T01:10:00Z,San Antonio Spurs,Milwaukee Bucks,unibet_nl,spreads,San Antonio Spurs,,-12.5,-108,2026-12-22T00:59:56Z
+2026-12-22T01:00:11Z,ed4c5282f50add2243a234ceedcd6f90,2026-12-22T01:10:00Z,San Antonio Spurs,Milwaukee Bucks,unibet_nl,totals,Over,,223.5,-110,2026-12-22T00:59:56Z
+2026-12-22T01:00:11Z,ed4c5282f50add2243a234ceedcd6f90,2026-12-22T01:10:00Z,San Antonio Spurs,Milwaukee Bucks,unibet_nl,totals,Under,,223.5,-112,2026-12-22T00:59:56Z
+2026-12-22T01:00:11Z,ed4c5282f50add2243a234ceedcd6f90,2026-12-22T01:10:00Z,San Antonio Spurs,Milwaukee Bucks,williamhill_us,h2h,Milwaukee Bucks,,,440,2026-12-22T00:59:53Z
+2026-12-22T01:00:11Z,ed4c5282f50add2243a234ceedcd6f90,2026-12-22T01:10:00Z,San Antonio Spurs,Milwaukee Bucks,williamhill_us,h2h,San Antonio Spurs,,,-625,2026-12-22T00:59:53Z
+2026-12-22T01:00:11Z,ed4c5282f50add2243a234ceedcd6f90,2026-12-22T01:10:00Z,San Antonio Spurs,Milwaukee Bucks,williamhill_us,spreads,Milwaukee Bucks,,12.5,-105,2026-12-22T00:59:53Z
+2026-12-22T01:00:11Z,ed4c5282f50add2243a234ceedcd6f90,2026-12-22T01:10:00Z,San Antonio Spurs,Milwaukee Bucks,williamhill_us,spreads,San Antonio Spurs,,-12.5,-112,2026-12-22T00:59:53Z
+2026-12-22T01:00:11Z,ed4c5282f50add2243a234ceedcd6f90,2026-12-22T01:10:00Z,San Antonio Spurs,Milwaukee Bucks,williamhill_us,totals,Over,,223.5,-107,2026-12-22T00:59:53Z
+2026-12-22T01:00:11Z,ed4c5282f50add2243a234ceedcd6f90,2026-12-22T01:10:00Z,San Antonio Spurs,Milwaukee Bucks,williamhill_us,totals,Under,,223.5,-113,2026-12-22T00:59:53Z
+2026-12-22T01:00:11Z,ed4c5282f50add2243a234ceedcd6f90,2026-12-22T01:10:00Z,San Antonio Spurs,Milwaukee Bucks,onexbet,h2h,Milwaukee Bucks,,,449,2026-12-22T00:50:37Z
+2026-12-22T01:00:11Z,ed4c5282f50add2243a234ceedcd6f90,2026-12-22T01:10:00Z,San Antonio Spurs,Milwaukee Bucks,onexbet,h2h,San Antonio Spurs,,,-588,2026-12-22T00:50:37Z
+2026-12-22T01:00:11Z,ed4c5282f50add2243a234ceedcd6f90,2026-12-22T01:10:00Z,San Antonio Spurs,Milwaukee Bucks,onexbet,totals,Over,,223.5,-108,2026-12-22T00:50:37Z
+2026-12-22T01:00:11Z,ed4c5282f50add2243a234ceedcd6f90,2026-12-22T01:10:00Z,San Antonio Spurs,Milwaukee Bucks,onexbet,totals,Under,,223.5,-108,2026-12-22T00:50:37Z
+2026-12-22T01:00:11Z,ed4c5282f50add2243a234ceedcd6f90,2026-12-22T01:10:00Z,San Antonio Spurs,Milwaukee Bucks,matchbook,h2h,Milwaukee Bucks,,,480,2026-12-22T01:00:11Z
+2026-12-22T01:00:11Z,ed4c5282f50add2243a234ceedcd6f90,2026-12-22T01:10:00Z,San Antonio Spurs,Milwaukee Bucks,matchbook,h2h,San Antonio Spurs,,,-526,2026-12-22T01:00:11Z
+2026-12-22T01:00:11Z,ed4c5282f50add2243a234ceedcd6f90,2026-12-22T01:10:00Z,San Antonio Spurs,Milwaukee Bucks,matchbook,h2h_lay,Milwaukee Bucks,,,520,2026-12-22T01:00:11Z
+2026-12-22T01:00:11Z,ed4c5282f50add2243a234ceedcd6f90,2026-12-22T01:10:00Z,San Antonio Spurs,Milwaukee Bucks,matchbook,h2h_lay,San Antonio Spurs,,,-476,2026-12-22T01:00:11Z
+2026-12-22T01:00:11Z,ed4c5282f50add2243a234ceedcd6f90,2026-12-22T01:10:00Z,San Antonio Spurs,Milwaukee Bucks,matchbook,spreads,Milwaukee Bucks,,12.5,-109,2026-12-22T01:00:11Z
+2026-12-22T01:00:11Z,ed4c5282f50add2243a234ceedcd6f90,2026-12-22T01:10:00Z,San Antonio Spurs,Milwaukee Bucks,matchbook,spreads,San Antonio Spurs,,-12.5,-101,2026-12-22T01:00:11Z
+2026-12-22T01:00:11Z,ed4c5282f50add2243a234ceedcd6f90,2026-12-22T01:10:00Z,San Antonio Spurs,Milwaukee Bucks,matchbook,totals,Over,,222.5,-111,2026-12-22T01:00:11Z
+2026-12-22T01:00:11Z,ed4c5282f50add2243a234ceedcd6f90,2026-12-22T01:10:00Z,San Antonio Spurs,Milwaukee Bucks,matchbook,totals,Under,,222.5,100,2026-12-22T01:00:11Z
+2026-12-22T01:00:11Z,ed4c5282f50add2243a234ceedcd6f90,2026-12-22T01:10:00Z,San Antonio Spurs,Milwaukee Bucks,betmgm,h2h,Milwaukee Bucks,,,475,2026-12-22T00:59:52Z
+2026-12-22T01:00:11Z,ed4c5282f50add2243a234ceedcd6f90,2026-12-22T01:10:00Z,San Antonio Spurs,Milwaukee Bucks,betmgm,h2h,San Antonio Spurs,,,-625,2026-12-22T00:59:52Z
+2026-12-22T01:00:11Z,ed4c5282f50add2243a234ceedcd6f90,2026-12-22T01:10:00Z,San Antonio Spurs,Milwaukee Bucks,betmgm,spreads,Milwaukee Bucks,,12.5,-112,2026-12-22T00:59:52Z
+2026-12-22T01:00:11Z,ed4c5282f50add2243a234ceedcd6f90,2026-12-22T01:10:00Z,San Antonio Spurs,Milwaukee Bucks,betmgm,spreads,San Antonio Spurs,,-12.5,-108,2026-12-22T00:59:52Z
+2026-12-22T01:00:11Z,ed4c5282f50add2243a234ceedcd6f90,2026-12-22T01:10:00Z,San Antonio Spurs,Milwaukee Bucks,betmgm,totals,Over,,223.5,-108,2026-12-22T00:59:52Z
+2026-12-22T01:00:11Z,ed4c5282f50add2243a234ceedcd6f90,2026-12-22T01:10:00Z,San Antonio Spurs,Milwaukee Bucks,betmgm,totals,Under,,223.5,-110,2026-12-22T00:59:52Z
+2026-12-22T01:00:11Z,ed4c5282f50add2243a234ceedcd6f90,2026-12-22T01:10:00Z,San Antonio Spurs,Milwaukee Bucks,winamax_de,h2h,Milwaukee Bucks,,,480,2026-12-22T00:59:26Z
+2026-12-22T01:00:11Z,ed4c5282f50add2243a234ceedcd6f90,2026-12-22T01:10:00Z,San Antonio Spurs,Milwaukee Bucks,winamax_de,h2h,San Antonio Spurs,,,-625,2026-12-22T00:59:26Z
+2026-12-22T01:00:11Z,ed4c5282f50add2243a234ceedcd6f90,2026-12-22T01:10:00Z,San Antonio Spurs,Milwaukee Bucks,winamax_fr,h2h,Milwaukee Bucks,,,380,2026-12-22T00:59:44Z
+2026-12-22T01:00:11Z,ed4c5282f50add2243a234ceedcd6f90,2026-12-22T01:10:00Z,San Antonio Spurs,Milwaukee Bucks,winamax_fr,h2h,San Antonio Spurs,,,-667,2026-12-22T00:59:44Z
+2026-12-22T01:00:11Z,ed4c5282f50add2243a234ceedcd6f90,2026-12-22T01:10:00Z,San Antonio Spurs,Milwaukee Bucks,lowvig,h2h,Milwaukee Bucks,,,446,2026-12-22T01:00:08Z
+2026-12-22T01:00:11Z,ed4c5282f50add2243a234ceedcd6f90,2026-12-22T01:10:00Z,San Antonio Spurs,Milwaukee Bucks,lowvig,h2h,San Antonio Spurs,,,-576,2026-12-22T01:00:08Z
+2026-12-22T01:00:11Z,ed4c5282f50add2243a234ceedcd6f90,2026-12-22T01:10:00Z,San Antonio Spurs,Milwaukee Bucks,lowvig,spreads,Milwaukee Bucks,,12.5,-110,2026-12-22T01:00:08Z
+2026-12-22T01:00:11Z,ed4c5282f50add2243a234ceedcd6f90,2026-12-22T01:10:00Z,San Antonio Spurs,Milwaukee Bucks,lowvig,spreads,San Antonio Spurs,,-12.5,-102,2026-12-22T01:00:08Z
+2026-12-22T01:00:11Z,ed4c5282f50add2243a234ceedcd6f90,2026-12-22T01:10:00Z,San Antonio Spurs,Milwaukee Bucks,lowvig,totals,Over,,223.5,-107,2026-12-22T01:00:08Z
+2026-12-22T01:00:11Z,ed4c5282f50add2243a234ceedcd6f90,2026-12-22T01:10:00Z,San Antonio Spurs,Milwaukee Bucks,lowvig,totals,Under,,223.5,-107,2026-12-22T01:00:08Z
+2026-12-22T01:00:11Z,ed4c5282f50add2243a234ceedcd6f90,2026-12-22T01:10:00Z,San Antonio Spurs,Milwaukee Bucks,betonlineag,h2h,Milwaukee Bucks,,,437,2026-12-22T00:59:54Z
+2026-12-22T01:00:11Z,ed4c5282f50add2243a234ceedcd6f90,2026-12-22T01:10:00Z,San Antonio Spurs,Milwaukee Bucks,betonlineag,h2h,San Antonio Spurs,,,-585,2026-12-22T00:59:54Z
+2026-12-22T01:00:11Z,ed4c5282f50add2243a234ceedcd6f90,2026-12-22T01:10:00Z,San Antonio Spurs,Milwaukee Bucks,betonlineag,spreads,Milwaukee Bucks,,12.5,-114,2026-12-22T00:59:54Z
+2026-12-22T01:00:11Z,ed4c5282f50add2243a234ceedcd6f90,2026-12-22T01:10:00Z,San Antonio Spurs,Milwaukee Bucks,betonlineag,spreads,San Antonio Spurs,,-12.5,-106,2026-12-22T00:59:54Z
+2026-12-22T01:00:11Z,ed4c5282f50add2243a234ceedcd6f90,2026-12-22T01:10:00Z,San Antonio Spurs,Milwaukee Bucks,betonlineag,totals,Over,,223.5,-110,2026-12-22T00:59:54Z
+2026-12-22T01:00:11Z,ed4c5282f50add2243a234ceedcd6f90,2026-12-22T01:10:00Z,San Antonio Spurs,Milwaukee Bucks,betonlineag,totals,Under,,223.5,-110,2026-12-22T00:59:54Z
+2026-12-22T01:00:11Z,ed4c5282f50add2243a234ceedcd6f90,2026-12-22T01:10:00Z,San Antonio Spurs,Milwaukee Bucks,bovada,h2h,Milwaukee Bucks,,,430,2026-12-22T00:59:12Z
+2026-12-22T01:00:11Z,ed4c5282f50add2243a234ceedcd6f90,2026-12-22T01:10:00Z,San Antonio Spurs,Milwaukee Bucks,bovada,h2h,San Antonio Spurs,,,-625,2026-12-22T00:59:12Z
+2026-12-22T01:00:11Z,ed4c5282f50add2243a234ceedcd6f90,2026-12-22T01:10:00Z,San Antonio Spurs,Milwaukee Bucks,bovada,spreads,Milwaukee Bucks,,12.5,-110,2026-12-22T00:59:12Z
+2026-12-22T01:00:11Z,ed4c5282f50add2243a234ceedcd6f90,2026-12-22T01:10:00Z,San Antonio Spurs,Milwaukee Bucks,bovada,spreads,San Antonio Spurs,,-12.5,-110,2026-12-22T00:59:12Z
+2026-12-22T01:00:11Z,ed4c5282f50add2243a234ceedcd6f90,2026-12-22T01:10:00Z,San Antonio Spurs,Milwaukee Bucks,bovada,totals,Over,,223.5,-110,2026-12-22T00:59:12Z
+2026-12-22T01:00:11Z,ed4c5282f50add2243a234ceedcd6f90,2026-12-22T01:10:00Z,San Antonio Spurs,Milwaukee Bucks,bovada,totals,Under,,223.5,-110,2026-12-22T00:59:12Z
+2026-12-22T01:00:11Z,ed4c5282f50add2243a234ceedcd6f90,2026-12-22T01:10:00Z,San Antonio Spurs,Milwaukee Bucks,gtbets,h2h,Milwaukee Bucks,,,435,2026-12-22T00:59:54Z
+2026-12-22T01:00:11Z,ed4c5282f50add2243a234ceedcd6f90,2026-12-22T01:10:00Z,San Antonio Spurs,Milwaukee Bucks,gtbets,h2h,San Antonio Spurs,,,-585,2026-12-22T00:59:54Z
+2026-12-22T01:00:11Z,ed4c5282f50add2243a234ceedcd6f90,2026-12-22T01:10:00Z,San Antonio Spurs,Milwaukee Bucks,gtbets,spreads,Milwaukee Bucks,,12.5,-109,2026-12-22T00:59:54Z
+2026-12-22T01:00:11Z,ed4c5282f50add2243a234ceedcd6f90,2026-12-22T01:10:00Z,San Antonio Spurs,Milwaukee Bucks,gtbets,spreads,San Antonio Spurs,,-12.5,-109,2026-12-22T00:59:54Z
+2026-12-22T01:00:11Z,ed4c5282f50add2243a234ceedcd6f90,2026-12-22T01:10:00Z,San Antonio Spurs,Milwaukee Bucks,gtbets,totals,Over,,223.5,-109,2026-12-22T00:59:54Z
+2026-12-22T01:00:11Z,ed4c5282f50add2243a234ceedcd6f90,2026-12-22T01:10:00Z,San Antonio Spurs,Milwaukee Bucks,gtbets,totals,Under,,223.5,-109,2026-12-22T00:59:54Z
+2026-12-22T01:00:11Z,ed4c5282f50add2243a234ceedcd6f90,2026-12-22T01:10:00Z,San Antonio Spurs,Milwaukee Bucks,circasports,h2h,Milwaukee Bucks,,,450,2026-12-22T00:59:53Z
+2026-12-22T01:00:11Z,ed4c5282f50add2243a234ceedcd6f90,2026-12-22T01:10:00Z,San Antonio Spurs,Milwaukee Bucks,circasports,h2h,San Antonio Spurs,,,-585,2026-12-22T00:59:53Z
+2026-12-22T01:00:11Z,ed4c5282f50add2243a234ceedcd6f90,2026-12-22T01:10:00Z,San Antonio Spurs,Milwaukee Bucks,circasports,spreads,Milwaukee Bucks,,12.0,-110,2026-12-22T00:59:53Z
+2026-12-22T01:00:11Z,ed4c5282f50add2243a234ceedcd6f90,2026-12-22T01:10:00Z,San Antonio Spurs,Milwaukee Bucks,circasports,spreads,San Antonio Spurs,,-12.0,-110,2026-12-22T00:59:53Z
+2026-12-22T01:00:11Z,ed4c5282f50add2243a234ceedcd6f90,2026-12-22T01:10:00Z,San Antonio Spurs,Milwaukee Bucks,circasports,totals,Over,,224.0,-110,2026-12-22T00:59:53Z
+2026-12-22T01:00:11Z,ed4c5282f50add2243a234ceedcd6f90,2026-12-22T01:10:00Z,San Antonio Spurs,Milwaukee Bucks,circasports,totals,Under,,224.0,-110,2026-12-22T00:59:53Z
+2026-12-22T01:00:11Z,ed4c5282f50add2243a234ceedcd6f90,2026-12-22T01:10:00Z,San Antonio Spurs,Milwaukee Bucks,everygame,h2h,Milwaukee Bucks,,,425,2026-12-22T00:52:01Z
+2026-12-22T01:00:11Z,ed4c5282f50add2243a234ceedcd6f90,2026-12-22T01:10:00Z,San Antonio Spurs,Milwaukee Bucks,everygame,h2h,San Antonio Spurs,,,-580,2026-12-22T00:52:01Z
+2026-12-22T01:00:11Z,ed4c5282f50add2243a234ceedcd6f90,2026-12-22T01:10:00Z,San Antonio Spurs,Milwaukee Bucks,everygame,spreads,Milwaukee Bucks,,12.5,-110,2026-12-22T00:52:01Z
+2026-12-22T01:00:11Z,ed4c5282f50add2243a234ceedcd6f90,2026-12-22T01:10:00Z,San Antonio Spurs,Milwaukee Bucks,everygame,spreads,San Antonio Spurs,,-12.5,-110,2026-12-22T00:52:01Z
+2026-12-22T01:00:11Z,ed4c5282f50add2243a234ceedcd6f90,2026-12-22T01:10:00Z,San Antonio Spurs,Milwaukee Bucks,everygame,totals,Over,,223.5,-115,2026-12-22T00:52:01Z
+2026-12-22T01:00:11Z,ed4c5282f50add2243a234ceedcd6f90,2026-12-22T01:10:00Z,San Antonio Spurs,Milwaukee Bucks,everygame,totals,Under,,223.5,-105,2026-12-22T00:52:01Z
+2026-12-22T01:00:11Z,ed4c5282f50add2243a234ceedcd6f90,2026-12-22T01:10:00Z,San Antonio Spurs,Milwaukee Bucks,betus,h2h,Milwaukee Bucks,,,445,2026-12-22T00:59:52Z
+2026-12-22T01:00:11Z,ed4c5282f50add2243a234ceedcd6f90,2026-12-22T01:10:00Z,San Antonio Spurs,Milwaukee Bucks,betus,h2h,San Antonio Spurs,,,-585,2026-12-22T00:59:52Z
+2026-12-22T01:00:11Z,ed4c5282f50add2243a234ceedcd6f90,2026-12-22T01:10:00Z,San Antonio Spurs,Milwaukee Bucks,betus,spreads,Milwaukee Bucks,,12.5,-110,2026-12-22T00:59:52Z
+2026-12-22T01:00:11Z,ed4c5282f50add2243a234ceedcd6f90,2026-12-22T01:10:00Z,San Antonio Spurs,Milwaukee Bucks,betus,spreads,San Antonio Spurs,,-12.5,-110,2026-12-22T00:59:52Z
+2026-12-22T01:00:11Z,ed4c5282f50add2243a234ceedcd6f90,2026-12-22T01:10:00Z,San Antonio Spurs,Milwaukee Bucks,betus,totals,Over,,223.5,-110,2026-12-22T00:59:52Z
+2026-12-22T01:00:11Z,ed4c5282f50add2243a234ceedcd6f90,2026-12-22T01:10:00Z,San Antonio Spurs,Milwaukee Bucks,betus,totals,Under,,223.5,-110,2026-12-22T00:59:52Z
+2026-12-22T01:00:11Z,ed4c5282f50add2243a234ceedcd6f90,2026-12-22T01:10:00Z,San Antonio Spurs,Milwaukee Bucks,tipico_de,h2h,Milwaukee Bucks,,,470,2026-12-22T00:59:10Z
+2026-12-22T01:00:11Z,ed4c5282f50add2243a234ceedcd6f90,2026-12-22T01:10:00Z,San Antonio Spurs,Milwaukee Bucks,tipico_de,h2h,San Antonio Spurs,,,-769,2026-12-22T00:59:10Z
+2026-12-22T01:00:11Z,ed4c5282f50add2243a234ceedcd6f90,2026-12-22T01:10:00Z,San Antonio Spurs,Milwaukee Bucks,tipico_de,spreads,Milwaukee Bucks,,12.5,-108,2026-12-22T00:59:10Z
+2026-12-22T01:00:11Z,ed4c5282f50add2243a234ceedcd6f90,2026-12-22T01:10:00Z,San Antonio Spurs,Milwaukee Bucks,tipico_de,spreads,San Antonio Spurs,,-12.5,-130,2026-12-22T00:59:10Z
+2026-12-22T01:00:11Z,ed4c5282f50add2243a234ceedcd6f90,2026-12-22T01:10:00Z,San Antonio Spurs,Milwaukee Bucks,tipico_de,totals,Over,,222.5,-120,2026-12-22T00:59:10Z
+2026-12-22T01:00:11Z,ed4c5282f50add2243a234ceedcd6f90,2026-12-22T01:10:00Z,San Antonio Spurs,Milwaukee Bucks,tipico_de,totals,Under,,222.5,-115,2026-12-22T00:59:10Z
+2026-12-22T01:00:11Z,ed4c5282f50add2243a234ceedcd6f90,2026-12-22T01:10:00Z,San Antonio Spurs,Milwaukee Bucks,betanysports,h2h,Milwaukee Bucks,,,450,2026-12-22T00:59:53Z
+2026-12-22T01:00:11Z,ed4c5282f50add2243a234ceedcd6f90,2026-12-22T01:10:00Z,San Antonio Spurs,Milwaukee Bucks,betanysports,h2h,San Antonio Spurs,,,-650,2026-12-22T00:59:53Z
+2026-12-22T01:00:11Z,ed4c5282f50add2243a234ceedcd6f90,2026-12-22T01:10:00Z,San Antonio Spurs,Milwaukee Bucks,betanysports,spreads,Milwaukee Bucks,,12.5,-110,2026-12-22T00:59:53Z
+2026-12-22T01:00:11Z,ed4c5282f50add2243a234ceedcd6f90,2026-12-22T01:10:00Z,San Antonio Spurs,Milwaukee Bucks,betanysports,spreads,San Antonio Spurs,,-12.5,-110,2026-12-22T00:59:53Z
+2026-12-22T01:00:11Z,ed4c5282f50add2243a234ceedcd6f90,2026-12-22T01:10:00Z,San Antonio Spurs,Milwaukee Bucks,betanysports,totals,Over,,223.5,-110,2026-12-22T00:59:53Z
+2026-12-22T01:00:11Z,ed4c5282f50add2243a234ceedcd6f90,2026-12-22T01:10:00Z,San Antonio Spurs,Milwaukee Bucks,betanysports,totals,Under,,223.5,-110,2026-12-22T00:59:53Z
+2026-12-22T01:00:11Z,ed4c5282f50add2243a234ceedcd6f90,2026-12-22T01:10:00Z,San Antonio Spurs,Milwaukee Bucks,pinnacle,h2h,Milwaukee Bucks,,,467,2026-12-22T01:00:08Z
+2026-12-22T01:00:11Z,ed4c5282f50add2243a234ceedcd6f90,2026-12-22T01:10:00Z,San Antonio Spurs,Milwaukee Bucks,pinnacle,h2h,San Antonio Spurs,,,-561,2026-12-22T01:00:08Z
+2026-12-22T01:00:11Z,ed4c5282f50add2243a234ceedcd6f90,2026-12-22T01:10:00Z,San Antonio Spurs,Milwaukee Bucks,pinnacle,spreads,Milwaukee Bucks,,12.5,-107,2026-12-22T01:00:08Z
+2026-12-22T01:00:11Z,ed4c5282f50add2243a234ceedcd6f90,2026-12-22T01:10:00Z,San Antonio Spurs,Milwaukee Bucks,pinnacle,spreads,San Antonio Spurs,,-12.5,-103,2026-12-22T01:00:08Z
+2026-12-22T01:00:11Z,ed4c5282f50add2243a234ceedcd6f90,2026-12-22T01:10:00Z,San Antonio Spurs,Milwaukee Bucks,pinnacle,totals,Over,,223.0,-112,2026-12-22T01:00:08Z
+2026-12-22T01:00:11Z,ed4c5282f50add2243a234ceedcd6f90,2026-12-22T01:10:00Z,San Antonio Spurs,Milwaukee Bucks,pinnacle,totals,Under,,223.0,100,2026-12-22T01:00:08Z
+2026-12-22T01:00:11Z,f5a5219eab1cc44727004fe2bbc4ea22,2026-12-22T01:10:00Z,Minnesota Timberwolves,Phoenix Suns,fanduel,h2h,Minnesota Timberwolves,,,-335,2026-12-22T00:59:52Z
+2026-12-22T01:00:11Z,f5a5219eab1cc44727004fe2bbc4ea22,2026-12-22T01:10:00Z,Minnesota Timberwolves,Phoenix Suns,fanduel,h2h,Phoenix Suns,,,270,2026-12-22T00:59:52Z
+2026-12-22T01:00:11Z,f5a5219eab1cc44727004fe2bbc4ea22,2026-12-22T01:10:00Z,Minnesota Timberwolves,Phoenix Suns,fanduel,spreads,Minnesota Timberwolves,,-8.5,-112,2026-12-22T00:59:52Z
+2026-12-22T01:00:11Z,f5a5219eab1cc44727004fe2bbc4ea22,2026-12-22T01:10:00Z,Minnesota Timberwolves,Phoenix Suns,fanduel,spreads,Phoenix Suns,,8.5,-108,2026-12-22T00:59:52Z
+2026-12-22T01:00:11Z,f5a5219eab1cc44727004fe2bbc4ea22,2026-12-22T01:10:00Z,Minnesota Timberwolves,Phoenix Suns,fanduel,totals,Over,,220.5,-105,2026-12-22T00:59:52Z
+2026-12-22T01:00:11Z,f5a5219eab1cc44727004fe2bbc4ea22,2026-12-22T01:10:00Z,Minnesota Timberwolves,Phoenix Suns,fanduel,totals,Under,,220.5,-115,2026-12-22T00:59:52Z
+2026-12-22T01:00:11Z,f5a5219eab1cc44727004fe2bbc4ea22,2026-12-22T01:10:00Z,Minnesota Timberwolves,Phoenix Suns,codere_it,h2h,Minnesota Timberwolves,,,-323,2026-12-22T00:59:53Z
+2026-12-22T01:00:11Z,f5a5219eab1cc44727004fe2bbc4ea22,2026-12-22T01:10:00Z,Minnesota Timberwolves,Phoenix Suns,codere_it,h2h,Phoenix Suns,,,245,2026-12-22T00:59:53Z
+2026-12-22T01:00:11Z,f5a5219eab1cc44727004fe2bbc4ea22,2026-12-22T01:10:00Z,Minnesota Timberwolves,Phoenix Suns,codere_it,totals,Over,,220.5,-111,2026-12-22T00:59:53Z
+2026-12-22T01:00:11Z,f5a5219eab1cc44727004fe2bbc4ea22,2026-12-22T01:10:00Z,Minnesota Timberwolves,Phoenix Suns,codere_it,totals,Under,,220.5,-119,2026-12-22T00:59:53Z
+2026-12-22T01:00:11Z,f5a5219eab1cc44727004fe2bbc4ea22,2026-12-22T01:10:00Z,Minnesota Timberwolves,Phoenix Suns,sport888,h2h,Minnesota Timberwolves,,,-333,2026-12-22T00:59:33Z
+2026-12-22T01:00:11Z,f5a5219eab1cc44727004fe2bbc4ea22,2026-12-22T01:10:00Z,Minnesota Timberwolves,Phoenix Suns,sport888,h2h,Phoenix Suns,,,250,2026-12-22T00:59:33Z
+2026-12-22T01:00:11Z,f5a5219eab1cc44727004fe2bbc4ea22,2026-12-22T01:10:00Z,Minnesota Timberwolves,Phoenix Suns,sport888,spreads,Minnesota Timberwolves,,-8.5,-110,2026-12-22T00:59:33Z
+2026-12-22T01:00:11Z,f5a5219eab1cc44727004fe2bbc4ea22,2026-12-22T01:10:00Z,Minnesota Timberwolves,Phoenix Suns,sport888,spreads,Phoenix Suns,,8.5,-110,2026-12-22T00:59:33Z
+2026-12-22T01:00:11Z,f5a5219eab1cc44727004fe2bbc4ea22,2026-12-22T01:10:00Z,Minnesota Timberwolves,Phoenix Suns,sport888,totals,Over,,220.5,-105,2026-12-22T00:59:33Z
+2026-12-22T01:00:11Z,f5a5219eab1cc44727004fe2bbc4ea22,2026-12-22T01:10:00Z,Minnesota Timberwolves,Phoenix Suns,sport888,totals,Under,,220.5,-125,2026-12-22T00:59:33Z
+2026-12-22T01:00:11Z,f5a5219eab1cc44727004fe2bbc4ea22,2026-12-22T01:10:00Z,Minnesota Timberwolves,Phoenix Suns,unibet_fr,h2h,Minnesota Timberwolves,,,-357,2026-12-22T00:59:07Z
+2026-12-22T01:00:11Z,f5a5219eab1cc44727004fe2bbc4ea22,2026-12-22T01:10:00Z,Minnesota Timberwolves,Phoenix Suns,unibet_fr,h2h,Phoenix Suns,,,225,2026-12-22T00:59:07Z
+2026-12-22T01:00:11Z,f5a5219eab1cc44727004fe2bbc4ea22,2026-12-22T01:10:00Z,Minnesota Timberwolves,Phoenix Suns,betclic_fr,h2h,Minnesota Timberwolves,,,-357,2026-12-22T01:00:04Z
+2026-12-22T01:00:11Z,f5a5219eab1cc44727004fe2bbc4ea22,2026-12-22T01:10:00Z,Minnesota Timberwolves,Phoenix Suns,betclic_fr,h2h,Phoenix Suns,,,238,2026-12-22T01:00:04Z
+2026-12-22T01:00:11Z,f5a5219eab1cc44727004fe2bbc4ea22,2026-12-22T01:10:00Z,Minnesota Timberwolves,Phoenix Suns,williamhill,h2h,Minnesota Timberwolves,,,-333,2026-12-22T00:59:16Z
+2026-12-22T01:00:11Z,f5a5219eab1cc44727004fe2bbc4ea22,2026-12-22T01:10:00Z,Minnesota Timberwolves,Phoenix Suns,williamhill,h2h,Phoenix Suns,,,250,2026-12-22T00:59:16Z
+2026-12-22T01:00:11Z,f5a5219eab1cc44727004fe2bbc4ea22,2026-12-22T01:10:00Z,Minnesota Timberwolves,Phoenix Suns,williamhill,spreads,Minnesota Timberwolves,,-8.5,-110,2026-12-22T00:59:16Z
+2026-12-22T01:00:11Z,f5a5219eab1cc44727004fe2bbc4ea22,2026-12-22T01:10:00Z,Minnesota Timberwolves,Phoenix Suns,williamhill,spreads,Phoenix Suns,,8.5,-110,2026-12-22T00:59:16Z
+2026-12-22T01:00:11Z,f5a5219eab1cc44727004fe2bbc4ea22,2026-12-22T01:10:00Z,Minnesota Timberwolves,Phoenix Suns,williamhill,totals,Over,,220.5,-105,2026-12-22T00:59:16Z
+2026-12-22T01:00:11Z,f5a5219eab1cc44727004fe2bbc4ea22,2026-12-22T01:10:00Z,Minnesota Timberwolves,Phoenix Suns,williamhill,totals,Under,,220.5,-125,2026-12-22T00:59:16Z
+2026-12-22T01:00:11Z,f5a5219eab1cc44727004fe2bbc4ea22,2026-12-22T01:10:00Z,Minnesota Timberwolves,Phoenix Suns,fanatics,h2h,Minnesota Timberwolves,,,-320,2026-12-22T00:59:53Z
+2026-12-22T01:00:11Z,f5a5219eab1cc44727004fe2bbc4ea22,2026-12-22T01:10:00Z,Minnesota Timberwolves,Phoenix Suns,fanatics,h2h,Phoenix Suns,,,250,2026-12-22T00:59:53Z
+2026-12-22T01:00:11Z,f5a5219eab1cc44727004fe2bbc4ea22,2026-12-22T01:10:00Z,Minnesota Timberwolves,Phoenix Suns,fanatics,spreads,Minnesota Timberwolves,,-8.5,-105,2026-12-22T00:59:53Z
+2026-12-22T01:00:11Z,f5a5219eab1cc44727004fe2bbc4ea22,2026-12-22T01:10:00Z,Minnesota Timberwolves,Phoenix Suns,fanatics,spreads,Phoenix Suns,,8.5,-115,2026-12-22T00:59:53Z
+2026-12-22T01:00:11Z,f5a5219eab1cc44727004fe2bbc4ea22,2026-12-22T01:10:00Z,Minnesota Timberwolves,Phoenix Suns,fanatics,totals,Over,,219.5,-110,2026-12-22T00:59:53Z
+2026-12-22T01:00:11Z,f5a5219eab1cc44727004fe2bbc4ea22,2026-12-22T01:10:00Z,Minnesota Timberwolves,Phoenix Suns,fanatics,totals,Under,,219.5,-110,2026-12-22T00:59:53Z
+2026-12-22T01:00:11Z,f5a5219eab1cc44727004fe2bbc4ea22,2026-12-22T01:10:00Z,Minnesota Timberwolves,Phoenix Suns,coolbet,h2h,Minnesota Timberwolves,,,-333,2026-12-22T01:00:07Z
+2026-12-22T01:00:11Z,f5a5219eab1cc44727004fe2bbc4ea22,2026-12-22T01:10:00Z,Minnesota Timberwolves,Phoenix Suns,coolbet,h2h,Phoenix Suns,,,270,2026-12-22T01:00:07Z
+2026-12-22T01:00:11Z,f5a5219eab1cc44727004fe2bbc4ea22,2026-12-22T01:10:00Z,Minnesota Timberwolves,Phoenix Suns,coolbet,spreads,Minnesota Timberwolves,,-8.5,-109,2026-12-22T01:00:07Z
+2026-12-22T01:00:11Z,f5a5219eab1cc44727004fe2bbc4ea22,2026-12-22T01:10:00Z,Minnesota Timberwolves,Phoenix Suns,coolbet,spreads,Phoenix Suns,,8.5,-109,2026-12-22T01:00:07Z
+2026-12-22T01:00:11Z,f5a5219eab1cc44727004fe2bbc4ea22,2026-12-22T01:10:00Z,Minnesota Timberwolves,Phoenix Suns,coolbet,totals,Over,,220.0,-110,2026-12-22T01:00:07Z
+2026-12-22T01:00:11Z,f5a5219eab1cc44727004fe2bbc4ea22,2026-12-22T01:10:00Z,Minnesota Timberwolves,Phoenix Suns,coolbet,totals,Under,,220.0,-108,2026-12-22T01:00:07Z
+2026-12-22T01:00:11Z,f5a5219eab1cc44727004fe2bbc4ea22,2026-12-22T01:10:00Z,Minnesota Timberwolves,Phoenix Suns,betrivers,h2h,Minnesota Timberwolves,,,-345,2026-12-22T00:59:52Z
+2026-12-22T01:00:11Z,f5a5219eab1cc44727004fe2bbc4ea22,2026-12-22T01:10:00Z,Minnesota Timberwolves,Phoenix Suns,betrivers,h2h,Phoenix Suns,,,270,2026-12-22T00:59:52Z
+2026-12-22T01:00:11Z,f5a5219eab1cc44727004fe2bbc4ea22,2026-12-22T01:10:00Z,Minnesota Timberwolves,Phoenix Suns,betrivers,spreads,Minnesota Timberwolves,,-8.5,-108,2026-12-22T00:59:52Z
+2026-12-22T01:00:11Z,f5a5219eab1cc44727004fe2bbc4ea22,2026-12-22T01:10:00Z,Minnesota Timberwolves,Phoenix Suns,betrivers,spreads,Phoenix Suns,,8.5,-114,2026-12-22T00:59:52Z
+2026-12-22T01:00:11Z,f5a5219eab1cc44727004fe2bbc4ea22,2026-12-22T01:10:00Z,Minnesota Timberwolves,Phoenix Suns,betrivers,totals,Over,,219.5,-113,2026-12-22T00:59:52Z
+2026-12-22T01:00:11Z,f5a5219eab1cc44727004fe2bbc4ea22,2026-12-22T01:10:00Z,Minnesota Timberwolves,Phoenix Suns,betrivers,totals,Under,,219.5,-109,2026-12-22T00:59:52Z
+2026-12-22T01:00:11Z,f5a5219eab1cc44727004fe2bbc4ea22,2026-12-22T01:10:00Z,Minnesota Timberwolves,Phoenix Suns,unibet_se,h2h,Minnesota Timberwolves,,,-335,2026-12-22T00:59:53Z
+2026-12-22T01:00:11Z,f5a5219eab1cc44727004fe2bbc4ea22,2026-12-22T01:10:00Z,Minnesota Timberwolves,Phoenix Suns,unibet_se,h2h,Phoenix Suns,,,275,2026-12-22T00:59:53Z
+2026-12-22T01:00:11Z,f5a5219eab1cc44727004fe2bbc4ea22,2026-12-22T01:10:00Z,Minnesota Timberwolves,Phoenix Suns,unibet_se,spreads,Minnesota Timberwolves,,-8.5,-108,2026-12-22T00:59:53Z
+2026-12-22T01:00:11Z,f5a5219eab1cc44727004fe2bbc4ea22,2026-12-22T01:10:00Z,Minnesota Timberwolves,Phoenix Suns,unibet_se,spreads,Phoenix Suns,,8.5,-114,2026-12-22T00:59:53Z
+2026-12-22T01:00:11Z,f5a5219eab1cc44727004fe2bbc4ea22,2026-12-22T01:10:00Z,Minnesota Timberwolves,Phoenix Suns,pmu_fr,h2h,Minnesota Timberwolves,,,-435,2026-12-22T00:59:33Z
+2026-12-22T01:00:11Z,f5a5219eab1cc44727004fe2bbc4ea22,2026-12-22T01:10:00Z,Minnesota Timberwolves,Phoenix Suns,pmu_fr,h2h,Phoenix Suns,,,250,2026-12-22T00:59:33Z
+2026-12-22T01:00:11Z,f5a5219eab1cc44727004fe2bbc4ea22,2026-12-22T01:10:00Z,Minnesota Timberwolves,Phoenix Suns,pmu_fr,totals,Over,,219.5,-141,2026-12-22T00:59:33Z
+2026-12-22T01:00:11Z,f5a5219eab1cc44727004fe2bbc4ea22,2026-12-22T01:10:00Z,Minnesota Timberwolves,Phoenix Suns,pmu_fr,totals,Under,,219.5,-137,2026-12-22T00:59:33Z
+2026-12-22T01:00:11Z,f5a5219eab1cc44727004fe2bbc4ea22,2026-12-22T01:10:00Z,Minnesota Timberwolves,Phoenix Suns,unibet_nl,h2h,Minnesota Timberwolves,,,-335,2026-12-22T00:59:56Z
+2026-12-22T01:00:11Z,f5a5219eab1cc44727004fe2bbc4ea22,2026-12-22T01:10:00Z,Minnesota Timberwolves,Phoenix Suns,unibet_nl,h2h,Phoenix Suns,,,275,2026-12-22T00:59:56Z
+2026-12-22T01:00:11Z,f5a5219eab1cc44727004fe2bbc4ea22,2026-12-22T01:10:00Z,Minnesota Timberwolves,Phoenix Suns,unibet_nl,spreads,Minnesota Timberwolves,,-8.5,-108,2026-12-22T00:59:56Z
+2026-12-22T01:00:11Z,f5a5219eab1cc44727004fe2bbc4ea22,2026-12-22T01:10:00Z,Minnesota Timberwolves,Phoenix Suns,unibet_nl,spreads,Phoenix Suns,,8.5,-114,2026-12-22T00:59:56Z
+2026-12-22T01:00:11Z,f5a5219eab1cc44727004fe2bbc4ea22,2026-12-22T01:10:00Z,Minnesota Timberwolves,Phoenix Suns,unibet_nl,totals,Over,,219.5,-113,2026-12-22T00:59:56Z
+2026-12-22T01:00:11Z,f5a5219eab1cc44727004fe2bbc4ea22,2026-12-22T01:10:00Z,Minnesota Timberwolves,Phoenix Suns,unibet_nl,totals,Under,,219.5,-109,2026-12-22T00:59:56Z
+2026-12-22T01:00:11Z,f5a5219eab1cc44727004fe2bbc4ea22,2026-12-22T01:10:00Z,Minnesota Timberwolves,Phoenix Suns,leovegas_se,h2h,Minnesota Timberwolves,,,-360,2026-12-22T00:59:54Z
+2026-12-22T01:00:11Z,f5a5219eab1cc44727004fe2bbc4ea22,2026-12-22T01:10:00Z,Minnesota Timberwolves,Phoenix Suns,leovegas_se,h2h,Phoenix Suns,,,265,2026-12-22T00:59:54Z
+2026-12-22T01:00:11Z,f5a5219eab1cc44727004fe2bbc4ea22,2026-12-22T01:10:00Z,Minnesota Timberwolves,Phoenix Suns,leovegas_se,spreads,Minnesota Timberwolves,,-8.5,-110,2026-12-22T00:59:54Z
+2026-12-22T01:00:11Z,f5a5219eab1cc44727004fe2bbc4ea22,2026-12-22T01:10:00Z,Minnesota Timberwolves,Phoenix Suns,leovegas_se,spreads,Phoenix Suns,,8.5,-115,2026-12-22T00:59:54Z
+2026-12-22T01:00:11Z,f5a5219eab1cc44727004fe2bbc4ea22,2026-12-22T01:10:00Z,Minnesota Timberwolves,Phoenix Suns,mybookieag,h2h,Minnesota Timberwolves,,,-319,2026-12-22T01:00:01Z
+2026-12-22T01:00:11Z,f5a5219eab1cc44727004fe2bbc4ea22,2026-12-22T01:10:00Z,Minnesota Timberwolves,Phoenix Suns,mybookieag,h2h,Phoenix Suns,,,260,2026-12-22T01:00:01Z
+2026-12-22T01:00:11Z,f5a5219eab1cc44727004fe2bbc4ea22,2026-12-22T01:10:00Z,Minnesota Timberwolves,Phoenix Suns,mybookieag,spreads,Minnesota Timberwolves,,-8.5,-110,2026-12-22T01:00:01Z
+2026-12-22T01:00:11Z,f5a5219eab1cc44727004fe2bbc4ea22,2026-12-22T01:10:00Z,Minnesota Timberwolves,Phoenix Suns,mybookieag,spreads,Phoenix Suns,,8.5,-110,2026-12-22T01:00:01Z
+2026-12-22T01:00:11Z,f5a5219eab1cc44727004fe2bbc4ea22,2026-12-22T01:10:00Z,Minnesota Timberwolves,Phoenix Suns,mybookieag,totals,Over,,220.5,-110,2026-12-22T01:00:01Z
+2026-12-22T01:00:11Z,f5a5219eab1cc44727004fe2bbc4ea22,2026-12-22T01:10:00Z,Minnesota Timberwolves,Phoenix Suns,mybookieag,totals,Under,,220.5,-110,2026-12-22T01:00:01Z
+2026-12-22T01:00:11Z,f5a5219eab1cc44727004fe2bbc4ea22,2026-12-22T01:10:00Z,Minnesota Timberwolves,Phoenix Suns,winamax_de,h2h,Minnesota Timberwolves,,,-312,2026-12-22T00:59:26Z
+2026-12-22T01:00:11Z,f5a5219eab1cc44727004fe2bbc4ea22,2026-12-22T01:10:00Z,Minnesota Timberwolves,Phoenix Suns,winamax_de,h2h,Phoenix Suns,,,260,2026-12-22T00:59:26Z
+2026-12-22T01:00:11Z,f5a5219eab1cc44727004fe2bbc4ea22,2026-12-22T01:10:00Z,Minnesota Timberwolves,Phoenix Suns,winamax_fr,h2h,Minnesota Timberwolves,,,-357,2026-12-22T00:59:44Z
+2026-12-22T01:00:11Z,f5a5219eab1cc44727004fe2bbc4ea22,2026-12-22T01:10:00Z,Minnesota Timberwolves,Phoenix Suns,winamax_fr,h2h,Phoenix Suns,,,240,2026-12-22T00:59:44Z
+2026-12-22T01:00:11Z,f5a5219eab1cc44727004fe2bbc4ea22,2026-12-22T01:10:00Z,Minnesota Timberwolves,Phoenix Suns,onexbet,h2h,Minnesota Timberwolves,,,-326,2026-12-22T00:50:37Z
+2026-12-22T01:00:11Z,f5a5219eab1cc44727004fe2bbc4ea22,2026-12-22T01:10:00Z,Minnesota Timberwolves,Phoenix Suns,onexbet,h2h,Phoenix Suns,,,268,2026-12-22T00:50:37Z
+2026-12-22T01:00:11Z,f5a5219eab1cc44727004fe2bbc4ea22,2026-12-22T01:10:00Z,Minnesota Timberwolves,Phoenix Suns,onexbet,spreads,Minnesota Timberwolves,,-8.5,-106,2026-12-22T00:50:37Z
+2026-12-22T01:00:11Z,f5a5219eab1cc44727004fe2bbc4ea22,2026-12-22T01:10:00Z,Minnesota Timberwolves,Phoenix Suns,onexbet,spreads,Phoenix Suns,,8.5,-109,2026-12-22T00:50:37Z
+2026-12-22T01:00:11Z,f5a5219eab1cc44727004fe2bbc4ea22,2026-12-22T01:10:00Z,Minnesota Timberwolves,Phoenix Suns,matchbook,h2h,Minnesota Timberwolves,,,-286,2026-12-22T01:00:11Z
+2026-12-22T01:00:11Z,f5a5219eab1cc44727004fe2bbc4ea22,2026-12-22T01:10:00Z,Minnesota Timberwolves,Phoenix Suns,matchbook,h2h,Phoenix Suns,,,275,2026-12-22T01:00:11Z
+2026-12-22T01:00:11Z,f5a5219eab1cc44727004fe2bbc4ea22,2026-12-22T01:10:00Z,Minnesota Timberwolves,Phoenix Suns,matchbook,h2h_lay,Minnesota Timberwolves,,,-278,2026-12-22T01:00:11Z
+2026-12-22T01:00:11Z,f5a5219eab1cc44727004fe2bbc4ea22,2026-12-22T01:10:00Z,Minnesota Timberwolves,Phoenix Suns,matchbook,h2h_lay,Phoenix Suns,,,285,2026-12-22T01:00:11Z
+2026-12-22T01:00:11Z,f5a5219eab1cc44727004fe2bbc4ea22,2026-12-22T01:10:00Z,Minnesota Timberwolves,Phoenix Suns,matchbook,spreads,Minnesota Timberwolves,,-8.0,-104,2026-12-22T01:00:11Z
+2026-12-22T01:00:11Z,f5a5219eab1cc44727004fe2bbc4ea22,2026-12-22T01:10:00Z,Minnesota Timberwolves,Phoenix Suns,matchbook,spreads,Phoenix Suns,,8.0,-101,2026-12-22T01:00:11Z
+2026-12-22T01:00:11Z,f5a5219eab1cc44727004fe2bbc4ea22,2026-12-22T01:10:00Z,Minnesota Timberwolves,Phoenix Suns,matchbook,totals,Over,,219.5,-103,2026-12-22T01:00:11Z
+2026-12-22T01:00:11Z,f5a5219eab1cc44727004fe2bbc4ea22,2026-12-22T01:10:00Z,Minnesota Timberwolves,Phoenix Suns,matchbook,totals,Under,,219.5,-108,2026-12-22T01:00:11Z
+2026-12-22T01:00:11Z,f5a5219eab1cc44727004fe2bbc4ea22,2026-12-22T01:10:00Z,Minnesota Timberwolves,Phoenix Suns,draftkings,h2h,Minnesota Timberwolves,,,-310,2026-12-22T00:59:06Z
+2026-12-22T01:00:11Z,f5a5219eab1cc44727004fe2bbc4ea22,2026-12-22T01:10:00Z,Minnesota Timberwolves,Phoenix Suns,draftkings,h2h,Phoenix Suns,,,251,2026-12-22T00:59:06Z
+2026-12-22T01:00:11Z,f5a5219eab1cc44727004fe2bbc4ea22,2026-12-22T01:10:00Z,Minnesota Timberwolves,Phoenix Suns,draftkings,spreads,Minnesota Timberwolves,,-8.5,-106,2026-12-22T00:59:06Z
+2026-12-22T01:00:11Z,f5a5219eab1cc44727004fe2bbc4ea22,2026-12-22T01:10:00Z,Minnesota Timberwolves,Phoenix Suns,draftkings,spreads,Phoenix Suns,,8.5,-115,2026-12-22T00:59:06Z
+2026-12-22T01:00:11Z,f5a5219eab1cc44727004fe2bbc4ea22,2026-12-22T01:10:00Z,Minnesota Timberwolves,Phoenix Suns,draftkings,totals,Over,,219.5,-113,2026-12-22T00:59:06Z
+2026-12-22T01:00:11Z,f5a5219eab1cc44727004fe2bbc4ea22,2026-12-22T01:10:00Z,Minnesota Timberwolves,Phoenix Suns,draftkings,totals,Under,,219.5,-107,2026-12-22T00:59:06Z
+2026-12-22T01:00:11Z,f5a5219eab1cc44727004fe2bbc4ea22,2026-12-22T01:10:00Z,Minnesota Timberwolves,Phoenix Suns,bovada,h2h,Minnesota Timberwolves,,,-300,2026-12-22T00:59:12Z
+2026-12-22T01:00:11Z,f5a5219eab1cc44727004fe2bbc4ea22,2026-12-22T01:10:00Z,Minnesota Timberwolves,Phoenix Suns,bovada,h2h,Phoenix Suns,,,250,2026-12-22T00:59:12Z
+2026-12-22T01:00:11Z,f5a5219eab1cc44727004fe2bbc4ea22,2026-12-22T01:10:00Z,Minnesota Timberwolves,Phoenix Suns,bovada,spreads,Minnesota Timberwolves,,-8.0,-110,2026-12-22T00:59:12Z
+2026-12-22T01:00:11Z,f5a5219eab1cc44727004fe2bbc4ea22,2026-12-22T01:10:00Z,Minnesota Timberwolves,Phoenix Suns,bovada,spreads,Phoenix Suns,,8.0,-110,2026-12-22T00:59:12Z
+2026-12-22T01:00:11Z,f5a5219eab1cc44727004fe2bbc4ea22,2026-12-22T01:10:00Z,Minnesota Timberwolves,Phoenix Suns,bovada,totals,Over,,219.5,-110,2026-12-22T00:59:12Z
+2026-12-22T01:00:11Z,f5a5219eab1cc44727004fe2bbc4ea22,2026-12-22T01:10:00Z,Minnesota Timberwolves,Phoenix Suns,bovada,totals,Under,,219.5,-110,2026-12-22T00:59:12Z
+2026-12-22T01:00:11Z,f5a5219eab1cc44727004fe2bbc4ea22,2026-12-22T01:10:00Z,Minnesota Timberwolves,Phoenix Suns,williamhill_us,h2h,Minnesota Timberwolves,,,-320,2026-12-22T00:59:53Z
+2026-12-22T01:00:11Z,f5a5219eab1cc44727004fe2bbc4ea22,2026-12-22T01:10:00Z,Minnesota Timberwolves,Phoenix Suns,williamhill_us,h2h,Phoenix Suns,,,250,2026-12-22T00:59:53Z
+2026-12-22T01:00:11Z,f5a5219eab1cc44727004fe2bbc4ea22,2026-12-22T01:10:00Z,Minnesota Timberwolves,Phoenix Suns,williamhill_us,spreads,Minnesota Timberwolves,,-8.5,-110,2026-12-22T00:59:53Z
+2026-12-22T01:00:11Z,f5a5219eab1cc44727004fe2bbc4ea22,2026-12-22T01:10:00Z,Minnesota Timberwolves,Phoenix Suns,williamhill_us,spreads,Phoenix Suns,,8.5,-110,2026-12-22T00:59:53Z
+2026-12-22T01:00:11Z,f5a5219eab1cc44727004fe2bbc4ea22,2026-12-22T01:10:00Z,Minnesota Timberwolves,Phoenix Suns,williamhill_us,totals,Over,,219.5,-113,2026-12-22T00:59:53Z
+2026-12-22T01:00:11Z,f5a5219eab1cc44727004fe2bbc4ea22,2026-12-22T01:10:00Z,Minnesota Timberwolves,Phoenix Suns,williamhill_us,totals,Under,,219.5,-108,2026-12-22T00:59:53Z
+2026-12-22T01:00:11Z,f5a5219eab1cc44727004fe2bbc4ea22,2026-12-22T01:10:00Z,Minnesota Timberwolves,Phoenix Suns,gtbets,h2h,Minnesota Timberwolves,,,-315,2026-12-22T00:59:54Z
+2026-12-22T01:00:11Z,f5a5219eab1cc44727004fe2bbc4ea22,2026-12-22T01:10:00Z,Minnesota Timberwolves,Phoenix Suns,gtbets,h2h,Phoenix Suns,,,255,2026-12-22T00:59:54Z
+2026-12-22T01:00:11Z,f5a5219eab1cc44727004fe2bbc4ea22,2026-12-22T01:10:00Z,Minnesota Timberwolves,Phoenix Suns,gtbets,spreads,Minnesota Timberwolves,,-8.5,-104,2026-12-22T00:59:54Z
+2026-12-22T01:00:11Z,f5a5219eab1cc44727004fe2bbc4ea22,2026-12-22T01:10:00Z,Minnesota Timberwolves,Phoenix Suns,gtbets,spreads,Phoenix Suns,,8.5,-114,2026-12-22T00:59:54Z
+2026-12-22T01:00:11Z,f5a5219eab1cc44727004fe2bbc4ea22,2026-12-22T01:10:00Z,Minnesota Timberwolves,Phoenix Suns,gtbets,totals,Over,,220.5,-109,2026-12-22T00:59:54Z
+2026-12-22T01:00:11Z,f5a5219eab1cc44727004fe2bbc4ea22,2026-12-22T01:10:00Z,Minnesota Timberwolves,Phoenix Suns,gtbets,totals,Under,,220.5,-109,2026-12-22T00:59:54Z
+2026-12-22T01:00:11Z,f5a5219eab1cc44727004fe2bbc4ea22,2026-12-22T01:10:00Z,Minnesota Timberwolves,Phoenix Suns,lowvig,h2h,Minnesota Timberwolves,,,-302,2026-12-22T01:00:08Z
+2026-12-22T01:00:11Z,f5a5219eab1cc44727004fe2bbc4ea22,2026-12-22T01:10:00Z,Minnesota Timberwolves,Phoenix Suns,lowvig,h2h,Phoenix Suns,,,252,2026-12-22T01:00:08Z
+2026-12-22T01:00:11Z,f5a5219eab1cc44727004fe2bbc4ea22,2026-12-22T01:10:00Z,Minnesota Timberwolves,Phoenix Suns,lowvig,spreads,Minnesota Timberwolves,,-8.0,-110,2026-12-22T01:00:08Z
+2026-12-22T01:00:11Z,f5a5219eab1cc44727004fe2bbc4ea22,2026-12-22T01:10:00Z,Minnesota Timberwolves,Phoenix Suns,lowvig,spreads,Phoenix Suns,,8.0,-102,2026-12-22T01:00:08Z
+2026-12-22T01:00:11Z,f5a5219eab1cc44727004fe2bbc4ea22,2026-12-22T01:10:00Z,Minnesota Timberwolves,Phoenix Suns,lowvig,totals,Over,,219.5,-107,2026-12-22T01:00:08Z
+2026-12-22T01:00:11Z,f5a5219eab1cc44727004fe2bbc4ea22,2026-12-22T01:10:00Z,Minnesota Timberwolves,Phoenix Suns,lowvig,totals,Under,,219.5,-107,2026-12-22T01:00:08Z
+2026-12-22T01:00:11Z,f5a5219eab1cc44727004fe2bbc4ea22,2026-12-22T01:10:00Z,Minnesota Timberwolves,Phoenix Suns,betmgm,h2h,Minnesota Timberwolves,,,-300,2026-12-22T00:59:52Z
+2026-12-22T01:00:11Z,f5a5219eab1cc44727004fe2bbc4ea22,2026-12-22T01:10:00Z,Minnesota Timberwolves,Phoenix Suns,betmgm,h2h,Phoenix Suns,,,250,2026-12-22T00:59:52Z
+2026-12-22T01:00:11Z,f5a5219eab1cc44727004fe2bbc4ea22,2026-12-22T01:10:00Z,Minnesota Timberwolves,Phoenix Suns,betmgm,spreads,Minnesota Timberwolves,,-8.5,-105,2026-12-22T00:59:52Z
+2026-12-22T01:00:11Z,f5a5219eab1cc44727004fe2bbc4ea22,2026-12-22T01:10:00Z,Minnesota Timberwolves,Phoenix Suns,betmgm,spreads,Phoenix Suns,,8.5,-112,2026-12-22T00:59:52Z
+2026-12-22T01:00:11Z,f5a5219eab1cc44727004fe2bbc4ea22,2026-12-22T01:10:00Z,Minnesota Timberwolves,Phoenix Suns,betmgm,totals,Over,,219.5,-112,2026-12-22T00:59:52Z
+2026-12-22T01:00:11Z,f5a5219eab1cc44727004fe2bbc4ea22,2026-12-22T01:10:00Z,Minnesota Timberwolves,Phoenix Suns,betmgm,totals,Under,,219.5,-105,2026-12-22T00:59:52Z
+2026-12-22T01:00:11Z,f5a5219eab1cc44727004fe2bbc4ea22,2026-12-22T01:10:00Z,Minnesota Timberwolves,Phoenix Suns,betsson,h2h,Minnesota Timberwolves,,,-333,2026-12-22T00:58:38Z
+2026-12-22T01:00:11Z,f5a5219eab1cc44727004fe2bbc4ea22,2026-12-22T01:10:00Z,Minnesota Timberwolves,Phoenix Suns,betsson,h2h,Phoenix Suns,,,230,2026-12-22T00:58:38Z
+2026-12-22T01:00:11Z,f5a5219eab1cc44727004fe2bbc4ea22,2026-12-22T01:10:00Z,Minnesota Timberwolves,Phoenix Suns,betsson,totals,Over,,220.5,-111,2026-12-22T00:58:38Z
+2026-12-22T01:00:11Z,f5a5219eab1cc44727004fe2bbc4ea22,2026-12-22T01:10:00Z,Minnesota Timberwolves,Phoenix Suns,betsson,totals,Under,,220.5,-116,2026-12-22T00:58:38Z
+2026-12-22T01:00:11Z,f5a5219eab1cc44727004fe2bbc4ea22,2026-12-22T01:10:00Z,Minnesota Timberwolves,Phoenix Suns,betonlineag,h2h,Minnesota Timberwolves,,,-305,2026-12-22T00:59:55Z
+2026-12-22T01:00:11Z,f5a5219eab1cc44727004fe2bbc4ea22,2026-12-22T01:10:00Z,Minnesota Timberwolves,Phoenix Suns,betonlineag,h2h,Phoenix Suns,,,249,2026-12-22T00:59:55Z
+2026-12-22T01:00:11Z,f5a5219eab1cc44727004fe2bbc4ea22,2026-12-22T01:10:00Z,Minnesota Timberwolves,Phoenix Suns,betonlineag,spreads,Minnesota Timberwolves,,-8.0,-114,2026-12-22T00:59:55Z
+2026-12-22T01:00:11Z,f5a5219eab1cc44727004fe2bbc4ea22,2026-12-22T01:10:00Z,Minnesota Timberwolves,Phoenix Suns,betonlineag,spreads,Phoenix Suns,,8.0,-106,2026-12-22T00:59:55Z
+2026-12-22T01:00:11Z,f5a5219eab1cc44727004fe2bbc4ea22,2026-12-22T01:10:00Z,Minnesota Timberwolves,Phoenix Suns,betonlineag,totals,Over,,219.5,-110,2026-12-22T00:59:55Z
+2026-12-22T01:00:11Z,f5a5219eab1cc44727004fe2bbc4ea22,2026-12-22T01:10:00Z,Minnesota Timberwolves,Phoenix Suns,betonlineag,totals,Under,,219.5,-110,2026-12-22T00:59:55Z
+2026-12-22T01:00:11Z,f5a5219eab1cc44727004fe2bbc4ea22,2026-12-22T01:10:00Z,Minnesota Timberwolves,Phoenix Suns,nordicbet,h2h,Minnesota Timberwolves,,,-333,2026-12-22T00:59:27Z
+2026-12-22T01:00:11Z,f5a5219eab1cc44727004fe2bbc4ea22,2026-12-22T01:10:00Z,Minnesota Timberwolves,Phoenix Suns,nordicbet,h2h,Phoenix Suns,,,230,2026-12-22T00:59:27Z
+2026-12-22T01:00:11Z,f5a5219eab1cc44727004fe2bbc4ea22,2026-12-22T01:10:00Z,Minnesota Timberwolves,Phoenix Suns,nordicbet,totals,Over,,220.5,-111,2026-12-22T00:59:27Z
+2026-12-22T01:00:11Z,f5a5219eab1cc44727004fe2bbc4ea22,2026-12-22T01:10:00Z,Minnesota Timberwolves,Phoenix Suns,nordicbet,totals,Under,,220.5,-116,2026-12-22T00:59:27Z
+2026-12-22T01:00:11Z,f5a5219eab1cc44727004fe2bbc4ea22,2026-12-22T01:10:00Z,Minnesota Timberwolves,Phoenix Suns,pinnacle,h2h,Minnesota Timberwolves,,,-306,2026-12-22T01:00:08Z
+2026-12-22T01:00:11Z,f5a5219eab1cc44727004fe2bbc4ea22,2026-12-22T01:10:00Z,Minnesota Timberwolves,Phoenix Suns,pinnacle,h2h,Phoenix Suns,,,271,2026-12-22T01:00:08Z
+2026-12-22T01:00:11Z,f5a5219eab1cc44727004fe2bbc4ea22,2026-12-22T01:10:00Z,Minnesota Timberwolves,Phoenix Suns,pinnacle,spreads,Minnesota Timberwolves,,-8.5,-105,2026-12-22T01:00:08Z
+2026-12-22T01:00:11Z,f5a5219eab1cc44727004fe2bbc4ea22,2026-12-22T01:10:00Z,Minnesota Timberwolves,Phoenix Suns,pinnacle,spreads,Phoenix Suns,,8.5,-105,2026-12-22T01:00:08Z
+2026-12-22T01:00:11Z,f5a5219eab1cc44727004fe2bbc4ea22,2026-12-22T01:10:00Z,Minnesota Timberwolves,Phoenix Suns,pinnacle,totals,Over,,220.5,-103,2026-12-22T01:00:08Z
+2026-12-22T01:00:11Z,f5a5219eab1cc44727004fe2bbc4ea22,2026-12-22T01:10:00Z,Minnesota Timberwolves,Phoenix Suns,pinnacle,totals,Under,,220.5,-109,2026-12-22T01:00:08Z
+2026-12-22T01:00:11Z,f5a5219eab1cc44727004fe2bbc4ea22,2026-12-22T01:10:00Z,Minnesota Timberwolves,Phoenix Suns,marathonbet,h2h,Minnesota Timberwolves,,,-370,2026-12-22T01:00:06Z
+2026-12-22T01:00:11Z,f5a5219eab1cc44727004fe2bbc4ea22,2026-12-22T01:10:00Z,Minnesota Timberwolves,Phoenix Suns,marathonbet,h2h,Phoenix Suns,,,252,2026-12-22T01:00:06Z
+2026-12-22T01:00:11Z,f5a5219eab1cc44727004fe2bbc4ea22,2026-12-22T01:10:00Z,Minnesota Timberwolves,Phoenix Suns,marathonbet,spreads,Minnesota Timberwolves,,-8.5,-115,2026-12-22T01:00:06Z
+2026-12-22T01:00:11Z,f5a5219eab1cc44727004fe2bbc4ea22,2026-12-22T01:10:00Z,Minnesota Timberwolves,Phoenix Suns,marathonbet,spreads,Phoenix Suns,,8.5,-115,2026-12-22T01:00:06Z
+2026-12-22T01:00:11Z,f5a5219eab1cc44727004fe2bbc4ea22,2026-12-22T01:10:00Z,Minnesota Timberwolves,Phoenix Suns,marathonbet,totals,Over,,218.5,-114,2026-12-22T01:00:06Z
+2026-12-22T01:00:11Z,f5a5219eab1cc44727004fe2bbc4ea22,2026-12-22T01:10:00Z,Minnesota Timberwolves,Phoenix Suns,marathonbet,totals,Under,,218.5,-115,2026-12-22T01:00:06Z
+2026-12-22T01:00:11Z,f5a5219eab1cc44727004fe2bbc4ea22,2026-12-22T01:10:00Z,Minnesota Timberwolves,Phoenix Suns,betfair_ex_eu,h2h,Minnesota Timberwolves,,,-286,2026-12-22T01:00:09Z
+2026-12-22T01:00:11Z,f5a5219eab1cc44727004fe2bbc4ea22,2026-12-22T01:10:00Z,Minnesota Timberwolves,Phoenix Suns,betfair_ex_eu,h2h,Phoenix Suns,,,280,2026-12-22T01:00:09Z
+2026-12-22T01:00:11Z,f5a5219eab1cc44727004fe2bbc4ea22,2026-12-22T01:10:00Z,Minnesota Timberwolves,Phoenix Suns,betfair_ex_eu,h2h_lay,Minnesota Timberwolves,,,-278,2026-12-22T01:00:09Z
+2026-12-22T01:00:11Z,f5a5219eab1cc44727004fe2bbc4ea22,2026-12-22T01:10:00Z,Minnesota Timberwolves,Phoenix Suns,betfair_ex_eu,h2h_lay,Phoenix Suns,,,290,2026-12-22T01:00:09Z
+2026-12-22T01:00:11Z,f5a5219eab1cc44727004fe2bbc4ea22,2026-12-22T01:10:00Z,Minnesota Timberwolves,Phoenix Suns,tipico_de,h2h,Minnesota Timberwolves,,,-333,2026-12-22T00:59:10Z
+2026-12-22T01:00:11Z,f5a5219eab1cc44727004fe2bbc4ea22,2026-12-22T01:10:00Z,Minnesota Timberwolves,Phoenix Suns,tipico_de,h2h,Phoenix Suns,,,240,2026-12-22T00:59:10Z
+2026-12-22T01:00:11Z,f5a5219eab1cc44727004fe2bbc4ea22,2026-12-22T01:10:00Z,Minnesota Timberwolves,Phoenix Suns,tipico_de,spreads,Minnesota Timberwolves,,-8.5,-105,2026-12-22T00:59:10Z
+2026-12-22T01:00:11Z,f5a5219eab1cc44727004fe2bbc4ea22,2026-12-22T01:10:00Z,Minnesota Timberwolves,Phoenix Suns,tipico_de,spreads,Phoenix Suns,,8.5,-133,2026-12-22T00:59:10Z
+2026-12-22T01:00:11Z,f5a5219eab1cc44727004fe2bbc4ea22,2026-12-22T01:10:00Z,Minnesota Timberwolves,Phoenix Suns,tipico_de,totals,Over,,219.5,-115,2026-12-22T00:59:10Z
+2026-12-22T01:00:11Z,f5a5219eab1cc44727004fe2bbc4ea22,2026-12-22T01:10:00Z,Minnesota Timberwolves,Phoenix Suns,tipico_de,totals,Under,,219.5,-120,2026-12-22T00:59:10Z
+2026-12-22T01:00:11Z,f5a5219eab1cc44727004fe2bbc4ea22,2026-12-22T01:10:00Z,Minnesota Timberwolves,Phoenix Suns,circasports,h2h,Minnesota Timberwolves,,,-320,2026-12-22T00:59:53Z
+2026-12-22T01:00:11Z,f5a5219eab1cc44727004fe2bbc4ea22,2026-12-22T01:10:00Z,Minnesota Timberwolves,Phoenix Suns,circasports,h2h,Phoenix Suns,,,265,2026-12-22T00:59:53Z
+2026-12-22T01:00:11Z,f5a5219eab1cc44727004fe2bbc4ea22,2026-12-22T01:10:00Z,Minnesota Timberwolves,Phoenix Suns,circasports,spreads,Minnesota Timberwolves,,-8.5,-105,2026-12-22T00:59:53Z
+2026-12-22T01:00:11Z,f5a5219eab1cc44727004fe2bbc4ea22,2026-12-22T01:10:00Z,Minnesota Timberwolves,Phoenix Suns,circasports,spreads,Phoenix Suns,,8.5,-115,2026-12-22T00:59:53Z
+2026-12-22T01:00:11Z,f5a5219eab1cc44727004fe2bbc4ea22,2026-12-22T01:10:00Z,Minnesota Timberwolves,Phoenix Suns,circasports,totals,Over,,220.5,-110,2026-12-22T00:59:53Z
+2026-12-22T01:00:11Z,f5a5219eab1cc44727004fe2bbc4ea22,2026-12-22T01:10:00Z,Minnesota Timberwolves,Phoenix Suns,circasports,totals,Under,,220.5,-110,2026-12-22T00:59:53Z
+2026-12-22T01:00:11Z,f5a5219eab1cc44727004fe2bbc4ea22,2026-12-22T01:10:00Z,Minnesota Timberwolves,Phoenix Suns,everygame,h2h,Minnesota Timberwolves,,,-320,2026-12-22T00:52:01Z
+2026-12-22T01:00:11Z,f5a5219eab1cc44727004fe2bbc4ea22,2026-12-22T01:10:00Z,Minnesota Timberwolves,Phoenix Suns,everygame,h2h,Phoenix Suns,,,260,2026-12-22T00:52:01Z
+2026-12-22T01:00:11Z,f5a5219eab1cc44727004fe2bbc4ea22,2026-12-22T01:10:00Z,Minnesota Timberwolves,Phoenix Suns,everygame,spreads,Minnesota Timberwolves,,-8.5,-105,2026-12-22T00:52:01Z
+2026-12-22T01:00:11Z,f5a5219eab1cc44727004fe2bbc4ea22,2026-12-22T01:10:00Z,Minnesota Timberwolves,Phoenix Suns,everygame,spreads,Phoenix Suns,,8.5,-115,2026-12-22T00:52:01Z
+2026-12-22T01:00:11Z,f5a5219eab1cc44727004fe2bbc4ea22,2026-12-22T01:10:00Z,Minnesota Timberwolves,Phoenix Suns,everygame,totals,Over,,220.5,-110,2026-12-22T00:52:01Z
+2026-12-22T01:00:11Z,f5a5219eab1cc44727004fe2bbc4ea22,2026-12-22T01:10:00Z,Minnesota Timberwolves,Phoenix Suns,everygame,totals,Under,,220.5,-110,2026-12-22T00:52:01Z
+2026-12-22T01:00:11Z,f5a5219eab1cc44727004fe2bbc4ea22,2026-12-22T01:10:00Z,Minnesota Timberwolves,Phoenix Suns,betus,h2h,Minnesota Timberwolves,,,-305,2026-12-22T00:59:52Z
+2026-12-22T01:00:11Z,f5a5219eab1cc44727004fe2bbc4ea22,2026-12-22T01:10:00Z,Minnesota Timberwolves,Phoenix Suns,betus,h2h,Phoenix Suns,,,253,2026-12-22T00:59:52Z
+2026-12-22T01:00:11Z,f5a5219eab1cc44727004fe2bbc4ea22,2026-12-22T01:10:00Z,Minnesota Timberwolves,Phoenix Suns,betus,spreads,Minnesota Timberwolves,,-8.5,-110,2026-12-22T00:59:52Z
+2026-12-22T01:00:11Z,f5a5219eab1cc44727004fe2bbc4ea22,2026-12-22T01:10:00Z,Minnesota Timberwolves,Phoenix Suns,betus,spreads,Phoenix Suns,,8.5,-110,2026-12-22T00:59:52Z
+2026-12-22T01:00:11Z,f5a5219eab1cc44727004fe2bbc4ea22,2026-12-22T01:10:00Z,Minnesota Timberwolves,Phoenix Suns,betus,totals,Over,,220.0,-110,2026-12-22T00:59:52Z
+2026-12-22T01:00:11Z,f5a5219eab1cc44727004fe2bbc4ea22,2026-12-22T01:10:00Z,Minnesota Timberwolves,Phoenix Suns,betus,totals,Under,,220.0,-110,2026-12-22T00:59:52Z
+2026-12-22T01:00:11Z,f5a5219eab1cc44727004fe2bbc4ea22,2026-12-22T01:10:00Z,Minnesota Timberwolves,Phoenix Suns,betanysports,h2h,Minnesota Timberwolves,,,-335,2026-12-22T00:59:53Z
+2026-12-22T01:00:11Z,f5a5219eab1cc44727004fe2bbc4ea22,2026-12-22T01:10:00Z,Minnesota Timberwolves,Phoenix Suns,betanysports,h2h,Phoenix Suns,,,265,2026-12-22T00:59:53Z
+2026-12-22T01:00:11Z,f5a5219eab1cc44727004fe2bbc4ea22,2026-12-22T01:10:00Z,Minnesota Timberwolves,Phoenix Suns,betanysports,spreads,Minnesota Timberwolves,,-8.5,-110,2026-12-22T00:59:53Z
+2026-12-22T01:00:11Z,f5a5219eab1cc44727004fe2bbc4ea22,2026-12-22T01:10:00Z,Minnesota Timberwolves,Phoenix Suns,betanysports,spreads,Phoenix Suns,,8.5,-110,2026-12-22T00:59:53Z
+2026-12-22T01:00:11Z,f5a5219eab1cc44727004fe2bbc4ea22,2026-12-22T01:10:00Z,Minnesota Timberwolves,Phoenix Suns,betanysports,totals,Over,,220.5,-110,2026-12-22T00:59:53Z
+2026-12-22T01:00:11Z,f5a5219eab1cc44727004fe2bbc4ea22,2026-12-22T01:10:00Z,Minnesota Timberwolves,Phoenix Suns,betanysports,totals,Under,,220.5,-110,2026-12-22T00:59:53Z
+2026-12-22T01:00:11Z,483be8704eeb3002663fd426b539bc84,2026-12-22T03:10:00Z,Los Angeles Lakers,Indiana Pacers,fanduel,h2h,Indiana Pacers,,,320,2026-12-22T00:59:52Z
+2026-12-22T01:00:11Z,483be8704eeb3002663fd426b539bc84,2026-12-22T03:10:00Z,Los Angeles Lakers,Indiana Pacers,fanduel,h2h,Los Angeles Lakers,,,-405,2026-12-22T00:59:52Z
+2026-12-22T01:00:11Z,483be8704eeb3002663fd426b539bc84,2026-12-22T03:10:00Z,Los Angeles Lakers,Indiana Pacers,fanduel,spreads,Indiana Pacers,,9.5,-105,2026-12-22T00:59:52Z
+2026-12-22T01:00:11Z,483be8704eeb3002663fd426b539bc84,2026-12-22T03:10:00Z,Los Angeles Lakers,Indiana Pacers,fanduel,spreads,Los Angeles Lakers,,-9.5,-115,2026-12-22T00:59:52Z
+2026-12-22T01:00:11Z,483be8704eeb3002663fd426b539bc84,2026-12-22T03:10:00Z,Los Angeles Lakers,Indiana Pacers,fanduel,totals,Over,,231.5,-110,2026-12-22T00:59:52Z
+2026-12-22T01:00:11Z,483be8704eeb3002663fd426b539bc84,2026-12-22T03:10:00Z,Los Angeles Lakers,Indiana Pacers,fanduel,totals,Under,,231.5,-110,2026-12-22T00:59:52Z
+2026-12-22T01:00:11Z,483be8704eeb3002663fd426b539bc84,2026-12-22T03:10:00Z,Los Angeles Lakers,Indiana Pacers,fanatics,h2h,Indiana Pacers,,,310,2026-12-22T00:59:53Z
+2026-12-22T01:00:11Z,483be8704eeb3002663fd426b539bc84,2026-12-22T03:10:00Z,Los Angeles Lakers,Indiana Pacers,fanatics,h2h,Los Angeles Lakers,,,-400,2026-12-22T00:59:53Z
+2026-12-22T01:00:11Z,483be8704eeb3002663fd426b539bc84,2026-12-22T03:10:00Z,Los Angeles Lakers,Indiana Pacers,fanatics,spreads,Indiana Pacers,,9.5,-105,2026-12-22T00:59:53Z
+2026-12-22T01:00:11Z,483be8704eeb3002663fd426b539bc84,2026-12-22T03:10:00Z,Los Angeles Lakers,Indiana Pacers,fanatics,spreads,Los Angeles Lakers,,-9.5,-115,2026-12-22T00:59:53Z
+2026-12-22T01:00:11Z,483be8704eeb3002663fd426b539bc84,2026-12-22T03:10:00Z,Los Angeles Lakers,Indiana Pacers,fanatics,totals,Over,,231.5,-110,2026-12-22T00:59:53Z
+2026-12-22T01:00:11Z,483be8704eeb3002663fd426b539bc84,2026-12-22T03:10:00Z,Los Angeles Lakers,Indiana Pacers,fanatics,totals,Under,,231.5,-110,2026-12-22T00:59:53Z
+2026-12-22T01:00:11Z,483be8704eeb3002663fd426b539bc84,2026-12-22T03:10:00Z,Los Angeles Lakers,Indiana Pacers,codere_it,h2h,Indiana Pacers,,,295,2026-12-22T00:59:53Z
+2026-12-22T01:00:11Z,483be8704eeb3002663fd426b539bc84,2026-12-22T03:10:00Z,Los Angeles Lakers,Indiana Pacers,codere_it,h2h,Los Angeles Lakers,,,-400,2026-12-22T00:59:53Z
+2026-12-22T01:00:11Z,483be8704eeb3002663fd426b539bc84,2026-12-22T03:10:00Z,Los Angeles Lakers,Indiana Pacers,codere_it,totals,Over,,231.5,-114,2026-12-22T00:59:53Z
+2026-12-22T01:00:11Z,483be8704eeb3002663fd426b539bc84,2026-12-22T03:10:00Z,Los Angeles Lakers,Indiana Pacers,codere_it,totals,Under,,231.5,-116,2026-12-22T00:59:53Z
+2026-12-22T01:00:11Z,483be8704eeb3002663fd426b539bc84,2026-12-22T03:10:00Z,Los Angeles Lakers,Indiana Pacers,unibet_fr,h2h,Indiana Pacers,,,275,2026-12-22T00:59:07Z
+2026-12-22T01:00:11Z,483be8704eeb3002663fd426b539bc84,2026-12-22T03:10:00Z,Los Angeles Lakers,Indiana Pacers,unibet_fr,h2h,Los Angeles Lakers,,,-435,2026-12-22T00:59:07Z
+2026-12-22T01:00:11Z,483be8704eeb3002663fd426b539bc84,2026-12-22T03:10:00Z,Los Angeles Lakers,Indiana Pacers,sport888,h2h,Indiana Pacers,,,300,2026-12-22T00:59:33Z
+2026-12-22T01:00:11Z,483be8704eeb3002663fd426b539bc84,2026-12-22T03:10:00Z,Los Angeles Lakers,Indiana Pacers,sport888,h2h,Los Angeles Lakers,,,-400,2026-12-22T00:59:33Z
+2026-12-22T01:00:11Z,483be8704eeb3002663fd426b539bc84,2026-12-22T03:10:00Z,Los Angeles Lakers,Indiana Pacers,sport888,spreads,Indiana Pacers,,10.5,-138,2026-12-22T00:59:33Z
+2026-12-22T01:00:11Z,483be8704eeb3002663fd426b539bc84,2026-12-22T03:10:00Z,Los Angeles Lakers,Indiana Pacers,sport888,spreads,Los Angeles Lakers,,-10.5,100,2026-12-22T00:59:33Z
+2026-12-22T01:00:11Z,483be8704eeb3002663fd426b539bc84,2026-12-22T03:10:00Z,Los Angeles Lakers,Indiana Pacers,sport888,totals,Over,,231.5,-110,2026-12-22T00:59:33Z
+2026-12-22T01:00:11Z,483be8704eeb3002663fd426b539bc84,2026-12-22T03:10:00Z,Los Angeles Lakers,Indiana Pacers,sport888,totals,Under,,231.5,-110,2026-12-22T00:59:33Z
+2026-12-22T01:00:11Z,483be8704eeb3002663fd426b539bc84,2026-12-22T03:10:00Z,Los Angeles Lakers,Indiana Pacers,williamhill,h2h,Indiana Pacers,,,300,2026-12-22T00:59:16Z
+2026-12-22T01:00:11Z,483be8704eeb3002663fd426b539bc84,2026-12-22T03:10:00Z,Los Angeles Lakers,Indiana Pacers,williamhill,h2h,Los Angeles Lakers,,,-400,2026-12-22T00:59:16Z
+2026-12-22T01:00:11Z,483be8704eeb3002663fd426b539bc84,2026-12-22T03:10:00Z,Los Angeles Lakers,Indiana Pacers,williamhill,spreads,Indiana Pacers,,10.5,-138,2026-12-22T00:59:16Z
+2026-12-22T01:00:11Z,483be8704eeb3002663fd426b539bc84,2026-12-22T03:10:00Z,Los Angeles Lakers,Indiana Pacers,williamhill,spreads,Los Angeles Lakers,,-10.5,100,2026-12-22T00:59:16Z
+2026-12-22T01:00:11Z,483be8704eeb3002663fd426b539bc84,2026-12-22T03:10:00Z,Los Angeles Lakers,Indiana Pacers,williamhill,totals,Over,,231.5,-110,2026-12-22T00:59:16Z
+2026-12-22T01:00:11Z,483be8704eeb3002663fd426b539bc84,2026-12-22T03:10:00Z,Los Angeles Lakers,Indiana Pacers,williamhill,totals,Under,,231.5,-110,2026-12-22T00:59:16Z
+2026-12-22T01:00:11Z,483be8704eeb3002663fd426b539bc84,2026-12-22T03:10:00Z,Los Angeles Lakers,Indiana Pacers,betclic_fr,h2h,Indiana Pacers,,,298,2026-12-22T01:00:04Z
+2026-12-22T01:00:11Z,483be8704eeb3002663fd426b539bc84,2026-12-22T03:10:00Z,Los Angeles Lakers,Indiana Pacers,betclic_fr,h2h,Los Angeles Lakers,,,-417,2026-12-22T01:00:04Z
+2026-12-22T01:00:11Z,483be8704eeb3002663fd426b539bc84,2026-12-22T03:10:00Z,Los Angeles Lakers,Indiana Pacers,onexbet,h2h,Indiana Pacers,,,322,2026-12-22T00:59:53Z
+2026-12-22T01:00:11Z,483be8704eeb3002663fd426b539bc84,2026-12-22T03:10:00Z,Los Angeles Lakers,Indiana Pacers,onexbet,h2h,Los Angeles Lakers,,,-398,2026-12-22T00:59:53Z
+2026-12-22T01:00:11Z,483be8704eeb3002663fd426b539bc84,2026-12-22T03:10:00Z,Los Angeles Lakers,Indiana Pacers,onexbet,spreads,Indiana Pacers,,9.5,-106,2026-12-22T00:59:53Z
+2026-12-22T01:00:11Z,483be8704eeb3002663fd426b539bc84,2026-12-22T03:10:00Z,Los Angeles Lakers,Indiana Pacers,onexbet,spreads,Los Angeles Lakers,,-9.5,-109,2026-12-22T00:59:53Z
+2026-12-22T01:00:11Z,483be8704eeb3002663fd426b539bc84,2026-12-22T03:10:00Z,Los Angeles Lakers,Indiana Pacers,coolbet,h2h,Indiana Pacers,,,320,2026-12-22T01:00:07Z
+2026-12-22T01:00:11Z,483be8704eeb3002663fd426b539bc84,2026-12-22T03:10:00Z,Los Angeles Lakers,Indiana Pacers,coolbet,h2h,Los Angeles Lakers,,,-400,2026-12-22T01:00:07Z
+2026-12-22T01:00:11Z,483be8704eeb3002663fd426b539bc84,2026-12-22T03:10:00Z,Los Angeles Lakers,Indiana Pacers,coolbet,spreads,Indiana Pacers,,9.5,-105,2026-12-22T01:00:07Z
+2026-12-22T01:00:11Z,483be8704eeb3002663fd426b539bc84,2026-12-22T03:10:00Z,Los Angeles Lakers,Indiana Pacers,coolbet,spreads,Los Angeles Lakers,,-9.5,-111,2026-12-22T01:00:07Z
+2026-12-22T01:00:11Z,483be8704eeb3002663fd426b539bc84,2026-12-22T03:10:00Z,Los Angeles Lakers,Indiana Pacers,coolbet,totals,Over,,231.0,-111,2026-12-22T01:00:07Z
+2026-12-22T01:00:11Z,483be8704eeb3002663fd426b539bc84,2026-12-22T03:10:00Z,Los Angeles Lakers,Indiana Pacers,coolbet,totals,Under,,231.0,-105,2026-12-22T01:00:07Z
+2026-12-22T01:00:11Z,483be8704eeb3002663fd426b539bc84,2026-12-22T03:10:00Z,Los Angeles Lakers,Indiana Pacers,mybookieag,h2h,Indiana Pacers,,,300,2026-12-22T01:00:01Z
+2026-12-22T01:00:11Z,483be8704eeb3002663fd426b539bc84,2026-12-22T03:10:00Z,Los Angeles Lakers,Indiana Pacers,mybookieag,h2h,Los Angeles Lakers,,,-380,2026-12-22T01:00:01Z
+2026-12-22T01:00:11Z,483be8704eeb3002663fd426b539bc84,2026-12-22T03:10:00Z,Los Angeles Lakers,Indiana Pacers,mybookieag,spreads,Indiana Pacers,,10.0,-110,2026-12-22T01:00:01Z
+2026-12-22T01:00:11Z,483be8704eeb3002663fd426b539bc84,2026-12-22T03:10:00Z,Los Angeles Lakers,Indiana Pacers,mybookieag,spreads,Los Angeles Lakers,,-10.0,-110,2026-12-22T01:00:01Z
+2026-12-22T01:00:11Z,483be8704eeb3002663fd426b539bc84,2026-12-22T03:10:00Z,Los Angeles Lakers,Indiana Pacers,mybookieag,totals,Over,,231.5,-110,2026-12-22T01:00:01Z
+2026-12-22T01:00:11Z,483be8704eeb3002663fd426b539bc84,2026-12-22T03:10:00Z,Los Angeles Lakers,Indiana Pacers,mybookieag,totals,Under,,231.5,-110,2026-12-22T01:00:01Z
+2026-12-22T01:00:11Z,483be8704eeb3002663fd426b539bc84,2026-12-22T03:10:00Z,Los Angeles Lakers,Indiana Pacers,marathonbet,h2h,Indiana Pacers,,,315,2026-12-22T01:00:07Z
+2026-12-22T01:00:11Z,483be8704eeb3002663fd426b539bc84,2026-12-22T03:10:00Z,Los Angeles Lakers,Indiana Pacers,marathonbet,h2h,Los Angeles Lakers,,,-435,2026-12-22T01:00:07Z
+2026-12-22T01:00:11Z,483be8704eeb3002663fd426b539bc84,2026-12-22T03:10:00Z,Los Angeles Lakers,Indiana Pacers,marathonbet,spreads,Indiana Pacers,,9.5,-112,2026-12-22T01:00:07Z
+2026-12-22T01:00:11Z,483be8704eeb3002663fd426b539bc84,2026-12-22T03:10:00Z,Los Angeles Lakers,Indiana Pacers,marathonbet,spreads,Los Angeles Lakers,,-9.5,-116,2026-12-22T01:00:07Z
+2026-12-22T01:00:11Z,483be8704eeb3002663fd426b539bc84,2026-12-22T03:10:00Z,Los Angeles Lakers,Indiana Pacers,marathonbet,totals,Over,,230.5,-119,2026-12-22T01:00:07Z
+2026-12-22T01:00:11Z,483be8704eeb3002663fd426b539bc84,2026-12-22T03:10:00Z,Los Angeles Lakers,Indiana Pacers,marathonbet,totals,Under,,230.5,-106,2026-12-22T01:00:07Z
+2026-12-22T01:00:11Z,483be8704eeb3002663fd426b539bc84,2026-12-22T03:10:00Z,Los Angeles Lakers,Indiana Pacers,draftkings,h2h,Indiana Pacers,,,319,2026-12-22T00:59:06Z
+2026-12-22T01:00:11Z,483be8704eeb3002663fd426b539bc84,2026-12-22T03:10:00Z,Los Angeles Lakers,Indiana Pacers,draftkings,h2h,Los Angeles Lakers,,,-406,2026-12-22T00:59:06Z
+2026-12-22T01:00:11Z,483be8704eeb3002663fd426b539bc84,2026-12-22T03:10:00Z,Los Angeles Lakers,Indiana Pacers,draftkings,spreads,Indiana Pacers,,9.5,-106,2026-12-22T00:59:06Z
+2026-12-22T01:00:11Z,483be8704eeb3002663fd426b539bc84,2026-12-22T03:10:00Z,Los Angeles Lakers,Indiana Pacers,draftkings,spreads,Los Angeles Lakers,,-9.5,-114,2026-12-22T00:59:06Z
+2026-12-22T01:00:11Z,483be8704eeb3002663fd426b539bc84,2026-12-22T03:10:00Z,Los Angeles Lakers,Indiana Pacers,draftkings,totals,Over,,232.5,-107,2026-12-22T00:59:06Z
+2026-12-22T01:00:11Z,483be8704eeb3002663fd426b539bc84,2026-12-22T03:10:00Z,Los Angeles Lakers,Indiana Pacers,draftkings,totals,Under,,232.5,-113,2026-12-22T00:59:06Z
+2026-12-22T01:00:11Z,483be8704eeb3002663fd426b539bc84,2026-12-22T03:10:00Z,Los Angeles Lakers,Indiana Pacers,nordicbet,h2h,Indiana Pacers,,,300,2026-12-22T00:59:27Z
+2026-12-22T01:00:11Z,483be8704eeb3002663fd426b539bc84,2026-12-22T03:10:00Z,Los Angeles Lakers,Indiana Pacers,nordicbet,h2h,Los Angeles Lakers,,,-476,2026-12-22T00:59:27Z
+2026-12-22T01:00:11Z,483be8704eeb3002663fd426b539bc84,2026-12-22T03:10:00Z,Los Angeles Lakers,Indiana Pacers,nordicbet,spreads,Indiana Pacers,,9.5,-116,2026-12-22T00:59:27Z
+2026-12-22T01:00:11Z,483be8704eeb3002663fd426b539bc84,2026-12-22T03:10:00Z,Los Angeles Lakers,Indiana Pacers,nordicbet,spreads,Los Angeles Lakers,,-9.5,-111,2026-12-22T00:59:27Z
+2026-12-22T01:00:11Z,483be8704eeb3002663fd426b539bc84,2026-12-22T03:10:00Z,Los Angeles Lakers,Indiana Pacers,nordicbet,totals,Over,,231.5,-116,2026-12-22T00:59:27Z
+2026-12-22T01:00:11Z,483be8704eeb3002663fd426b539bc84,2026-12-22T03:10:00Z,Los Angeles Lakers,Indiana Pacers,nordicbet,totals,Under,,231.5,-111,2026-12-22T00:59:27Z
+2026-12-22T01:00:11Z,483be8704eeb3002663fd426b539bc84,2026-12-22T03:10:00Z,Los Angeles Lakers,Indiana Pacers,betsson,h2h,Indiana Pacers,,,270,2026-12-22T00:58:38Z
+2026-12-22T01:00:11Z,483be8704eeb3002663fd426b539bc84,2026-12-22T03:10:00Z,Los Angeles Lakers,Indiana Pacers,betsson,h2h,Los Angeles Lakers,,,-417,2026-12-22T00:58:38Z
+2026-12-22T01:00:11Z,483be8704eeb3002663fd426b539bc84,2026-12-22T03:10:00Z,Los Angeles Lakers,Indiana Pacers,betsson,spreads,Indiana Pacers,,9.5,-116,2026-12-22T00:58:38Z
+2026-12-22T01:00:11Z,483be8704eeb3002663fd426b539bc84,2026-12-22T03:10:00Z,Los Angeles Lakers,Indiana Pacers,betsson,spreads,Los Angeles Lakers,,-9.5,-111,2026-12-22T00:58:38Z
+2026-12-22T01:00:11Z,483be8704eeb3002663fd426b539bc84,2026-12-22T03:10:00Z,Los Angeles Lakers,Indiana Pacers,betsson,totals,Over,,231.5,-116,2026-12-22T00:58:38Z
+2026-12-22T01:00:11Z,483be8704eeb3002663fd426b539bc84,2026-12-22T03:10:00Z,Los Angeles Lakers,Indiana Pacers,betsson,totals,Under,,231.5,-111,2026-12-22T00:58:38Z
+2026-12-22T01:00:11Z,483be8704eeb3002663fd426b539bc84,2026-12-22T03:10:00Z,Los Angeles Lakers,Indiana Pacers,betfair_ex_eu,h2h,Indiana Pacers,,,350,2026-12-22T01:00:09Z
+2026-12-22T01:00:11Z,483be8704eeb3002663fd426b539bc84,2026-12-22T03:10:00Z,Los Angeles Lakers,Indiana Pacers,betfair_ex_eu,h2h,Los Angeles Lakers,,,-370,2026-12-22T01:00:09Z
+2026-12-22T01:00:11Z,483be8704eeb3002663fd426b539bc84,2026-12-22T03:10:00Z,Los Angeles Lakers,Indiana Pacers,betfair_ex_eu,h2h_lay,Indiana Pacers,,,360,2026-12-22T01:00:09Z
+2026-12-22T01:00:11Z,483be8704eeb3002663fd426b539bc84,2026-12-22T03:10:00Z,Los Angeles Lakers,Indiana Pacers,betfair_ex_eu,h2h_lay,Los Angeles Lakers,,,-345,2026-12-22T01:00:09Z
+2026-12-22T01:00:11Z,483be8704eeb3002663fd426b539bc84,2026-12-22T03:10:00Z,Los Angeles Lakers,Indiana Pacers,williamhill_us,h2h,Indiana Pacers,,,305,2026-12-22T00:59:53Z
+2026-12-22T01:00:11Z,483be8704eeb3002663fd426b539bc84,2026-12-22T03:10:00Z,Los Angeles Lakers,Indiana Pacers,williamhill_us,h2h,Los Angeles Lakers,,,-400,2026-12-22T00:59:53Z
+2026-12-22T01:00:11Z,483be8704eeb3002663fd426b539bc84,2026-12-22T03:10:00Z,Los Angeles Lakers,Indiana Pacers,williamhill_us,spreads,Indiana Pacers,,10.0,-113,2026-12-22T00:59:53Z
+2026-12-22T01:00:11Z,483be8704eeb3002663fd426b539bc84,2026-12-22T03:10:00Z,Los Angeles Lakers,Indiana Pacers,williamhill_us,spreads,Los Angeles Lakers,,-10.0,-107,2026-12-22T00:59:53Z
+2026-12-22T01:00:11Z,483be8704eeb3002663fd426b539bc84,2026-12-22T03:10:00Z,Los Angeles Lakers,Indiana Pacers,williamhill_us,totals,Over,,231.5,-106,2026-12-22T00:59:53Z
+2026-12-22T01:00:11Z,483be8704eeb3002663fd426b539bc84,2026-12-22T03:10:00Z,Los Angeles Lakers,Indiana Pacers,williamhill_us,totals,Under,,231.5,-114,2026-12-22T00:59:53Z
+2026-12-22T01:00:11Z,483be8704eeb3002663fd426b539bc84,2026-12-22T03:10:00Z,Los Angeles Lakers,Indiana Pacers,winamax_fr,h2h,Indiana Pacers,,,275,2026-12-22T00:59:44Z
+2026-12-22T01:00:11Z,483be8704eeb3002663fd426b539bc84,2026-12-22T03:10:00Z,Los Angeles Lakers,Indiana Pacers,winamax_fr,h2h,Los Angeles Lakers,,,-435,2026-12-22T00:59:44Z
+2026-12-22T01:00:11Z,483be8704eeb3002663fd426b539bc84,2026-12-22T03:10:00Z,Los Angeles Lakers,Indiana Pacers,winamax_de,h2h,Indiana Pacers,,,310,2026-12-22T00:59:26Z
+2026-12-22T01:00:11Z,483be8704eeb3002663fd426b539bc84,2026-12-22T03:10:00Z,Los Angeles Lakers,Indiana Pacers,winamax_de,h2h,Los Angeles Lakers,,,-385,2026-12-22T00:59:26Z
+2026-12-22T01:00:11Z,483be8704eeb3002663fd426b539bc84,2026-12-22T03:10:00Z,Los Angeles Lakers,Indiana Pacers,matchbook,h2h,Indiana Pacers,,,350,2026-12-22T01:00:11Z
+2026-12-22T01:00:11Z,483be8704eeb3002663fd426b539bc84,2026-12-22T03:10:00Z,Los Angeles Lakers,Indiana Pacers,matchbook,h2h,Los Angeles Lakers,,,-370,2026-12-22T01:00:11Z
+2026-12-22T01:00:11Z,483be8704eeb3002663fd426b539bc84,2026-12-22T03:10:00Z,Los Angeles Lakers,Indiana Pacers,matchbook,h2h_lay,Indiana Pacers,,,370,2026-12-22T01:00:11Z
+2026-12-22T01:00:11Z,483be8704eeb3002663fd426b539bc84,2026-12-22T03:10:00Z,Los Angeles Lakers,Indiana Pacers,matchbook,h2h_lay,Los Angeles Lakers,,,-345,2026-12-22T01:00:11Z
+2026-12-22T01:00:11Z,483be8704eeb3002663fd426b539bc84,2026-12-22T03:10:00Z,Los Angeles Lakers,Indiana Pacers,matchbook,spreads,Indiana Pacers,,10.0,-105,2026-12-22T01:00:11Z
+2026-12-22T01:00:11Z,483be8704eeb3002663fd426b539bc84,2026-12-22T03:10:00Z,Los Angeles Lakers,Indiana Pacers,matchbook,spreads,Los Angeles Lakers,,-10.0,-102,2026-12-22T01:00:11Z
+2026-12-22T01:00:11Z,483be8704eeb3002663fd426b539bc84,2026-12-22T03:10:00Z,Los Angeles Lakers,Indiana Pacers,matchbook,totals,Over,,231.5,-105,2026-12-22T01:00:11Z
+2026-12-22T01:00:11Z,483be8704eeb3002663fd426b539bc84,2026-12-22T03:10:00Z,Los Angeles Lakers,Indiana Pacers,matchbook,totals,Under,,231.5,-105,2026-12-22T01:00:11Z
+2026-12-22T01:00:11Z,483be8704eeb3002663fd426b539bc84,2026-12-22T03:10:00Z,Los Angeles Lakers,Indiana Pacers,tipico_de,h2h,Indiana Pacers,,,310,2026-12-22T00:59:10Z
+2026-12-22T01:00:11Z,483be8704eeb3002663fd426b539bc84,2026-12-22T03:10:00Z,Los Angeles Lakers,Indiana Pacers,tipico_de,h2h,Los Angeles Lakers,,,-455,2026-12-22T00:59:10Z
+2026-12-22T01:00:11Z,483be8704eeb3002663fd426b539bc84,2026-12-22T03:10:00Z,Los Angeles Lakers,Indiana Pacers,tipico_de,spreads,Indiana Pacers,,10.5,-120,2026-12-22T00:59:10Z
+2026-12-22T01:00:11Z,483be8704eeb3002663fd426b539bc84,2026-12-22T03:10:00Z,Los Angeles Lakers,Indiana Pacers,tipico_de,spreads,Los Angeles Lakers,,-10.5,-115,2026-12-22T00:59:10Z
+2026-12-22T01:00:11Z,483be8704eeb3002663fd426b539bc84,2026-12-22T03:10:00Z,Los Angeles Lakers,Indiana Pacers,tipico_de,totals,Over,,230.5,-111,2026-12-22T00:59:10Z
+2026-12-22T01:00:11Z,483be8704eeb3002663fd426b539bc84,2026-12-22T03:10:00Z,Los Angeles Lakers,Indiana Pacers,tipico_de,totals,Under,,230.5,-125,2026-12-22T00:59:10Z
+2026-12-22T01:00:11Z,483be8704eeb3002663fd426b539bc84,2026-12-22T03:10:00Z,Los Angeles Lakers,Indiana Pacers,gtbets,h2h,Indiana Pacers,,,310,2026-12-22T00:59:54Z
+2026-12-22T01:00:11Z,483be8704eeb3002663fd426b539bc84,2026-12-22T03:10:00Z,Los Angeles Lakers,Indiana Pacers,gtbets,h2h,Los Angeles Lakers,,,-400,2026-12-22T00:59:54Z
+2026-12-22T01:00:11Z,483be8704eeb3002663fd426b539bc84,2026-12-22T03:10:00Z,Los Angeles Lakers,Indiana Pacers,gtbets,spreads,Indiana Pacers,,10.0,-109,2026-12-22T00:59:54Z
+2026-12-22T01:00:11Z,483be8704eeb3002663fd426b539bc84,2026-12-22T03:10:00Z,Los Angeles Lakers,Indiana Pacers,gtbets,spreads,Los Angeles Lakers,,-10.0,-109,2026-12-22T00:59:54Z
+2026-12-22T01:00:11Z,483be8704eeb3002663fd426b539bc84,2026-12-22T03:10:00Z,Los Angeles Lakers,Indiana Pacers,gtbets,totals,Over,,231.5,-109,2026-12-22T00:59:54Z
+2026-12-22T01:00:11Z,483be8704eeb3002663fd426b539bc84,2026-12-22T03:10:00Z,Los Angeles Lakers,Indiana Pacers,gtbets,totals,Under,,231.5,-109,2026-12-22T00:59:54Z
+2026-12-22T01:00:11Z,483be8704eeb3002663fd426b539bc84,2026-12-22T03:10:00Z,Los Angeles Lakers,Indiana Pacers,circasports,h2h,Indiana Pacers,,,310,2026-12-22T00:59:53Z
+2026-12-22T01:00:11Z,483be8704eeb3002663fd426b539bc84,2026-12-22T03:10:00Z,Los Angeles Lakers,Indiana Pacers,circasports,h2h,Los Angeles Lakers,,,-380,2026-12-22T00:59:53Z
+2026-12-22T01:00:11Z,483be8704eeb3002663fd426b539bc84,2026-12-22T03:10:00Z,Los Angeles Lakers,Indiana Pacers,circasports,spreads,Indiana Pacers,,10.0,-110,2026-12-22T00:59:53Z
+2026-12-22T01:00:11Z,483be8704eeb3002663fd426b539bc84,2026-12-22T03:10:00Z,Los Angeles Lakers,Indiana Pacers,circasports,spreads,Los Angeles Lakers,,-10.0,-110,2026-12-22T00:59:53Z
+2026-12-22T01:00:11Z,483be8704eeb3002663fd426b539bc84,2026-12-22T03:10:00Z,Los Angeles Lakers,Indiana Pacers,circasports,totals,Over,,232.0,-110,2026-12-22T00:59:53Z
+2026-12-22T01:00:11Z,483be8704eeb3002663fd426b539bc84,2026-12-22T03:10:00Z,Los Angeles Lakers,Indiana Pacers,circasports,totals,Under,,232.0,-110,2026-12-22T00:59:53Z
+2026-12-22T01:00:11Z,483be8704eeb3002663fd426b539bc84,2026-12-22T03:10:00Z,Los Angeles Lakers,Indiana Pacers,betmgm,h2h,Indiana Pacers,,,320,2026-12-22T00:59:52Z
+2026-12-22T01:00:11Z,483be8704eeb3002663fd426b539bc84,2026-12-22T03:10:00Z,Los Angeles Lakers,Indiana Pacers,betmgm,h2h,Los Angeles Lakers,,,-400,2026-12-22T00:59:52Z
+2026-12-22T01:00:11Z,483be8704eeb3002663fd426b539bc84,2026-12-22T03:10:00Z,Los Angeles Lakers,Indiana Pacers,betmgm,spreads,Indiana Pacers,,9.5,-105,2026-12-22T00:59:52Z
+2026-12-22T01:00:11Z,483be8704eeb3002663fd426b539bc84,2026-12-22T03:10:00Z,Los Angeles Lakers,Indiana Pacers,betmgm,spreads,Los Angeles Lakers,,-9.5,-112,2026-12-22T00:59:52Z
+2026-12-22T01:00:11Z,483be8704eeb3002663fd426b539bc84,2026-12-22T03:10:00Z,Los Angeles Lakers,Indiana Pacers,betmgm,totals,Over,,231.5,-110,2026-12-22T00:59:52Z
+2026-12-22T01:00:11Z,483be8704eeb3002663fd426b539bc84,2026-12-22T03:10:00Z,Los Angeles Lakers,Indiana Pacers,betmgm,totals,Under,,231.5,-108,2026-12-22T00:59:52Z
+2026-12-22T01:00:11Z,483be8704eeb3002663fd426b539bc84,2026-12-22T03:10:00Z,Los Angeles Lakers,Indiana Pacers,pmu_fr,h2h,Indiana Pacers,,,290,2026-12-22T00:59:33Z
+2026-12-22T01:00:11Z,483be8704eeb3002663fd426b539bc84,2026-12-22T03:10:00Z,Los Angeles Lakers,Indiana Pacers,pmu_fr,h2h,Los Angeles Lakers,,,-560,2026-12-22T00:59:33Z
+2026-12-22T01:00:11Z,483be8704eeb3002663fd426b539bc84,2026-12-22T03:10:00Z,Los Angeles Lakers,Indiana Pacers,pmu_fr,totals,Over,,231.5,-134,2026-12-22T00:59:33Z
+2026-12-22T01:00:11Z,483be8704eeb3002663fd426b539bc84,2026-12-22T03:10:00Z,Los Angeles Lakers,Indiana Pacers,pmu_fr,totals,Under,,231.5,-143,2026-12-22T00:59:33Z
+2026-12-22T01:00:11Z,483be8704eeb3002663fd426b539bc84,2026-12-22T03:10:00Z,Los Angeles Lakers,Indiana Pacers,betrivers,h2h,Indiana Pacers,,,320,2026-12-22T00:59:52Z
+2026-12-22T01:00:11Z,483be8704eeb3002663fd426b539bc84,2026-12-22T03:10:00Z,Los Angeles Lakers,Indiana Pacers,betrivers,h2h,Los Angeles Lakers,,,-420,2026-12-22T00:59:52Z
+2026-12-22T01:00:11Z,483be8704eeb3002663fd426b539bc84,2026-12-22T03:10:00Z,Los Angeles Lakers,Indiana Pacers,betrivers,spreads,Indiana Pacers,,9.5,-115,2026-12-22T00:59:52Z
+2026-12-22T01:00:11Z,483be8704eeb3002663fd426b539bc84,2026-12-22T03:10:00Z,Los Angeles Lakers,Indiana Pacers,betrivers,spreads,Los Angeles Lakers,,-9.5,-107,2026-12-22T00:59:52Z
+2026-12-22T01:00:11Z,483be8704eeb3002663fd426b539bc84,2026-12-22T03:10:00Z,Los Angeles Lakers,Indiana Pacers,betrivers,totals,Over,,231.5,-108,2026-12-22T00:59:52Z
+2026-12-22T01:00:11Z,483be8704eeb3002663fd426b539bc84,2026-12-22T03:10:00Z,Los Angeles Lakers,Indiana Pacers,betrivers,totals,Under,,231.5,-115,2026-12-22T00:59:52Z
+2026-12-22T01:00:11Z,483be8704eeb3002663fd426b539bc84,2026-12-22T03:10:00Z,Los Angeles Lakers,Indiana Pacers,unibet_se,h2h,Indiana Pacers,,,320,2026-12-22T00:59:53Z
+2026-12-22T01:00:11Z,483be8704eeb3002663fd426b539bc84,2026-12-22T03:10:00Z,Los Angeles Lakers,Indiana Pacers,unibet_se,h2h,Los Angeles Lakers,,,-385,2026-12-22T00:59:53Z
+2026-12-22T01:00:11Z,483be8704eeb3002663fd426b539bc84,2026-12-22T03:10:00Z,Los Angeles Lakers,Indiana Pacers,unibet_se,spreads,Indiana Pacers,,9.5,-115,2026-12-22T00:59:53Z
+2026-12-22T01:00:11Z,483be8704eeb3002663fd426b539bc84,2026-12-22T03:10:00Z,Los Angeles Lakers,Indiana Pacers,unibet_se,spreads,Los Angeles Lakers,,-9.5,-107,2026-12-22T00:59:53Z
+2026-12-22T01:00:11Z,483be8704eeb3002663fd426b539bc84,2026-12-22T03:10:00Z,Los Angeles Lakers,Indiana Pacers,unibet_nl,h2h,Indiana Pacers,,,320,2026-12-22T00:59:56Z
+2026-12-22T01:00:11Z,483be8704eeb3002663fd426b539bc84,2026-12-22T03:10:00Z,Los Angeles Lakers,Indiana Pacers,unibet_nl,h2h,Los Angeles Lakers,,,-385,2026-12-22T00:59:56Z
+2026-12-22T01:00:11Z,483be8704eeb3002663fd426b539bc84,2026-12-22T03:10:00Z,Los Angeles Lakers,Indiana Pacers,unibet_nl,spreads,Indiana Pacers,,9.5,-115,2026-12-22T00:59:56Z
+2026-12-22T01:00:11Z,483be8704eeb3002663fd426b539bc84,2026-12-22T03:10:00Z,Los Angeles Lakers,Indiana Pacers,unibet_nl,spreads,Los Angeles Lakers,,-9.5,-107,2026-12-22T00:59:56Z
+2026-12-22T01:00:11Z,483be8704eeb3002663fd426b539bc84,2026-12-22T03:10:00Z,Los Angeles Lakers,Indiana Pacers,unibet_nl,totals,Over,,231.5,-108,2026-12-22T00:59:56Z
+2026-12-22T01:00:11Z,483be8704eeb3002663fd426b539bc84,2026-12-22T03:10:00Z,Los Angeles Lakers,Indiana Pacers,unibet_nl,totals,Under,,231.5,-115,2026-12-22T00:59:56Z
+2026-12-22T01:00:11Z,483be8704eeb3002663fd426b539bc84,2026-12-22T03:10:00Z,Los Angeles Lakers,Indiana Pacers,leovegas_se,h2h,Indiana Pacers,,,310,2026-12-22T00:59:54Z
+2026-12-22T01:00:11Z,483be8704eeb3002663fd426b539bc84,2026-12-22T03:10:00Z,Los Angeles Lakers,Indiana Pacers,leovegas_se,h2h,Los Angeles Lakers,,,-435,2026-12-22T00:59:54Z
+2026-12-22T01:00:11Z,483be8704eeb3002663fd426b539bc84,2026-12-22T03:10:00Z,Los Angeles Lakers,Indiana Pacers,leovegas_se,spreads,Indiana Pacers,,9.5,-117,2026-12-22T00:59:54Z
+2026-12-22T01:00:11Z,483be8704eeb3002663fd426b539bc84,2026-12-22T03:10:00Z,Los Angeles Lakers,Indiana Pacers,leovegas_se,spreads,Los Angeles Lakers,,-9.5,-109,2026-12-22T00:59:54Z
+2026-12-22T01:00:11Z,483be8704eeb3002663fd426b539bc84,2026-12-22T03:10:00Z,Los Angeles Lakers,Indiana Pacers,lowvig,h2h,Indiana Pacers,,,329,2026-12-22T01:00:08Z
+2026-12-22T01:00:11Z,483be8704eeb3002663fd426b539bc84,2026-12-22T03:10:00Z,Los Angeles Lakers,Indiana Pacers,lowvig,h2h,Los Angeles Lakers,,,-405,2026-12-22T01:00:08Z
+2026-12-22T01:00:11Z,483be8704eeb3002663fd426b539bc84,2026-12-22T03:10:00Z,Los Angeles Lakers,Indiana Pacers,lowvig,spreads,Indiana Pacers,,10.0,-109,2026-12-22T01:00:08Z
+2026-12-22T01:00:11Z,483be8704eeb3002663fd426b539bc84,2026-12-22T03:10:00Z,Los Angeles Lakers,Indiana Pacers,lowvig,spreads,Los Angeles Lakers,,-10.0,-103,2026-12-22T01:00:08Z
+2026-12-22T01:00:11Z,483be8704eeb3002663fd426b539bc84,2026-12-22T03:10:00Z,Los Angeles Lakers,Indiana Pacers,lowvig,totals,Over,,231.0,-107,2026-12-22T01:00:08Z
+2026-12-22T01:00:11Z,483be8704eeb3002663fd426b539bc84,2026-12-22T03:10:00Z,Los Angeles Lakers,Indiana Pacers,lowvig,totals,Under,,231.0,-107,2026-12-22T01:00:08Z
+2026-12-22T01:00:11Z,483be8704eeb3002663fd426b539bc84,2026-12-22T03:10:00Z,Los Angeles Lakers,Indiana Pacers,betonlineag,h2h,Indiana Pacers,,,324,2026-12-22T00:59:55Z
+2026-12-22T01:00:11Z,483be8704eeb3002663fd426b539bc84,2026-12-22T03:10:00Z,Los Angeles Lakers,Indiana Pacers,betonlineag,h2h,Los Angeles Lakers,,,-410,2026-12-22T00:59:55Z
+2026-12-22T01:00:11Z,483be8704eeb3002663fd426b539bc84,2026-12-22T03:10:00Z,Los Angeles Lakers,Indiana Pacers,betonlineag,spreads,Indiana Pacers,,10.0,-113,2026-12-22T00:59:55Z
+2026-12-22T01:00:11Z,483be8704eeb3002663fd426b539bc84,2026-12-22T03:10:00Z,Los Angeles Lakers,Indiana Pacers,betonlineag,spreads,Los Angeles Lakers,,-10.0,-107,2026-12-22T00:59:55Z
+2026-12-22T01:00:11Z,483be8704eeb3002663fd426b539bc84,2026-12-22T03:10:00Z,Los Angeles Lakers,Indiana Pacers,betonlineag,totals,Over,,231.0,-110,2026-12-22T00:59:55Z
+2026-12-22T01:00:11Z,483be8704eeb3002663fd426b539bc84,2026-12-22T03:10:00Z,Los Angeles Lakers,Indiana Pacers,betonlineag,totals,Under,,231.0,-110,2026-12-22T00:59:55Z
+2026-12-22T01:00:11Z,483be8704eeb3002663fd426b539bc84,2026-12-22T03:10:00Z,Los Angeles Lakers,Indiana Pacers,bovada,h2h,Indiana Pacers,,,300,2026-12-22T00:59:12Z
+2026-12-22T01:00:11Z,483be8704eeb3002663fd426b539bc84,2026-12-22T03:10:00Z,Los Angeles Lakers,Indiana Pacers,bovada,h2h,Los Angeles Lakers,,,-400,2026-12-22T00:59:12Z
+2026-12-22T01:00:11Z,483be8704eeb3002663fd426b539bc84,2026-12-22T03:10:00Z,Los Angeles Lakers,Indiana Pacers,bovada,spreads,Indiana Pacers,,10.0,-115,2026-12-22T00:59:12Z
+2026-12-22T01:00:11Z,483be8704eeb3002663fd426b539bc84,2026-12-22T03:10:00Z,Los Angeles Lakers,Indiana Pacers,bovada,spreads,Los Angeles Lakers,,-10.0,-105,2026-12-22T00:59:12Z
+2026-12-22T01:00:11Z,483be8704eeb3002663fd426b539bc84,2026-12-22T03:10:00Z,Los Angeles Lakers,Indiana Pacers,bovada,totals,Over,,231.5,-110,2026-12-22T00:59:12Z
+2026-12-22T01:00:11Z,483be8704eeb3002663fd426b539bc84,2026-12-22T03:10:00Z,Los Angeles Lakers,Indiana Pacers,bovada,totals,Under,,231.5,-110,2026-12-22T00:59:12Z
+2026-12-22T01:00:11Z,483be8704eeb3002663fd426b539bc84,2026-12-22T03:10:00Z,Los Angeles Lakers,Indiana Pacers,everygame,h2h,Indiana Pacers,,,310,2026-12-22T00:52:01Z
+2026-12-22T01:00:11Z,483be8704eeb3002663fd426b539bc84,2026-12-22T03:10:00Z,Los Angeles Lakers,Indiana Pacers,everygame,h2h,Los Angeles Lakers,,,-390,2026-12-22T00:52:01Z
+2026-12-22T01:00:11Z,483be8704eeb3002663fd426b539bc84,2026-12-22T03:10:00Z,Los Angeles Lakers,Indiana Pacers,everygame,spreads,Indiana Pacers,,9.5,-105,2026-12-22T00:52:01Z
+2026-12-22T01:00:11Z,483be8704eeb3002663fd426b539bc84,2026-12-22T03:10:00Z,Los Angeles Lakers,Indiana Pacers,everygame,spreads,Los Angeles Lakers,,-9.5,-115,2026-12-22T00:52:01Z
+2026-12-22T01:00:11Z,483be8704eeb3002663fd426b539bc84,2026-12-22T03:10:00Z,Los Angeles Lakers,Indiana Pacers,everygame,totals,Over,,231.5,-110,2026-12-22T00:52:01Z
+2026-12-22T01:00:11Z,483be8704eeb3002663fd426b539bc84,2026-12-22T03:10:00Z,Los Angeles Lakers,Indiana Pacers,everygame,totals,Under,,231.5,-110,2026-12-22T00:52:01Z
+2026-12-22T01:00:11Z,483be8704eeb3002663fd426b539bc84,2026-12-22T03:10:00Z,Los Angeles Lakers,Indiana Pacers,betus,h2h,Indiana Pacers,,,305,2026-12-22T00:59:52Z
+2026-12-22T01:00:11Z,483be8704eeb3002663fd426b539bc84,2026-12-22T03:10:00Z,Los Angeles Lakers,Indiana Pacers,betus,h2h,Los Angeles Lakers,,,-380,2026-12-22T00:59:52Z
+2026-12-22T01:00:11Z,483be8704eeb3002663fd426b539bc84,2026-12-22T03:10:00Z,Los Angeles Lakers,Indiana Pacers,betus,spreads,Indiana Pacers,,10.0,-110,2026-12-22T00:59:52Z
+2026-12-22T01:00:11Z,483be8704eeb3002663fd426b539bc84,2026-12-22T03:10:00Z,Los Angeles Lakers,Indiana Pacers,betus,spreads,Los Angeles Lakers,,-10.0,-110,2026-12-22T00:59:52Z
+2026-12-22T01:00:11Z,483be8704eeb3002663fd426b539bc84,2026-12-22T03:10:00Z,Los Angeles Lakers,Indiana Pacers,betus,totals,Over,,232.0,-110,2026-12-22T00:59:52Z
+2026-12-22T01:00:11Z,483be8704eeb3002663fd426b539bc84,2026-12-22T03:10:00Z,Los Angeles Lakers,Indiana Pacers,betus,totals,Under,,232.0,-110,2026-12-22T00:59:52Z
+2026-12-22T01:00:11Z,483be8704eeb3002663fd426b539bc84,2026-12-22T03:10:00Z,Los Angeles Lakers,Indiana Pacers,betanysports,h2h,Indiana Pacers,,,320,2026-12-22T00:59:53Z
+2026-12-22T01:00:11Z,483be8704eeb3002663fd426b539bc84,2026-12-22T03:10:00Z,Los Angeles Lakers,Indiana Pacers,betanysports,h2h,Los Angeles Lakers,,,-400,2026-12-22T00:59:53Z
+2026-12-22T01:00:11Z,483be8704eeb3002663fd426b539bc84,2026-12-22T03:10:00Z,Los Angeles Lakers,Indiana Pacers,betanysports,spreads,Indiana Pacers,,10.0,-110,2026-12-22T00:59:53Z
+2026-12-22T01:00:11Z,483be8704eeb3002663fd426b539bc84,2026-12-22T03:10:00Z,Los Angeles Lakers,Indiana Pacers,betanysports,spreads,Los Angeles Lakers,,-10.0,-110,2026-12-22T00:59:53Z
+2026-12-22T01:00:11Z,483be8704eeb3002663fd426b539bc84,2026-12-22T03:10:00Z,Los Angeles Lakers,Indiana Pacers,betanysports,totals,Over,,231.5,-110,2026-12-22T00:59:53Z
+2026-12-22T01:00:11Z,483be8704eeb3002663fd426b539bc84,2026-12-22T03:10:00Z,Los Angeles Lakers,Indiana Pacers,betanysports,totals,Under,,231.5,-110,2026-12-22T00:59:53Z
+2026-12-22T01:00:11Z,483be8704eeb3002663fd426b539bc84,2026-12-22T03:10:00Z,Los Angeles Lakers,Indiana Pacers,pinnacle,h2h,Indiana Pacers,,,321,2026-12-22T01:00:08Z
+2026-12-22T01:00:11Z,483be8704eeb3002663fd426b539bc84,2026-12-22T03:10:00Z,Los Angeles Lakers,Indiana Pacers,pinnacle,h2h,Los Angeles Lakers,,,-370,2026-12-22T01:00:08Z
+2026-12-22T01:00:11Z,483be8704eeb3002663fd426b539bc84,2026-12-22T03:10:00Z,Los Angeles Lakers,Indiana Pacers,pinnacle,spreads,Indiana Pacers,,9.5,101,2026-12-22T01:00:08Z
+2026-12-22T01:00:11Z,483be8704eeb3002663fd426b539bc84,2026-12-22T03:10:00Z,Los Angeles Lakers,Indiana Pacers,pinnacle,spreads,Los Angeles Lakers,,-9.5,-112,2026-12-22T01:00:08Z
+2026-12-22T01:00:11Z,483be8704eeb3002663fd426b539bc84,2026-12-22T03:10:00Z,Los Angeles Lakers,Indiana Pacers,pinnacle,totals,Over,,230.5,-116,2026-12-22T01:00:08Z
+2026-12-22T01:00:11Z,483be8704eeb3002663fd426b539bc84,2026-12-22T03:10:00Z,Los Angeles Lakers,Indiana Pacers,pinnacle,totals,Under,,230.5,104,2026-12-22T01:00:08Z
+2026-12-22T01:00:11Z,9536629c7d2edf902f2dd7eac0729c35,2026-12-22T03:40:00Z,Los Angeles Clippers,Denver Nuggets,fanduel,h2h,Denver Nuggets,,,-460,2026-12-22T00:59:52Z
+2026-12-22T01:00:11Z,9536629c7d2edf902f2dd7eac0729c35,2026-12-22T03:40:00Z,Los Angeles Clippers,Denver Nuggets,fanduel,h2h,Los Angeles Clippers,,,360,2026-12-22T00:59:52Z
+2026-12-22T01:00:11Z,9536629c7d2edf902f2dd7eac0729c35,2026-12-22T03:40:00Z,Los Angeles Clippers,Denver Nuggets,fanduel,spreads,Denver Nuggets,,-11.5,-104,2026-12-22T00:59:52Z
+2026-12-22T01:00:11Z,9536629c7d2edf902f2dd7eac0729c35,2026-12-22T03:40:00Z,Los Angeles Clippers,Denver Nuggets,fanduel,spreads,Los Angeles Clippers,,11.5,-118,2026-12-22T00:59:52Z
+2026-12-22T01:00:11Z,9536629c7d2edf902f2dd7eac0729c35,2026-12-22T03:40:00Z,Los Angeles Clippers,Denver Nuggets,fanduel,totals,Over,,230.5,-110,2026-12-22T00:59:52Z
+2026-12-22T01:00:11Z,9536629c7d2edf902f2dd7eac0729c35,2026-12-22T03:40:00Z,Los Angeles Clippers,Denver Nuggets,fanduel,totals,Under,,230.5,-110,2026-12-22T00:59:52Z
+2026-12-22T01:00:11Z,9536629c7d2edf902f2dd7eac0729c35,2026-12-22T03:40:00Z,Los Angeles Clippers,Denver Nuggets,betfair_ex_eu,h2h,Denver Nuggets,,,-417,2026-12-22T01:00:09Z
+2026-12-22T01:00:11Z,9536629c7d2edf902f2dd7eac0729c35,2026-12-22T03:40:00Z,Los Angeles Clippers,Denver Nuggets,betfair_ex_eu,h2h,Los Angeles Clippers,,,390,2026-12-22T01:00:09Z
+2026-12-22T01:00:11Z,9536629c7d2edf902f2dd7eac0729c35,2026-12-22T03:40:00Z,Los Angeles Clippers,Denver Nuggets,betfair_ex_eu,h2h_lay,Denver Nuggets,,,-400,2026-12-22T01:00:09Z
+2026-12-22T01:00:11Z,9536629c7d2edf902f2dd7eac0729c35,2026-12-22T03:40:00Z,Los Angeles Clippers,Denver Nuggets,betfair_ex_eu,h2h_lay,Los Angeles Clippers,,,420,2026-12-22T01:00:09Z
+2026-12-22T01:00:11Z,9536629c7d2edf902f2dd7eac0729c35,2026-12-22T03:40:00Z,Los Angeles Clippers,Denver Nuggets,sport888,h2h,Denver Nuggets,,,-500,2026-12-22T00:59:33Z
+2026-12-22T01:00:11Z,9536629c7d2edf902f2dd7eac0729c35,2026-12-22T03:40:00Z,Los Angeles Clippers,Denver Nuggets,sport888,h2h,Los Angeles Clippers,,,350,2026-12-22T00:59:33Z
+2026-12-22T01:00:11Z,9536629c7d2edf902f2dd7eac0729c35,2026-12-22T03:40:00Z,Los Angeles Clippers,Denver Nuggets,sport888,spreads,Denver Nuggets,,-11.5,-110,2026-12-22T00:59:33Z
+2026-12-22T01:00:11Z,9536629c7d2edf902f2dd7eac0729c35,2026-12-22T03:40:00Z,Los Angeles Clippers,Denver Nuggets,sport888,spreads,Los Angeles Clippers,,11.5,-110,2026-12-22T00:59:33Z
+2026-12-22T01:00:11Z,9536629c7d2edf902f2dd7eac0729c35,2026-12-22T03:40:00Z,Los Angeles Clippers,Denver Nuggets,sport888,totals,Over,,230.5,-110,2026-12-22T00:59:33Z
+2026-12-22T01:00:11Z,9536629c7d2edf902f2dd7eac0729c35,2026-12-22T03:40:00Z,Los Angeles Clippers,Denver Nuggets,sport888,totals,Under,,230.5,-110,2026-12-22T00:59:33Z
+2026-12-22T01:00:11Z,9536629c7d2edf902f2dd7eac0729c35,2026-12-22T03:40:00Z,Los Angeles Clippers,Denver Nuggets,mybookieag,h2h,Denver Nuggets,,,-461,2026-12-22T01:00:01Z
+2026-12-22T01:00:11Z,9536629c7d2edf902f2dd7eac0729c35,2026-12-22T03:40:00Z,Los Angeles Clippers,Denver Nuggets,mybookieag,h2h,Los Angeles Clippers,,,360,2026-12-22T01:00:01Z
+2026-12-22T01:00:11Z,9536629c7d2edf902f2dd7eac0729c35,2026-12-22T03:40:00Z,Los Angeles Clippers,Denver Nuggets,mybookieag,spreads,Denver Nuggets,,-11.0,-110,2026-12-22T01:00:01Z
+2026-12-22T01:00:11Z,9536629c7d2edf902f2dd7eac0729c35,2026-12-22T03:40:00Z,Los Angeles Clippers,Denver Nuggets,mybookieag,spreads,Los Angeles Clippers,,11.0,-110,2026-12-22T01:00:01Z
+2026-12-22T01:00:11Z,9536629c7d2edf902f2dd7eac0729c35,2026-12-22T03:40:00Z,Los Angeles Clippers,Denver Nuggets,mybookieag,totals,Over,,231.0,-110,2026-12-22T01:00:01Z
+2026-12-22T01:00:11Z,9536629c7d2edf902f2dd7eac0729c35,2026-12-22T03:40:00Z,Los Angeles Clippers,Denver Nuggets,mybookieag,totals,Under,,231.0,-110,2026-12-22T01:00:01Z
+2026-12-22T01:00:11Z,9536629c7d2edf902f2dd7eac0729c35,2026-12-22T03:40:00Z,Los Angeles Clippers,Denver Nuggets,unibet_fr,h2h,Denver Nuggets,,,-526,2026-12-22T00:59:07Z
+2026-12-22T01:00:11Z,9536629c7d2edf902f2dd7eac0729c35,2026-12-22T03:40:00Z,Los Angeles Clippers,Denver Nuggets,unibet_fr,h2h,Los Angeles Clippers,,,320,2026-12-22T00:59:07Z
+2026-12-22T01:00:11Z,9536629c7d2edf902f2dd7eac0729c35,2026-12-22T03:40:00Z,Los Angeles Clippers,Denver Nuggets,codere_it,h2h,Denver Nuggets,,,-476,2026-12-22T00:59:53Z
+2026-12-22T01:00:11Z,9536629c7d2edf902f2dd7eac0729c35,2026-12-22T03:40:00Z,Los Angeles Clippers,Denver Nuggets,codere_it,h2h,Los Angeles Clippers,,,340,2026-12-22T00:59:53Z
+2026-12-22T01:00:11Z,9536629c7d2edf902f2dd7eac0729c35,2026-12-22T03:40:00Z,Los Angeles Clippers,Denver Nuggets,codere_it,totals,Over,,230.5,-115,2026-12-22T00:59:53Z
+2026-12-22T01:00:11Z,9536629c7d2edf902f2dd7eac0729c35,2026-12-22T03:40:00Z,Los Angeles Clippers,Denver Nuggets,codere_it,totals,Under,,230.5,-115,2026-12-22T00:59:53Z
+2026-12-22T01:00:11Z,9536629c7d2edf902f2dd7eac0729c35,2026-12-22T03:40:00Z,Los Angeles Clippers,Denver Nuggets,fanatics,h2h,Denver Nuggets,,,-475,2026-12-22T00:59:53Z
+2026-12-22T01:00:11Z,9536629c7d2edf902f2dd7eac0729c35,2026-12-22T03:40:00Z,Los Angeles Clippers,Denver Nuggets,fanatics,h2h,Los Angeles Clippers,,,360,2026-12-22T00:59:53Z
+2026-12-22T01:00:11Z,9536629c7d2edf902f2dd7eac0729c35,2026-12-22T03:40:00Z,Los Angeles Clippers,Denver Nuggets,fanatics,spreads,Denver Nuggets,,-10.5,-115,2026-12-22T00:59:53Z
+2026-12-22T01:00:11Z,9536629c7d2edf902f2dd7eac0729c35,2026-12-22T03:40:00Z,Los Angeles Clippers,Denver Nuggets,fanatics,spreads,Los Angeles Clippers,,10.5,-105,2026-12-22T00:59:53Z
+2026-12-22T01:00:11Z,9536629c7d2edf902f2dd7eac0729c35,2026-12-22T03:40:00Z,Los Angeles Clippers,Denver Nuggets,fanatics,totals,Over,,230.0,-110,2026-12-22T00:59:53Z
+2026-12-22T01:00:11Z,9536629c7d2edf902f2dd7eac0729c35,2026-12-22T03:40:00Z,Los Angeles Clippers,Denver Nuggets,fanatics,totals,Under,,230.0,-110,2026-12-22T00:59:53Z
+2026-12-22T01:00:11Z,9536629c7d2edf902f2dd7eac0729c35,2026-12-22T03:40:00Z,Los Angeles Clippers,Denver Nuggets,williamhill,h2h,Denver Nuggets,,,-500,2026-12-22T00:59:16Z
+2026-12-22T01:00:11Z,9536629c7d2edf902f2dd7eac0729c35,2026-12-22T03:40:00Z,Los Angeles Clippers,Denver Nuggets,williamhill,h2h,Los Angeles Clippers,,,350,2026-12-22T00:59:16Z
+2026-12-22T01:00:11Z,9536629c7d2edf902f2dd7eac0729c35,2026-12-22T03:40:00Z,Los Angeles Clippers,Denver Nuggets,williamhill,spreads,Denver Nuggets,,-11.5,-110,2026-12-22T00:59:16Z
+2026-12-22T01:00:11Z,9536629c7d2edf902f2dd7eac0729c35,2026-12-22T03:40:00Z,Los Angeles Clippers,Denver Nuggets,williamhill,spreads,Los Angeles Clippers,,11.5,-110,2026-12-22T00:59:16Z
+2026-12-22T01:00:11Z,9536629c7d2edf902f2dd7eac0729c35,2026-12-22T03:40:00Z,Los Angeles Clippers,Denver Nuggets,williamhill,totals,Over,,230.5,-110,2026-12-22T00:59:16Z
+2026-12-22T01:00:11Z,9536629c7d2edf902f2dd7eac0729c35,2026-12-22T03:40:00Z,Los Angeles Clippers,Denver Nuggets,williamhill,totals,Under,,230.5,-110,2026-12-22T00:59:16Z
+2026-12-22T01:00:11Z,9536629c7d2edf902f2dd7eac0729c35,2026-12-22T03:40:00Z,Los Angeles Clippers,Denver Nuggets,draftkings,h2h,Denver Nuggets,,,-449,2026-12-22T00:59:06Z
+2026-12-22T01:00:11Z,9536629c7d2edf902f2dd7eac0729c35,2026-12-22T03:40:00Z,Los Angeles Clippers,Denver Nuggets,draftkings,h2h,Los Angeles Clippers,,,349,2026-12-22T00:59:06Z
+2026-12-22T01:00:11Z,9536629c7d2edf902f2dd7eac0729c35,2026-12-22T03:40:00Z,Los Angeles Clippers,Denver Nuggets,draftkings,spreads,Denver Nuggets,,-10.5,-114,2026-12-22T00:59:06Z
+2026-12-22T01:00:11Z,9536629c7d2edf902f2dd7eac0729c35,2026-12-22T03:40:00Z,Los Angeles Clippers,Denver Nuggets,draftkings,spreads,Los Angeles Clippers,,10.5,-106,2026-12-22T00:59:06Z
+2026-12-22T01:00:11Z,9536629c7d2edf902f2dd7eac0729c35,2026-12-22T03:40:00Z,Los Angeles Clippers,Denver Nuggets,draftkings,totals,Over,,229.5,-108,2026-12-22T00:59:06Z
+2026-12-22T01:00:11Z,9536629c7d2edf902f2dd7eac0729c35,2026-12-22T03:40:00Z,Los Angeles Clippers,Denver Nuggets,draftkings,totals,Under,,229.5,-112,2026-12-22T00:59:06Z
+2026-12-22T01:00:11Z,9536629c7d2edf902f2dd7eac0729c35,2026-12-22T03:40:00Z,Los Angeles Clippers,Denver Nuggets,betclic_fr,h2h,Denver Nuggets,,,-500,2026-12-22T01:00:04Z
+2026-12-22T01:00:11Z,9536629c7d2edf902f2dd7eac0729c35,2026-12-22T03:40:00Z,Los Angeles Clippers,Denver Nuggets,betclic_fr,h2h,Los Angeles Clippers,,,345,2026-12-22T01:00:04Z
+2026-12-22T01:00:11Z,9536629c7d2edf902f2dd7eac0729c35,2026-12-22T03:40:00Z,Los Angeles Clippers,Denver Nuggets,williamhill_us,h2h,Denver Nuggets,,,-450,2026-12-22T00:59:53Z
+2026-12-22T01:00:11Z,9536629c7d2edf902f2dd7eac0729c35,2026-12-22T03:40:00Z,Los Angeles Clippers,Denver Nuggets,williamhill_us,h2h,Los Angeles Clippers,,,340,2026-12-22T00:59:53Z
+2026-12-22T01:00:11Z,9536629c7d2edf902f2dd7eac0729c35,2026-12-22T03:40:00Z,Los Angeles Clippers,Denver Nuggets,williamhill_us,spreads,Denver Nuggets,,-11.0,-108,2026-12-22T00:59:53Z
+2026-12-22T01:00:11Z,9536629c7d2edf902f2dd7eac0729c35,2026-12-22T03:40:00Z,Los Angeles Clippers,Denver Nuggets,williamhill_us,spreads,Los Angeles Clippers,,11.0,-110,2026-12-22T00:59:53Z
+2026-12-22T01:00:11Z,9536629c7d2edf902f2dd7eac0729c35,2026-12-22T03:40:00Z,Los Angeles Clippers,Denver Nuggets,williamhill_us,totals,Over,,229.5,-114,2026-12-22T00:59:53Z
+2026-12-22T01:00:11Z,9536629c7d2edf902f2dd7eac0729c35,2026-12-22T03:40:00Z,Los Angeles Clippers,Denver Nuggets,williamhill_us,totals,Under,,229.5,-105,2026-12-22T00:59:53Z
+2026-12-22T01:00:11Z,9536629c7d2edf902f2dd7eac0729c35,2026-12-22T03:40:00Z,Los Angeles Clippers,Denver Nuggets,coolbet,h2h,Denver Nuggets,,,-500,2026-12-22T01:00:07Z
+2026-12-22T01:00:11Z,9536629c7d2edf902f2dd7eac0729c35,2026-12-22T03:40:00Z,Los Angeles Clippers,Denver Nuggets,coolbet,h2h,Los Angeles Clippers,,,380,2026-12-22T01:00:07Z
+2026-12-22T01:00:11Z,9536629c7d2edf902f2dd7eac0729c35,2026-12-22T03:40:00Z,Los Angeles Clippers,Denver Nuggets,coolbet,spreads,Denver Nuggets,,-11.0,-105,2026-12-22T01:00:07Z
+2026-12-22T01:00:11Z,9536629c7d2edf902f2dd7eac0729c35,2026-12-22T03:40:00Z,Los Angeles Clippers,Denver Nuggets,coolbet,spreads,Los Angeles Clippers,,11.0,-111,2026-12-22T01:00:07Z
+2026-12-22T01:00:11Z,9536629c7d2edf902f2dd7eac0729c35,2026-12-22T03:40:00Z,Los Angeles Clippers,Denver Nuggets,coolbet,totals,Over,,231.0,-105,2026-12-22T01:00:07Z
+2026-12-22T01:00:11Z,9536629c7d2edf902f2dd7eac0729c35,2026-12-22T03:40:00Z,Los Angeles Clippers,Denver Nuggets,coolbet,totals,Under,,231.0,-111,2026-12-22T01:00:07Z
+2026-12-22T01:00:11Z,9536629c7d2edf902f2dd7eac0729c35,2026-12-22T03:40:00Z,Los Angeles Clippers,Denver Nuggets,marathonbet,h2h,Denver Nuggets,,,-526,2026-12-22T01:00:07Z
+2026-12-22T01:00:11Z,9536629c7d2edf902f2dd7eac0729c35,2026-12-22T03:40:00Z,Los Angeles Clippers,Denver Nuggets,marathonbet,h2h,Los Angeles Clippers,,,365,2026-12-22T01:00:07Z
+2026-12-22T01:00:11Z,9536629c7d2edf902f2dd7eac0729c35,2026-12-22T03:40:00Z,Los Angeles Clippers,Denver Nuggets,marathonbet,spreads,Denver Nuggets,,-11.5,-104,2026-12-22T01:00:07Z
+2026-12-22T01:00:11Z,9536629c7d2edf902f2dd7eac0729c35,2026-12-22T03:40:00Z,Los Angeles Clippers,Denver Nuggets,marathonbet,spreads,Los Angeles Clippers,,11.5,-125,2026-12-22T01:00:07Z
+2026-12-22T01:00:11Z,9536629c7d2edf902f2dd7eac0729c35,2026-12-22T03:40:00Z,Los Angeles Clippers,Denver Nuggets,marathonbet,totals,Over,,230.5,-115,2026-12-22T01:00:07Z
+2026-12-22T01:00:11Z,9536629c7d2edf902f2dd7eac0729c35,2026-12-22T03:40:00Z,Los Angeles Clippers,Denver Nuggets,marathonbet,totals,Under,,230.5,-111,2026-12-22T01:00:07Z
+2026-12-22T01:00:11Z,9536629c7d2edf902f2dd7eac0729c35,2026-12-22T03:40:00Z,Los Angeles Clippers,Denver Nuggets,onexbet,h2h,Denver Nuggets,,,-478,2026-12-22T00:59:53Z
+2026-12-22T01:00:11Z,9536629c7d2edf902f2dd7eac0729c35,2026-12-22T03:40:00Z,Los Angeles Clippers,Denver Nuggets,onexbet,h2h,Los Angeles Clippers,,,378,2026-12-22T00:59:53Z
+2026-12-22T01:00:11Z,9536629c7d2edf902f2dd7eac0729c35,2026-12-22T03:40:00Z,Los Angeles Clippers,Denver Nuggets,matchbook,h2h,Denver Nuggets,,,-435,2026-12-22T01:00:11Z
+2026-12-22T01:00:11Z,9536629c7d2edf902f2dd7eac0729c35,2026-12-22T03:40:00Z,Los Angeles Clippers,Denver Nuggets,matchbook,h2h,Los Angeles Clippers,,,390,2026-12-22T01:00:11Z
+2026-12-22T01:00:11Z,9536629c7d2edf902f2dd7eac0729c35,2026-12-22T03:40:00Z,Los Angeles Clippers,Denver Nuggets,matchbook,h2h_lay,Denver Nuggets,,,-385,2026-12-22T01:00:11Z
+2026-12-22T01:00:11Z,9536629c7d2edf902f2dd7eac0729c35,2026-12-22T03:40:00Z,Los Angeles Clippers,Denver Nuggets,matchbook,h2h_lay,Los Angeles Clippers,,,430,2026-12-22T01:00:11Z
+2026-12-22T01:00:11Z,9536629c7d2edf902f2dd7eac0729c35,2026-12-22T03:40:00Z,Los Angeles Clippers,Denver Nuggets,matchbook,spreads,Denver Nuggets,,-11.0,-101,2026-12-22T01:00:11Z
+2026-12-22T01:00:11Z,9536629c7d2edf902f2dd7eac0729c35,2026-12-22T03:40:00Z,Los Angeles Clippers,Denver Nuggets,matchbook,spreads,Los Angeles Clippers,,11.0,-110,2026-12-22T01:00:11Z
+2026-12-22T01:00:11Z,9536629c7d2edf902f2dd7eac0729c35,2026-12-22T03:40:00Z,Los Angeles Clippers,Denver Nuggets,matchbook,totals,Over,,229.5,-106,2026-12-22T01:00:11Z
+2026-12-22T01:00:11Z,9536629c7d2edf902f2dd7eac0729c35,2026-12-22T03:40:00Z,Los Angeles Clippers,Denver Nuggets,matchbook,totals,Under,,229.5,102,2026-12-22T01:00:11Z
+2026-12-22T01:00:11Z,9536629c7d2edf902f2dd7eac0729c35,2026-12-22T03:40:00Z,Los Angeles Clippers,Denver Nuggets,gtbets,h2h,Denver Nuggets,,,-450,2026-12-22T00:59:54Z
+2026-12-22T01:00:11Z,9536629c7d2edf902f2dd7eac0729c35,2026-12-22T03:40:00Z,Los Angeles Clippers,Denver Nuggets,gtbets,h2h,Los Angeles Clippers,,,350,2026-12-22T00:59:54Z
+2026-12-22T01:00:11Z,9536629c7d2edf902f2dd7eac0729c35,2026-12-22T03:40:00Z,Los Angeles Clippers,Denver Nuggets,gtbets,spreads,Denver Nuggets,,-11.0,-104,2026-12-22T00:59:54Z
+2026-12-22T01:00:11Z,9536629c7d2edf902f2dd7eac0729c35,2026-12-22T03:40:00Z,Los Angeles Clippers,Denver Nuggets,gtbets,spreads,Los Angeles Clippers,,11.0,-114,2026-12-22T00:59:54Z
+2026-12-22T01:00:11Z,9536629c7d2edf902f2dd7eac0729c35,2026-12-22T03:40:00Z,Los Angeles Clippers,Denver Nuggets,gtbets,totals,Over,,230.5,-104,2026-12-22T00:59:54Z
+2026-12-22T01:00:11Z,9536629c7d2edf902f2dd7eac0729c35,2026-12-22T03:40:00Z,Los Angeles Clippers,Denver Nuggets,gtbets,totals,Under,,230.5,-114,2026-12-22T00:59:54Z
+2026-12-22T01:00:11Z,9536629c7d2edf902f2dd7eac0729c35,2026-12-22T03:40:00Z,Los Angeles Clippers,Denver Nuggets,winamax_de,h2h,Denver Nuggets,,,-455,2026-12-22T00:59:26Z
+2026-12-22T01:00:11Z,9536629c7d2edf902f2dd7eac0729c35,2026-12-22T03:40:00Z,Los Angeles Clippers,Denver Nuggets,winamax_de,h2h,Los Angeles Clippers,,,360,2026-12-22T00:59:26Z
+2026-12-22T01:00:11Z,9536629c7d2edf902f2dd7eac0729c35,2026-12-22T03:40:00Z,Los Angeles Clippers,Denver Nuggets,winamax_fr,h2h,Denver Nuggets,,,-526,2026-12-22T00:59:44Z
+2026-12-22T01:00:11Z,9536629c7d2edf902f2dd7eac0729c35,2026-12-22T03:40:00Z,Los Angeles Clippers,Denver Nuggets,winamax_fr,h2h,Los Angeles Clippers,,,320,2026-12-22T00:59:44Z
+2026-12-22T01:00:11Z,9536629c7d2edf902f2dd7eac0729c35,2026-12-22T03:40:00Z,Los Angeles Clippers,Denver Nuggets,circasports,h2h,Denver Nuggets,,,-475,2026-12-22T00:59:53Z
+2026-12-22T01:00:11Z,9536629c7d2edf902f2dd7eac0729c35,2026-12-22T03:40:00Z,Los Angeles Clippers,Denver Nuggets,circasports,h2h,Los Angeles Clippers,,,380,2026-12-22T00:59:53Z
+2026-12-22T01:00:11Z,9536629c7d2edf902f2dd7eac0729c35,2026-12-22T03:40:00Z,Los Angeles Clippers,Denver Nuggets,circasports,spreads,Denver Nuggets,,-11.0,-115,2026-12-22T00:59:53Z
+2026-12-22T01:00:11Z,9536629c7d2edf902f2dd7eac0729c35,2026-12-22T03:40:00Z,Los Angeles Clippers,Denver Nuggets,circasports,spreads,Los Angeles Clippers,,11.0,-105,2026-12-22T00:59:53Z
+2026-12-22T01:00:11Z,9536629c7d2edf902f2dd7eac0729c35,2026-12-22T03:40:00Z,Los Angeles Clippers,Denver Nuggets,circasports,totals,Over,,231.0,-110,2026-12-22T00:59:53Z
+2026-12-22T01:00:11Z,9536629c7d2edf902f2dd7eac0729c35,2026-12-22T03:40:00Z,Los Angeles Clippers,Denver Nuggets,circasports,totals,Under,,231.0,-110,2026-12-22T00:59:53Z
+2026-12-22T01:00:11Z,9536629c7d2edf902f2dd7eac0729c35,2026-12-22T03:40:00Z,Los Angeles Clippers,Denver Nuggets,betmgm,h2h,Denver Nuggets,,,-450,2026-12-22T00:59:52Z
+2026-12-22T01:00:11Z,9536629c7d2edf902f2dd7eac0729c35,2026-12-22T03:40:00Z,Los Angeles Clippers,Denver Nuggets,betmgm,h2h,Los Angeles Clippers,,,360,2026-12-22T00:59:52Z
+2026-12-22T01:00:11Z,9536629c7d2edf902f2dd7eac0729c35,2026-12-22T03:40:00Z,Los Angeles Clippers,Denver Nuggets,betmgm,spreads,Denver Nuggets,,-10.5,-115,2026-12-22T00:59:52Z
+2026-12-22T01:00:11Z,9536629c7d2edf902f2dd7eac0729c35,2026-12-22T03:40:00Z,Los Angeles Clippers,Denver Nuggets,betmgm,spreads,Los Angeles Clippers,,10.5,-102,2026-12-22T00:59:52Z
+2026-12-22T01:00:11Z,9536629c7d2edf902f2dd7eac0729c35,2026-12-22T03:40:00Z,Los Angeles Clippers,Denver Nuggets,betmgm,totals,Over,,229.5,-112,2026-12-22T00:59:52Z
+2026-12-22T01:00:11Z,9536629c7d2edf902f2dd7eac0729c35,2026-12-22T03:40:00Z,Los Angeles Clippers,Denver Nuggets,betmgm,totals,Under,,229.5,-105,2026-12-22T00:59:52Z
+2026-12-22T01:00:11Z,9536629c7d2edf902f2dd7eac0729c35,2026-12-22T03:40:00Z,Los Angeles Clippers,Denver Nuggets,tipico_de,h2h,Denver Nuggets,,,-500,2026-12-22T00:59:10Z
+2026-12-22T01:00:11Z,9536629c7d2edf902f2dd7eac0729c35,2026-12-22T03:40:00Z,Los Angeles Clippers,Denver Nuggets,tipico_de,h2h,Los Angeles Clippers,,,340,2026-12-22T00:59:10Z
+2026-12-22T01:00:11Z,9536629c7d2edf902f2dd7eac0729c35,2026-12-22T03:40:00Z,Los Angeles Clippers,Denver Nuggets,tipico_de,spreads,Denver Nuggets,,-10.5,-133,2026-12-22T00:59:10Z
+2026-12-22T01:00:11Z,9536629c7d2edf902f2dd7eac0729c35,2026-12-22T03:40:00Z,Los Angeles Clippers,Denver Nuggets,tipico_de,spreads,Los Angeles Clippers,,10.5,-105,2026-12-22T00:59:10Z
+2026-12-22T01:00:11Z,9536629c7d2edf902f2dd7eac0729c35,2026-12-22T03:40:00Z,Los Angeles Clippers,Denver Nuggets,tipico_de,totals,Over,,229.5,-120,2026-12-22T00:59:10Z
+2026-12-22T01:00:11Z,9536629c7d2edf902f2dd7eac0729c35,2026-12-22T03:40:00Z,Los Angeles Clippers,Denver Nuggets,tipico_de,totals,Under,,229.5,-115,2026-12-22T00:59:10Z
+2026-12-22T01:00:11Z,9536629c7d2edf902f2dd7eac0729c35,2026-12-22T03:40:00Z,Los Angeles Clippers,Denver Nuggets,nordicbet,h2h,Denver Nuggets,,,-500,2026-12-22T00:59:27Z
+2026-12-22T01:00:11Z,9536629c7d2edf902f2dd7eac0729c35,2026-12-22T03:40:00Z,Los Angeles Clippers,Denver Nuggets,nordicbet,h2h,Los Angeles Clippers,,,315,2026-12-22T00:59:27Z
+2026-12-22T01:00:11Z,9536629c7d2edf902f2dd7eac0729c35,2026-12-22T03:40:00Z,Los Angeles Clippers,Denver Nuggets,nordicbet,totals,Over,,230.5,-114,2026-12-22T00:59:27Z
+2026-12-22T01:00:11Z,9536629c7d2edf902f2dd7eac0729c35,2026-12-22T03:40:00Z,Los Angeles Clippers,Denver Nuggets,nordicbet,totals,Under,,230.5,-114,2026-12-22T00:59:27Z
+2026-12-22T01:00:11Z,9536629c7d2edf902f2dd7eac0729c35,2026-12-22T03:40:00Z,Los Angeles Clippers,Denver Nuggets,betsson,h2h,Denver Nuggets,,,-500,2026-12-22T00:58:38Z
+2026-12-22T01:00:11Z,9536629c7d2edf902f2dd7eac0729c35,2026-12-22T03:40:00Z,Los Angeles Clippers,Denver Nuggets,betsson,h2h,Los Angeles Clippers,,,315,2026-12-22T00:58:38Z
+2026-12-22T01:00:11Z,9536629c7d2edf902f2dd7eac0729c35,2026-12-22T03:40:00Z,Los Angeles Clippers,Denver Nuggets,betsson,totals,Over,,230.5,-111,2026-12-22T00:58:38Z
+2026-12-22T01:00:11Z,9536629c7d2edf902f2dd7eac0729c35,2026-12-22T03:40:00Z,Los Angeles Clippers,Denver Nuggets,betsson,totals,Under,,230.5,-116,2026-12-22T00:58:38Z
+2026-12-22T01:00:11Z,9536629c7d2edf902f2dd7eac0729c35,2026-12-22T03:40:00Z,Los Angeles Clippers,Denver Nuggets,unibet_se,h2h,Denver Nuggets,,,-500,2026-12-22T00:59:53Z
+2026-12-22T01:00:11Z,9536629c7d2edf902f2dd7eac0729c35,2026-12-22T03:40:00Z,Los Angeles Clippers,Denver Nuggets,unibet_se,h2h,Los Angeles Clippers,,,400,2026-12-22T00:59:53Z
+2026-12-22T01:00:11Z,9536629c7d2edf902f2dd7eac0729c35,2026-12-22T03:40:00Z,Los Angeles Clippers,Denver Nuggets,unibet_se,spreads,Denver Nuggets,,-11.5,-105,2026-12-22T00:59:53Z
+2026-12-22T01:00:11Z,9536629c7d2edf902f2dd7eac0729c35,2026-12-22T03:40:00Z,Los Angeles Clippers,Denver Nuggets,unibet_se,spreads,Los Angeles Clippers,,11.5,-118,2026-12-22T00:59:53Z
+2026-12-22T01:00:11Z,9536629c7d2edf902f2dd7eac0729c35,2026-12-22T03:40:00Z,Los Angeles Clippers,Denver Nuggets,unibet_nl,h2h,Denver Nuggets,,,-500,2026-12-22T00:59:56Z
+2026-12-22T01:00:11Z,9536629c7d2edf902f2dd7eac0729c35,2026-12-22T03:40:00Z,Los Angeles Clippers,Denver Nuggets,unibet_nl,h2h,Los Angeles Clippers,,,400,2026-12-22T00:59:56Z
+2026-12-22T01:00:11Z,9536629c7d2edf902f2dd7eac0729c35,2026-12-22T03:40:00Z,Los Angeles Clippers,Denver Nuggets,unibet_nl,spreads,Denver Nuggets,,-11.5,-105,2026-12-22T00:59:56Z
+2026-12-22T01:00:11Z,9536629c7d2edf902f2dd7eac0729c35,2026-12-22T03:40:00Z,Los Angeles Clippers,Denver Nuggets,unibet_nl,spreads,Los Angeles Clippers,,11.5,-118,2026-12-22T00:59:56Z
+2026-12-22T01:00:11Z,9536629c7d2edf902f2dd7eac0729c35,2026-12-22T03:40:00Z,Los Angeles Clippers,Denver Nuggets,unibet_nl,totals,Over,,230.5,-107,2026-12-22T00:59:56Z
+2026-12-22T01:00:11Z,9536629c7d2edf902f2dd7eac0729c35,2026-12-22T03:40:00Z,Los Angeles Clippers,Denver Nuggets,unibet_nl,totals,Under,,230.5,-115,2026-12-22T00:59:56Z
+2026-12-22T01:00:11Z,9536629c7d2edf902f2dd7eac0729c35,2026-12-22T03:40:00Z,Los Angeles Clippers,Denver Nuggets,leovegas_se,h2h,Denver Nuggets,,,-590,2026-12-22T00:59:54Z
+2026-12-22T01:00:11Z,9536629c7d2edf902f2dd7eac0729c35,2026-12-22T03:40:00Z,Los Angeles Clippers,Denver Nuggets,leovegas_se,h2h,Los Angeles Clippers,,,390,2026-12-22T00:59:54Z
+2026-12-22T01:00:11Z,9536629c7d2edf902f2dd7eac0729c35,2026-12-22T03:40:00Z,Los Angeles Clippers,Denver Nuggets,leovegas_se,spreads,Denver Nuggets,,-11.5,-107,2026-12-22T00:59:54Z
+2026-12-22T01:00:11Z,9536629c7d2edf902f2dd7eac0729c35,2026-12-22T03:40:00Z,Los Angeles Clippers,Denver Nuggets,leovegas_se,spreads,Los Angeles Clippers,,11.5,-120,2026-12-22T00:59:54Z
+2026-12-22T01:00:11Z,9536629c7d2edf902f2dd7eac0729c35,2026-12-22T03:40:00Z,Los Angeles Clippers,Denver Nuggets,betrivers,h2h,Denver Nuggets,,,-560,2026-12-22T00:59:52Z
+2026-12-22T01:00:11Z,9536629c7d2edf902f2dd7eac0729c35,2026-12-22T03:40:00Z,Los Angeles Clippers,Denver Nuggets,betrivers,h2h,Los Angeles Clippers,,,390,2026-12-22T00:59:52Z
+2026-12-22T01:00:11Z,9536629c7d2edf902f2dd7eac0729c35,2026-12-22T03:40:00Z,Los Angeles Clippers,Denver Nuggets,betrivers,spreads,Denver Nuggets,,-11.5,-105,2026-12-22T00:59:52Z
+2026-12-22T01:00:11Z,9536629c7d2edf902f2dd7eac0729c35,2026-12-22T03:40:00Z,Los Angeles Clippers,Denver Nuggets,betrivers,spreads,Los Angeles Clippers,,11.5,-118,2026-12-22T00:59:52Z
+2026-12-22T01:00:11Z,9536629c7d2edf902f2dd7eac0729c35,2026-12-22T03:40:00Z,Los Angeles Clippers,Denver Nuggets,betrivers,totals,Over,,230.5,-107,2026-12-22T00:59:52Z
+2026-12-22T01:00:11Z,9536629c7d2edf902f2dd7eac0729c35,2026-12-22T03:40:00Z,Los Angeles Clippers,Denver Nuggets,betrivers,totals,Under,,230.5,-115,2026-12-22T00:59:52Z
+2026-12-22T01:00:11Z,9536629c7d2edf902f2dd7eac0729c35,2026-12-22T03:40:00Z,Los Angeles Clippers,Denver Nuggets,pmu_fr,h2h,Denver Nuggets,,,-770,2026-12-22T00:59:33Z
+2026-12-22T01:00:11Z,9536629c7d2edf902f2dd7eac0729c35,2026-12-22T03:40:00Z,Los Angeles Clippers,Denver Nuggets,pmu_fr,h2h,Los Angeles Clippers,,,360,2026-12-22T00:59:33Z
+2026-12-22T01:00:11Z,9536629c7d2edf902f2dd7eac0729c35,2026-12-22T03:40:00Z,Los Angeles Clippers,Denver Nuggets,pmu_fr,totals,Over,,230.5,-134,2026-12-22T00:59:33Z
+2026-12-22T01:00:11Z,9536629c7d2edf902f2dd7eac0729c35,2026-12-22T03:40:00Z,Los Angeles Clippers,Denver Nuggets,pmu_fr,totals,Under,,230.5,-148,2026-12-22T00:59:33Z
+2026-12-22T01:00:11Z,9536629c7d2edf902f2dd7eac0729c35,2026-12-22T03:40:00Z,Los Angeles Clippers,Denver Nuggets,lowvig,h2h,Denver Nuggets,,,-444,2026-12-22T01:00:08Z
+2026-12-22T01:00:11Z,9536629c7d2edf902f2dd7eac0729c35,2026-12-22T03:40:00Z,Los Angeles Clippers,Denver Nuggets,lowvig,h2h,Los Angeles Clippers,,,356,2026-12-22T01:00:08Z
+2026-12-22T01:00:11Z,9536629c7d2edf902f2dd7eac0729c35,2026-12-22T03:40:00Z,Los Angeles Clippers,Denver Nuggets,lowvig,spreads,Denver Nuggets,,-11.0,-103,2026-12-22T01:00:08Z
+2026-12-22T01:00:11Z,9536629c7d2edf902f2dd7eac0729c35,2026-12-22T03:40:00Z,Los Angeles Clippers,Denver Nuggets,lowvig,spreads,Los Angeles Clippers,,11.0,-109,2026-12-22T01:00:08Z
+2026-12-22T01:00:11Z,9536629c7d2edf902f2dd7eac0729c35,2026-12-22T03:40:00Z,Los Angeles Clippers,Denver Nuggets,lowvig,totals,Over,,230.5,-105,2026-12-22T01:00:08Z
+2026-12-22T01:00:11Z,9536629c7d2edf902f2dd7eac0729c35,2026-12-22T03:40:00Z,Los Angeles Clippers,Denver Nuggets,lowvig,totals,Under,,230.5,-109,2026-12-22T01:00:08Z
+2026-12-22T01:00:11Z,9536629c7d2edf902f2dd7eac0729c35,2026-12-22T03:40:00Z,Los Angeles Clippers,Denver Nuggets,betonlineag,h2h,Denver Nuggets,,,-450,2026-12-22T00:59:55Z
+2026-12-22T01:00:11Z,9536629c7d2edf902f2dd7eac0729c35,2026-12-22T03:40:00Z,Los Angeles Clippers,Denver Nuggets,betonlineag,h2h,Los Angeles Clippers,,,350,2026-12-22T00:59:55Z
+2026-12-22T01:00:11Z,9536629c7d2edf902f2dd7eac0729c35,2026-12-22T03:40:00Z,Los Angeles Clippers,Denver Nuggets,betonlineag,spreads,Denver Nuggets,,-11.0,-107,2026-12-22T00:59:55Z
+2026-12-22T01:00:11Z,9536629c7d2edf902f2dd7eac0729c35,2026-12-22T03:40:00Z,Los Angeles Clippers,Denver Nuggets,betonlineag,spreads,Los Angeles Clippers,,11.0,-113,2026-12-22T00:59:55Z
+2026-12-22T01:00:11Z,9536629c7d2edf902f2dd7eac0729c35,2026-12-22T03:40:00Z,Los Angeles Clippers,Denver Nuggets,betonlineag,totals,Over,,230.5,-108,2026-12-22T00:59:55Z
+2026-12-22T01:00:11Z,9536629c7d2edf902f2dd7eac0729c35,2026-12-22T03:40:00Z,Los Angeles Clippers,Denver Nuggets,betonlineag,totals,Under,,230.5,-112,2026-12-22T00:59:55Z
+2026-12-22T01:00:11Z,9536629c7d2edf902f2dd7eac0729c35,2026-12-22T03:40:00Z,Los Angeles Clippers,Denver Nuggets,bovada,h2h,Denver Nuggets,,,-450,2026-12-22T00:59:12Z
+2026-12-22T01:00:11Z,9536629c7d2edf902f2dd7eac0729c35,2026-12-22T03:40:00Z,Los Angeles Clippers,Denver Nuggets,bovada,h2h,Los Angeles Clippers,,,335,2026-12-22T00:59:12Z
+2026-12-22T01:00:11Z,9536629c7d2edf902f2dd7eac0729c35,2026-12-22T03:40:00Z,Los Angeles Clippers,Denver Nuggets,bovada,spreads,Denver Nuggets,,-11.0,-105,2026-12-22T00:59:12Z
+2026-12-22T01:00:11Z,9536629c7d2edf902f2dd7eac0729c35,2026-12-22T03:40:00Z,Los Angeles Clippers,Denver Nuggets,bovada,spreads,Los Angeles Clippers,,11.0,-115,2026-12-22T00:59:12Z
+2026-12-22T01:00:11Z,9536629c7d2edf902f2dd7eac0729c35,2026-12-22T03:40:00Z,Los Angeles Clippers,Denver Nuggets,bovada,totals,Over,,230.0,-110,2026-12-22T00:59:12Z
+2026-12-22T01:00:11Z,9536629c7d2edf902f2dd7eac0729c35,2026-12-22T03:40:00Z,Los Angeles Clippers,Denver Nuggets,bovada,totals,Under,,230.0,-110,2026-12-22T00:59:12Z
+2026-12-22T01:00:11Z,9536629c7d2edf902f2dd7eac0729c35,2026-12-22T03:40:00Z,Los Angeles Clippers,Denver Nuggets,everygame,h2h,Denver Nuggets,,,-470,2026-12-22T00:52:01Z
+2026-12-22T01:00:11Z,9536629c7d2edf902f2dd7eac0729c35,2026-12-22T03:40:00Z,Los Angeles Clippers,Denver Nuggets,everygame,h2h,Los Angeles Clippers,,,360,2026-12-22T00:52:01Z
+2026-12-22T01:00:11Z,9536629c7d2edf902f2dd7eac0729c35,2026-12-22T03:40:00Z,Los Angeles Clippers,Denver Nuggets,everygame,spreads,Denver Nuggets,,-11.5,-105,2026-12-22T00:52:01Z
+2026-12-22T01:00:11Z,9536629c7d2edf902f2dd7eac0729c35,2026-12-22T03:40:00Z,Los Angeles Clippers,Denver Nuggets,everygame,spreads,Los Angeles Clippers,,11.5,-115,2026-12-22T00:52:01Z
+2026-12-22T01:00:11Z,9536629c7d2edf902f2dd7eac0729c35,2026-12-22T03:40:00Z,Los Angeles Clippers,Denver Nuggets,everygame,totals,Over,,231.0,-110,2026-12-22T00:52:01Z
+2026-12-22T01:00:11Z,9536629c7d2edf902f2dd7eac0729c35,2026-12-22T03:40:00Z,Los Angeles Clippers,Denver Nuggets,everygame,totals,Under,,231.0,-110,2026-12-22T00:52:01Z
+2026-12-22T01:00:11Z,9536629c7d2edf902f2dd7eac0729c35,2026-12-22T03:40:00Z,Los Angeles Clippers,Denver Nuggets,betus,h2h,Denver Nuggets,,,-450,2026-12-22T00:59:52Z
+2026-12-22T01:00:11Z,9536629c7d2edf902f2dd7eac0729c35,2026-12-22T03:40:00Z,Los Angeles Clippers,Denver Nuggets,betus,h2h,Los Angeles Clippers,,,355,2026-12-22T00:59:52Z
+2026-12-22T01:00:11Z,9536629c7d2edf902f2dd7eac0729c35,2026-12-22T03:40:00Z,Los Angeles Clippers,Denver Nuggets,betus,spreads,Denver Nuggets,,-11.0,-110,2026-12-22T00:59:52Z
+2026-12-22T01:00:11Z,9536629c7d2edf902f2dd7eac0729c35,2026-12-22T03:40:00Z,Los Angeles Clippers,Denver Nuggets,betus,spreads,Los Angeles Clippers,,11.0,-110,2026-12-22T00:59:52Z
+2026-12-22T01:00:11Z,9536629c7d2edf902f2dd7eac0729c35,2026-12-22T03:40:00Z,Los Angeles Clippers,Denver Nuggets,betus,totals,Over,,230.5,-110,2026-12-22T00:59:52Z
+2026-12-22T01:00:11Z,9536629c7d2edf902f2dd7eac0729c35,2026-12-22T03:40:00Z,Los Angeles Clippers,Denver Nuggets,betus,totals,Under,,230.5,-110,2026-12-22T00:59:52Z
+2026-12-22T01:00:11Z,9536629c7d2edf902f2dd7eac0729c35,2026-12-22T03:40:00Z,Los Angeles Clippers,Denver Nuggets,betanysports,h2h,Denver Nuggets,,,-475,2026-12-22T00:59:53Z
+2026-12-22T01:00:11Z,9536629c7d2edf902f2dd7eac0729c35,2026-12-22T03:40:00Z,Los Angeles Clippers,Denver Nuggets,betanysports,h2h,Los Angeles Clippers,,,365,2026-12-22T00:59:53Z
+2026-12-22T01:00:11Z,9536629c7d2edf902f2dd7eac0729c35,2026-12-22T03:40:00Z,Los Angeles Clippers,Denver Nuggets,betanysports,spreads,Denver Nuggets,,-11.0,-115,2026-12-22T00:59:53Z
+2026-12-22T01:00:11Z,9536629c7d2edf902f2dd7eac0729c35,2026-12-22T03:40:00Z,Los Angeles Clippers,Denver Nuggets,betanysports,spreads,Los Angeles Clippers,,11.0,-105,2026-12-22T00:59:53Z
+2026-12-22T01:00:11Z,9536629c7d2edf902f2dd7eac0729c35,2026-12-22T03:40:00Z,Los Angeles Clippers,Denver Nuggets,betanysports,totals,Over,,231.0,-110,2026-12-22T00:59:53Z
+2026-12-22T01:00:11Z,9536629c7d2edf902f2dd7eac0729c35,2026-12-22T03:40:00Z,Los Angeles Clippers,Denver Nuggets,betanysports,totals,Under,,231.0,-110,2026-12-22T00:59:53Z
+2026-12-22T01:00:11Z,9536629c7d2edf902f2dd7eac0729c35,2026-12-22T03:40:00Z,Los Angeles Clippers,Denver Nuggets,pinnacle,h2h,Denver Nuggets,,,-421,2026-12-22T01:00:08Z
+2026-12-22T01:00:11Z,9536629c7d2edf902f2dd7eac0729c35,2026-12-22T03:40:00Z,Los Angeles Clippers,Denver Nuggets,pinnacle,h2h,Los Angeles Clippers,,,348,2026-12-22T01:00:08Z
+2026-12-22T01:00:11Z,9536629c7d2edf902f2dd7eac0729c35,2026-12-22T03:40:00Z,Los Angeles Clippers,Denver Nuggets,pinnacle,spreads,Denver Nuggets,,-11.0,-101,2026-12-22T01:00:08Z
+2026-12-22T01:00:11Z,9536629c7d2edf902f2dd7eac0729c35,2026-12-22T03:40:00Z,Los Angeles Clippers,Denver Nuggets,pinnacle,spreads,Los Angeles Clippers,,11.0,-110,2026-12-22T01:00:08Z
+2026-12-22T01:00:11Z,9536629c7d2edf902f2dd7eac0729c35,2026-12-22T03:40:00Z,Los Angeles Clippers,Denver Nuggets,pinnacle,totals,Over,,231.0,-106,2026-12-22T01:00:08Z
+2026-12-22T01:00:11Z,9536629c7d2edf902f2dd7eac0729c35,2026-12-22T03:40:00Z,Los Angeles Clippers,Denver Nuggets,pinnacle,totals,Under,,231.0,-106,2026-12-22T01:00:08Z
