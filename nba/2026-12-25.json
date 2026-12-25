@@ -1,0 +1,719 @@
+{
+ "date": "2026-12-25",
+ "games": [
+  {
+   "game_id": "401909097",
+   "home": "New York Knicks",
+   "away": "San Antonio Spurs",
+   "home_short": "Knicks",
+   "away_short": "Spurs",
+   "commence": "2026-12-25 17:00:00+00:00",
+   "tip_et": "12:00 PM",
+   "line": {
+    "spread": 5.0,
+    "total": 214.0,
+    "source": "DK/FD",
+    "bet_spread_open": 4.5,
+    "bet_spread_now": 5.0,
+    "bet_spread_first_snap": "2026-12-24T19:30:32Z",
+    "bet_total_open": 214.5,
+    "bet_total_now": 214.0,
+    "bet_total_first_snap": "2026-12-24T19:30:32Z",
+    "sharp_spread_open": 4.5,
+    "sharp_spread_now": 5.5,
+    "sharp_spread_first_snap": "2026-12-24T19:30:32Z",
+    "sharp_total_open": 214.5,
+    "sharp_total_now": 213.5,
+    "sharp_total_first_snap": "2026-12-24T19:30:32Z",
+    "snapshots": 2
+   },
+   "projection": {
+    "margin": -3.3,
+    "total": 220.9,
+    "home_pts": 108.8,
+    "away_pts": 112.1,
+    "parts": {
+     "players": -3.8,
+     "box": -0.0,
+     "possessions": -3.4,
+     "scores": -3.7
+    }
+   },
+   "matchup": {
+    "pace": 96.6,
+    "home_ortg": 107.7,
+    "away_ortg": 111.2,
+    "four_factors": {
+     "efg": -0.01,
+     "tov": -0.003,
+     "orb": -0.005,
+     "ftr": -0.077,
+     "3p": -0.032
+    },
+    "apm_diff": -3.8,
+    "box_diff": -0.0
+   },
+   "form": {
+    "home": {
+     "n": 10,
+     "w": 3,
+     "l": 7,
+     "margin": -3.1,
+     "pf": 109.0,
+     "pa": 112.1,
+     "cover": 2,
+     "no_cover": 8,
+     "vs_line": -7.7,
+     "over": 6,
+     "under": 4,
+     "streak": "L3"
+    },
+    "away": {
+     "n": 10,
+     "w": 8,
+     "l": 2,
+     "margin": 6.5,
+     "pf": 108.4,
+     "pa": 101.9,
+     "cover": 5,
+     "no_cover": 5,
+     "vs_line": -1.8,
+     "over": 2,
+     "under": 8,
+     "streak": "W3"
+    }
+   },
+   "schedule": {
+    "home_rest": 2.0,
+    "away_rest": 2.0,
+    "home_b2b": 0.0,
+    "away_b2b": 0.0,
+    "home_last5": 2.0,
+    "away_last5": 3.0,
+    "home_km": 0.0,
+    "away_km": 0.0,
+    "home_tz": 0.0,
+    "away_tz": 0.0,
+    "rest_diff": 0.0,
+    "away_prev_away": 0.0
+   },
+   "injuries": {
+    "home": [
+     {
+      "player": "Landry Shamet",
+      "status": "Out",
+      "mpg": 21.4,
+      "detail": "Calf Right"
+     }
+    ],
+    "away": []
+   },
+   "notes": [
+    "Knicks 2-8 against the spread last 10",
+    "Spurs games 2-8 over/under last 10",
+    "Our total is 6.9 over the line"
+   ],
+   "call": {
+    "adj_margin": -3.3,
+    "adj_total": 220.9,
+    "fatigue": [],
+    "spread": {
+     "side": "New York Knicks",
+     "line": 5.0,
+     "confidence": 1,
+     "why": "projection Knicks -3.3 vs line -5.0; against: recent margins favour the other side; against: other side beating the line lately"
+    },
+    "total": {
+     "side": "Over",
+     "line": 214.0,
+     "confidence": 2,
+     "why": "adjusted total 220.9 (model 220.9)"
+    }
+   }
+  },
+  {
+   "game_id": "401909098",
+   "home": "Boston Celtics",
+   "away": "Miami Heat",
+   "home_short": "Celtics",
+   "away_short": "Heat",
+   "commence": "2026-12-25 19:30:00+00:00",
+   "tip_et": "2:30 PM",
+   "line": {
+    "spread": -6.5,
+    "total": 227.0,
+    "source": "DK/FD",
+    "bet_spread_open": -6.5,
+    "bet_spread_now": -6.5,
+    "bet_spread_first_snap": "2026-12-24T19:30:32Z",
+    "bet_total_open": 227.0,
+    "bet_total_now": 227.0,
+    "bet_total_first_snap": "2026-12-24T19:30:32Z",
+    "sharp_spread_open": -6.0,
+    "sharp_spread_now": -6.0,
+    "sharp_spread_first_snap": "2026-12-24T19:30:32Z",
+    "sharp_total_open": 226.5,
+    "sharp_total_now": 226.5,
+    "sharp_total_first_snap": "2026-12-24T19:30:32Z",
+    "snapshots": 2
+   },
+   "projection": {
+    "margin": 5.5,
+    "total": 227.3,
+    "home_pts": 116.4,
+    "away_pts": 110.9,
+    "parts": {
+     "players": 7.5,
+     "box": -4.4,
+     "possessions": 8.0,
+     "scores": 7.8
+    }
+   },
+   "matchup": {
+    "pace": 101.0,
+    "home_ortg": 115.9,
+    "away_ortg": 107.9,
+    "four_factors": {
+     "efg": 0.022,
+     "tov": 0.007,
+     "orb": 0.063,
+     "ftr": -0.062,
+     "3p": -0.016
+    },
+    "apm_diff": 7.5,
+    "box_diff": -4.4
+   },
+   "form": {
+    "home": {
+     "n": 10,
+     "w": 10,
+     "l": 0,
+     "margin": 11.1,
+     "pf": 116.4,
+     "pa": 105.3,
+     "cover": 6,
+     "no_cover": 4,
+     "vs_line": 3.5,
+     "over": 6,
+     "under": 4,
+     "streak": "W10"
+    },
+    "away": {
+     "n": 10,
+     "w": 7,
+     "l": 3,
+     "margin": 2.6,
+     "pf": 118.3,
+     "pa": 115.7,
+     "cover": 3,
+     "no_cover": 7,
+     "vs_line": -3.5,
+     "over": 5,
+     "under": 5,
+     "streak": "L1"
+    }
+   },
+   "schedule": {
+    "home_rest": 2.0,
+    "away_rest": 2.0,
+    "home_b2b": 0.0,
+    "away_b2b": 0.0,
+    "home_last5": 2.0,
+    "away_last5": 3.0,
+    "home_km": 0.0,
+    "away_km": 2.0,
+    "home_tz": 0.0,
+    "away_tz": 0.0,
+    "rest_diff": 0.0,
+    "away_prev_away": 0.0
+   },
+   "injuries": {
+    "home": [],
+    "away": []
+   },
+   "notes": [],
+   "call": {
+    "adj_margin": 5.5,
+    "adj_total": 227.3,
+    "fatigue": [],
+    "spread": {
+     "side": "Miami Heat",
+     "line": 6.5,
+     "confidence": 1,
+     "why": "projection Celtics +5.5 vs line +6.5; against: recent margins favour the other side; against: other side beating the line lately"
+    },
+    "total": {
+     "side": "Over",
+     "line": 227.0,
+     "confidence": 1,
+     "why": "adjusted total 227.3 (model 227.3)"
+    }
+   }
+  },
+  {
+   "game_id": "401909099",
+   "home": "Los Angeles Lakers",
+   "away": "Philadelphia 76ers",
+   "home_short": "Lakers",
+   "away_short": "76ers",
+   "commence": "2026-12-25 22:00:00+00:00",
+   "tip_et": "5:00 PM",
+   "line": {
+    "spread": -3.5,
+    "total": 223.5,
+    "source": "DK/FD",
+    "bet_spread_open": -3.5,
+    "bet_spread_now": -3.5,
+    "bet_spread_first_snap": "2026-12-24T19:30:32Z",
+    "bet_total_open": 222.0,
+    "bet_total_now": 223.5,
+    "bet_total_first_snap": "2026-12-24T19:30:32Z",
+    "sharp_spread_open": -3.5,
+    "sharp_spread_now": -3.5,
+    "sharp_spread_first_snap": "2026-12-24T19:30:32Z",
+    "sharp_total_open": 224.0,
+    "sharp_total_now": 224.0,
+    "sharp_total_first_snap": "2026-12-24T19:30:32Z",
+    "snapshots": 2
+   },
+   "projection": {
+    "margin": 7.7,
+    "total": 225.0,
+    "home_pts": 116.3,
+    "away_pts": 108.7,
+    "parts": {
+     "players": 10.2,
+     "box": 0.4,
+     "possessions": 6.5,
+     "scores": 6.3
+    }
+   },
+   "matchup": {
+    "pace": 99.6,
+    "home_ortg": 116.9,
+    "away_ortg": 110.4,
+    "four_factors": {
+     "efg": 0.048,
+     "tov": -0.022,
+     "orb": 0.057,
+     "ftr": 0.02,
+     "3p": 0.052
+    },
+    "apm_diff": 10.2,
+    "box_diff": 0.4
+   },
+   "form": {
+    "home": {
+     "n": 10,
+     "w": 7,
+     "l": 3,
+     "margin": 1.7,
+     "pf": 116.6,
+     "pa": 114.9,
+     "cover": 6,
+     "no_cover": 4,
+     "vs_line": -0.5,
+     "over": 6,
+     "under": 4,
+     "streak": "L1"
+    },
+    "away": {
+     "n": 10,
+     "w": 3,
+     "l": 7,
+     "margin": -12.7,
+     "pf": 101.1,
+     "pa": 113.8,
+     "cover": 2,
+     "no_cover": 8,
+     "vs_line": -12.1,
+     "over": 3,
+     "under": 7,
+     "streak": "L2"
+    }
+   },
+   "schedule": {
+    "home_rest": 2.0,
+    "away_rest": 2.0,
+    "home_b2b": 0.0,
+    "away_b2b": 0.0,
+    "home_last5": 2.0,
+    "away_last5": 2.0,
+    "home_km": 0.0,
+    "away_km": 3.8,
+    "home_tz": 0.0,
+    "away_tz": -3.0,
+    "rest_diff": 0.0,
+    "away_prev_away": 0.0
+   },
+   "injuries": {
+    "home": [
+     {
+      "player": "Luka Doncic",
+      "status": "Out",
+      "mpg": 25.3,
+      "detail": "Quadriceps Right"
+     }
+    ],
+    "away": [
+     {
+      "player": "LeBron James",
+      "status": "Day-To-Day",
+      "mpg": 24.0,
+      "detail": "Back"
+     },
+     {
+      "player": "Joel Embiid",
+      "status": "Out",
+      "mpg": 19.2,
+      "detail": "Ankle Left Sprain"
+     },
+     {
+      "player": "Adem Bona",
+      "status": "Day-To-Day",
+      "mpg": 16.0,
+      "detail": "Hamstring Right Soreness"
+     }
+    ]
+   },
+   "notes": [
+    "76ers travelled 3,800 km",
+    "Lakers: Luka Doncic (25 min) out",
+    "76ers 2-8 against the spread last 10",
+    "76ers: LeBron James (24 min) day-to-day",
+    "Total moved up 1.5 (222.0 to 223.5)",
+    "Our projection is 4.2 pts better for Lakers than the line"
+   ],
+   "call": {
+    "adj_margin": 7.7,
+    "adj_total": 224.0,
+    "fatigue": [
+     "Lakers without Luka Doncic",
+     "76ers travelled 3,800 km",
+     "76ers: LeBron James day-to-day"
+    ],
+    "spread": {
+     "side": "Los Angeles Lakers",
+     "line": -3.5,
+     "confidence": 2,
+     "why": "projection Lakers +7.7 vs line +3.5; recent margins favour our side; beating the line lately; caution: Lakers without Luka Doncic"
+    },
+    "total": {
+     "side": "Over",
+     "line": 223.5,
+     "confidence": 1,
+     "why": "adjusted total 224.0 (model 225.0); caution: Lakers without Luka Doncic"
+    }
+   }
+  },
+  {
+   "game_id": "401909100",
+   "home": "Minnesota Timberwolves",
+   "away": "Oklahoma City Thunder",
+   "home_short": "Timberwolves",
+   "away_short": "Thunder",
+   "commence": "2026-12-26 01:00:00+00:00",
+   "tip_et": "8:00 PM",
+   "line": {
+    "spread": -5.0,
+    "total": 224.5,
+    "source": "DK/FD",
+    "bet_spread_open": -5.5,
+    "bet_spread_now": -5.0,
+    "bet_spread_first_snap": "2026-12-24T19:30:32Z",
+    "bet_total_open": 225.5,
+    "bet_total_now": 224.5,
+    "bet_total_first_snap": "2026-12-24T19:30:32Z",
+    "sharp_spread_open": -5.5,
+    "sharp_spread_now": -5.5,
+    "sharp_spread_first_snap": "2026-12-24T19:30:32Z",
+    "sharp_total_open": 225.5,
+    "sharp_total_now": 225.5,
+    "sharp_total_first_snap": "2026-12-24T19:30:32Z",
+    "snapshots": 2
+   },
+   "projection": {
+    "margin": 7.0,
+    "total": 226.3,
+    "home_pts": 116.7,
+    "away_pts": 109.7,
+    "parts": {
+     "players": 7.6,
+     "box": 0.6,
+     "possessions": 2.3,
+     "scores": 2.3
+    }
+   },
+   "matchup": {
+    "pace": 100.4,
+    "home_ortg": 112.6,
+    "away_ortg": 110.3,
+    "four_factors": {
+     "efg": 0.021,
+     "tov": -0.022,
+     "orb": 0.031,
+     "ftr": -0.04,
+     "3p": 0.101
+    },
+    "apm_diff": 7.6,
+    "box_diff": 0.6
+   },
+   "form": {
+    "home": {
+     "n": 10,
+     "w": 6,
+     "l": 4,
+     "margin": 0.9,
+     "pf": 114.9,
+     "pa": 114.0,
+     "cover": 2,
+     "no_cover": 8,
+     "vs_line": -3.3,
+     "over": 6,
+     "under": 4,
+     "streak": "W1"
+    },
+    "away": {
+     "n": 10,
+     "w": 6,
+     "l": 4,
+     "margin": 3.0,
+     "pf": 113.9,
+     "pa": 110.9,
+     "cover": 4,
+     "no_cover": 6,
+     "vs_line": -1.9,
+     "over": 7,
+     "under": 3,
+     "streak": "W1"
+    }
+   },
+   "schedule": {
+    "home_rest": 2.0,
+    "away_rest": 2.0,
+    "home_b2b": 0.0,
+    "away_b2b": 0.0,
+    "home_last5": 2.0,
+    "away_last5": 3.0,
+    "home_km": 0.5,
+    "away_km": 1.7,
+    "home_tz": 0.0,
+    "away_tz": 0.0,
+    "rest_diff": 0.0,
+    "away_prev_away": 0.0
+   },
+   "injuries": {
+    "home": [
+     {
+      "player": "Jonathan Kuminga",
+      "status": "Day-To-Day",
+      "mpg": 33.6,
+      "detail": "Foot"
+     },
+     {
+      "player": "Bones Hyland",
+      "status": "Out",
+      "mpg": 19.7,
+      "detail": "Ankle Right Sprain"
+     },
+     {
+      "player": "Terrence Shannon Jr.",
+      "status": "Out",
+      "mpg": 14.3,
+      "detail": "Wrist Left Bruise"
+     },
+     {
+      "player": "Anthony Edwards",
+      "status": "Out",
+      "mpg": 13.0,
+      "detail": "Knee Right Surgery"
+     }
+    ],
+    "away": [
+     {
+      "player": "Ajay Mitchell",
+      "status": "Out",
+      "mpg": 21.0,
+      "detail": "Knee Left"
+     }
+    ]
+   },
+   "notes": [
+    "Timberwolves 2-8 against the spread last 10",
+    "Timberwolves: Jonathan Kuminga (34 min) day-to-day",
+    "Total moved down 1.0 (225.5 to 224.5)",
+    "Pinnacle total 225.5 vs DK/FD 224.5"
+   ],
+   "call": {
+    "adj_margin": 6.5,
+    "adj_total": 226.3,
+    "fatigue": [
+     "Timberwolves: Jonathan Kuminga day-to-day"
+    ],
+    "spread": {
+     "side": "Minnesota Timberwolves",
+     "line": -5.0,
+     "confidence": 1,
+     "why": "projection Timberwolves +6.5 vs line +5.0; caution: Timberwolves: Jonathan Kuminga day-to-day"
+    },
+    "total": {
+     "side": "Over",
+     "line": 224.5,
+     "confidence": 2,
+     "why": "adjusted total 226.3 (model 226.3)"
+    }
+   }
+  },
+  {
+   "game_id": "401909101",
+   "home": "Golden State Warriors",
+   "away": "Denver Nuggets",
+   "home_short": "Warriors",
+   "away_short": "Nuggets",
+   "commence": "2026-12-26 03:30:00+00:00",
+   "tip_et": "10:30 PM",
+   "line": {
+    "spread": 3.0,
+    "total": 235.5,
+    "source": "DK/FD",
+    "bet_spread_open": 3.0,
+    "bet_spread_now": 3.0,
+    "bet_spread_first_snap": "2026-12-24T19:30:32Z",
+    "bet_total_open": 235.5,
+    "bet_total_now": 235.5,
+    "bet_total_first_snap": "2026-12-24T19:30:32Z",
+    "sharp_spread_open": 3.5,
+    "sharp_spread_now": 3.5,
+    "sharp_spread_first_snap": "2026-12-24T19:30:32Z",
+    "sharp_total_open": 237.5,
+    "sharp_total_now": 237.5,
+    "sharp_total_first_snap": "2026-12-24T19:30:32Z",
+    "snapshots": 2
+   },
+   "projection": {
+    "margin": -6.6,
+    "total": 231.7,
+    "home_pts": 112.5,
+    "away_pts": 119.1,
+    "parts": {
+     "players": -2.7,
+     "box": -6.7,
+     "possessions": -1.4,
+     "scores": -1.6
+    }
+   },
+   "matchup": {
+    "pace": 100.4,
+    "home_ortg": 114.1,
+    "away_ortg": 115.6,
+    "four_factors": {
+     "efg": -0.031,
+     "tov": -0.022,
+     "orb": 0.065,
+     "ftr": -0.039,
+     "3p": 0.083
+    },
+    "apm_diff": -2.7,
+    "box_diff": -6.7
+   },
+   "form": {
+    "home": {
+     "n": 10,
+     "w": 4,
+     "l": 6,
+     "margin": 0.0,
+     "pf": 117.8,
+     "pa": 117.8,
+     "cover": 3,
+     "no_cover": 7,
+     "vs_line": -0.7,
+     "over": 6,
+     "under": 4,
+     "streak": "L2"
+    },
+    "away": {
+     "n": 10,
+     "w": 5,
+     "l": 5,
+     "margin": 2.7,
+     "pf": 117.0,
+     "pa": 114.3,
+     "cover": 4,
+     "no_cover": 6,
+     "vs_line": -1.8,
+     "over": 4,
+     "under": 6,
+     "streak": "W2"
+    }
+   },
+   "schedule": {
+    "home_rest": 2.0,
+    "away_rest": 2.0,
+    "home_b2b": 0.0,
+    "away_b2b": 0.0,
+    "home_last5": 3.0,
+    "away_last5": 2.0,
+    "home_km": 0.6,
+    "away_km": 0.6,
+    "home_tz": 0.0,
+    "away_tz": 0.0,
+    "rest_diff": 0.0,
+    "away_prev_away": 0.0
+   },
+   "injuries": {
+    "home": [
+     {
+      "player": "Stephen Curry",
+      "status": "Day-To-Day",
+      "mpg": 26.0,
+      "detail": "Elbow Right"
+     },
+     {
+      "player": "Draymond Green",
+      "status": "Out",
+      "mpg": 13.8,
+      "detail": "Abdomen Left"
+     }
+    ],
+    "away": [
+     {
+      "player": "DeMar DeRozan",
+      "status": "Out",
+      "mpg": 16.3,
+      "detail": "Personal"
+     },
+     {
+      "player": "Trevon Brazile",
+      "status": "Out",
+      "mpg": 15.4,
+      "detail": "Thumb Right Sprain"
+     }
+    ]
+   },
+   "notes": [
+    "Warriors: Stephen Curry (26 min) day-to-day",
+    "Pinnacle total 237.5 vs DK/FD 235.5",
+    "Our projection is 3.6 pts better for Nuggets than the line"
+   ],
+   "call": {
+    "adj_margin": -7.1,
+    "adj_total": 231.7,
+    "fatigue": [
+     "Warriors: Stephen Curry day-to-day"
+    ],
+    "spread": {
+     "side": "Denver Nuggets",
+     "line": -3.0,
+     "confidence": 1,
+     "why": "projection Warriors -7.1 vs line -3.0"
+    },
+    "total": {
+     "side": "Under",
+     "line": 235.5,
+     "confidence": 1,
+     "why": "adjusted total 231.7 (model 231.7)"
+    }
+   }
+  }
+ ]
+}
