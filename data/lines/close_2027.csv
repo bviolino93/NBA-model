@@ -6433,3 +6433,35 @@ snapshot_utc,event_id,commence_time,home_team,away_team,book,market,outcome,play
 2026-12-22T03:31:51Z,9536629c7d2edf902f2dd7eac0729c35,2026-12-22T03:40:00Z,Los Angeles Clippers,Denver Nuggets,pinnacle,spreads,Los Angeles Clippers,,10.0,-105,2026-12-22T03:31:40Z
 2026-12-22T03:31:51Z,9536629c7d2edf902f2dd7eac0729c35,2026-12-22T03:40:00Z,Los Angeles Clippers,Denver Nuggets,pinnacle,totals,Over,,231.0,-112,2026-12-22T03:31:40Z
 2026-12-22T03:31:51Z,9536629c7d2edf902f2dd7eac0729c35,2026-12-22T03:40:00Z,Los Angeles Clippers,Denver Nuggets,pinnacle,totals,Under,,231.0,-101,2026-12-22T03:31:40Z
+2026-12-25T07:11:51Z,a6555e8b7252dfb32f1817fc8c59ad83,2026-12-25T17:00:00Z,New York Knicks,San Antonio Spurs,fanduel,spreads,New York Knicks,,5.5,-115,2026-12-25T07:11:40Z
+2026-12-25T07:11:51Z,a6555e8b7252dfb32f1817fc8c59ad83,2026-12-25T17:00:00Z,New York Knicks,San Antonio Spurs,fanduel,spreads,San Antonio Spurs,,-5.5,-105,2026-12-25T07:11:40Z
+2026-12-25T07:11:51Z,a6555e8b7252dfb32f1817fc8c59ad83,2026-12-25T17:00:00Z,New York Knicks,San Antonio Spurs,fanduel,totals,Over,,213.5,-106,2026-12-25T07:11:40Z
+2026-12-25T07:11:51Z,a6555e8b7252dfb32f1817fc8c59ad83,2026-12-25T17:00:00Z,New York Knicks,San Antonio Spurs,fanduel,totals,Under,,213.5,-114,2026-12-25T07:11:40Z
+2026-12-25T07:11:51Z,a6555e8b7252dfb32f1817fc8c59ad83,2026-12-25T17:00:00Z,New York Knicks,San Antonio Spurs,draftkings,spreads,New York Knicks,,5.5,-118,2026-12-25T07:11:33Z
+2026-12-25T07:11:51Z,a6555e8b7252dfb32f1817fc8c59ad83,2026-12-25T17:00:00Z,New York Knicks,San Antonio Spurs,draftkings,spreads,San Antonio Spurs,,-5.5,-102,2026-12-25T07:11:33Z
+2026-12-25T07:11:51Z,a6555e8b7252dfb32f1817fc8c59ad83,2026-12-25T17:00:00Z,New York Knicks,San Antonio Spurs,draftkings,totals,Over,,213.5,-106,2026-12-25T07:11:33Z
+2026-12-25T07:11:51Z,a6555e8b7252dfb32f1817fc8c59ad83,2026-12-25T17:00:00Z,New York Knicks,San Antonio Spurs,draftkings,totals,Under,,213.5,-115,2026-12-25T07:11:33Z
+2026-12-25T07:11:51Z,a6555e8b7252dfb32f1817fc8c59ad83,2026-12-25T17:00:00Z,New York Knicks,San Antonio Spurs,betmgm,spreads,New York Knicks,,5.5,-112,2026-12-25T07:11:27Z
+2026-12-25T07:11:51Z,a6555e8b7252dfb32f1817fc8c59ad83,2026-12-25T17:00:00Z,New York Knicks,San Antonio Spurs,betmgm,spreads,San Antonio Spurs,,-5.5,-105,2026-12-25T07:11:27Z
+2026-12-25T07:11:51Z,a6555e8b7252dfb32f1817fc8c59ad83,2026-12-25T17:00:00Z,New York Knicks,San Antonio Spurs,betmgm,totals,Over,,213.5,-108,2026-12-25T07:11:27Z
+2026-12-25T07:11:51Z,a6555e8b7252dfb32f1817fc8c59ad83,2026-12-25T17:00:00Z,New York Knicks,San Antonio Spurs,betmgm,totals,Under,,213.5,-110,2026-12-25T07:11:27Z
+2026-12-25T07:11:51Z,a6555e8b7252dfb32f1817fc8c59ad83,2026-12-25T17:00:00Z,New York Knicks,San Antonio Spurs,williamhill_us,spreads,New York Knicks,,5.5,-114,2026-12-25T07:11:49Z
+2026-12-25T07:11:51Z,a6555e8b7252dfb32f1817fc8c59ad83,2026-12-25T17:00:00Z,New York Knicks,San Antonio Spurs,williamhill_us,spreads,San Antonio Spurs,,-5.5,-105,2026-12-25T07:11:49Z
+2026-12-25T07:11:51Z,a6555e8b7252dfb32f1817fc8c59ad83,2026-12-25T17:00:00Z,New York Knicks,San Antonio Spurs,williamhill_us,totals,Over,,213.5,-102,2026-12-25T07:11:49Z
+2026-12-25T07:11:51Z,a6555e8b7252dfb32f1817fc8c59ad83,2026-12-25T17:00:00Z,New York Knicks,San Antonio Spurs,williamhill_us,totals,Under,,213.5,-118,2026-12-25T07:11:49Z
+2026-12-25T07:11:51Z,a6555e8b7252dfb32f1817fc8c59ad83,2026-12-25T17:00:00Z,New York Knicks,San Antonio Spurs,betonlineag,spreads,New York Knicks,,5.5,-115,2026-12-25T07:11:21Z
+2026-12-25T07:11:51Z,a6555e8b7252dfb32f1817fc8c59ad83,2026-12-25T17:00:00Z,New York Knicks,San Antonio Spurs,betonlineag,spreads,San Antonio Spurs,,-5.5,-105,2026-12-25T07:11:21Z
+2026-12-25T07:11:51Z,a6555e8b7252dfb32f1817fc8c59ad83,2026-12-25T17:00:00Z,New York Knicks,San Antonio Spurs,betonlineag,totals,Over,,213.0,-110,2026-12-25T07:11:21Z
+2026-12-25T07:11:51Z,a6555e8b7252dfb32f1817fc8c59ad83,2026-12-25T17:00:00Z,New York Knicks,San Antonio Spurs,betonlineag,totals,Under,,213.0,-110,2026-12-25T07:11:21Z
+2026-12-25T07:11:51Z,a6555e8b7252dfb32f1817fc8c59ad83,2026-12-25T17:00:00Z,New York Knicks,San Antonio Spurs,lowvig,spreads,New York Knicks,,5.5,-111,2026-12-25T07:10:56Z
+2026-12-25T07:11:51Z,a6555e8b7252dfb32f1817fc8c59ad83,2026-12-25T17:00:00Z,New York Knicks,San Antonio Spurs,lowvig,spreads,San Antonio Spurs,,-5.5,-101,2026-12-25T07:10:56Z
+2026-12-25T07:11:51Z,a6555e8b7252dfb32f1817fc8c59ad83,2026-12-25T17:00:00Z,New York Knicks,San Antonio Spurs,lowvig,totals,Over,,213.0,-107,2026-12-25T07:10:56Z
+2026-12-25T07:11:51Z,a6555e8b7252dfb32f1817fc8c59ad83,2026-12-25T17:00:00Z,New York Knicks,San Antonio Spurs,lowvig,totals,Under,,213.0,-107,2026-12-25T07:10:56Z
+2026-12-25T07:11:51Z,a6555e8b7252dfb32f1817fc8c59ad83,2026-12-25T17:00:00Z,New York Knicks,San Antonio Spurs,pinnacle,spreads,New York Knicks,,5.5,-112,2026-12-25T07:11:39Z
+2026-12-25T07:11:51Z,a6555e8b7252dfb32f1817fc8c59ad83,2026-12-25T17:00:00Z,New York Knicks,San Antonio Spurs,pinnacle,spreads,San Antonio Spurs,,-5.5,100,2026-12-25T07:11:39Z
+2026-12-25T07:11:51Z,a6555e8b7252dfb32f1817fc8c59ad83,2026-12-25T17:00:00Z,New York Knicks,San Antonio Spurs,pinnacle,totals,Over,,213.5,101,2026-12-25T07:11:39Z
+2026-12-25T07:11:51Z,a6555e8b7252dfb32f1817fc8c59ad83,2026-12-25T17:00:00Z,New York Knicks,San Antonio Spurs,pinnacle,totals,Under,,213.5,-116,2026-12-25T07:11:39Z
+2026-12-25T07:11:51Z,a6555e8b7252dfb32f1817fc8c59ad83,2026-12-25T17:00:00Z,New York Knicks,San Antonio Spurs,matchbook,spreads,New York Knicks,,5.5,-114,2026-12-25T07:11:49Z
+2026-12-25T07:11:51Z,a6555e8b7252dfb32f1817fc8c59ad83,2026-12-25T17:00:00Z,New York Knicks,San Antonio Spurs,matchbook,spreads,San Antonio Spurs,,-5.5,-101,2026-12-25T07:11:49Z
+2026-12-25T07:11:51Z,a6555e8b7252dfb32f1817fc8c59ad83,2026-12-25T17:00:00Z,New York Knicks,San Antonio Spurs,matchbook,totals,Over,,213.5,-101,2026-12-25T07:11:49Z
+2026-12-25T07:11:51Z,a6555e8b7252dfb32f1817fc8c59ad83,2026-12-25T17:00:00Z,New York Knicks,San Antonio Spurs,matchbook,totals,Under,,213.5,-116,2026-12-25T07:11:49Z
