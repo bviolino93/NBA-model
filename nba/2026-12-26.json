@@ -11,17 +11,30 @@
    "tip_et": "1:00 PM",
    "line": {
     "spread": 7.5,
-    "total": 221.5,
-    "source": "ESPN"
+    "total": 222.0,
+    "source": "DK/FD",
+    "bet_spread_open": 7.5,
+    "bet_spread_now": 7.5,
+    "bet_spread_first_snap": "2026-12-26T18:04:16Z",
+    "bet_total_open": 222.0,
+    "bet_total_now": 222.0,
+    "bet_total_first_snap": "2026-12-26T18:04:16Z",
+    "sharp_spread_open": 8.0,
+    "sharp_spread_now": 8.0,
+    "sharp_spread_first_snap": "2026-12-26T18:04:16Z",
+    "sharp_total_open": 221.5,
+    "sharp_total_now": 221.5,
+    "sharp_total_first_snap": "2026-12-26T18:04:16Z",
+    "snapshots": 1
    },
    "projection": {
-    "margin": -6.7,
+    "margin": -5.8,
     "total": 228.9,
-    "home_pts": 111.1,
-    "away_pts": 117.8,
+    "home_pts": 111.5,
+    "away_pts": 117.4,
     "parts": {
-     "players": -7.5,
-     "box": -2.1,
+     "players": -7.3,
+     "box": -1.4,
      "possessions": -6.4,
      "scores": -6.4
     }
@@ -37,8 +50,8 @@
      "ftr": 0.036,
      "3p": -0.118
     },
-    "apm_diff": -7.5,
-    "box_diff": -2.1
+    "apm_diff": -7.3,
+    "box_diff": -1.4
    },
    "form": {
     "home": {
@@ -112,24 +125,24 @@
     "Wizards: Kyshawn George (34 min) out",
     "Wizards: Anthony Davis (28 min) out",
     "Blazers: Damian Lillard (28 min) out",
-    "Our total is 7.4 over the line"
+    "Our total is 6.9 over the line"
    ],
    "call": {
-    "adj_margin": -7.7,
+    "adj_margin": -6.8,
     "adj_total": 225.9,
     "fatigue": [
      "Wizards without Kyshawn George, Anthony Davis",
      "Blazers without Damian Lillard"
     ],
     "spread": {
-     "side": "Portland Trail Blazers",
-     "line": -7.5,
+     "side": "Washington Wizards",
+     "line": 7.5,
      "confidence": 1,
-     "why": "projection Wizards -7.7 vs line -7.5; against: other side beating the line lately; caution: Blazers without Damian Lillard; note: fatigue/injury edge (not counted)"
+     "why": "projection Wizards -6.8 vs line -7.5; beating the line lately; against: fatigue/injuries work against our side; caution: Wizards without Kyshawn George, Anthony Davis"
     },
     "total": {
      "side": "Over",
-     "line": 221.5,
+     "line": 222.0,
      "confidence": 1,
      "why": "adjusted total 225.9 (model 228.9); caution: Wizards without Kyshawn George, Anthony Davis; Blazers without Damian Lillard"
     }
@@ -146,7 +159,20 @@
    "line": {
     "spread": -5.5,
     "total": 211.5,
-    "source": "ESPN"
+    "source": "DK/FD",
+    "bet_spread_open": -5.5,
+    "bet_spread_now": -5.5,
+    "bet_spread_first_snap": "2026-12-26T18:04:16Z",
+    "bet_total_open": 211.5,
+    "bet_total_now": 211.5,
+    "bet_total_first_snap": "2026-12-26T18:04:16Z",
+    "sharp_spread_open": -5.5,
+    "sharp_spread_now": -5.5,
+    "sharp_spread_first_snap": "2026-12-26T18:04:16Z",
+    "sharp_total_open": 211.5,
+    "sharp_total_now": 211.5,
+    "sharp_total_first_snap": "2026-12-26T18:04:16Z",
+    "snapshots": 1
    },
    "projection": {
     "margin": 4.6,
@@ -290,8 +316,21 @@
    "tip_et": "5:00 PM",
    "line": {
     "spread": 2.5,
-    "total": 233.5,
-    "source": "ESPN"
+    "total": 232.5,
+    "source": "DK/FD",
+    "bet_spread_open": 2.5,
+    "bet_spread_now": 2.5,
+    "bet_spread_first_snap": "2026-12-26T18:04:16Z",
+    "bet_total_open": 232.5,
+    "bet_total_now": 232.5,
+    "bet_total_first_snap": "2026-12-26T18:04:16Z",
+    "sharp_spread_open": 2.5,
+    "sharp_spread_now": 2.5,
+    "sharp_spread_first_snap": "2026-12-26T18:04:16Z",
+    "sharp_total_open": 232.5,
+    "sharp_total_now": 232.5,
+    "sharp_total_first_snap": "2026-12-26T18:04:16Z",
+    "snapshots": 1
    },
    "projection": {
     "margin": -1.1,
@@ -399,7 +438,7 @@
     "Jazz: Lauri Markkanen (26 min) day-to-day",
     "Pacers 8-2 against the spread last 10",
     "Pacers: Tyrese Haliburton (27 min) out",
-    "Our total is 5.8 over the line"
+    "Our total is 6.8 over the line"
    ],
    "call": {
     "adj_margin": -1.6,
@@ -417,7 +456,7 @@
     },
     "total": {
      "side": "Over",
-     "line": 233.5,
+     "line": 232.5,
      "confidence": 1,
      "why": "adjusted total 238.3 (model 239.3); caution: Pacers without Tyrese Haliburton"
     }
@@ -434,7 +473,20 @@
    "line": {
     "spread": -2.5,
     "total": 225.5,
-    "source": "ESPN"
+    "source": "DK/FD",
+    "bet_spread_open": -2.5,
+    "bet_spread_now": -2.5,
+    "bet_spread_first_snap": "2026-12-26T18:04:16Z",
+    "bet_total_open": 225.5,
+    "bet_total_now": 225.5,
+    "bet_total_first_snap": "2026-12-26T18:04:16Z",
+    "sharp_spread_open": -2.0,
+    "sharp_spread_now": -2.0,
+    "sharp_spread_first_snap": "2026-12-26T18:04:16Z",
+    "sharp_total_open": 225.5,
+    "sharp_total_now": 225.5,
+    "sharp_total_first_snap": "2026-12-26T18:04:16Z",
+    "snapshots": 1
    },
    "projection": {
     "margin": 3.5,
@@ -539,8 +591,21 @@
    "tip_et": "7:00 PM",
    "line": {
     "spread": -3.5,
-    "total": 215.5,
-    "source": "ESPN"
+    "total": 216.0,
+    "source": "DK/FD",
+    "bet_spread_open": -3.5,
+    "bet_spread_now": -3.5,
+    "bet_spread_first_snap": "2026-12-26T18:04:16Z",
+    "bet_total_open": 216.0,
+    "bet_total_now": 216.0,
+    "bet_total_first_snap": "2026-12-26T18:04:16Z",
+    "sharp_spread_open": -3.5,
+    "sharp_spread_now": -3.5,
+    "sharp_spread_first_snap": "2026-12-26T18:04:16Z",
+    "sharp_total_open": 215.5,
+    "sharp_total_now": 215.5,
+    "sharp_total_first_snap": "2026-12-26T18:04:16Z",
+    "snapshots": 1
    },
    "projection": {
     "margin": 7.9,
@@ -675,7 +740,7 @@
     },
     "total": {
      "side": "Under",
-     "line": 215.5,
+     "line": 216.0,
      "confidence": 1,
      "why": "adjusted total 215.0 (model 215.0)"
     }
@@ -691,17 +756,30 @@
    "tip_et": "8:00 PM",
    "line": {
     "spread": 4.5,
-    "total": 223.5,
-    "source": "ESPN"
+    "total": 225.0,
+    "source": "DK/FD",
+    "bet_spread_open": 4.5,
+    "bet_spread_now": 4.5,
+    "bet_spread_first_snap": "2026-12-26T18:04:16Z",
+    "bet_total_open": 225.0,
+    "bet_total_now": 225.0,
+    "bet_total_first_snap": "2026-12-26T18:04:16Z",
+    "sharp_spread_open": 4.5,
+    "sharp_spread_now": 4.5,
+    "sharp_spread_first_snap": "2026-12-26T18:04:16Z",
+    "sharp_total_open": 225.0,
+    "sharp_total_now": 225.0,
+    "sharp_total_first_snap": "2026-12-26T18:04:16Z",
+    "snapshots": 1
    },
    "projection": {
-    "margin": -4.3,
-    "total": 228.9,
-    "home_pts": 112.3,
-    "away_pts": 116.6,
+    "margin": -2.5,
+    "total": 228.8,
+    "home_pts": 113.2,
+    "away_pts": 115.7,
     "parts": {
-     "players": -3.7,
-     "box": 0.4,
+     "players": -3.0,
+     "box": 1.4,
      "possessions": -4.1,
      "scores": -4.1
     }
@@ -717,8 +795,8 @@
      "ftr": 0.025,
      "3p": 0.038
     },
-    "apm_diff": -3.7,
-    "box_diff": 0.4
+    "apm_diff": -3.0,
+    "box_diff": 1.4
    },
    "form": {
     "home": {
@@ -768,7 +846,7 @@
     "home": [
      {
       "player": "Patrick Williams",
-      "status": "Day-To-Day",
+      "status": "Out",
       "mpg": 17.9,
       "detail": "Hamstring Right Soreness"
      },
@@ -788,24 +866,23 @@
     "away": []
    },
    "notes": [
-    "Pistons games 8-2 over/under last 10",
-    "Our total is 5.4 over the line"
+    "Pistons games 8-2 over/under last 10"
    ],
    "call": {
-    "adj_margin": -4.3,
-    "adj_total": 228.9,
+    "adj_margin": -2.5,
+    "adj_total": 228.8,
     "fatigue": [],
     "spread": {
      "side": "Chicago Bulls",
      "line": 4.5,
      "confidence": 3,
-     "why": "projection Bulls -4.3 vs line -4.5; recent margins favour our side; beating the line lately"
+     "why": "projection Bulls -2.5 vs line -4.5; recent margins favour our side; beating the line lately"
     },
     "total": {
      "side": "Over",
-     "line": 223.5,
-     "confidence": 2,
-     "why": "adjusted total 228.9 (model 228.9)"
+     "line": 225.0,
+     "confidence": 1,
+     "why": "adjusted total 228.8 (model 228.8)"
     }
    }
   },
@@ -820,7 +897,20 @@
    "line": {
     "spread": -2.5,
     "total": 221.5,
-    "source": "ESPN"
+    "source": "DK/FD",
+    "bet_spread_open": -2.5,
+    "bet_spread_now": -2.5,
+    "bet_spread_first_snap": "2026-12-26T18:04:16Z",
+    "bet_total_open": 221.5,
+    "bet_total_now": 221.5,
+    "bet_total_first_snap": "2026-12-26T18:04:16Z",
+    "sharp_spread_open": -2.5,
+    "sharp_spread_now": -2.5,
+    "sharp_spread_first_snap": "2026-12-26T18:04:16Z",
+    "sharp_total_open": 221.5,
+    "sharp_total_now": 221.5,
+    "sharp_total_first_snap": "2026-12-26T18:04:16Z",
+    "snapshots": 1
    },
    "projection": {
     "margin": 0.1,
@@ -958,9 +1048,22 @@
    "commence": "2026-12-27 03:30:00+00:00",
    "tip_et": "10:30 PM",
    "line": {
-    "spread": 9.5,
-    "total": 220.5,
-    "source": "ESPN"
+    "spread": 9.0,
+    "total": 221.5,
+    "source": "DK/FD",
+    "bet_spread_open": 9.0,
+    "bet_spread_now": 9.0,
+    "bet_spread_first_snap": "2026-12-26T18:04:16Z",
+    "bet_total_open": 221.5,
+    "bet_total_now": 221.5,
+    "bet_total_first_snap": "2026-12-26T18:04:16Z",
+    "sharp_spread_open": 9.0,
+    "sharp_spread_now": 9.0,
+    "sharp_spread_first_snap": "2026-12-26T18:04:16Z",
+    "sharp_total_open": 221.5,
+    "sharp_total_now": 221.5,
+    "sharp_total_first_snap": "2026-12-26T18:04:16Z",
+    "snapshots": 1
    },
    "projection": {
     "margin": -9.5,
@@ -1068,13 +1171,13 @@
     ],
     "spread": {
      "side": "Memphis Grizzlies",
-     "line": -9.5,
+     "line": -9.0,
      "confidence": 2,
-     "why": "projection Clippers -10.0 vs line -9.5; recent margins favour our side; beating the line lately; caution: Grizzlies travelled 2,600 km"
+     "why": "projection Clippers -10.0 vs line -9.0; recent margins favour our side; beating the line lately; caution: Grizzlies travelled 2,600 km"
     },
     "total": {
      "side": "Over",
-     "line": 220.5,
+     "line": 221.5,
      "confidence": 1,
      "why": "adjusted total 222.7 (model 223.7); caution: Clippers without Darius Garland"
     }
