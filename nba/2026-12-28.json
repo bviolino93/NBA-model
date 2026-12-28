@@ -10,9 +10,22 @@
    "commence": "2026-12-29 00:30:00+00:00",
    "tip_et": "7:30 PM",
    "line": {
-    "spread": -3.5,
-    "total": 222.5,
-    "source": "ESPN"
+    "spread": -4.5,
+    "total": 223.0,
+    "source": "DK/FD",
+    "bet_spread_open": -4.5,
+    "bet_spread_now": -4.5,
+    "bet_spread_first_snap": "2026-12-28T23:21:40Z",
+    "bet_total_open": 223.0,
+    "bet_total_now": 223.0,
+    "bet_total_first_snap": "2026-12-28T23:21:40Z",
+    "sharp_spread_open": -4.0,
+    "sharp_spread_now": -4.0,
+    "sharp_spread_first_snap": "2026-12-28T23:21:40Z",
+    "sharp_total_open": 222.5,
+    "sharp_total_now": 222.5,
+    "sharp_total_first_snap": "2026-12-28T23:21:40Z",
+    "snapshots": 1
    },
    "projection": {
     "margin": 0.6,
@@ -96,7 +109,7 @@
       "player": "Jamison Battle",
       "status": "Day-To-Day",
       "mpg": 14.0,
-      "detail": "Ankle Left"
+      "detail": "Battle (ankle) is listed as questionable for Monday's game against the Pelicans, Vivek Jacob of the Raptors' official site reports."
      },
      {
       "player": "Kawhi Leonard",
@@ -107,20 +120,22 @@
     ],
     "away": []
    },
-   "notes": [],
+   "notes": [
+    "Our projection is 3.9 pts better for Pelicans than the line"
+   ],
    "call": {
     "adj_margin": 0.6,
     "adj_total": 221.3,
     "fatigue": [],
     "spread": {
      "side": "New Orleans Pelicans",
-     "line": 3.5,
+     "line": 4.5,
      "confidence": 1,
-     "why": "projection Raptors +0.6 vs line +3.5"
+     "why": "projection Raptors +0.6 vs line +4.5"
     },
     "total": {
      "side": "Under",
-     "line": 222.5,
+     "line": 223.0,
      "confidence": 1,
      "why": "adjusted total 221.3 (model 221.3)"
     }
@@ -135,9 +150,22 @@
    "commence": "2026-12-29 01:00:00+00:00",
    "tip_et": "8:00 PM",
    "line": {
-    "spread": -10.5,
-    "total": 221.5,
-    "source": "ESPN"
+    "spread": -9.5,
+    "total": 222.0,
+    "source": "DK/FD",
+    "bet_spread_open": -9.5,
+    "bet_spread_now": -9.5,
+    "bet_spread_first_snap": "2026-12-28T23:21:40Z",
+    "bet_total_open": 222.0,
+    "bet_total_now": 222.0,
+    "bet_total_first_snap": "2026-12-28T23:21:40Z",
+    "sharp_spread_open": -10.0,
+    "sharp_spread_now": -10.0,
+    "sharp_spread_first_snap": "2026-12-28T23:21:40Z",
+    "sharp_total_open": 222.5,
+    "sharp_total_now": 222.5,
+    "sharp_total_first_snap": "2026-12-28T23:21:40Z",
+    "snapshots": 1
    },
    "projection": {
     "margin": 5.6,
@@ -216,7 +244,7 @@
    "notes": [
     "Cavaliers on a back-to-back",
     "Celtics has 2 more days of rest",
-    "Our projection is 4.9 pts better for Cavaliers than the line"
+    "Our projection is 3.9 pts better for Cavaliers than the line"
    ],
    "call": {
     "adj_margin": 7.6,
@@ -226,14 +254,14 @@
     ],
     "spread": {
      "side": "Cleveland Cavaliers",
-     "line": 10.5,
+     "line": 9.5,
      "confidence": 1,
-     "why": "projection Celtics +7.6 vs line +10.5; against: recent margins favour the other side; against: other side beating the line lately; against: fatigue/injuries work against our side; caution: Cavaliers on a back-to-back"
+     "why": "projection Celtics +7.6 vs line +9.5; against: recent margins favour the other side; against: other side beating the line lately; against: fatigue/injuries work against our side; caution: Cavaliers on a back-to-back"
     },
     "total": {
      "side": "Under",
-     "line": 221.5,
-     "confidence": 1,
+     "line": 222.0,
+     "confidence": 2,
      "why": "adjusted total 217.9 (model 219.9); fatigue lowers scoring: Cavaliers on a back-to-back"
     }
    }
@@ -249,7 +277,20 @@
    "line": {
     "spread": -9.5,
     "total": 219.5,
-    "source": "ESPN"
+    "source": "DK/FD",
+    "bet_spread_open": -9.5,
+    "bet_spread_now": -9.5,
+    "bet_spread_first_snap": "2026-12-28T23:21:40Z",
+    "bet_total_open": 219.5,
+    "bet_total_now": 219.5,
+    "bet_total_first_snap": "2026-12-28T23:21:40Z",
+    "sharp_spread_open": -9.5,
+    "sharp_spread_now": -9.5,
+    "sharp_spread_first_snap": "2026-12-28T23:21:40Z",
+    "sharp_total_open": 219.5,
+    "sharp_total_now": 219.5,
+    "sharp_total_first_snap": "2026-12-28T23:21:40Z",
+    "snapshots": 1
    },
    "projection": {
     "margin": 6.9,
@@ -386,18 +427,31 @@
    "commence": "2026-12-29 03:30:00+00:00",
    "tip_et": "10:30 PM",
    "line": {
-    "spread": -5.5,
-    "total": 231.5,
-    "source": "ESPN"
+    "spread": -6.5,
+    "total": 230.0,
+    "source": "DK/FD",
+    "bet_spread_open": -6.5,
+    "bet_spread_now": -6.5,
+    "bet_spread_first_snap": "2026-12-28T23:21:40Z",
+    "bet_total_open": 230.0,
+    "bet_total_now": 230.0,
+    "bet_total_first_snap": "2026-12-28T23:21:40Z",
+    "sharp_spread_open": -6.0,
+    "sharp_spread_now": -6.0,
+    "sharp_spread_first_snap": "2026-12-28T23:21:40Z",
+    "sharp_total_open": 229.5,
+    "sharp_total_now": 229.5,
+    "sharp_total_first_snap": "2026-12-28T23:21:40Z",
+    "snapshots": 1
    },
    "projection": {
-    "margin": 4.4,
-    "total": 233.9,
-    "home_pts": 119.2,
-    "away_pts": 114.8,
+    "margin": 4.8,
+    "total": 235.0,
+    "home_pts": 119.9,
+    "away_pts": 115.1,
     "parts": {
-     "players": 1.7,
-     "box": 6.0,
+     "players": 2.0,
+     "box": 6.7,
      "possessions": 0.4,
      "scores": 0.4
     }
@@ -413,8 +467,8 @@
      "ftr": 0.079,
      "3p": -0.049
     },
-    "apm_diff": 1.7,
-    "box_diff": 6.0
+    "apm_diff": 2.0,
+    "box_diff": 6.7
    },
    "form": {
     "home": {
@@ -463,12 +517,6 @@
    "injuries": {
     "home": [
      {
-      "player": "DeMar DeRozan",
-      "status": "Out",
-      "mpg": 16.0,
-      "detail": "Personal"
-     },
-     {
       "player": "Trevon Brazile",
       "status": "Out",
       "mpg": 11.0,
@@ -484,13 +532,13 @@
     "away": [
      {
       "player": "Jonathan Kuminga",
-      "status": "Day-To-Day",
+      "status": "Out",
       "mpg": 28.4,
-      "detail": "Shoulder Right"
+      "detail": "Shoulder Right Sprain"
      },
      {
       "player": "Bones Hyland",
-      "status": "Day-To-Day",
+      "status": "Out",
       "mpg": 15.0,
       "detail": "Ankle Right Sprain"
      },
@@ -506,27 +554,28 @@
     "Nuggets on a back-to-back",
     "Timberwolves on a back-to-back after a road game",
     "Timberwolves 2-8 against the spread last 10",
-    "Timberwolves: Jonathan Kuminga (28 min) day-to-day"
+    "Timberwolves: Jonathan Kuminga (28 min) out",
+    "Our total is 5.0 over the line"
    ],
    "call": {
-    "adj_margin": 5.9,
-    "adj_total": 229.9,
+    "adj_margin": 6.8,
+    "adj_total": 230.0,
     "fatigue": [
      "Nuggets on a back-to-back",
      "Timberwolves on a back-to-back after a road game",
-     "Timberwolves: Jonathan Kuminga day-to-day"
+     "Timberwolves without Jonathan Kuminga"
     ],
     "spread": {
      "side": "Denver Nuggets",
-     "line": -5.5,
+     "line": -6.5,
      "confidence": 2,
-     "why": "projection Nuggets +5.9 vs line +5.5; recent margins favour our side; beating the line lately; caution: Nuggets on a back-to-back; note: fatigue/injury edge (not counted)"
+     "why": "projection Nuggets +6.8 vs line +6.5; recent margins favour our side; beating the line lately; caution: Nuggets on a back-to-back; note: fatigue/injury edge (not counted)"
     },
     "total": {
      "side": "Under",
-     "line": 231.5,
+     "line": 230.0,
      "confidence": 1,
-     "why": "adjusted total 229.9 (model 233.9); fatigue lowers scoring: Nuggets on a back-to-back; Timberwolves on a back-to-back after a road game"
+     "why": "adjusted total 230.0 (model 235.0); fatigue lowers scoring: Nuggets on a back-to-back; Timberwolves on a back-to-back after a road game; Timberwolves without Jonathan Kuminga"
     }
    }
   }
