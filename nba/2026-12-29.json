@@ -10,16 +10,22 @@
    "commence": "2026-12-30 00:00:00+00:00",
    "tip_et": "7:00 PM",
    "line": {
-    "spread": -4.5,
-    "total": 231.5,
+    "spread": -5.5,
+    "total": 233.5,
     "source": "DK/FD",
     "bet_spread_open": -4.5,
-    "bet_spread_now": -4.5,
+    "bet_spread_now": -5.5,
     "bet_spread_first_snap": "2026-12-28T23:21:40Z",
     "bet_total_open": 231.5,
-    "bet_total_now": 231.5,
+    "bet_total_now": 233.5,
     "bet_total_first_snap": "2026-12-28T23:21:40Z",
-    "snapshots": 2
+    "sharp_spread_open": -5.5,
+    "sharp_spread_now": -5.5,
+    "sharp_spread_first_snap": "2026-12-29T20:46:36Z",
+    "sharp_total_open": 234.0,
+    "sharp_total_now": 234.0,
+    "sharp_total_first_snap": "2026-12-29T20:46:36Z",
+    "snapshots": 3
    },
    "projection": {
     "margin": 3.7,
@@ -122,7 +128,9 @@
     ]
    },
    "notes": [
-    "Our total is 6.3 over the line"
+    "Spread moved 1.0 toward Hawks (-4.5 to -5.5)",
+    "Total moved up 2.0 (231.5 to 233.5)",
+    "Our total is 4.3 over the line"
    ],
    "call": {
     "adj_margin": 3.7,
@@ -133,13 +141,13 @@
     ],
     "spread": {
      "side": "Chicago Bulls",
-     "line": 4.5,
+     "line": 5.5,
      "confidence": 2,
-     "why": "projection Hawks +3.7 vs line +4.5; recent margins favour our side; beating the line lately; caution: Bulls: Nic Claxton day-to-day"
+     "why": "projection Hawks +3.7 vs line +5.5; recent margins favour our side; beating the line lately; against: line moving against us; caution: Bulls: Nic Claxton day-to-day"
     },
     "total": {
      "side": "Over",
-     "line": 231.5,
+     "line": 233.5,
      "confidence": 2,
      "why": "adjusted total 237.8 (model 237.8)"
     }
@@ -155,24 +163,30 @@
    "tip_et": "7:00 PM",
    "line": {
     "spread": -1.5,
-    "total": 206.0,
+    "total": 203.0,
     "source": "DK/FD",
     "bet_spread_open": -1.5,
     "bet_spread_now": -1.5,
     "bet_spread_first_snap": "2026-12-29T02:05:17Z",
     "bet_total_open": 206.0,
-    "bet_total_now": 206.0,
+    "bet_total_now": 203.0,
     "bet_total_first_snap": "2026-12-29T02:05:17Z",
-    "snapshots": 1
+    "sharp_spread_open": -1.0,
+    "sharp_spread_now": -1.0,
+    "sharp_spread_first_snap": "2026-12-29T20:46:36Z",
+    "sharp_total_open": 203.0,
+    "sharp_total_now": 203.0,
+    "sharp_total_first_snap": "2026-12-29T20:46:36Z",
+    "snapshots": 2
    },
    "projection": {
-    "margin": -3.0,
+    "margin": -1.2,
     "total": 205.9,
-    "home_pts": 101.5,
-    "away_pts": 104.5,
+    "home_pts": 102.4,
+    "away_pts": 103.5,
     "parts": {
-     "players": -2.0,
-     "box": -5.6,
+     "players": -1.3,
+     "box": -5.1,
      "possessions": -0.4,
      "scores": -0.5
     }
@@ -188,8 +202,8 @@
      "ftr": -0.01,
      "3p": 0.047
     },
-    "apm_diff": -2.0,
-    "box_diff": -5.6
+    "apm_diff": -1.3,
+    "box_diff": -5.1
    },
    "form": {
     "home": {
@@ -274,10 +288,10 @@
    "notes": [
     "Hornets 8-2 against the spread last 10",
     "Hornets: Naz Reid (32 min) day-to-day",
-    "Our projection is 4.5 pts better for Magic than the line"
+    "Total moved down 3.0 (206.0 to 203.0)"
    ],
    "call": {
-    "adj_margin": -3.5,
+    "adj_margin": -1.7,
     "adj_total": 205.9,
     "fatigue": [
      "Hornets: Naz Reid day-to-day"
@@ -286,11 +300,11 @@
      "side": "Orlando Magic",
      "line": 1.5,
      "confidence": 1,
-     "why": "projection Hornets -3.5 vs line +1.5; against: other side beating the line lately"
+     "why": "projection Hornets -1.7 vs line +1.5; against: other side beating the line lately"
     },
     "total": {
-     "side": "Under",
-     "line": 206.0,
+     "side": "Over",
+     "line": 203.0,
      "confidence": 1,
      "why": "adjusted total 205.9 (model 205.9)"
     }
@@ -305,16 +319,22 @@
    "commence": "2026-12-30 00:00:00+00:00",
    "tip_et": "7:00 PM",
    "line": {
-    "spread": -6.5,
-    "total": 224.5,
+    "spread": -9.5,
+    "total": 221.5,
     "source": "DK/FD",
     "bet_spread_open": -6.5,
-    "bet_spread_now": -6.5,
+    "bet_spread_now": -9.5,
     "bet_spread_first_snap": "2026-12-29T02:05:17Z",
     "bet_total_open": 224.5,
-    "bet_total_now": 224.5,
+    "bet_total_now": 221.5,
     "bet_total_first_snap": "2026-12-29T02:05:17Z",
-    "snapshots": 1
+    "sharp_spread_open": -9.5,
+    "sharp_spread_now": -9.5,
+    "sharp_spread_first_snap": "2026-12-29T20:46:36Z",
+    "sharp_total_open": 222.0,
+    "sharp_total_now": 222.0,
+    "sharp_total_first_snap": "2026-12-29T20:46:36Z",
+    "snapshots": 2
    },
    "projection": {
     "margin": 8.1,
@@ -426,7 +446,9 @@
     "Clippers travelled 2,900 km",
     "Pacers: Pascal Siakam (27 min) day-to-day",
     "Pacers: Tyrese Haliburton (27 min) out",
-    "Our total is 4.0 over the line"
+    "Spread moved 3.0 toward Pacers (-6.5 to -9.5)",
+    "Total moved down 3.0 (224.5 to 221.5)",
+    "Our total is 7.0 over the line"
    ],
    "call": {
     "adj_margin": 7.1,
@@ -437,14 +459,14 @@
      "Clippers travelled 2,900 km"
     ],
     "spread": {
-     "side": "Indiana Pacers",
-     "line": -6.5,
-     "confidence": 2,
-     "why": "projection Pacers +7.1 vs line +6.5; recent margins favour our side; beating the line lately; against: fatigue/injuries work against our side; caution: Pacers without Tyrese Haliburton; caution: Pacers: Pascal Siakam day-to-day"
+     "side": "Los Angeles Clippers",
+     "line": 9.5,
+     "confidence": 1,
+     "why": "projection Pacers +7.1 vs line +9.5; against: recent margins favour the other side; against: other side beating the line lately; against: line moving against us; caution: Clippers travelled 2,900 km; note: fatigue/injury edge (not counted)"
     },
     "total": {
      "side": "Over",
-     "line": 224.5,
+     "line": 221.5,
      "confidence": 1,
      "why": "adjusted total 227.5 (model 228.5); caution: Pacers without Tyrese Haliburton"
     }
@@ -460,15 +482,21 @@
    "tip_et": "8:00 PM",
    "line": {
     "spread": 1.5,
-    "total": 231.0,
+    "total": 230.5,
     "source": "DK/FD",
     "bet_spread_open": 1.5,
     "bet_spread_now": 1.5,
     "bet_spread_first_snap": "2026-12-28T23:21:40Z",
     "bet_total_open": 231.0,
-    "bet_total_now": 231.0,
+    "bet_total_now": 230.5,
     "bet_total_first_snap": "2026-12-28T23:21:40Z",
-    "snapshots": 2
+    "sharp_spread_open": 1.5,
+    "sharp_spread_now": 1.5,
+    "sharp_spread_first_snap": "2026-12-29T20:46:36Z",
+    "sharp_total_open": 229.5,
+    "sharp_total_now": 229.5,
+    "sharp_total_first_snap": "2026-12-29T20:46:36Z",
+    "snapshots": 3
    },
    "projection": {
     "margin": 2.0,
@@ -559,8 +587,9 @@
    },
    "notes": [
     "Mavericks 8-2 against the spread last 10",
+    "Pinnacle total 229.5 vs DK/FD 230.5",
     "Our projection is 3.5 pts better for Mavericks than the line",
-    "Our total is 9.2 over the line"
+    "Our total is 9.7 over the line"
    ],
    "call": {
     "adj_margin": 2.0,
@@ -574,7 +603,7 @@
     },
     "total": {
      "side": "Over",
-     "line": 231.0,
+     "line": 230.5,
      "confidence": 2,
      "why": "adjusted total 240.2 (model 240.2)"
     }
@@ -589,16 +618,22 @@
    "commence": "2026-12-30 01:00:00+00:00",
    "tip_et": "8:00 PM",
    "line": {
-    "spread": 5.5,
-    "total": 217.5,
+    "spread": 4.0,
+    "total": 218.5,
     "source": "DK/FD",
     "bet_spread_open": 5.5,
-    "bet_spread_now": 5.5,
+    "bet_spread_now": 4.0,
     "bet_spread_first_snap": "2026-12-29T02:05:17Z",
     "bet_total_open": 217.5,
-    "bet_total_now": 217.5,
+    "bet_total_now": 218.5,
     "bet_total_first_snap": "2026-12-29T02:05:17Z",
-    "snapshots": 1
+    "sharp_spread_open": 3.5,
+    "sharp_spread_now": 3.5,
+    "sharp_spread_first_snap": "2026-12-29T20:46:36Z",
+    "sharp_total_open": 218.5,
+    "sharp_total_now": 218.5,
+    "sharp_total_first_snap": "2026-12-29T20:46:36Z",
+    "snapshots": 2
    },
    "projection": {
     "margin": -5.1,
@@ -691,7 +726,9 @@
    "notes": [
     "Grizzlies travelled 2,600 km",
     "Spurs games 2-8 over/under last 10",
-    "Spurs: Victor Wembanyama (27 min) day-to-day"
+    "Spurs: Victor Wembanyama (27 min) day-to-day",
+    "Spread moved 1.5 toward Grizzlies (+5.5 to +4.0)",
+    "Total moved up 1.0 (217.5 to 218.5)"
    ],
    "call": {
     "adj_margin": -5.6,
@@ -703,13 +740,13 @@
     ],
     "spread": {
      "side": "San Antonio Spurs",
-     "line": -5.5,
+     "line": -4.0,
      "confidence": 1,
-     "why": "projection Grizzlies -5.6 vs line -5.5; against: other side beating the line lately; caution: Spurs: Victor Wembanyama day-to-day"
+     "why": "projection Grizzlies -5.6 vs line -4.0; against: other side beating the line lately; against: line moving against us; caution: Spurs: Victor Wembanyama day-to-day"
     },
     "total": {
      "side": "Over",
-     "line": 217.5,
+     "line": 218.5,
      "confidence": 1,
      "why": "adjusted total 218.9 (model 218.9)"
     }
@@ -725,24 +762,30 @@
    "tip_et": "8:00 PM",
    "line": {
     "spread": -12.5,
-    "total": 224.5,
+    "total": 226.5,
     "source": "DK/FD",
     "bet_spread_open": -12.5,
     "bet_spread_now": -12.5,
     "bet_spread_first_snap": "2026-12-29T02:05:17Z",
     "bet_total_open": 224.5,
-    "bet_total_now": 224.5,
+    "bet_total_now": 226.5,
     "bet_total_first_snap": "2026-12-29T02:05:17Z",
-    "snapshots": 1
+    "sharp_spread_open": -12.5,
+    "sharp_spread_now": -12.5,
+    "sharp_spread_first_snap": "2026-12-29T20:46:36Z",
+    "sharp_total_open": 226.5,
+    "sharp_total_now": 226.5,
+    "sharp_total_first_snap": "2026-12-29T20:46:36Z",
+    "snapshots": 2
    },
    "projection": {
-    "margin": 13.1,
+    "margin": 13.6,
     "total": 227.3,
-    "home_pts": 120.2,
-    "away_pts": 107.1,
+    "home_pts": 120.5,
+    "away_pts": 106.9,
     "parts": {
-     "players": 12.9,
-     "box": 6.8,
+     "players": 12.6,
+     "box": 7.8,
      "possessions": 13.5,
      "scores": 13.5
     }
@@ -758,8 +801,8 @@
      "ftr": 0.04,
      "3p": -0.098
     },
-    "apm_diff": 12.9,
-    "box_diff": 6.8
+    "apm_diff": 12.6,
+    "box_diff": 7.8
    },
    "form": {
     "home": {
@@ -816,6 +859,12 @@
     ],
     "away": [
      {
+      "player": "Ryan Rollins",
+      "status": "Out",
+      "mpg": 27.8,
+      "detail": "Back"
+     },
+     {
       "player": "Kyle Kuzma",
       "status": "Out",
       "mpg": 13.3,
@@ -823,22 +872,27 @@
      }
     ]
    },
-   "notes": [],
+   "notes": [
+    "Bucks: Ryan Rollins (28 min) out",
+    "Total moved up 2.0 (224.5 to 226.5)"
+   ],
    "call": {
-    "adj_margin": 13.1,
-    "adj_total": 227.3,
-    "fatigue": [],
+    "adj_margin": 14.6,
+    "adj_total": 226.3,
+    "fatigue": [
+     "Bucks without Ryan Rollins"
+    ],
     "spread": {
      "side": "Oklahoma City Thunder",
      "line": -12.5,
      "confidence": 3,
-     "why": "projection Thunder +13.1 vs line +12.5; recent margins favour our side; beating the line lately"
+     "why": "projection Thunder +14.6 vs line +12.5; recent margins favour our side; beating the line lately; note: fatigue/injury edge (not counted)"
     },
     "total": {
-     "side": "Over",
-     "line": 224.5,
+     "side": "Under",
+     "line": 226.5,
      "confidence": 1,
-     "why": "adjusted total 227.3 (model 227.3)"
+     "why": "adjusted total 226.3 (model 227.3); fatigue lowers scoring: Bucks without Ryan Rollins"
     }
    }
   },
@@ -851,16 +905,22 @@
    "commence": "2026-12-30 03:00:00+00:00",
    "tip_et": "10:00 PM",
    "line": {
-    "spread": -6.5,
-    "total": 222.5,
+    "spread": -9.0,
+    "total": 223.0,
     "source": "DK/FD",
     "bet_spread_open": -6.5,
-    "bet_spread_now": -6.5,
+    "bet_spread_now": -9.0,
     "bet_spread_first_snap": "2026-12-29T02:05:17Z",
     "bet_total_open": 222.5,
-    "bet_total_now": 222.5,
+    "bet_total_now": 223.0,
     "bet_total_first_snap": "2026-12-29T02:05:17Z",
-    "snapshots": 1
+    "sharp_spread_open": -9.0,
+    "sharp_spread_now": -9.0,
+    "sharp_spread_first_snap": "2026-12-29T20:46:36Z",
+    "sharp_total_open": 223.0,
+    "sharp_total_now": 223.0,
+    "sharp_total_first_snap": "2026-12-29T20:46:36Z",
+    "snapshots": 2
    },
    "projection": {
     "margin": 2.6,
@@ -954,8 +1014,9 @@
     "Nets travelled 3,900 km",
     "Blazers: Damian Lillard (28 min) out",
     "Blazers: Donovan Clingan (27 min) day-to-day",
-    "Our projection is 3.9 pts better for Nets than the line",
-    "Our total is 14.2 under the line"
+    "Spread moved 2.5 toward Blazers (-6.5 to -9.0)",
+    "Our projection is 6.4 pts better for Nets than the line",
+    "Our total is 14.7 under the line"
    ],
    "call": {
     "adj_margin": 1.1,
@@ -968,13 +1029,13 @@
     ],
     "spread": {
      "side": "Brooklyn Nets",
-     "line": 6.5,
+     "line": 9.0,
      "confidence": 2,
-     "why": "projection Blazers +1.1 vs line +6.5; recent margins favour our side; beating the line lately; caution: Nets travelled 3,900 km; note: fatigue/injury edge (not counted)"
+     "why": "projection Blazers +1.1 vs line +9.0; recent margins favour our side; beating the line lately; against: line moving against us; caution: Nets travelled 3,900 km; note: fatigue/injury edge (not counted)"
     },
     "total": {
      "side": "Under",
-     "line": 222.5,
+     "line": 223.0,
      "confidence": 2,
      "why": "adjusted total 207.3 (model 208.3); fatigue lowers scoring: Blazers without Damian Lillard"
     }
@@ -990,17 +1051,30 @@
    "tip_et": "10:00 PM",
    "line": {
     "spread": 9.5,
-    "total": 231.5,
-    "source": "ESPN"
+    "total": 229.0,
+    "source": "DK/FD",
+    "bet_spread_open": 9.5,
+    "bet_spread_now": 9.5,
+    "bet_spread_first_snap": "2026-12-29T20:46:36Z",
+    "bet_total_open": 229.0,
+    "bet_total_now": 229.0,
+    "bet_total_first_snap": "2026-12-29T20:46:36Z",
+    "sharp_spread_open": 9.5,
+    "sharp_spread_now": 9.5,
+    "sharp_spread_first_snap": "2026-12-29T20:46:36Z",
+    "sharp_total_open": 229.0,
+    "sharp_total_now": 229.0,
+    "sharp_total_first_snap": "2026-12-29T20:46:36Z",
+    "snapshots": 1
    },
    "projection": {
-    "margin": -2.9,
+    "margin": -2.8,
     "total": 229.9,
     "home_pts": 113.5,
     "away_pts": 116.4,
     "parts": {
-     "players": -3.6,
-     "box": -2.9,
+     "players": -3.7,
+     "box": -2.4,
      "possessions": -6.6,
      "scores": -6.9
     }
@@ -1016,8 +1090,8 @@
      "ftr": -0.08,
      "3p": -0.008
     },
-    "apm_diff": -3.6,
-    "box_diff": -2.9
+    "apm_diff": -3.7,
+    "box_diff": -2.4
    },
    "form": {
     "home": {
@@ -1069,7 +1143,7 @@
       "player": "Leaky Black",
       "status": "Out",
       "mpg": 12.2,
-      "detail": "Ankle Left Soreness"
+      "detail": "Foot Left Soreness"
      },
      {
       "player": "Keegan Murray",
@@ -1086,6 +1160,12 @@
       "detail": "Back"
      },
      {
+      "player": "Jaylen Brown",
+      "status": "Day-To-Day",
+      "mpg": 22.0,
+      "detail": "Hamstring Left"
+     },
+     {
       "player": "Joel Embiid",
       "status": "Day-To-Day",
       "mpg": 18.8,
@@ -1095,24 +1175,24 @@
    },
    "notes": [
     "76ers 2-8 against the spread last 10",
-    "Our projection is 6.6 pts better for Kings than the line"
+    "Our projection is 6.7 pts better for Kings than the line"
    ],
    "call": {
-    "adj_margin": -2.4,
+    "adj_margin": -1.8,
     "adj_total": 229.9,
     "fatigue": [
-     "76ers: LeBron James day-to-day"
+     "76ers: LeBron James day-to-day, Jaylen Brown day-to-day"
     ],
     "spread": {
      "side": "Sacramento Kings",
      "line": 9.5,
      "confidence": 2,
-     "why": "projection Kings -2.4 vs line -9.5; beating the line lately"
+     "why": "projection Kings -1.8 vs line -9.5; beating the line lately; note: fatigue/injury edge (not counted)"
     },
     "total": {
-     "side": "Under",
-     "line": 231.5,
-     "confidence": 2,
+     "side": "Over",
+     "line": 229.0,
+     "confidence": 1,
      "why": "adjusted total 229.9 (model 229.9)"
     }
    }
@@ -1127,24 +1207,30 @@
    "tip_et": "10:30 PM",
    "line": {
     "spread": 1.5,
-    "total": 225.5,
+    "total": 225.0,
     "source": "DK/FD",
     "bet_spread_open": 1.5,
     "bet_spread_now": 1.5,
     "bet_spread_first_snap": "2026-12-29T02:05:17Z",
     "bet_total_open": 225.5,
-    "bet_total_now": 225.5,
+    "bet_total_now": 225.0,
     "bet_total_first_snap": "2026-12-29T02:05:17Z",
-    "snapshots": 1
+    "sharp_spread_open": 1.0,
+    "sharp_spread_now": 1.0,
+    "sharp_spread_first_snap": "2026-12-29T20:46:36Z",
+    "sharp_total_open": 225.0,
+    "sharp_total_now": 225.0,
+    "sharp_total_first_snap": "2026-12-29T20:46:36Z",
+    "snapshots": 2
    },
    "projection": {
-    "margin": -1.4,
+    "margin": -1.5,
     "total": 221.4,
     "home_pts": 110.0,
-    "away_pts": 111.4,
+    "away_pts": 111.5,
     "parts": {
-     "players": -1.5,
-     "box": -1.4,
+     "players": -1.4,
+     "box": -1.5,
      "possessions": -2.7,
      "scores": -2.7
     }
@@ -1160,8 +1246,8 @@
      "ftr": 0.014,
      "3p": 0.048
     },
-    "apm_diff": -1.5,
-    "box_diff": -1.4
+    "apm_diff": -1.4,
+    "box_diff": -1.5
    },
    "form": {
     "home": {
@@ -1216,28 +1302,36 @@
       "detail": "Quadriceps Right Bruise"
      }
     ],
-    "away": []
+    "away": [
+     {
+      "player": "Tari Eason",
+      "status": "Day-To-Day",
+      "mpg": 25.5,
+      "detail": "Thigh"
+     }
+    ]
    },
    "notes": [
     "Lakers: Luka Doncic (25 min) day-to-day",
-    "Our total is 4.1 under the line"
+    "Rockets: Tari Eason (26 min) day-to-day"
    ],
    "call": {
-    "adj_margin": -1.9,
+    "adj_margin": -1.5,
     "adj_total": 221.4,
     "fatigue": [
-     "Lakers: Luka Doncic day-to-day"
+     "Lakers: Luka Doncic day-to-day",
+     "Rockets: Tari Eason day-to-day"
     ],
     "spread": {
      "side": "Houston Rockets",
      "line": -1.5,
-     "confidence": 2,
-     "why": "projection Lakers -1.9 vs line -1.5; recent margins favour our side"
+     "confidence": 1,
+     "why": "projection Lakers -1.5 vs line -1.5; recent margins favour our side; caution: Rockets: Tari Eason day-to-day"
     },
     "total": {
      "side": "Under",
-     "line": 225.5,
-     "confidence": 2,
+     "line": 225.0,
+     "confidence": 1,
      "why": "adjusted total 221.4 (model 221.4)"
     }
    }
