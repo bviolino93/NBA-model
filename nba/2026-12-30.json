@@ -1,0 +1,810 @@
+{
+ "date": "2026-12-30",
+ "games": [
+  {
+   "game_id": "401910220",
+   "home": "Detroit Pistons",
+   "away": "New Orleans Pelicans",
+   "home_short": "Pistons",
+   "away_short": "Pelicans",
+   "commence": "2026-12-31 00:00:00+00:00",
+   "tip_et": "7:00 PM",
+   "line": {
+    "spread": -9.5,
+    "total": 220.5,
+    "source": "DK/FD",
+    "bet_spread_open": -9.5,
+    "bet_spread_now": -9.5,
+    "bet_spread_first_snap": "2026-12-29T23:56:04Z",
+    "bet_total_open": 220.5,
+    "bet_total_now": 220.5,
+    "bet_total_first_snap": "2026-12-29T23:56:04Z",
+    "snapshots": 1
+   },
+   "projection": {
+    "margin": 6.8,
+    "total": 216.8,
+    "home_pts": 111.8,
+    "away_pts": 105.0,
+    "parts": {
+     "players": 11.9,
+     "box": -7.2,
+     "possessions": 11.2,
+     "scores": 11.1
+    }
+   },
+   "matchup": {
+    "pace": 99.7,
+    "home_ortg": 116.7,
+    "away_ortg": 105.5,
+    "four_factors": {
+     "efg": 0.052,
+     "tov": 0.019,
+     "orb": -0.004,
+     "ftr": -0.06,
+     "3p": 0.103
+    },
+    "apm_diff": 11.9,
+    "box_diff": -7.2
+   },
+   "form": {
+    "home": {
+     "n": 10,
+     "w": 5,
+     "l": 5,
+     "margin": -0.6,
+     "pf": 111.3,
+     "pa": 111.9,
+     "cover": 6,
+     "no_cover": 4,
+     "vs_line": -1.1,
+     "over": 7,
+     "under": 3,
+     "streak": "W2"
+    },
+    "away": {
+     "n": 10,
+     "w": 1,
+     "l": 9,
+     "margin": -6.4,
+     "pf": 105.5,
+     "pa": 111.9,
+     "cover": 2,
+     "no_cover": 8,
+     "vs_line": -4.2,
+     "over": 5,
+     "under": 5,
+     "streak": "L8"
+    }
+   },
+   "schedule": {
+    "home_rest": 3.0,
+    "away_rest": 2.0,
+    "home_b2b": 0.0,
+    "away_b2b": 0.0,
+    "home_last5": 2.0,
+    "away_last5": 2.0,
+    "home_km": 0.0,
+    "away_km": 0.3,
+    "home_tz": 0.0,
+    "away_tz": 0.0,
+    "rest_diff": 1.0,
+    "away_prev_away": 0.0
+   },
+   "injuries": {
+    "home": [
+     {
+      "player": "John Collins",
+      "status": "Out",
+      "mpg": 21.8,
+      "detail": "Ankle Left Sprain"
+     },
+     {
+      "player": "Tolu Smith",
+      "status": "Day-To-Day",
+      "mpg": 13.9,
+      "detail": "Knee Left Sprain"
+     }
+    ],
+    "away": [
+     {
+      "player": "Michael Porter Jr.",
+      "status": "Day-To-Day",
+      "mpg": 27.5,
+      "detail": "Illness"
+     },
+     {
+      "player": "Saddiq Bey",
+      "status": "Out",
+      "mpg": 24.0,
+      "detail": "Illness"
+     }
+    ]
+   },
+   "notes": [
+    "Pelicans 2-8 against the spread last 10",
+    "Pelicans: Michael Porter Jr. (28 min) day-to-day",
+    "Pelicans: Saddiq Bey (24 min) out"
+   ],
+   "call": {
+    "adj_margin": 8.3,
+    "adj_total": 215.8,
+    "fatigue": [
+     "Pelicans without Saddiq Bey",
+     "Pelicans: Michael Porter Jr. day-to-day"
+    ],
+    "spread": {
+     "side": "New Orleans Pelicans",
+     "line": 9.5,
+     "confidence": 1,
+     "why": "projection Pistons +8.3 vs line +9.5; against: recent margins favour the other side; against: other side beating the line lately; against: fatigue/injuries work against our side; caution: Pelicans without Saddiq Bey; caution: Pelicans: Michael Porter Jr. day-to-day"
+    },
+    "total": {
+     "side": "Under",
+     "line": 220.5,
+     "confidence": 2,
+     "why": "adjusted total 215.8 (model 216.8); fatigue lowers scoring: Pelicans without Saddiq Bey"
+    }
+   }
+  },
+  {
+   "game_id": "401910221",
+   "home": "Toronto Raptors",
+   "away": "Washington Wizards",
+   "home_short": "Raptors",
+   "away_short": "Wizards",
+   "commence": "2026-12-31 00:30:00+00:00",
+   "tip_et": "7:30 PM",
+   "line": {
+    "spread": -7.5,
+    "total": 218.5,
+    "source": "ESPN"
+   },
+   "projection": {
+    "margin": 0.1,
+    "total": 221.5,
+    "home_pts": 110.8,
+    "away_pts": 110.7,
+    "parts": {
+     "players": 4.3,
+     "box": -9.0,
+     "possessions": 6.3,
+     "scores": 6.6
+    }
+   },
+   "matchup": {
+    "pace": 100.1,
+    "home_ortg": 115.3,
+    "away_ortg": 109.0,
+    "four_factors": {
+     "efg": -0.024,
+     "tov": 0.047,
+     "orb": 0.077,
+     "ftr": -0.039,
+     "3p": -0.031
+    },
+    "apm_diff": 4.3,
+    "box_diff": -9.0
+   },
+   "form": {
+    "home": {
+     "n": 10,
+     "w": 4,
+     "l": 6,
+     "margin": -5.5,
+     "pf": 105.3,
+     "pa": 110.8,
+     "cover": 4,
+     "no_cover": 6,
+     "vs_line": -4.0,
+     "over": 3,
+     "under": 7,
+     "streak": "W1"
+    },
+    "away": {
+     "n": 10,
+     "w": 4,
+     "l": 6,
+     "margin": -5.6,
+     "pf": 107.1,
+     "pa": 112.7,
+     "cover": 5,
+     "no_cover": 5,
+     "vs_line": 0.9,
+     "over": 4,
+     "under": 6,
+     "streak": "L1"
+    }
+   },
+   "schedule": {
+    "home_rest": 2.0,
+    "away_rest": 3.0,
+    "home_b2b": 0.0,
+    "away_b2b": 0.0,
+    "home_last5": 2.0,
+    "away_last5": 2.0,
+    "home_km": 0.0,
+    "away_km": 0.3,
+    "home_tz": 0.0,
+    "away_tz": 0.0,
+    "rest_diff": -1.0,
+    "away_prev_away": 0.0
+   },
+   "injuries": {
+    "home": [
+     {
+      "player": "Immanuel Quickley",
+      "status": "Day-To-Day",
+      "mpg": 31.6,
+      "detail": "Finger"
+     },
+     {
+      "player": "Scottie Barnes",
+      "status": "Out",
+      "mpg": 18.0,
+      "detail": "Knee Right"
+     },
+     {
+      "player": "Kawhi Leonard",
+      "status": "Out",
+      "mpg": 11.3,
+      "detail": "Knee Left Surgery"
+     }
+    ],
+    "away": [
+     {
+      "player": "Kyshawn George",
+      "status": "Day-To-Day",
+      "mpg": 26.8,
+      "detail": "Groin Right Soreness"
+     },
+     {
+      "player": "Will Riley",
+      "status": "Day-To-Day",
+      "mpg": 24.7,
+      "detail": "Head"
+     },
+     {
+      "player": "Draymond Green",
+      "status": "Day-To-Day",
+      "mpg": 13.3,
+      "detail": "Not Injury Related"
+     }
+    ]
+   },
+   "notes": [
+    "Raptors: Immanuel Quickley (32 min) day-to-day",
+    "Wizards: Kyshawn George (27 min) day-to-day",
+    "Wizards: Will Riley (25 min) day-to-day",
+    "Our projection is 7.4 pts better for Wizards than the line"
+   ],
+   "call": {
+    "adj_margin": 0.6,
+    "adj_total": 221.5,
+    "fatigue": [
+     "Raptors: Immanuel Quickley day-to-day",
+     "Wizards: Kyshawn George day-to-day, Will Riley day-to-day"
+    ],
+    "spread": {
+     "side": "Washington Wizards",
+     "line": 7.5,
+     "confidence": 1,
+     "why": "projection Raptors +0.6 vs line +7.5; beating the line lately; caution: Wizards: Kyshawn George day-to-day, Will Riley day-to-day"
+    },
+    "total": {
+     "side": "Over",
+     "line": 218.5,
+     "confidence": 1,
+     "why": "adjusted total 221.5 (model 221.5)"
+    }
+   }
+  },
+  {
+   "game_id": "401910222",
+   "home": "Chicago Bulls",
+   "away": "Boston Celtics",
+   "home_short": "Bulls",
+   "away_short": "Celtics",
+   "commence": "2026-12-31 01:00:00+00:00",
+   "tip_et": "8:00 PM",
+   "line": {
+    "spread": 12.5,
+    "total": 225.5,
+    "source": "ESPN"
+   },
+   "projection": {
+    "margin": -11.5,
+    "total": 225.2,
+    "home_pts": 106.8,
+    "away_pts": 118.3,
+    "parts": {
+     "players": -12.0,
+     "box": -4.8,
+     "possessions": -9.5,
+     "scores": -9.4
+    }
+   },
+   "matchup": {
+    "pace": 101.1,
+    "home_ortg": 106.8,
+    "away_ortg": 116.2,
+    "four_factors": {
+     "efg": -0.034,
+     "tov": -0.026,
+     "orb": -0.071,
+     "ftr": 0.019,
+     "3p": 0.023
+    },
+    "apm_diff": -12.0,
+    "box_diff": -4.8
+   },
+   "form": {
+    "home": {
+     "n": 10,
+     "w": 5,
+     "l": 5,
+     "margin": 4.3,
+     "pf": 117.2,
+     "pa": 112.9,
+     "cover": 8,
+     "no_cover": 2,
+     "vs_line": 11.3,
+     "over": 4,
+     "under": 6,
+     "streak": "L2"
+    },
+    "away": {
+     "n": 10,
+     "w": 10,
+     "l": 0,
+     "margin": 15.1,
+     "pf": 120.7,
+     "pa": 105.6,
+     "cover": 7,
+     "no_cover": 3,
+     "vs_line": 7.5,
+     "over": 6,
+     "under": 4,
+     "streak": "W10"
+    }
+   },
+   "schedule": {
+    "home_rest": 1.0,
+    "away_rest": 2.0,
+    "home_b2b": 1.0,
+    "away_b2b": 0.0,
+    "home_last5": 2.0,
+    "away_last5": 2.0,
+    "home_km": 0.9,
+    "away_km": 1.4,
+    "home_tz": -1.0,
+    "away_tz": -1.0,
+    "rest_diff": -1.0,
+    "away_prev_away": 0.0
+   },
+   "injuries": {
+    "home": [
+     {
+      "player": "Jalen Smith",
+      "status": "Out",
+      "mpg": 12.9,
+      "detail": "Calf Left Strain"
+     }
+    ],
+    "away": []
+   },
+   "notes": [
+    "Bulls on a back-to-back",
+    "Bulls 8-2 against the spread last 10"
+   ],
+   "call": {
+    "adj_margin": -13.5,
+    "adj_total": 223.2,
+    "fatigue": [
+     "Bulls on a back-to-back"
+    ],
+    "spread": {
+     "side": "Boston Celtics",
+     "line": -12.5,
+     "confidence": 2,
+     "why": "projection Bulls -13.5 vs line -12.5; recent margins favour our side; against: other side beating the line lately; note: fatigue/injury edge (not counted)"
+    },
+    "total": {
+     "side": "Under",
+     "line": 225.5,
+     "confidence": 1,
+     "why": "adjusted total 223.2 (model 225.2); fatigue lowers scoring: Bulls on a back-to-back"
+    }
+   }
+  },
+  {
+   "game_id": "401910223",
+   "home": "Phoenix Suns",
+   "away": "Philadelphia 76ers",
+   "home_short": "Suns",
+   "away_short": "76ers",
+   "commence": "2026-12-31 02:00:00+00:00",
+   "tip_et": "9:00 PM",
+   "line": {
+    "spread": -3.5,
+    "total": 221.5,
+    "source": "ESPN"
+   },
+   "projection": {
+    "margin": 5.5,
+    "total": 227.1,
+    "home_pts": 116.3,
+    "away_pts": 110.8,
+    "parts": {
+     "players": 3.6,
+     "box": -4.2,
+     "possessions": 0.8,
+     "scores": 0.6
+    }
+   },
+   "matchup": {
+    "pace": 98.6,
+    "home_ortg": 113.8,
+    "away_ortg": 113.0,
+    "four_factors": {
+     "efg": 0.004,
+     "tov": -0.009,
+     "orb": 0.044,
+     "ftr": -0.056,
+     "3p": 0.042
+    },
+    "apm_diff": 3.6,
+    "box_diff": -4.2
+   },
+   "form": {
+    "home": {
+     "n": 10,
+     "w": 6,
+     "l": 4,
+     "margin": -1.4,
+     "pf": 111.1,
+     "pa": 112.5,
+     "cover": 4,
+     "no_cover": 6,
+     "vs_line": -0.8,
+     "over": 7,
+     "under": 3,
+     "streak": "W1"
+    },
+    "away": {
+     "n": 10,
+     "w": 4,
+     "l": 6,
+     "margin": -4.4,
+     "pf": 106.9,
+     "pa": 111.3,
+     "cover": 2,
+     "no_cover": 8,
+     "vs_line": -7.6,
+     "over": 4,
+     "under": 6,
+     "streak": "W3"
+    }
+   },
+   "schedule": {
+    "home_rest": 2.0,
+    "away_rest": 1.0,
+    "home_b2b": 0.0,
+    "away_b2b": 1.0,
+    "home_last5": 2.0,
+    "away_last5": 3.0,
+    "home_km": 0.0,
+    "away_km": 1.0,
+    "home_tz": 0.0,
+    "away_tz": 1.0,
+    "rest_diff": 1.0,
+    "away_prev_away": 1.0
+   },
+   "injuries": {
+    "home": [
+     {
+      "player": "Dillon Brooks",
+      "status": "Out",
+      "mpg": 13.9,
+      "detail": "Knee Left Strain"
+     }
+    ],
+    "away": [
+     {
+      "player": "Jaylen Brown",
+      "status": "Day-To-Day",
+      "mpg": 22.0,
+      "detail": "Hamstring"
+     }
+    ]
+   },
+   "notes": [
+    "76ers on a back-to-back after a road game",
+    "76ers 2-8 against the spread last 10",
+    "Our total is 5.6 over the line"
+   ],
+   "call": {
+    "adj_margin": 9.0,
+    "adj_total": 225.1,
+    "fatigue": [
+     "76ers on a back-to-back after a road game",
+     "76ers: Jaylen Brown day-to-day"
+    ],
+    "spread": {
+     "side": "Phoenix Suns",
+     "line": -3.5,
+     "confidence": 3,
+     "why": "projection Suns +9.0 vs line +3.5; recent margins favour our side; beating the line lately; note: fatigue/injury edge (not counted)"
+    },
+    "total": {
+     "side": "Over",
+     "line": 221.5,
+     "confidence": 1,
+     "why": "adjusted total 225.1 (model 227.1); caution: 76ers on a back-to-back after a road game"
+    }
+   }
+  },
+  {
+   "game_id": "401910224",
+   "home": "Utah Jazz",
+   "away": "New York Knicks",
+   "home_short": "Jazz",
+   "away_short": "Knicks",
+   "commence": "2026-12-31 02:00:00+00:00",
+   "tip_et": "9:00 PM",
+   "line": {
+    "spread": 4.5,
+    "total": 225.5,
+    "source": "ESPN"
+   },
+   "projection": {
+    "margin": -6.4,
+    "total": 228.1,
+    "home_pts": 110.8,
+    "away_pts": 117.2,
+    "parts": {
+     "players": -7.1,
+     "box": 1.8,
+     "possessions": -5.4,
+     "scores": -5.6
+    }
+   },
+   "matchup": {
+    "pace": 99.0,
+    "home_ortg": 108.9,
+    "away_ortg": 114.3,
+    "four_factors": {
+     "efg": -0.025,
+     "tov": -0.027,
+     "orb": -0.03,
+     "ftr": 0.002,
+     "3p": 0.023
+    },
+    "apm_diff": -7.1,
+    "box_diff": 1.8
+   },
+   "form": {
+    "home": {
+     "n": 10,
+     "w": 4,
+     "l": 6,
+     "margin": -3.0,
+     "pf": 119.7,
+     "pa": 122.7,
+     "cover": 6,
+     "no_cover": 4,
+     "vs_line": 1.5,
+     "over": 7,
+     "under": 3,
+     "streak": "W1"
+    },
+    "away": {
+     "n": 10,
+     "w": 4,
+     "l": 6,
+     "margin": -0.7,
+     "pf": 107.6,
+     "pa": 108.3,
+     "cover": 3,
+     "no_cover": 7,
+     "vs_line": -4.7,
+     "over": 6,
+     "under": 4,
+     "streak": "W1"
+    }
+   },
+   "schedule": {
+    "home_rest": 3.0,
+    "away_rest": 3.0,
+    "home_b2b": 0.0,
+    "away_b2b": 0.0,
+    "home_last5": 2.0,
+    "away_last5": 2.0,
+    "home_km": 0.9,
+    "away_km": 3.2,
+    "home_tz": 1.0,
+    "away_tz": -2.0,
+    "rest_diff": 0.0,
+    "away_prev_away": 0.0
+   },
+   "injuries": {
+    "home": [
+     {
+      "player": "Jusuf Nurkic",
+      "status": "Out",
+      "mpg": 17.2,
+      "detail": "Foot Right"
+     },
+     {
+      "player": "Darryn Peterson",
+      "status": "Out",
+      "mpg": 10.8,
+      "detail": "Groin Right Strain"
+     }
+    ],
+    "away": []
+   },
+   "notes": [
+    "Knicks travelled 3,200 km"
+   ],
+   "call": {
+    "adj_margin": -5.9,
+    "adj_total": 228.1,
+    "fatigue": [
+     "Knicks travelled 3,200 km"
+    ],
+    "spread": {
+     "side": "New York Knicks",
+     "line": -4.5,
+     "confidence": 1,
+     "why": "projection Jazz -5.9 vs line -4.5; against: other side beating the line lately; caution: Knicks travelled 3,200 km"
+    },
+    "total": {
+     "side": "Over",
+     "line": 225.5,
+     "confidence": 2,
+     "why": "adjusted total 228.1 (model 228.1)"
+    }
+   }
+  },
+  {
+   "game_id": "401910225",
+   "home": "Golden State Warriors",
+   "away": "Houston Rockets",
+   "home_short": "Warriors",
+   "away_short": "Rockets",
+   "commence": "2026-12-31 03:00:00+00:00",
+   "tip_et": "10:00 PM",
+   "line": {
+    "spread": 8.5,
+    "total": 223.5,
+    "source": "ESPN"
+   },
+   "projection": {
+    "margin": -8.6,
+    "total": 224.9,
+    "home_pts": 108.2,
+    "away_pts": 116.8,
+    "parts": {
+     "players": -7.7,
+     "box": -9.1,
+     "possessions": -5.7,
+     "scores": -5.7
+    }
+   },
+   "matchup": {
+    "pace": 98.8,
+    "home_ortg": 111.5,
+    "away_ortg": 117.2,
+    "four_factors": {
+     "efg": -0.038,
+     "tov": -0.01,
+     "orb": -0.04,
+     "ftr": -0.021,
+     "3p": 0.074
+    },
+    "apm_diff": -7.7,
+    "box_diff": -9.1
+   },
+   "form": {
+    "home": {
+     "n": 10,
+     "w": 3,
+     "l": 7,
+     "margin": -3.2,
+     "pf": 112.6,
+     "pa": 115.8,
+     "cover": 3,
+     "no_cover": 7,
+     "vs_line": -2.2,
+     "over": 3,
+     "under": 7,
+     "streak": "L1"
+    },
+    "away": {
+     "n": 10,
+     "w": 5,
+     "l": 5,
+     "margin": 3.9,
+     "pf": 116.0,
+     "pa": 112.1,
+     "cover": 4,
+     "no_cover": 6,
+     "vs_line": -4.8,
+     "over": 7,
+     "under": 3,
+     "streak": "L2"
+    }
+   },
+   "schedule": {
+    "home_rest": 2.0,
+    "away_rest": 1.0,
+    "home_b2b": 0.0,
+    "away_b2b": 1.0,
+    "home_last5": 3.0,
+    "away_last5": 2.0,
+    "home_km": 1.0,
+    "away_km": 0.6,
+    "home_tz": -1.0,
+    "away_tz": 0.0,
+    "rest_diff": 1.0,
+    "away_prev_away": 1.0
+   },
+   "injuries": {
+    "home": [
+     {
+      "player": "Stephen Curry",
+      "status": "Out",
+      "mpg": 26.0,
+      "detail": "Knee Right Bruise"
+     },
+     {
+      "player": "Anthony Davis",
+      "status": "Out",
+      "mpg": 23.8,
+      "detail": "Not Injury Related"
+     },
+     {
+      "player": "Will Richard",
+      "status": "Day-To-Day",
+      "mpg": 12.7,
+      "detail": "Back"
+     }
+    ],
+    "away": [
+     {
+      "player": "Tari Eason",
+      "status": "Day-To-Day",
+      "mpg": 22.9,
+      "detail": "Thigh Left"
+     }
+    ]
+   },
+   "notes": [
+    "Rockets on a back-to-back after a road game",
+    "Warriors: Stephen Curry (26 min) out"
+   ],
+   "call": {
+    "adj_margin": -6.1,
+    "adj_total": 221.9,
+    "fatigue": [
+     "Warriors without Stephen Curry",
+     "Rockets on a back-to-back after a road game",
+     "Rockets: Tari Eason day-to-day"
+    ],
+    "spread": {
+     "side": "Golden State Warriors",
+     "line": 8.5,
+     "confidence": 1,
+     "why": "projection Warriors -6.1 vs line -8.5; beating the line lately; against: recent margins favour the other side; caution: Warriors without Stephen Curry; note: fatigue/injury edge (not counted)"
+    },
+    "total": {
+     "side": "Under",
+     "line": 223.5,
+     "confidence": 1,
+     "why": "adjusted total 221.9 (model 224.9); fatigue lowers scoring: Warriors without Stephen Curry; Rockets on a back-to-back after a road game"
+    }
+   }
+  }
+ ]
+}
