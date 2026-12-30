@@ -11,15 +11,21 @@
    "tip_et": "7:00 PM",
    "line": {
     "spread": -9.5,
-    "total": 220.5,
+    "total": 218.0,
     "source": "DK/FD",
     "bet_spread_open": -9.5,
     "bet_spread_now": -9.5,
     "bet_spread_first_snap": "2026-12-29T23:56:04Z",
     "bet_total_open": 220.5,
-    "bet_total_now": 220.5,
+    "bet_total_now": 218.0,
     "bet_total_first_snap": "2026-12-29T23:56:04Z",
-    "snapshots": 1
+    "sharp_spread_open": -10.0,
+    "sharp_spread_now": -10.0,
+    "sharp_spread_first_snap": "2026-12-30T20:13:55Z",
+    "sharp_total_open": 217.5,
+    "sharp_total_now": 217.5,
+    "sharp_total_first_snap": "2026-12-30T20:13:55Z",
+    "snapshots": 2
    },
    "projection": {
     "margin": 6.8,
@@ -124,7 +130,8 @@
    "notes": [
     "Pelicans 2-8 against the spread last 10",
     "Pelicans: Michael Porter Jr. (28 min) day-to-day",
-    "Pelicans: Saddiq Bey (24 min) out"
+    "Pelicans: Saddiq Bey (24 min) out",
+    "Total moved down 2.5 (220.5 to 218.0)"
    ],
    "call": {
     "adj_margin": 8.3,
@@ -141,8 +148,8 @@
     },
     "total": {
      "side": "Under",
-     "line": 220.5,
-     "confidence": 2,
+     "line": 218.0,
+     "confidence": 1,
      "why": "adjusted total 215.8 (model 216.8); fatigue lowers scoring: Pelicans without Saddiq Bey"
     }
    }
@@ -156,18 +163,31 @@
    "commence": "2026-12-31 00:30:00+00:00",
    "tip_et": "7:30 PM",
    "line": {
-    "spread": -7.5,
-    "total": 218.5,
-    "source": "ESPN"
+    "spread": -8.5,
+    "total": 217.5,
+    "source": "DK/FD",
+    "bet_spread_open": -8.5,
+    "bet_spread_now": -8.5,
+    "bet_spread_first_snap": "2026-12-30T20:13:55Z",
+    "bet_total_open": 217.5,
+    "bet_total_now": 217.5,
+    "bet_total_first_snap": "2026-12-30T20:13:55Z",
+    "sharp_spread_open": -8.0,
+    "sharp_spread_now": -8.0,
+    "sharp_spread_first_snap": "2026-12-30T20:13:55Z",
+    "sharp_total_open": 218.0,
+    "sharp_total_now": 218.0,
+    "sharp_total_first_snap": "2026-12-30T20:13:55Z",
+    "snapshots": 1
    },
    "projection": {
-    "margin": 0.1,
-    "total": 221.5,
-    "home_pts": 110.8,
+    "margin": 0.5,
+    "total": 221.8,
+    "home_pts": 111.2,
     "away_pts": 110.7,
     "parts": {
-     "players": 4.3,
-     "box": -9.0,
+     "players": 3.6,
+     "box": -11.4,
      "possessions": 6.3,
      "scores": 6.6
     }
@@ -183,8 +203,8 @@
      "ftr": -0.039,
      "3p": -0.031
     },
-    "apm_diff": 4.3,
-    "box_diff": -9.0
+    "apm_diff": 3.6,
+    "box_diff": -11.4
    },
    "form": {
     "home": {
@@ -254,19 +274,19 @@
     "away": [
      {
       "player": "Kyshawn George",
-      "status": "Day-To-Day",
+      "status": "Out",
       "mpg": 26.8,
       "detail": "Groin Right Soreness"
      },
      {
       "player": "Will Riley",
-      "status": "Day-To-Day",
+      "status": "Out",
       "mpg": 24.7,
       "detail": "Head"
      },
      {
       "player": "Draymond Green",
-      "status": "Day-To-Day",
+      "status": "Out",
       "mpg": 13.3,
       "detail": "Not Injury Related"
      }
@@ -274,28 +294,29 @@
    },
    "notes": [
     "Raptors: Immanuel Quickley (32 min) day-to-day",
-    "Wizards: Kyshawn George (27 min) day-to-day",
-    "Wizards: Will Riley (25 min) day-to-day",
-    "Our projection is 7.4 pts better for Wizards than the line"
+    "Wizards: Kyshawn George (27 min) out",
+    "Wizards: Will Riley (25 min) out",
+    "Our projection is 8.0 pts better for Wizards than the line",
+    "Our total is 4.3 over the line"
    ],
    "call": {
-    "adj_margin": 0.6,
-    "adj_total": 221.5,
+    "adj_margin": 2.0,
+    "adj_total": 219.8,
     "fatigue": [
      "Raptors: Immanuel Quickley day-to-day",
-     "Wizards: Kyshawn George day-to-day, Will Riley day-to-day"
+     "Wizards without Kyshawn George, Will Riley"
     ],
     "spread": {
      "side": "Washington Wizards",
-     "line": 7.5,
+     "line": 8.5,
      "confidence": 1,
-     "why": "projection Raptors +0.6 vs line +7.5; beating the line lately; caution: Wizards: Kyshawn George day-to-day, Will Riley day-to-day"
+     "why": "projection Raptors +2.0 vs line +8.5; beating the line lately; against: fatigue/injuries work against our side; caution: Wizards without Kyshawn George, Will Riley"
     },
     "total": {
      "side": "Over",
-     "line": 218.5,
+     "line": 217.5,
      "confidence": 1,
-     "why": "adjusted total 221.5 (model 221.5)"
+     "why": "adjusted total 219.8 (model 221.8); caution: Wizards without Kyshawn George, Will Riley"
     }
    }
   },
@@ -308,18 +329,31 @@
    "commence": "2026-12-31 01:00:00+00:00",
    "tip_et": "8:00 PM",
    "line": {
-    "spread": 12.5,
-    "total": 225.5,
-    "source": "ESPN"
+    "spread": 12.0,
+    "total": 226.0,
+    "source": "DK/FD",
+    "bet_spread_open": 12.0,
+    "bet_spread_now": 12.0,
+    "bet_spread_first_snap": "2026-12-30T20:13:55Z",
+    "bet_total_open": 226.0,
+    "bet_total_now": 226.0,
+    "bet_total_first_snap": "2026-12-30T20:13:55Z",
+    "sharp_spread_open": 12.0,
+    "sharp_spread_now": 12.0,
+    "sharp_spread_first_snap": "2026-12-30T20:13:55Z",
+    "sharp_total_open": 227.0,
+    "sharp_total_now": 227.0,
+    "sharp_total_first_snap": "2026-12-30T20:13:55Z",
+    "snapshots": 1
    },
    "projection": {
-    "margin": -11.5,
-    "total": 225.2,
+    "margin": -11.7,
+    "total": 225.3,
     "home_pts": 106.8,
-    "away_pts": 118.3,
+    "away_pts": 118.5,
     "parts": {
-     "players": -12.0,
-     "box": -4.8,
+     "players": -12.3,
+     "box": -5.1,
      "possessions": -9.5,
      "scores": -9.4
     }
@@ -335,8 +369,8 @@
      "ftr": 0.019,
      "3p": 0.023
     },
-    "apm_diff": -12.0,
-    "box_diff": -4.8
+    "apm_diff": -12.3,
+    "box_diff": -5.1
    },
    "form": {
     "home": {
@@ -385,6 +419,12 @@
    "injuries": {
     "home": [
      {
+      "player": "Nic Claxton",
+      "status": "Day-To-Day",
+      "mpg": 24.7,
+      "detail": "Foot"
+     },
+     {
       "player": "Jalen Smith",
       "status": "Out",
       "mpg": 12.9,
@@ -395,25 +435,28 @@
    },
    "notes": [
     "Bulls on a back-to-back",
-    "Bulls 8-2 against the spread last 10"
+    "Bulls 8-2 against the spread last 10",
+    "Bulls: Nic Claxton (25 min) day-to-day",
+    "Pinnacle total 227.0 vs DK/FD 226.0"
    ],
    "call": {
-    "adj_margin": -13.5,
-    "adj_total": 223.2,
+    "adj_margin": -14.2,
+    "adj_total": 223.3,
     "fatigue": [
-     "Bulls on a back-to-back"
+     "Bulls on a back-to-back",
+     "Bulls: Nic Claxton day-to-day"
     ],
     "spread": {
      "side": "Boston Celtics",
-     "line": -12.5,
+     "line": -12.0,
      "confidence": 2,
-     "why": "projection Bulls -13.5 vs line -12.5; recent margins favour our side; against: other side beating the line lately; note: fatigue/injury edge (not counted)"
+     "why": "projection Bulls -14.2 vs line -12.0; recent margins favour our side; against: other side beating the line lately; note: fatigue/injury edge (not counted)"
     },
     "total": {
      "side": "Under",
-     "line": 225.5,
+     "line": 226.0,
      "confidence": 1,
-     "why": "adjusted total 223.2 (model 225.2); fatigue lowers scoring: Bulls on a back-to-back"
+     "why": "adjusted total 223.3 (model 225.3); fatigue lowers scoring: Bulls on a back-to-back"
     }
    }
   },
@@ -426,18 +469,31 @@
    "commence": "2026-12-31 02:00:00+00:00",
    "tip_et": "9:00 PM",
    "line": {
-    "spread": -3.5,
-    "total": 221.5,
-    "source": "ESPN"
+    "spread": -4.5,
+    "total": 221.0,
+    "source": "DK/FD",
+    "bet_spread_open": -4.5,
+    "bet_spread_now": -4.5,
+    "bet_spread_first_snap": "2026-12-30T20:13:55Z",
+    "bet_total_open": 221.0,
+    "bet_total_now": 221.0,
+    "bet_total_first_snap": "2026-12-30T20:13:55Z",
+    "sharp_spread_open": -4.0,
+    "sharp_spread_now": -4.0,
+    "sharp_spread_first_snap": "2026-12-30T20:13:55Z",
+    "sharp_total_open": 222.5,
+    "sharp_total_now": 222.5,
+    "sharp_total_first_snap": "2026-12-30T20:13:55Z",
+    "snapshots": 1
    },
    "projection": {
-    "margin": 5.5,
-    "total": 227.1,
-    "home_pts": 116.3,
-    "away_pts": 110.8,
+    "margin": 8.2,
+    "total": 224.8,
+    "home_pts": 116.5,
+    "away_pts": 108.3,
     "parts": {
-     "players": 3.6,
-     "box": -4.2,
+     "players": 5.3,
+     "box": 4.2,
      "possessions": 0.8,
      "scores": 0.6
     }
@@ -453,8 +509,8 @@
      "ftr": -0.056,
      "3p": 0.042
     },
-    "apm_diff": 3.6,
-    "box_diff": -4.2
+    "apm_diff": 5.3,
+    "box_diff": 4.2
    },
    "form": {
     "home": {
@@ -511,36 +567,44 @@
     ],
     "away": [
      {
-      "player": "Jaylen Brown",
-      "status": "Day-To-Day",
-      "mpg": 22.0,
-      "detail": "Hamstring"
+      "player": "LeBron James",
+      "status": "Out",
+      "mpg": 25.7,
+      "detail": "Back"
+     },
+     {
+      "player": "Joel Embiid",
+      "status": "Out",
+      "mpg": 21.6,
+      "detail": "Ankle"
      }
     ]
    },
    "notes": [
     "76ers on a back-to-back after a road game",
     "76ers 2-8 against the spread last 10",
-    "Our total is 5.6 over the line"
+    "76ers: LeBron James (26 min) out",
+    "Pinnacle total 222.5 vs DK/FD 221.0",
+    "Our projection is 3.7 pts better for Suns than the line"
    ],
    "call": {
-    "adj_margin": 9.0,
-    "adj_total": 225.1,
+    "adj_margin": 12.2,
+    "adj_total": 221.8,
     "fatigue": [
      "76ers on a back-to-back after a road game",
-     "76ers: Jaylen Brown day-to-day"
+     "76ers without LeBron James"
     ],
     "spread": {
      "side": "Phoenix Suns",
-     "line": -3.5,
+     "line": -4.5,
      "confidence": 3,
-     "why": "projection Suns +9.0 vs line +3.5; recent margins favour our side; beating the line lately; note: fatigue/injury edge (not counted)"
+     "why": "projection Suns +12.2 vs line +4.5; recent margins favour our side; beating the line lately; note: fatigue/injury edge (not counted)"
     },
     "total": {
      "side": "Over",
-     "line": 221.5,
+     "line": 221.0,
      "confidence": 1,
-     "why": "adjusted total 225.1 (model 227.1); caution: 76ers on a back-to-back after a road game"
+     "why": "adjusted total 221.8 (model 224.8); caution: 76ers on a back-to-back after a road game; 76ers without LeBron James"
     }
    }
   },
@@ -553,9 +617,22 @@
    "commence": "2026-12-31 02:00:00+00:00",
    "tip_et": "9:00 PM",
    "line": {
-    "spread": 4.5,
+    "spread": 5.0,
     "total": 225.5,
-    "source": "ESPN"
+    "source": "DK/FD",
+    "bet_spread_open": 5.0,
+    "bet_spread_now": 5.0,
+    "bet_spread_first_snap": "2026-12-30T20:13:55Z",
+    "bet_total_open": 225.5,
+    "bet_total_now": 225.5,
+    "bet_total_first_snap": "2026-12-30T20:13:55Z",
+    "sharp_spread_open": 5.0,
+    "sharp_spread_now": 5.0,
+    "sharp_spread_first_snap": "2026-12-30T20:13:55Z",
+    "sharp_total_open": 225.0,
+    "sharp_total_now": 225.0,
+    "sharp_total_first_snap": "2026-12-30T20:13:55Z",
+    "snapshots": 1
    },
    "projection": {
     "margin": -6.4,
@@ -563,8 +640,8 @@
     "home_pts": 110.8,
     "away_pts": 117.2,
     "parts": {
-     "players": -7.1,
-     "box": 1.8,
+     "players": -7.2,
+     "box": 1.9,
      "possessions": -5.4,
      "scores": -5.6
     }
@@ -580,8 +657,8 @@
      "ftr": 0.002,
      "3p": 0.023
     },
-    "apm_diff": -7.1,
-    "box_diff": 1.8
+    "apm_diff": -7.2,
+    "box_diff": 1.9
    },
    "form": {
     "home": {
@@ -630,6 +707,12 @@
    "injuries": {
     "home": [
      {
+      "player": "Jaxson Hayes",
+      "status": "Day-To-Day",
+      "mpg": 22.7,
+      "detail": "Knee"
+     },
+     {
       "player": "Jusuf Nurkic",
       "status": "Out",
       "mpg": 17.2,
@@ -648,16 +731,17 @@
     "Knicks travelled 3,200 km"
    ],
    "call": {
-    "adj_margin": -5.9,
+    "adj_margin": -6.4,
     "adj_total": 228.1,
     "fatigue": [
+     "Jazz: Jaxson Hayes day-to-day",
      "Knicks travelled 3,200 km"
     ],
     "spread": {
      "side": "New York Knicks",
-     "line": -4.5,
+     "line": -5.0,
      "confidence": 1,
-     "why": "projection Jazz -5.9 vs line -4.5; against: other side beating the line lately; caution: Knicks travelled 3,200 km"
+     "why": "projection Jazz -6.4 vs line -5.0; against: other side beating the line lately; caution: Knicks travelled 3,200 km"
     },
     "total": {
      "side": "Over",
@@ -677,8 +761,21 @@
    "tip_et": "10:00 PM",
    "line": {
     "spread": 8.5,
-    "total": 223.5,
-    "source": "ESPN"
+    "total": 222.0,
+    "source": "DK/FD",
+    "bet_spread_open": 8.5,
+    "bet_spread_now": 8.5,
+    "bet_spread_first_snap": "2026-12-30T20:13:55Z",
+    "bet_total_open": 222.0,
+    "bet_total_now": 222.0,
+    "bet_total_first_snap": "2026-12-30T20:13:55Z",
+    "sharp_spread_open": 8.5,
+    "sharp_spread_now": 8.5,
+    "sharp_spread_first_snap": "2026-12-30T20:13:55Z",
+    "sharp_total_open": 222.5,
+    "sharp_total_now": 222.5,
+    "sharp_total_first_snap": "2026-12-30T20:13:55Z",
+    "snapshots": 1
    },
    "projection": {
     "margin": -8.6,
@@ -800,7 +897,7 @@
     },
     "total": {
      "side": "Under",
-     "line": 223.5,
+     "line": 222.0,
      "confidence": 1,
      "why": "adjusted total 221.9 (model 224.9); fatigue lowers scoring: Warriors without Stephen Curry; Rockets on a back-to-back after a road game"
     }
