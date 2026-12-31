@@ -8289,3 +8289,99 @@ snapshot_utc,event_id,commence_time,home_team,away_team,book,market,outcome,play
 2026-12-30T21:42:37Z,9391e1cfef8d16e9f36568a37301f825,2026-12-31T03:10:00Z,Golden State Warriors,Houston Rockets,pinnacle,spreads,Houston Rockets,,-4.0,-109,2026-12-30T21:42:26Z
 2026-12-30T21:42:37Z,9391e1cfef8d16e9f36568a37301f825,2026-12-31T03:10:00Z,Golden State Warriors,Houston Rockets,pinnacle,totals,Over,,219.5,-102,2026-12-30T21:42:26Z
 2026-12-30T21:42:37Z,9391e1cfef8d16e9f36568a37301f825,2026-12-31T03:10:00Z,Golden State Warriors,Houston Rockets,pinnacle,totals,Under,,219.5,-112,2026-12-30T21:42:26Z
+2026-12-31T01:58:27Z,3a1916abebfd93832e2e4509c09135a8,2026-12-31T02:10:00Z,Utah Jazz,New York Knicks,fanduel,spreads,New York Knicks,,-5.5,-115,2026-12-31T01:58:06Z
+2026-12-31T01:58:27Z,3a1916abebfd93832e2e4509c09135a8,2026-12-31T02:10:00Z,Utah Jazz,New York Knicks,fanduel,spreads,Utah Jazz,,5.5,-105,2026-12-31T01:58:06Z
+2026-12-31T01:58:27Z,3a1916abebfd93832e2e4509c09135a8,2026-12-31T02:10:00Z,Utah Jazz,New York Knicks,fanduel,totals,Over,,224.5,-114,2026-12-31T01:58:06Z
+2026-12-31T01:58:27Z,3a1916abebfd93832e2e4509c09135a8,2026-12-31T02:10:00Z,Utah Jazz,New York Knicks,fanduel,totals,Under,,224.5,-106,2026-12-31T01:58:06Z
+2026-12-31T01:58:27Z,3a1916abebfd93832e2e4509c09135a8,2026-12-31T02:10:00Z,Utah Jazz,New York Knicks,betonlineag,spreads,New York Knicks,,-6.0,-107,2026-12-31T01:57:52Z
+2026-12-31T01:58:27Z,3a1916abebfd93832e2e4509c09135a8,2026-12-31T02:10:00Z,Utah Jazz,New York Knicks,betonlineag,spreads,Utah Jazz,,6.0,-113,2026-12-31T01:57:52Z
+2026-12-31T01:58:27Z,3a1916abebfd93832e2e4509c09135a8,2026-12-31T02:10:00Z,Utah Jazz,New York Knicks,betonlineag,totals,Over,,224.5,-107,2026-12-31T01:57:52Z
+2026-12-31T01:58:27Z,3a1916abebfd93832e2e4509c09135a8,2026-12-31T02:10:00Z,Utah Jazz,New York Knicks,betonlineag,totals,Under,,224.5,-113,2026-12-31T01:57:52Z
+2026-12-31T01:58:27Z,3a1916abebfd93832e2e4509c09135a8,2026-12-31T02:10:00Z,Utah Jazz,New York Knicks,lowvig,spreads,New York Knicks,,-6.0,-103,2026-12-31T01:58:08Z
+2026-12-31T01:58:27Z,3a1916abebfd93832e2e4509c09135a8,2026-12-31T02:10:00Z,Utah Jazz,New York Knicks,lowvig,spreads,Utah Jazz,,6.0,-109,2026-12-31T01:58:08Z
+2026-12-31T01:58:27Z,3a1916abebfd93832e2e4509c09135a8,2026-12-31T02:10:00Z,Utah Jazz,New York Knicks,lowvig,totals,Over,,224.5,-104,2026-12-31T01:58:08Z
+2026-12-31T01:58:27Z,3a1916abebfd93832e2e4509c09135a8,2026-12-31T02:10:00Z,Utah Jazz,New York Knicks,lowvig,totals,Under,,224.5,-110,2026-12-31T01:58:08Z
+2026-12-31T01:58:27Z,3a1916abebfd93832e2e4509c09135a8,2026-12-31T02:10:00Z,Utah Jazz,New York Knicks,betmgm,spreads,New York Knicks,,-5.5,-105,2026-12-31T01:57:09Z
+2026-12-31T01:58:27Z,3a1916abebfd93832e2e4509c09135a8,2026-12-31T02:10:00Z,Utah Jazz,New York Knicks,betmgm,spreads,Utah Jazz,,5.5,-105,2026-12-31T01:57:09Z
+2026-12-31T01:58:27Z,3a1916abebfd93832e2e4509c09135a8,2026-12-31T02:10:00Z,Utah Jazz,New York Knicks,betmgm,totals,Over,,224.5,-112,2026-12-31T01:57:09Z
+2026-12-31T01:58:27Z,3a1916abebfd93832e2e4509c09135a8,2026-12-31T02:10:00Z,Utah Jazz,New York Knicks,betmgm,totals,Under,,224.5,-105,2026-12-31T01:57:09Z
+2026-12-31T01:58:27Z,3a1916abebfd93832e2e4509c09135a8,2026-12-31T02:10:00Z,Utah Jazz,New York Knicks,williamhill_us,spreads,New York Knicks,,-5.5,-118,2026-12-31T01:58:03Z
+2026-12-31T01:58:27Z,3a1916abebfd93832e2e4509c09135a8,2026-12-31T02:10:00Z,Utah Jazz,New York Knicks,williamhill_us,spreads,Utah Jazz,,5.5,-102,2026-12-31T01:58:03Z
+2026-12-31T01:58:27Z,3a1916abebfd93832e2e4509c09135a8,2026-12-31T02:10:00Z,Utah Jazz,New York Knicks,williamhill_us,totals,Over,,224.5,-108,2026-12-31T01:58:03Z
+2026-12-31T01:58:27Z,3a1916abebfd93832e2e4509c09135a8,2026-12-31T02:10:00Z,Utah Jazz,New York Knicks,williamhill_us,totals,Under,,224.5,-113,2026-12-31T01:58:03Z
+2026-12-31T01:58:27Z,3a1916abebfd93832e2e4509c09135a8,2026-12-31T02:10:00Z,Utah Jazz,New York Knicks,matchbook,spreads,New York Knicks,,-6.0,-104,2026-12-31T01:58:16Z
+2026-12-31T01:58:27Z,3a1916abebfd93832e2e4509c09135a8,2026-12-31T02:10:00Z,Utah Jazz,New York Knicks,matchbook,spreads,Utah Jazz,,6.0,-102,2026-12-31T01:58:16Z
+2026-12-31T01:58:27Z,3a1916abebfd93832e2e4509c09135a8,2026-12-31T02:10:00Z,Utah Jazz,New York Knicks,matchbook,totals,Over,,224.5,-104,2026-12-31T01:58:16Z
+2026-12-31T01:58:27Z,3a1916abebfd93832e2e4509c09135a8,2026-12-31T02:10:00Z,Utah Jazz,New York Knicks,matchbook,totals,Under,,224.5,-104,2026-12-31T01:58:16Z
+2026-12-31T01:58:27Z,3a1916abebfd93832e2e4509c09135a8,2026-12-31T02:10:00Z,Utah Jazz,New York Knicks,draftkings,spreads,New York Knicks,,-5.5,-113,2026-12-31T01:58:00Z
+2026-12-31T01:58:27Z,3a1916abebfd93832e2e4509c09135a8,2026-12-31T02:10:00Z,Utah Jazz,New York Knicks,draftkings,spreads,Utah Jazz,,5.5,-107,2026-12-31T01:58:00Z
+2026-12-31T01:58:27Z,3a1916abebfd93832e2e4509c09135a8,2026-12-31T02:10:00Z,Utah Jazz,New York Knicks,draftkings,totals,Over,,224.5,-110,2026-12-31T01:58:00Z
+2026-12-31T01:58:27Z,3a1916abebfd93832e2e4509c09135a8,2026-12-31T02:10:00Z,Utah Jazz,New York Knicks,draftkings,totals,Under,,224.5,-110,2026-12-31T01:58:00Z
+2026-12-31T01:58:27Z,3a1916abebfd93832e2e4509c09135a8,2026-12-31T02:10:00Z,Utah Jazz,New York Knicks,pinnacle,spreads,New York Knicks,,-6.0,-107,2026-12-31T01:58:26Z
+2026-12-31T01:58:27Z,3a1916abebfd93832e2e4509c09135a8,2026-12-31T02:10:00Z,Utah Jazz,New York Knicks,pinnacle,spreads,Utah Jazz,,6.0,-103,2026-12-31T01:58:26Z
+2026-12-31T01:58:27Z,3a1916abebfd93832e2e4509c09135a8,2026-12-31T02:10:00Z,Utah Jazz,New York Knicks,pinnacle,totals,Over,,225.0,-101,2026-12-31T01:58:26Z
+2026-12-31T01:58:27Z,3a1916abebfd93832e2e4509c09135a8,2026-12-31T02:10:00Z,Utah Jazz,New York Knicks,pinnacle,totals,Under,,225.0,-111,2026-12-31T01:58:26Z
+2026-12-31T01:58:27Z,2067f17f6f4960ab53cebd83111bac60,2026-12-31T02:10:00Z,Phoenix Suns,Philadelphia 76ers,fanduel,spreads,Philadelphia 76ers,,3.5,-105,2026-12-31T01:58:06Z
+2026-12-31T01:58:27Z,2067f17f6f4960ab53cebd83111bac60,2026-12-31T02:10:00Z,Phoenix Suns,Philadelphia 76ers,fanduel,spreads,Phoenix Suns,,-3.5,-115,2026-12-31T01:58:06Z
+2026-12-31T01:58:27Z,2067f17f6f4960ab53cebd83111bac60,2026-12-31T02:10:00Z,Phoenix Suns,Philadelphia 76ers,fanduel,totals,Over,,221.5,-105,2026-12-31T01:58:06Z
+2026-12-31T01:58:27Z,2067f17f6f4960ab53cebd83111bac60,2026-12-31T02:10:00Z,Phoenix Suns,Philadelphia 76ers,fanduel,totals,Under,,221.5,-115,2026-12-31T01:58:06Z
+2026-12-31T01:58:27Z,2067f17f6f4960ab53cebd83111bac60,2026-12-31T02:10:00Z,Phoenix Suns,Philadelphia 76ers,matchbook,spreads,Philadelphia 76ers,,3.5,-102,2026-12-31T01:58:16Z
+2026-12-31T01:58:27Z,2067f17f6f4960ab53cebd83111bac60,2026-12-31T02:10:00Z,Phoenix Suns,Philadelphia 76ers,matchbook,spreads,Phoenix Suns,,-3.5,-106,2026-12-31T01:58:16Z
+2026-12-31T01:58:27Z,2067f17f6f4960ab53cebd83111bac60,2026-12-31T02:10:00Z,Phoenix Suns,Philadelphia 76ers,matchbook,totals,Over,,220.5,-109,2026-12-31T01:58:16Z
+2026-12-31T01:58:27Z,2067f17f6f4960ab53cebd83111bac60,2026-12-31T02:10:00Z,Phoenix Suns,Philadelphia 76ers,matchbook,totals,Under,,220.5,100,2026-12-31T01:58:16Z
+2026-12-31T01:58:27Z,2067f17f6f4960ab53cebd83111bac60,2026-12-31T02:10:00Z,Phoenix Suns,Philadelphia 76ers,draftkings,spreads,Philadelphia 76ers,,3.5,-106,2026-12-31T01:58:00Z
+2026-12-31T01:58:27Z,2067f17f6f4960ab53cebd83111bac60,2026-12-31T02:10:00Z,Phoenix Suns,Philadelphia 76ers,draftkings,spreads,Phoenix Suns,,-3.5,-115,2026-12-31T01:58:00Z
+2026-12-31T01:58:27Z,2067f17f6f4960ab53cebd83111bac60,2026-12-31T02:10:00Z,Phoenix Suns,Philadelphia 76ers,draftkings,totals,Over,,221.5,-109,2026-12-31T01:58:00Z
+2026-12-31T01:58:27Z,2067f17f6f4960ab53cebd83111bac60,2026-12-31T02:10:00Z,Phoenix Suns,Philadelphia 76ers,draftkings,totals,Under,,221.5,-111,2026-12-31T01:58:00Z
+2026-12-31T01:58:27Z,2067f17f6f4960ab53cebd83111bac60,2026-12-31T02:10:00Z,Phoenix Suns,Philadelphia 76ers,betmgm,spreads,Philadelphia 76ers,,3.5,-105,2026-12-31T01:57:09Z
+2026-12-31T01:58:27Z,2067f17f6f4960ab53cebd83111bac60,2026-12-31T02:10:00Z,Phoenix Suns,Philadelphia 76ers,betmgm,spreads,Phoenix Suns,,-3.5,-112,2026-12-31T01:57:09Z
+2026-12-31T01:58:27Z,2067f17f6f4960ab53cebd83111bac60,2026-12-31T02:10:00Z,Phoenix Suns,Philadelphia 76ers,betmgm,totals,Over,,221.5,-108,2026-12-31T01:57:09Z
+2026-12-31T01:58:27Z,2067f17f6f4960ab53cebd83111bac60,2026-12-31T02:10:00Z,Phoenix Suns,Philadelphia 76ers,betmgm,totals,Under,,221.5,-110,2026-12-31T01:57:09Z
+2026-12-31T01:58:27Z,2067f17f6f4960ab53cebd83111bac60,2026-12-31T02:10:00Z,Phoenix Suns,Philadelphia 76ers,williamhill_us,spreads,Philadelphia 76ers,,3.5,-111,2026-12-31T01:58:02Z
+2026-12-31T01:58:27Z,2067f17f6f4960ab53cebd83111bac60,2026-12-31T02:10:00Z,Phoenix Suns,Philadelphia 76ers,williamhill_us,spreads,Phoenix Suns,,-3.5,-110,2026-12-31T01:58:02Z
+2026-12-31T01:58:27Z,2067f17f6f4960ab53cebd83111bac60,2026-12-31T02:10:00Z,Phoenix Suns,Philadelphia 76ers,williamhill_us,totals,Over,,221.5,-107,2026-12-31T01:58:02Z
+2026-12-31T01:58:27Z,2067f17f6f4960ab53cebd83111bac60,2026-12-31T02:10:00Z,Phoenix Suns,Philadelphia 76ers,williamhill_us,totals,Under,,221.5,-113,2026-12-31T01:58:02Z
+2026-12-31T01:58:27Z,2067f17f6f4960ab53cebd83111bac60,2026-12-31T02:10:00Z,Phoenix Suns,Philadelphia 76ers,lowvig,spreads,Philadelphia 76ers,,3.5,-106,2026-12-31T01:58:08Z
+2026-12-31T01:58:27Z,2067f17f6f4960ab53cebd83111bac60,2026-12-31T02:10:00Z,Phoenix Suns,Philadelphia 76ers,lowvig,spreads,Phoenix Suns,,-3.5,-106,2026-12-31T01:58:08Z
+2026-12-31T01:58:27Z,2067f17f6f4960ab53cebd83111bac60,2026-12-31T02:10:00Z,Phoenix Suns,Philadelphia 76ers,lowvig,totals,Over,,221.0,-113,2026-12-31T01:58:08Z
+2026-12-31T01:58:27Z,2067f17f6f4960ab53cebd83111bac60,2026-12-31T02:10:00Z,Phoenix Suns,Philadelphia 76ers,lowvig,totals,Under,,221.0,-102,2026-12-31T01:58:08Z
+2026-12-31T01:58:27Z,2067f17f6f4960ab53cebd83111bac60,2026-12-31T02:10:00Z,Phoenix Suns,Philadelphia 76ers,betonlineag,spreads,Philadelphia 76ers,,3.5,-110,2026-12-31T01:57:52Z
+2026-12-31T01:58:27Z,2067f17f6f4960ab53cebd83111bac60,2026-12-31T02:10:00Z,Phoenix Suns,Philadelphia 76ers,betonlineag,spreads,Phoenix Suns,,-3.5,-110,2026-12-31T01:57:52Z
+2026-12-31T01:58:27Z,2067f17f6f4960ab53cebd83111bac60,2026-12-31T02:10:00Z,Phoenix Suns,Philadelphia 76ers,betonlineag,totals,Over,,221.0,-115,2026-12-31T01:57:52Z
+2026-12-31T01:58:27Z,2067f17f6f4960ab53cebd83111bac60,2026-12-31T02:10:00Z,Phoenix Suns,Philadelphia 76ers,betonlineag,totals,Under,,221.0,-105,2026-12-31T01:57:52Z
+2026-12-31T01:58:27Z,2067f17f6f4960ab53cebd83111bac60,2026-12-31T02:10:00Z,Phoenix Suns,Philadelphia 76ers,pinnacle,spreads,Philadelphia 76ers,,3.5,-103,2026-12-31T01:58:26Z
+2026-12-31T01:58:27Z,2067f17f6f4960ab53cebd83111bac60,2026-12-31T02:10:00Z,Phoenix Suns,Philadelphia 76ers,pinnacle,spreads,Phoenix Suns,,-3.5,-107,2026-12-31T01:58:26Z
+2026-12-31T01:58:27Z,2067f17f6f4960ab53cebd83111bac60,2026-12-31T02:10:00Z,Phoenix Suns,Philadelphia 76ers,pinnacle,totals,Over,,221.5,-104,2026-12-31T01:58:26Z
+2026-12-31T01:58:27Z,2067f17f6f4960ab53cebd83111bac60,2026-12-31T02:10:00Z,Phoenix Suns,Philadelphia 76ers,pinnacle,totals,Under,,221.5,-108,2026-12-31T01:58:26Z
+2026-12-31T01:58:27Z,9391e1cfef8d16e9f36568a37301f825,2026-12-31T03:10:00Z,Golden State Warriors,Houston Rockets,fanduel,spreads,Golden State Warriors,,4.5,-110,2026-12-31T01:58:06Z
+2026-12-31T01:58:27Z,9391e1cfef8d16e9f36568a37301f825,2026-12-31T03:10:00Z,Golden State Warriors,Houston Rockets,fanduel,spreads,Houston Rockets,,-4.5,-110,2026-12-31T01:58:06Z
+2026-12-31T01:58:27Z,9391e1cfef8d16e9f36568a37301f825,2026-12-31T03:10:00Z,Golden State Warriors,Houston Rockets,fanduel,totals,Over,,219.5,-110,2026-12-31T01:58:06Z
+2026-12-31T01:58:27Z,9391e1cfef8d16e9f36568a37301f825,2026-12-31T03:10:00Z,Golden State Warriors,Houston Rockets,fanduel,totals,Under,,219.5,-110,2026-12-31T01:58:06Z
+2026-12-31T01:58:27Z,9391e1cfef8d16e9f36568a37301f825,2026-12-31T03:10:00Z,Golden State Warriors,Houston Rockets,matchbook,spreads,Golden State Warriors,,4.5,-101,2026-12-31T01:58:16Z
+2026-12-31T01:58:27Z,9391e1cfef8d16e9f36568a37301f825,2026-12-31T03:10:00Z,Golden State Warriors,Houston Rockets,matchbook,spreads,Houston Rockets,,-4.5,-105,2026-12-31T01:58:16Z
+2026-12-31T01:58:27Z,9391e1cfef8d16e9f36568a37301f825,2026-12-31T03:10:00Z,Golden State Warriors,Houston Rockets,matchbook,totals,Over,,220.5,102,2026-12-31T01:58:16Z
+2026-12-31T01:58:27Z,9391e1cfef8d16e9f36568a37301f825,2026-12-31T03:10:00Z,Golden State Warriors,Houston Rockets,matchbook,totals,Under,,220.5,-109,2026-12-31T01:58:16Z
+2026-12-31T01:58:27Z,9391e1cfef8d16e9f36568a37301f825,2026-12-31T03:10:00Z,Golden State Warriors,Houston Rockets,draftkings,spreads,Golden State Warriors,,4.5,-111,2026-12-31T01:58:00Z
+2026-12-31T01:58:27Z,9391e1cfef8d16e9f36568a37301f825,2026-12-31T03:10:00Z,Golden State Warriors,Houston Rockets,draftkings,spreads,Houston Rockets,,-4.5,-109,2026-12-31T01:58:00Z
+2026-12-31T01:58:27Z,9391e1cfef8d16e9f36568a37301f825,2026-12-31T03:10:00Z,Golden State Warriors,Houston Rockets,draftkings,totals,Over,,220.5,-106,2026-12-31T01:58:00Z
+2026-12-31T01:58:27Z,9391e1cfef8d16e9f36568a37301f825,2026-12-31T03:10:00Z,Golden State Warriors,Houston Rockets,draftkings,totals,Under,,220.5,-114,2026-12-31T01:58:00Z
+2026-12-31T01:58:27Z,9391e1cfef8d16e9f36568a37301f825,2026-12-31T03:10:00Z,Golden State Warriors,Houston Rockets,betmgm,spreads,Golden State Warriors,,4.5,-112,2026-12-31T01:57:09Z
+2026-12-31T01:58:27Z,9391e1cfef8d16e9f36568a37301f825,2026-12-31T03:10:00Z,Golden State Warriors,Houston Rockets,betmgm,spreads,Houston Rockets,,-4.5,-105,2026-12-31T01:57:09Z
+2026-12-31T01:58:27Z,9391e1cfef8d16e9f36568a37301f825,2026-12-31T03:10:00Z,Golden State Warriors,Houston Rockets,betmgm,totals,Over,,219.5,-112,2026-12-31T01:57:09Z
+2026-12-31T01:58:27Z,9391e1cfef8d16e9f36568a37301f825,2026-12-31T03:10:00Z,Golden State Warriors,Houston Rockets,betmgm,totals,Under,,219.5,-105,2026-12-31T01:57:09Z
+2026-12-31T01:58:27Z,9391e1cfef8d16e9f36568a37301f825,2026-12-31T03:10:00Z,Golden State Warriors,Houston Rockets,williamhill_us,spreads,Golden State Warriors,,4.5,-108,2026-12-31T01:58:03Z
+2026-12-31T01:58:27Z,9391e1cfef8d16e9f36568a37301f825,2026-12-31T03:10:00Z,Golden State Warriors,Houston Rockets,williamhill_us,spreads,Houston Rockets,,-4.5,-110,2026-12-31T01:58:03Z
+2026-12-31T01:58:27Z,9391e1cfef8d16e9f36568a37301f825,2026-12-31T03:10:00Z,Golden State Warriors,Houston Rockets,williamhill_us,totals,Over,,219.5,-115,2026-12-31T01:58:03Z
+2026-12-31T01:58:27Z,9391e1cfef8d16e9f36568a37301f825,2026-12-31T03:10:00Z,Golden State Warriors,Houston Rockets,williamhill_us,totals,Under,,219.5,-105,2026-12-31T01:58:03Z
+2026-12-31T01:58:27Z,9391e1cfef8d16e9f36568a37301f825,2026-12-31T03:10:00Z,Golden State Warriors,Houston Rockets,lowvig,spreads,Golden State Warriors,,4.5,-107,2026-12-31T01:58:08Z
+2026-12-31T01:58:27Z,9391e1cfef8d16e9f36568a37301f825,2026-12-31T03:10:00Z,Golden State Warriors,Houston Rockets,lowvig,spreads,Houston Rockets,,-4.5,-105,2026-12-31T01:58:08Z
+2026-12-31T01:58:27Z,9391e1cfef8d16e9f36568a37301f825,2026-12-31T03:10:00Z,Golden State Warriors,Houston Rockets,lowvig,totals,Over,,220.0,-107,2026-12-31T01:58:08Z
+2026-12-31T01:58:27Z,9391e1cfef8d16e9f36568a37301f825,2026-12-31T03:10:00Z,Golden State Warriors,Houston Rockets,lowvig,totals,Under,,220.0,-107,2026-12-31T01:58:08Z
+2026-12-31T01:58:27Z,9391e1cfef8d16e9f36568a37301f825,2026-12-31T03:10:00Z,Golden State Warriors,Houston Rockets,betonlineag,spreads,Golden State Warriors,,4.5,-111,2026-12-31T01:57:52Z
+2026-12-31T01:58:27Z,9391e1cfef8d16e9f36568a37301f825,2026-12-31T03:10:00Z,Golden State Warriors,Houston Rockets,betonlineag,spreads,Houston Rockets,,-4.5,-109,2026-12-31T01:57:52Z
+2026-12-31T01:58:27Z,9391e1cfef8d16e9f36568a37301f825,2026-12-31T03:10:00Z,Golden State Warriors,Houston Rockets,betonlineag,totals,Over,,220.0,-110,2026-12-31T01:57:52Z
+2026-12-31T01:58:27Z,9391e1cfef8d16e9f36568a37301f825,2026-12-31T03:10:00Z,Golden State Warriors,Houston Rockets,betonlineag,totals,Under,,220.0,-110,2026-12-31T01:57:52Z
+2026-12-31T01:58:27Z,9391e1cfef8d16e9f36568a37301f825,2026-12-31T03:10:00Z,Golden State Warriors,Houston Rockets,pinnacle,spreads,Golden State Warriors,,4.5,-101,2026-12-31T01:58:26Z
+2026-12-31T01:58:27Z,9391e1cfef8d16e9f36568a37301f825,2026-12-31T03:10:00Z,Golden State Warriors,Houston Rockets,pinnacle,spreads,Houston Rockets,,-4.5,-111,2026-12-31T01:58:26Z
+2026-12-31T01:58:27Z,9391e1cfef8d16e9f36568a37301f825,2026-12-31T03:10:00Z,Golden State Warriors,Houston Rockets,pinnacle,totals,Over,,219.5,-113,2026-12-31T01:58:26Z
+2026-12-31T01:58:27Z,9391e1cfef8d16e9f36568a37301f825,2026-12-31T03:10:00Z,Golden State Warriors,Houston Rockets,pinnacle,totals,Under,,219.5,-102,2026-12-31T01:58:26Z
