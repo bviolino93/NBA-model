@@ -8641,3 +8641,35 @@ snapshot_utc,event_id,commence_time,home_team,away_team,book,market,outcome,play
 2026-12-31T21:36:45Z,3d321437ea99e86cb237f71333fad8fc,2027-01-01T02:11:00Z,Phoenix Suns,New York Knicks,pinnacle,spreads,Phoenix Suns,,-1.0,-112,2026-12-31T21:36:43Z
 2026-12-31T21:36:45Z,3d321437ea99e86cb237f71333fad8fc,2027-01-01T02:11:00Z,Phoenix Suns,New York Knicks,pinnacle,totals,Over,,212.5,101,2026-12-31T21:36:43Z
 2026-12-31T21:36:45Z,3d321437ea99e86cb237f71333fad8fc,2027-01-01T02:11:00Z,Phoenix Suns,New York Knicks,pinnacle,totals,Under,,212.5,-116,2026-12-31T21:36:43Z
+2027-01-01T02:04:46Z,3d321437ea99e86cb237f71333fad8fc,2027-01-01T02:11:00Z,Phoenix Suns,New York Knicks,fanduel,spreads,New York Knicks,,-1.5,-114,2027-01-01T02:04:38Z
+2027-01-01T02:04:46Z,3d321437ea99e86cb237f71333fad8fc,2027-01-01T02:11:00Z,Phoenix Suns,New York Knicks,fanduel,spreads,Phoenix Suns,,1.5,-106,2027-01-01T02:04:38Z
+2027-01-01T02:04:46Z,3d321437ea99e86cb237f71333fad8fc,2027-01-01T02:11:00Z,Phoenix Suns,New York Knicks,fanduel,totals,Over,,214.5,-114,2027-01-01T02:04:38Z
+2027-01-01T02:04:46Z,3d321437ea99e86cb237f71333fad8fc,2027-01-01T02:11:00Z,Phoenix Suns,New York Knicks,fanduel,totals,Under,,214.5,-106,2027-01-01T02:04:38Z
+2027-01-01T02:04:46Z,3d321437ea99e86cb237f71333fad8fc,2027-01-01T02:11:00Z,Phoenix Suns,New York Knicks,draftkings,spreads,New York Knicks,,-1.5,-110,2027-01-01T02:04:03Z
+2027-01-01T02:04:46Z,3d321437ea99e86cb237f71333fad8fc,2027-01-01T02:11:00Z,Phoenix Suns,New York Knicks,draftkings,spreads,Phoenix Suns,,1.5,-109,2027-01-01T02:04:03Z
+2027-01-01T02:04:46Z,3d321437ea99e86cb237f71333fad8fc,2027-01-01T02:11:00Z,Phoenix Suns,New York Knicks,draftkings,totals,Over,,215.5,-105,2027-01-01T02:04:03Z
+2027-01-01T02:04:46Z,3d321437ea99e86cb237f71333fad8fc,2027-01-01T02:11:00Z,Phoenix Suns,New York Knicks,draftkings,totals,Under,,215.5,-115,2027-01-01T02:04:03Z
+2027-01-01T02:04:46Z,3d321437ea99e86cb237f71333fad8fc,2027-01-01T02:11:00Z,Phoenix Suns,New York Knicks,williamhill_us,spreads,New York Knicks,,-1.5,-107,2027-01-01T02:04:16Z
+2027-01-01T02:04:46Z,3d321437ea99e86cb237f71333fad8fc,2027-01-01T02:11:00Z,Phoenix Suns,New York Knicks,williamhill_us,spreads,Phoenix Suns,,1.5,-112,2027-01-01T02:04:16Z
+2027-01-01T02:04:46Z,3d321437ea99e86cb237f71333fad8fc,2027-01-01T02:11:00Z,Phoenix Suns,New York Knicks,williamhill_us,totals,Over,,215.0,-102,2027-01-01T02:04:16Z
+2027-01-01T02:04:46Z,3d321437ea99e86cb237f71333fad8fc,2027-01-01T02:11:00Z,Phoenix Suns,New York Knicks,williamhill_us,totals,Under,,215.0,-115,2027-01-01T02:04:16Z
+2027-01-01T02:04:46Z,3d321437ea99e86cb237f71333fad8fc,2027-01-01T02:11:00Z,Phoenix Suns,New York Knicks,matchbook,spreads,New York Knicks,,-1.5,-104,2027-01-01T02:04:44Z
+2027-01-01T02:04:46Z,3d321437ea99e86cb237f71333fad8fc,2027-01-01T02:11:00Z,Phoenix Suns,New York Knicks,matchbook,spreads,Phoenix Suns,,1.5,-101,2027-01-01T02:04:44Z
+2027-01-01T02:04:46Z,3d321437ea99e86cb237f71333fad8fc,2027-01-01T02:11:00Z,Phoenix Suns,New York Knicks,matchbook,totals,Over,,215.5,-101,2027-01-01T02:04:44Z
+2027-01-01T02:04:46Z,3d321437ea99e86cb237f71333fad8fc,2027-01-01T02:11:00Z,Phoenix Suns,New York Knicks,matchbook,totals,Under,,215.5,-109,2027-01-01T02:04:44Z
+2027-01-01T02:04:46Z,3d321437ea99e86cb237f71333fad8fc,2027-01-01T02:11:00Z,Phoenix Suns,New York Knicks,lowvig,spreads,New York Knicks,,-1.5,-108,2027-01-01T02:04:30Z
+2027-01-01T02:04:46Z,3d321437ea99e86cb237f71333fad8fc,2027-01-01T02:11:00Z,Phoenix Suns,New York Knicks,lowvig,spreads,Phoenix Suns,,1.5,-104,2027-01-01T02:04:30Z
+2027-01-01T02:04:46Z,3d321437ea99e86cb237f71333fad8fc,2027-01-01T02:11:00Z,Phoenix Suns,New York Knicks,lowvig,totals,Over,,215.0,-113,2027-01-01T02:04:30Z
+2027-01-01T02:04:46Z,3d321437ea99e86cb237f71333fad8fc,2027-01-01T02:11:00Z,Phoenix Suns,New York Knicks,lowvig,totals,Under,,215.0,-102,2027-01-01T02:04:30Z
+2027-01-01T02:04:46Z,3d321437ea99e86cb237f71333fad8fc,2027-01-01T02:11:00Z,Phoenix Suns,New York Knicks,betonlineag,spreads,New York Knicks,,-1.5,-112,2027-01-01T02:04:36Z
+2027-01-01T02:04:46Z,3d321437ea99e86cb237f71333fad8fc,2027-01-01T02:11:00Z,Phoenix Suns,New York Knicks,betonlineag,spreads,Phoenix Suns,,1.5,-108,2027-01-01T02:04:36Z
+2027-01-01T02:04:46Z,3d321437ea99e86cb237f71333fad8fc,2027-01-01T02:11:00Z,Phoenix Suns,New York Knicks,betonlineag,totals,Over,,215.0,-115,2027-01-01T02:04:36Z
+2027-01-01T02:04:46Z,3d321437ea99e86cb237f71333fad8fc,2027-01-01T02:11:00Z,Phoenix Suns,New York Knicks,betonlineag,totals,Under,,215.0,-105,2027-01-01T02:04:36Z
+2027-01-01T02:04:46Z,3d321437ea99e86cb237f71333fad8fc,2027-01-01T02:11:00Z,Phoenix Suns,New York Knicks,betmgm,spreads,New York Knicks,,-1.5,-110,2027-01-01T02:04:03Z
+2027-01-01T02:04:46Z,3d321437ea99e86cb237f71333fad8fc,2027-01-01T02:11:00Z,Phoenix Suns,New York Knicks,betmgm,spreads,Phoenix Suns,,1.5,-108,2027-01-01T02:04:03Z
+2027-01-01T02:04:46Z,3d321437ea99e86cb237f71333fad8fc,2027-01-01T02:11:00Z,Phoenix Suns,New York Knicks,betmgm,totals,Over,,215.5,-108,2027-01-01T02:04:03Z
+2027-01-01T02:04:46Z,3d321437ea99e86cb237f71333fad8fc,2027-01-01T02:11:00Z,Phoenix Suns,New York Knicks,betmgm,totals,Under,,215.5,-110,2027-01-01T02:04:03Z
+2027-01-01T02:04:46Z,3d321437ea99e86cb237f71333fad8fc,2027-01-01T02:11:00Z,Phoenix Suns,New York Knicks,pinnacle,spreads,New York Knicks,,-1.5,-108,2027-01-01T02:04:36Z
+2027-01-01T02:04:46Z,3d321437ea99e86cb237f71333fad8fc,2027-01-01T02:11:00Z,Phoenix Suns,New York Knicks,pinnacle,spreads,Phoenix Suns,,1.5,-102,2027-01-01T02:04:36Z
+2027-01-01T02:04:46Z,3d321437ea99e86cb237f71333fad8fc,2027-01-01T02:11:00Z,Phoenix Suns,New York Knicks,pinnacle,totals,Over,,215.0,-106,2027-01-01T02:04:36Z
+2027-01-01T02:04:46Z,3d321437ea99e86cb237f71333fad8fc,2027-01-01T02:11:00Z,Phoenix Suns,New York Knicks,pinnacle,totals,Under,,215.0,-106,2027-01-01T02:04:36Z
