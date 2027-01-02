@@ -8897,3 +8897,35 @@ snapshot_utc,event_id,commence_time,home_team,away_team,book,market,outcome,play
 2027-01-02T02:17:25Z,1ab2241c43e97bc22420e000a1521e9e,2027-01-02T02:40:00Z,Utah Jazz,Boston Celtics,matchbook,spreads,Utah Jazz,,9.0,-109,2027-01-02T02:17:18Z
 2027-01-02T02:17:25Z,1ab2241c43e97bc22420e000a1521e9e,2027-01-02T02:40:00Z,Utah Jazz,Boston Celtics,matchbook,totals,Over,,224.5,-104,2027-01-02T02:17:18Z
 2027-01-02T02:17:25Z,1ab2241c43e97bc22420e000a1521e9e,2027-01-02T02:40:00Z,Utah Jazz,Boston Celtics,matchbook,totals,Under,,224.5,-102,2027-01-02T02:17:18Z
+2027-01-02T09:13:27Z,52c3d3c0342683f1f7798a376a252ea6,2027-01-02T18:10:00Z,Charlotte Hornets,Cleveland Cavaliers,fanduel,spreads,Charlotte Hornets,,2.5,-106,2027-01-02T09:12:54Z
+2027-01-02T09:13:27Z,52c3d3c0342683f1f7798a376a252ea6,2027-01-02T18:10:00Z,Charlotte Hornets,Cleveland Cavaliers,fanduel,spreads,Cleveland Cavaliers,,-2.5,-114,2027-01-02T09:12:54Z
+2027-01-02T09:13:27Z,52c3d3c0342683f1f7798a376a252ea6,2027-01-02T18:10:00Z,Charlotte Hornets,Cleveland Cavaliers,fanduel,totals,Over,,217.5,-105,2027-01-02T09:12:54Z
+2027-01-02T09:13:27Z,52c3d3c0342683f1f7798a376a252ea6,2027-01-02T18:10:00Z,Charlotte Hornets,Cleveland Cavaliers,fanduel,totals,Under,,217.5,-115,2027-01-02T09:12:54Z
+2027-01-02T09:13:27Z,52c3d3c0342683f1f7798a376a252ea6,2027-01-02T18:10:00Z,Charlotte Hornets,Cleveland Cavaliers,lowvig,spreads,Charlotte Hornets,,3.0,-101,2027-01-02T09:12:50Z
+2027-01-02T09:13:27Z,52c3d3c0342683f1f7798a376a252ea6,2027-01-02T18:10:00Z,Charlotte Hornets,Cleveland Cavaliers,lowvig,spreads,Cleveland Cavaliers,,-3.0,-111,2027-01-02T09:12:50Z
+2027-01-02T09:13:27Z,52c3d3c0342683f1f7798a376a252ea6,2027-01-02T18:10:00Z,Charlotte Hornets,Cleveland Cavaliers,lowvig,totals,Over,,217.0,-107,2027-01-02T09:12:50Z
+2027-01-02T09:13:27Z,52c3d3c0342683f1f7798a376a252ea6,2027-01-02T18:10:00Z,Charlotte Hornets,Cleveland Cavaliers,lowvig,totals,Under,,217.0,-107,2027-01-02T09:12:50Z
+2027-01-02T09:13:27Z,52c3d3c0342683f1f7798a376a252ea6,2027-01-02T18:10:00Z,Charlotte Hornets,Cleveland Cavaliers,betonlineag,spreads,Charlotte Hornets,,3.0,-105,2027-01-02T09:12:57Z
+2027-01-02T09:13:27Z,52c3d3c0342683f1f7798a376a252ea6,2027-01-02T18:10:00Z,Charlotte Hornets,Cleveland Cavaliers,betonlineag,spreads,Cleveland Cavaliers,,-3.0,-115,2027-01-02T09:12:57Z
+2027-01-02T09:13:27Z,52c3d3c0342683f1f7798a376a252ea6,2027-01-02T18:10:00Z,Charlotte Hornets,Cleveland Cavaliers,betonlineag,totals,Over,,217.0,-110,2027-01-02T09:12:57Z
+2027-01-02T09:13:27Z,52c3d3c0342683f1f7798a376a252ea6,2027-01-02T18:10:00Z,Charlotte Hornets,Cleveland Cavaliers,betonlineag,totals,Under,,217.0,-110,2027-01-02T09:12:57Z
+2027-01-02T09:13:27Z,52c3d3c0342683f1f7798a376a252ea6,2027-01-02T18:10:00Z,Charlotte Hornets,Cleveland Cavaliers,draftkings,spreads,Charlotte Hornets,,3.5,-117,2027-01-02T09:12:58Z
+2027-01-02T09:13:27Z,52c3d3c0342683f1f7798a376a252ea6,2027-01-02T18:10:00Z,Charlotte Hornets,Cleveland Cavaliers,draftkings,spreads,Cleveland Cavaliers,,-3.5,-103,2027-01-02T09:12:58Z
+2027-01-02T09:13:27Z,52c3d3c0342683f1f7798a376a252ea6,2027-01-02T18:10:00Z,Charlotte Hornets,Cleveland Cavaliers,draftkings,totals,Over,,217.5,-107,2027-01-02T09:12:58Z
+2027-01-02T09:13:27Z,52c3d3c0342683f1f7798a376a252ea6,2027-01-02T18:10:00Z,Charlotte Hornets,Cleveland Cavaliers,draftkings,totals,Under,,217.5,-113,2027-01-02T09:12:58Z
+2027-01-02T09:13:27Z,52c3d3c0342683f1f7798a376a252ea6,2027-01-02T18:10:00Z,Charlotte Hornets,Cleveland Cavaliers,williamhill_us,spreads,Charlotte Hornets,,2.5,-110,2027-01-02T09:12:59Z
+2027-01-02T09:13:27Z,52c3d3c0342683f1f7798a376a252ea6,2027-01-02T18:10:00Z,Charlotte Hornets,Cleveland Cavaliers,williamhill_us,spreads,Cleveland Cavaliers,,-2.5,-109,2027-01-02T09:12:59Z
+2027-01-02T09:13:27Z,52c3d3c0342683f1f7798a376a252ea6,2027-01-02T18:10:00Z,Charlotte Hornets,Cleveland Cavaliers,williamhill_us,totals,Over,,217.5,-107,2027-01-02T09:12:59Z
+2027-01-02T09:13:27Z,52c3d3c0342683f1f7798a376a252ea6,2027-01-02T18:10:00Z,Charlotte Hornets,Cleveland Cavaliers,williamhill_us,totals,Under,,217.5,-113,2027-01-02T09:12:59Z
+2027-01-02T09:13:27Z,52c3d3c0342683f1f7798a376a252ea6,2027-01-02T18:10:00Z,Charlotte Hornets,Cleveland Cavaliers,betmgm,spreads,Charlotte Hornets,,2.5,-105,2027-01-02T09:12:58Z
+2027-01-02T09:13:27Z,52c3d3c0342683f1f7798a376a252ea6,2027-01-02T18:10:00Z,Charlotte Hornets,Cleveland Cavaliers,betmgm,spreads,Cleveland Cavaliers,,-2.5,-115,2027-01-02T09:12:58Z
+2027-01-02T09:13:27Z,52c3d3c0342683f1f7798a376a252ea6,2027-01-02T18:10:00Z,Charlotte Hornets,Cleveland Cavaliers,betmgm,totals,Over,,217.5,-105,2027-01-02T09:12:58Z
+2027-01-02T09:13:27Z,52c3d3c0342683f1f7798a376a252ea6,2027-01-02T18:10:00Z,Charlotte Hornets,Cleveland Cavaliers,betmgm,totals,Under,,217.5,-112,2027-01-02T09:12:58Z
+2027-01-02T09:13:27Z,52c3d3c0342683f1f7798a376a252ea6,2027-01-02T18:10:00Z,Charlotte Hornets,Cleveland Cavaliers,matchbook,spreads,Charlotte Hornets,,2.5,100,2027-01-02T09:12:58Z
+2027-01-02T09:13:27Z,52c3d3c0342683f1f7798a376a252ea6,2027-01-02T18:10:00Z,Charlotte Hornets,Cleveland Cavaliers,matchbook,spreads,Cleveland Cavaliers,,-2.5,-111,2027-01-02T09:12:58Z
+2027-01-02T09:13:27Z,52c3d3c0342683f1f7798a376a252ea6,2027-01-02T18:10:00Z,Charlotte Hornets,Cleveland Cavaliers,matchbook,totals,Over,,217.5,-105,2027-01-02T09:12:58Z
+2027-01-02T09:13:27Z,52c3d3c0342683f1f7798a376a252ea6,2027-01-02T18:10:00Z,Charlotte Hornets,Cleveland Cavaliers,matchbook,totals,Under,,217.5,-111,2027-01-02T09:12:58Z
+2027-01-02T09:13:27Z,52c3d3c0342683f1f7798a376a252ea6,2027-01-02T18:10:00Z,Charlotte Hornets,Cleveland Cavaliers,pinnacle,spreads,Charlotte Hornets,,2.5,100,2027-01-02T09:13:06Z
+2027-01-02T09:13:27Z,52c3d3c0342683f1f7798a376a252ea6,2027-01-02T18:10:00Z,Charlotte Hornets,Cleveland Cavaliers,pinnacle,spreads,Cleveland Cavaliers,,-2.5,-112,2027-01-02T09:13:06Z
+2027-01-02T09:13:27Z,52c3d3c0342683f1f7798a376a252ea6,2027-01-02T18:10:00Z,Charlotte Hornets,Cleveland Cavaliers,pinnacle,totals,Over,,217.0,-109,2027-01-02T09:13:06Z
+2027-01-02T09:13:27Z,52c3d3c0342683f1f7798a376a252ea6,2027-01-02T18:10:00Z,Charlotte Hornets,Cleveland Cavaliers,pinnacle,totals,Under,,217.0,-105,2027-01-02T09:13:06Z
